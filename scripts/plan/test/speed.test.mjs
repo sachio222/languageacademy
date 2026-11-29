@@ -78,6 +78,20 @@ for (const [name, make] of [
   });
 }
 
+test('rule order: a word whose forms take a lesson\'s room waits behind words of the same value that take less', () => {
+  // every spelled form is a word to a beginner: with each verb costing 5 slots, the first fill after the first
+  // pattern is the cheaper words, and the verbs come once nothing cheaper is worth as much per slot
+  const heavy = (w) => (U.words.get(w).cls === 'V' ? 5 : 1);
+  const plain = ruleOrder(U, { words: 3 });
+  const weighed = ruleOrder(U, { words: 3, slots: heavy });
+  const firstWords = (seq) => seq.filter((id) => U.words.has(id)).slice(0, 3);
+  assert.ok(firstWords(plain).some((w) => U.words.get(w).cls === 'V'), 'without slots a verb is in the first fill');
+  assert.ok(firstWords(weighed).every((w) => U.words.get(w).cls !== 'V'), 'with slots the first fill holds no verb');
+  const lessons = pack(weighed, U, { words: 3, patterns: 1 });
+  assert.deepEqual(items(lessons), everyItem);
+  assert.deepEqual(violations(lessons, U), []);
+});
+
 test('textbook order: lower levels first', () => {
   const seq = textbookOrder(U).filter((id) => U.words.has(id));
   assert.equal(seq.at(-1), 'zz:lex:arbo');

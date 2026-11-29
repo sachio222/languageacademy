@@ -182,7 +182,9 @@ export function frequencyOrder(U, { pace = true } = {}) {
   return spreadExtras([...seq], U, waiting.filter((p) => !done.has(p.id)).map((p) => p.id));
 }
 
-export function ruleOrder(U, { beta = 0.1, words: perLesson = 12 } = {}) {
+// slots(w): the room a word takes in a lesson (1 + its new spelled forms when every form counts as a word). The rule
+// fills a lesson's room with the words of greatest value per slot, so it pays for forms the way the course does.
+export function ruleOrder(U, { beta = 0.1, words: perLesson = 12, slots = () => 1 } = {}) {
   const { emit, done, seq } = emitter(U);
   const known = () => new Set([...U.free, ...[...U.words.keys()].filter((w) => done.has(w))]);
   // A pattern is eligible when its needs are known, or are form tables or fixed phrases its lesson can teach first.
@@ -216,10 +218,17 @@ export function ruleOrder(U, { beta = 0.1, words: perLesson = 12 } = {}) {
       const pick = cands.map((p) => [p, gain(p, have)]).sort((a, b) => b[1] - a[1] || a[0].level - b[0].level || (a[0].id < b[0].id ? -1 : 1))[0][0];
       emit(pick.id);
     }
-    const brought = seq.slice(before).filter((id) => U.words.has(id)).length;
+    const brought = seq.slice(before).filter((id) => U.words.has(id)).reduce((s, w) => s + slots(w), 0);
     const knownPats = [...U.patterns.values()].filter((p) => p.counted && done.has(p.id)).map((p) => p.id);
-    const fill = [...U.words.keys()].filter((w) => !done.has(w)).sort((a, b) => value(b, knownPats) - value(a, knownPats) || (a < b ? -1 : 1));
-    for (const w of fill.slice(0, Math.max(0, perLesson - brought))) emit(w);
+    const per = (w) => value(w, knownPats) / slots(w);
+    const fill = [...U.words.keys()].filter((w) => !done.has(w)).sort((a, b) => per(b) - per(a) || (a < b ? -1 : 1));
+    let room = perLesson - brought;
+    let added = 0;
+    for (const w of fill) {
+      if (room <= 0) break;
+      if (slots(w) > room && (added || brought)) continue; // too big for what is left; an empty lesson takes it anyway
+      emit(w); room -= slots(w); added += 1;
+    }
     if (!cands.length && !fill.length) break;
   }
   for (const p of U.patterns.values()) if (p.counted && !done.has(p.id)) emit(p.id);

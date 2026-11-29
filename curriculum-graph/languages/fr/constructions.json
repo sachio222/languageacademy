@@ -3042,7 +3042,8 @@
     "needs": [
       "fr:cx:demonstrative.adjective",
       "fr:cx:relative.qui",
-      "fr:cx:relative.que"
+      "fr:cx:relative.que",
+      "fr:lex:celui"
     ]
   },
   {
@@ -8674,7 +8675,11 @@
     },
     "id": "fr:cx:relative.ce-que",
     "label": "Headless relatives ce que (what, as object) and ce qui (what, as subject): je fais ce que je veux, ce qui est important",
-    "needs": []
+    "needs": [
+      "fr:cx:relative.qui",
+      "fr:cx:relative.que",
+      "fr:lex:ce.pronoun"
+    ]
   },
   {
     "cefr": "B1",
@@ -8697,7 +8702,10 @@
     },
     "id": "fr:cx:relative.dont",
     "label": "Relative pronoun dont (of which, whose, about which: la chose dont je parle)",
-    "needs": []
+    "needs": [
+      "fr:lex:dont",
+      "fr:lex:de"
+    ]
   },
   {
     "cefr": "B1",
@@ -8839,7 +8847,8 @@
     "label": "Relative pronoun lequel, laquelle, lesquels, lesquelles after a preposition, referring to a noun (la table sur laquelle, les raisons pour lesquelles, la valise avec laquelle je voyage)",
     "needs": [
       "fr:cx:relative.que",
-      "fr:cx:relative.dont"
+      "fr:cx:relative.dont",
+      "fr:lex:lequel"
     ]
   },
   {
@@ -8891,7 +8900,9 @@
     },
     "id": "fr:cx:relative.ou",
     "label": "Relative pronoun où after a noun of place or time, optionally followed by up to two adjectives (la ville où j'habite, le jour où il est venu, ce quartier célèbre où les artistes ont vécu); in lenient text où and ou (or) fold together",
-    "needs": []
+    "needs": [
+      "fr:lex:ou.adverb"
+    ]
   },
   {
     "cefr": "A2",
@@ -8950,7 +8961,10 @@
     },
     "id": "fr:cx:relative.que",
     "label": "Relative pronoun que (qu') as the object of a relative clause after a noun (optionally followed by up to two adjectives), celui / celle / ceux / celles or a stressed pronoun (le livre que je cherche, le grand livre rouge que je cherche, celles qu'on aime, c'est toi que je vois); the subject after que must be a pronoun, so a noun subject (le livre que Paul cherche) is not counted; nouns that take a que clause (peur, idée, preuve, fait …) are left out, while a reported clause after a noun (il dit à sa mère que tu viens) still matches",
-    "needs": []
+    "needs": [
+      "fr:cx:pronoun.subject",
+      "fr:lex:que"
+    ]
   },
   {
     "cefr": "A2",
@@ -9039,7 +9053,9 @@
     },
     "id": "fr:cx:relative.qui",
     "label": "Relative pronoun qui as the subject of a relative clause after a noun (optionally followed by up to two adjectives), a pronoun or a name (la personne qui parle, le livre rouge qui est ici, c'est toi qui pars, le Café de Flore qui est en face); a match stays inside one sentence, so a name that ends one sentence before a question starting with qui does not count",
-    "needs": []
+    "needs": [
+      "fr:lex:qui"
+    ]
   },
   {
     "cefr": "B1",

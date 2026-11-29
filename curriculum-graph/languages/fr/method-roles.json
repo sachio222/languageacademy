@@ -10,11 +10,12 @@
   "slotExact": {
     "pronoun.stressed": ["P"], "possessive.pronoun": [], "comparative": ["A", "D"], "comparative.irregular": [],
     "cest": ["N", "A"], "frame.avoir-besoin-de": ["N", "V"], "age.avoir-ans": [], "neg.de": ["N"], "elision": [],
-    "il-y-a": ["N"], "rendre-adjective": ["A"]
+    "il-y-a": ["N"], "rendre-adjective": ["A"],
+    "relative.ce-que": ["V"], "relative.ce-dont": ["V"], "nominalisation": ["V"]
   },
   "slotFamily": {
     "chunk": [], "article": ["N"], "noun": ["N"], "contraction": ["N"], "demonstrative": ["N"], "possessive": ["N"],
-    "adj": ["A"], "superlative": ["A"], "adverb": ["D"], "relative": ["N", "V"], "nominalisation": ["N"]
+    "adj": ["A"], "superlative": ["A"], "adverb": ["D"], "relative": ["N"], "nominalisation": ["N"]
   },
   "slotDefault": ["V"],
   "wordClass": { "noun": "N", "verb": "V", "adjective": "A", "adverb": "D", "preposition": "P", "interjection": "I", "alphabet": "L" },
@@ -24,6 +25,7 @@
     "frame.verb-infinitive": ["fr:lex:desirer", "fr:lex:esperer", "fr:lex:souhaiter", "fr:lex:compter", "fr:lex:sembler", "fr:lex:oser", "fr:lex:paraitre"],
     "frame.verb-de-infinitive": ["fr:lex:essayer", "fr:lex:decider", "fr:lex:oublier", "fr:lex:accepter", "fr:lex:refuser", "fr:lex:finir", "fr:lex:arreter", "fr:lex:eviter", "fr:lex:risquer", "fr:lex:proposer", "fr:lex:conseiller", "fr:lex:promettre", "fr:lex:empecher", "fr:lex:interdire", "fr:lex:accuser", "fr:lex:cesser", "fr:lex:menacer", "fr:lex:craindre", "fr:lex:meriter", "fr:lex:permettre", "fr:lex:tenter", "fr:lex:jurer", "fr:lex:regretter", "fr:lex:rever", "fr:lex:prier", "fr:lex:supporter", "fr:lex:suggerer"],
     "frame.verb-a-infinitive": ["fr:lex:commencer", "fr:lex:continuer", "fr:lex:reussir", "fr:lex:aider", "fr:lex:hesiter", "fr:lex:inviter", "fr:lex:obliger", "fr:lex:forcer", "fr:lex:habituer", "fr:lex:autoriser", "fr:lex:encourager", "fr:lex:chercher", "fr:lex:arriver", "fr:lex:tenir", "fr:lex:servir"],
+    "relative.dont": ["fr:lex:parler", "fr:lex:rever", "fr:lex:occuper", "fr:lex:se-souvenir", "fr:lex:besoin", "fr:lex:peur", "fr:lex:envie", "fr:lex:fier"],
     "frame.saying-que-clause": ["fr:lex:promettre", "fr:lex:expliquer", "fr:lex:raconter", "fr:lex:repondre", "fr:lex:annoncer", "fr:lex:declarer", "fr:lex:affirmer", "fr:lex:jurer", "fr:lex:avouer", "fr:lex:admettre", "fr:lex:supposer", "fr:lex:pretendre", "fr:lex:remarquer", "fr:lex:considerer", "fr:lex:ajouter", "fr:lex:ignorer", "fr:lex:prouver", "fr:lex:conclure", "fr:lex:reveler", "fr:lex:informer", "fr:lex:signaler", "fr:lex:avertir", "fr:lex:prevenir"]
   },
   "markersNote": "Words that announce a pattern. A plan may teach such a word only in or after the module that teaches one of its patterns; plan:check also treats as a marker any word that sets off a pattern's detector on its own.",
