@@ -6274,6 +6274,23 @@
     "senses": []
   },
   {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "dictionaryId": null,
+    "gender": "f",
+    "id": "fr:lex:boisson",
+    "lemma": "boisson",
+    "paradigms": [
+      "fr:cx:noun.plural"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "drink"
+      }
+    ]
+  },
+  {
     "cefr": "A2",
     "cefrSource": "agent: frequency + Eaquals",
     "dictionaryId": null,
@@ -23182,6 +23199,22 @@
     ]
   },
   {
+    "cefr": "A2",
+    "cefrSource": "agent: judgment",
+    "dictionaryId": null,
+    "id": "fr:lex:favori",
+    "lemma": "favori",
+    "paradigms": [
+      "fr:cx:adj.regular"
+    ],
+    "pos": "adjective",
+    "senses": [
+      {
+        "gloss": "favourite"
+      }
+    ]
+  },
+  {
     "cefr": "B2",
     "cefrSource": "agent: frequency + Eaquals",
     "dictionaryId": null,
@@ -23200,6 +23233,23 @@
     "senses": [
       {
         "gloss": "to favour, encourage"
+      }
+    ]
+  },
+  {
+    "cefr": "B1",
+    "cefrSource": "agent: judgment",
+    "dictionaryId": null,
+    "gender": "f",
+    "id": "fr:lex:fee",
+    "lemma": "fée",
+    "paradigms": [
+      "fr:cx:noun.plural"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "fairy"
       }
     ]
   },
@@ -51427,6 +51477,23 @@
     "senses": [
       {
         "gloss": "price, rate"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "dictionaryId": null,
+    "gender": "f",
+    "id": "fr:lex:tarte",
+    "lemma": "tarte",
+    "paradigms": [
+      "fr:cx:noun.plural"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "tart, pie (une tarte aux pommes)"
       }
     ]
   },

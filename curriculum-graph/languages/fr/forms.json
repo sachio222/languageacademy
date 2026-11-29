@@ -13944,6 +13944,18 @@
     "surface": "faille"
   },
   {
+    "cell": "f",
+    "id": "fr:form:favori.f",
+    "of": "fr:lex:favori",
+    "surface": "favorite"
+  },
+  {
+    "cell": "fpl",
+    "id": "fr:form:favori.fpl",
+    "of": "fr:lex:favori",
+    "surface": "favorites"
+  },
+  {
     "cell": "impf.1sg",
     "id": "fr:form:financer.impf.1sg",
     "of": "fr:lex:financer",
