@@ -6,7 +6,7 @@
   "title": "Reading · {Mon journal de Saint-Malo}",
   "description": "Léa keeps a diary of the family trip to Saint-Malo for her cousin Camille's wedding: a late train that nearly made them miss it, a bride who had already left, tears of joy, a bouquet, a broken glass, the old town's walls, and what will have changed by the time she is home.",
   "can_do": [
-    "Follow a diary told over five days",
+    "Follow a diary told in five entries over four days",
     "Tell what happened from what would have happened, and what had already happened when someone arrived",
     "Pick out what was built or destroyed, when, and what will be done by the end of the summer"
   ],
@@ -41,6 +41,12 @@
       "fr": "le dîner",
       "gloss": "dinner, the evening meal",
       "note": "Masculine. {Au dîner}: at dinner."
+    },
+    {
+      "word_id": "construits-fr",
+      "fr": "construits / construites",
+      "gloss": "built (plural)",
+      "note": "Plural of {construit} and {construite}: {les murs ont été construits}, {les maisons ont été construites}."
     }
   ],
   "passage": [
@@ -52,18 +58,18 @@
     },
     {
       "id": "b-train-1",
-      "fr": "Cher journal, c'est mon premier grand voyage de l'été, et j'adore écrire dans le train. Ce matin, après avoir quitté la maison à six heures, maman a vérifié trois fois les billets. Moi, j'avais le gâteau de Karim dans les mains, et maman n'a pas laissé Noé toucher le gâteau.",
-      "en": "Dear diary, it's my first big trip of the summer, and I love writing on the train. This morning, after leaving the house at six, Mum checked the tickets three times. Me, I had Karim's cake in my hands, and Mum didn't let Noé touch the cake."
+      "fr": "Cher journal, c'est mon premier grand voyage de l'été, et j'adore écrire dans le train. Aujourd'hui, après avoir quitté la maison à midi, maman a vérifié trois fois les billets. Moi, j'avais le gâteau de Karim dans les mains, et maman n'a pas laissé Noé toucher le gâteau.",
+      "en": "Dear diary, it's my first big trip of the summer, and I love writing on the train. Today, after leaving the house at noon, Mum checked the tickets three times. Me, I had Karim's cake in my hands, and Mum didn't let Noé touch the cake."
     },
     {
       "id": "b-train-2",
-      "fr": "Près de Paris, le train s'est arrêté pendant une heure, et personne n'a compris pourquoi. Maman s'inquiétait : « Il est possible que nous soyons en retard. On va manquer le train de Saint-Malo ! » Noé a neuf ans, et il demandait toutes les cinq minutes : « Est-ce qu'on est bientôt arrivés ? » Il n'y avait pas de café dans le train, alors maman était encore plus fatiguée que nous.",
-      "en": "Near Paris, the train stopped for an hour, and nobody understood why. Mum was worried: \"We may be late. We're going to miss the Saint-Malo train!\" Noé is nine, and he kept asking every five minutes: \"Are we nearly there?\" There was no coffee on the train, so Mum was even more tired than us."
+      "fr": "Près de Paris, le train s'est arrêté pendant vingt minutes, et personne n'a compris pourquoi. Maman s'inquiétait : « Il est possible que nous soyons en retard. On va manquer le train de Saint-Malo ! » Noé a neuf ans, et il demandait toutes les cinq minutes : « Est-ce qu'on est bientôt arrivés ? » Il n'y avait pas de café dans le train, alors maman était encore plus fatiguée que nous.",
+      "en": "Near Paris, the train stopped for twenty minutes, and nobody understood why. Mum was worried: \"We may be late. We're going to miss the Saint-Malo train!\" Noé is nine, and he kept asking every five minutes: \"Are we nearly there?\" There was no coffee on the train, so Mum was even more tired than us."
     },
     {
       "id": "b-train-3",
-      "fr": "Heureusement, le train de Saint-Malo nous a attendus. S'il n'avait pas attendu, nous serions arrivés à minuit, et nous aurions manqué le dîner ! Bien que le voyage ait été très long, Noé n'a pas arrêté de bouger. J'aurais dû prendre un livre pour lui. C'est difficile d'écrire quand il bouge ! Maintenant, il dort à côté de moi.",
-      "en": "Luckily, the Saint-Malo train waited for us. If it hadn't waited, we would have arrived at midnight, and we would have missed dinner! Even though the journey was very long, Noé didn't stop moving. I should have brought a book for him. It's hard to write when he moves! Now he's asleep next to me."
+      "fr": "Heureusement, à Rennes, le train de Saint-Malo nous a attendus. S'il n'avait pas attendu, nous serions arrivés très tard, et nous aurions manqué le dîner ! Bien que le voyage ait été très long, Noé n'a pas arrêté de bouger. J'aurais dû prendre un livre pour lui. C'est difficile d'écrire quand il bouge ! Maintenant, il dort à côté de moi.",
+      "en": "Luckily, at Rennes, the Saint-Malo train waited for us. If it hadn't waited, we would have arrived very late, and we would have missed dinner! Even though the journey was very long, Noé didn't stop moving. I should have brought a book for him. It's hard to write when he moves! Now he's asleep next to me."
     },
     {
       "id": "b-vendredi-hotel",
@@ -120,8 +126,8 @@
     },
     {
       "id": "b-dimanche-2",
-      "fr": "« Regarde-moi, Noé. Il faut dire la vérité. Qu'est-ce que tu as fait ? Qu'est-ce qui s'est passé exactement ? J'attends une explication ! » Alors Noé avoue qu'il a cassé le verre en jouant. Maman lui a pardonné, mais il a dû enlever les morceaux avec un serveur. Il jure qu'il ne va plus mentir. Je ne crois pas que ce soit vrai !",
-      "en": "\"Look at me, Noé. You have to tell the truth. What did you do? What exactly happened? I'm waiting for an explanation!\" So Noé admits he broke the glass while playing. Mum forgave him, but he had to clear up the pieces with a waiter. He swears he won't lie any more. I don't think that's true!"
+      "fr": "« Regarde-moi, Noé. Il faut dire la vérité. Qu'est-ce que tu as fait ? Qu'est-ce qui s'est passé exactement ? J'attends une explication ! » Alors Noé avoue qu'il a cassé le verre en jouant. Maman lui pardonne, mais il doit enlever les morceaux avec un serveur. Il jure qu'il ne va plus mentir. Je ne crois pas que ce soit vrai !",
+      "en": "\"Look at me, Noé. You have to tell the truth. What did you do? What exactly happened? I'm waiting for an explanation!\" So Noé admits he broke the glass while playing. Mum forgives him, but he has to clear up the pieces with a waiter. He swears he won't lie any more. I don't think that's true!"
     },
     {
       "id": "b-dimanche-3",
@@ -229,10 +235,6 @@
     {
       "fr": "manqué",
       "en": "missed"
-    },
-    {
-      "fr": "mariage",
-      "en": "wedding"
     },
     {
       "fr": "long",
@@ -451,8 +453,8 @@
       "en": "playing"
     },
     {
-      "fr": "pardonné",
-      "en": "forgiven"
+      "fr": "pardonne",
+      "en": "forgives"
     },
     {
       "fr": "enlever",
@@ -475,14 +477,6 @@
       "en": "knows"
     },
     {
-      "fr": "mur",
-      "en": "wall"
-    },
-    {
-      "fr": "construits",
-      "en": "built"
-    },
-    {
       "fr": "cents",
       "en": "hundred"
     },
@@ -501,10 +495,6 @@
     {
       "fr": "murs",
       "en": "walls"
-    },
-    {
-      "fr": "construites",
-      "en": "built"
     },
     {
       "fr": "irais",
@@ -571,8 +561,8 @@
       "en": "a walled port town in Brittany"
     },
     {
-      "fr": "minuit",
-      "en": "midnight"
+      "fr": "Rennes",
+      "en": "the capital of Brittany, where you change trains for Saint-Malo"
     },
     {
       "fr": "dort",
@@ -589,12 +579,12 @@
       "type": "comprehension",
       "question": "{Heureusement, le train de Saint-Malo a attendu.} Léa imagines the other case. Finish her sentence: {S'il n'avait pas attendu, nous…}",
       "cue": "What would have happened if the Saint-Malo train had not waited?",
-      "answer": "nous serions arrivés à minuit",
+      "answer": "nous serions arrivés très tard",
       "accept": [
-        "s'il n'avait pas attendu, nous serions arrivés à minuit",
+        "s'il n'avait pas attendu, nous serions arrivés très tard",
         "nous aurions manqué le dîner",
         "s'il n'avait pas attendu, nous aurions manqué le dîner",
-        "serions arrivés à minuit",
+        "serions arrivés très tard",
         "aurions manqué le dîner",
         "nous serions arrivés trop tard"
       ],
@@ -770,16 +760,6 @@
       "note": "plural of {premier}"
     },
     {
-      "fr": "construits",
-      "en": "built",
-      "note": "past participle of {construire}"
-    },
-    {
-      "fr": "construites",
-      "en": "built",
-      "note": "past participle of {construire}"
-    },
-    {
       "fr": "bateaux",
       "en": "boats",
       "note": "plural of {bateau}"
@@ -803,16 +783,6 @@
       "fr": "aura",
       "en": "will have",
       "note": "future of {avoir}"
-    },
-    {
-      "fr": "construit",
-      "en": "built",
-      "note": "past participle of {construire}"
-    },
-    {
-      "fr": "construite",
-      "en": "built",
-      "note": "past participle of {construire}"
     }
   ]
 }

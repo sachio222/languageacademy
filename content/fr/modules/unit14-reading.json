@@ -69,7 +69,7 @@
     {
       "id": "b-lundi-3",
       "fr": "À midi, le magasin est presque vide. Une vieille dame demande : « Vous n'avez plus de baguettes ? » « Désolée, madame, il n'y en a plus ! » Plus tard, Léa demande : « Qu'est-ce qui est le plus difficile, ici ? » « Ce qui est difficile, c'est de se lever à cinq heures ! »",
-      "en": "By noon, the shelves are almost empty. An old lady asks: \"Don't you have any baguettes left?\" \"Sorry, madame, there are none left!\" Later, Léa asks: \"What's the hardest thing here?\" \"What's hard is getting up at five!\""
+      "en": "At noon, the shop is almost empty. An old lady asks: \"Don't you have any baguettes left?\" \"Sorry, madame, there are none left!\" Later, Léa asks: \"What's the hardest thing here?\" \"What's hard is getting up at five!\""
     },
     {
       "id": "b-mardi",
@@ -84,8 +84,8 @@
     },
     {
       "id": "b-mardi-2",
-      "fr": "« Allô, boulangerie Karim, bonjour ! » « Bonjour, je voudrais réserver un gâteau pour samedi. » « Très bien. C'est à quel nom ? » « Lefèvre. » « Pardon, vous pouvez répéter ? Il y a beaucoup de bruit. » « Lefèvre ! Je peux vous l'épeler, si vous voulez. » « Et votre prénom ? » « Anne. »",
-      "en": "\"Hello, Karim's bakery, good morning!\" \"Good morning, I'd like to order a cake for Saturday.\" \"Very good. What name is it under?\" \"Lefèvre.\" \"Sorry, could you say that again? It's very noisy.\" \"Lefèvre! I can spell it for you, if you like.\" \"And your first name?\" \"Anne.\""
+      "fr": "« Allô, boulangerie Karim, bonjour ! » « Bonjour, je voudrais réserver un gâteau au chocolat pour huit personnes, samedi à dix heures. » « Très bien. C'est à quel nom ? » « Lefèvre. » « Pardon, vous pouvez répéter ? Il y a beaucoup de bruit. » « Lefèvre ! Je peux vous l'épeler, si vous voulez. » « Non, merci, c'est bon. Et votre prénom ? » « Anne. »",
+      "en": "\"Hello, Karim's bakery, good morning!\" \"Good morning, I'd like to order a chocolate cake for eight people, on Saturday at ten.\" \"Very good. What name is it under?\" \"Lefèvre.\" \"Sorry, could you say that again? It's very noisy.\" \"Lefèvre! I can spell it for you, if you like.\" \"No, thank you, that's fine. And your first name?\" \"Anne.\""
     },
     {
       "id": "b-mardi-3",
@@ -110,8 +110,8 @@
     },
     {
       "id": "b-mercredi-2",
-      "fr": "Karim lui montre un gâteau aux fraises : « Voilà le gâteau dont tout le quartier parle ! » « Parfait ! Pouvez-vous écrire quelque chose dessus ? » « Léa écrit mieux que moi. Léa, tu sais écrire en chocolat ? » « Oui ! Qu'est-ce que je dois écrire ? »",
-      "en": "Karim shows him a strawberry cake: \"Here's the cake the whole neighbourhood talks about!\" \"Perfect! Can you write something on it?\" \"Léa writes better than me. Léa, can you write in chocolate?\" \"Yes! What should I write?\""
+      "fr": "Karim lui montre un gâteau aux fraises : « Voilà le gâteau dont tout le quartier parle ! » « Parfait ! Pouvez-vous écrire quelque chose dessus ? » « Léa écrit mieux que moi. Léa, tu sais écrire en chocolat ? » « Je vais essayer ! Qu'est-ce que je dois écrire ? »",
+      "en": "Karim shows him a strawberry cake: \"Here's the cake the whole neighbourhood talks about!\" \"Perfect! Can you write something on it?\" \"Léa writes better than me. Léa, can you write in chocolate?\" \"I'll try! What should I write?\""
     },
     {
       "id": "b-mercredi-3",
@@ -147,8 +147,8 @@
     },
     {
       "id": "b-vendredi-1",
-      "fr": "Vendredi, Karim doit aller à la banque. « Léa, je te laisse garder le magasin une heure. Il est possible que je sois en retard. Si quelqu'un te demande un gâteau, tu le sers. N'oublie pas de rendre la monnaie. Sois calme ! Il ne faut pas avoir peur. » « D'accord. Mais je doute que Madame Garnier soit contente de moi ! »",
-      "en": "On Friday, Karim has to go to the bank. \"Léa, I'm leaving you to look after the shop for an hour. I might be late. If someone asks you for a cake, you serve it. Don't forget to give the change. Stay calm! There's no need to be scared.\" \"All right. But I doubt Madame Garnier will be happy with me!\""
+      "fr": "Vendredi, Karim doit aller à la banque. « Léa, je te laisse garder le magasin une heure. Il est possible que je sois en retard. Si quelqu'un te demande un gâteau, tu le sers. N'oublie pas de rendre la monnaie. Reste calme ! Il ne faut pas avoir peur. » « D'accord. Mais je doute que Madame Garnier soit contente de moi ! »",
+      "en": "On Friday, Karim has to go to the bank. \"Léa, I'm leaving you to look after the shop for an hour. I might be late. If someone asks you for a cake, you serve it. Don't forget to give the change. Stay calm! Don't be scared.\" \"All right. But I doubt Madame Garnier will be happy with me!\""
     },
     {
       "id": "b-vendredi-2",
@@ -173,8 +173,8 @@
     },
     {
       "id": "b-samedi-1",
-      "fr": "Samedi, c'est le dernier jour. Cette semaine, Léa s'est levée très tôt presque tous les jours, et elle n'est jamais arrivée en retard. Avant qu'elle parte, Karim paie Léa : « Tu as très bien travaillé. Félicitations ! Bien que ce soit ton premier travail, tu n'as eu peur de rien. »",
-      "en": "On Saturday, it's the last day. This week, Léa got up very early almost every day, and she was never late. Before she leaves, Karim pays Léa: \"You've worked really well. Congratulations! Even though it's your first job, you weren't afraid of anything.\""
+      "fr": "Samedi, c'est le dernier jour. Cette semaine, Léa s'est levée très tôt presque tous les jours, et elle n'est jamais arrivée en retard. Avant qu'elle parte, Karim lui donne l'argent de la semaine : « Tu as très bien travaillé. Félicitations ! Bien que ce soit ton premier travail, tu n'as eu peur de rien. »",
+      "en": "On Saturday, it's the last day. This week, Léa got up very early almost every day, and she was never late. Before she leaves, Karim gives her the money for the week: \"You've worked really well. Congratulations! Even though it's your first job, you weren't afraid of anything.\""
     },
     {
       "id": "b-samedi-2",
@@ -539,10 +539,6 @@
       "en": "a walled port town in Brittany"
     },
     {
-      "fr": "paie",
-      "en": "pays"
-    },
-    {
       "fr": "prénom",
       "en": "first name"
     },
@@ -597,13 +593,14 @@
     {
       "id": "i-laisser-un-message",
       "type": "comprehension",
-      "question": "{Un monsieur veut parler à Karim, mais Karim n'est pas là. Qu'est-ce que Léa propose au monsieur ?}",
-      "cue": "A man wants to speak to Karim, but Karim isn't there. What does Léa offer the man?",
-      "answer": "de laisser un message",
+      "question": "{Un monsieur veut parler à Karim, mais Karim n'est pas là. Qu'est-ce que Léa dit au monsieur ?}",
+      "cue": "A man wants to speak to Karim, but Karim isn't there. What does Léa say to the man?",
+      "answer": "Vous souhaitez laisser un message ?",
       "accept": [
-        "laisser un message",
-        "vous souhaitez laisser un message ?",
-        "un message"
+        "vous souhaitez laisser un message",
+        "il n'est pas là pour le moment. Vous souhaitez laisser un message ?",
+        "vous voulez laisser un message ?",
+        "laisser un message"
       ],
       "hint": "{Vous souhaitez…}"
     },
@@ -650,7 +647,7 @@
     {
       "id": "i-je-te-laisse-garder",
       "type": "comprehension",
-      "question": "{Vendredi, Karim part à la banque. Il dit : « Léa, je te laisse ___ le magasin une heure. » Quel mot manque ?}",
+      "question": "{Vendredi, Karim part à la banque. Il dit : « Léa, je te laisse ___ le magasin une heure. »} Which word is missing?",
       "cue": "On Friday, Karim goes to the bank. Which word is missing from what he tells Léa?",
       "answer": "garder",
       "accept": [
@@ -662,7 +659,7 @@
     {
       "id": "i-elle-rend-dix-euros",
       "type": "comprehension",
-      "question": "{Vendredi, quelle erreur Léa fait avec la monnaie ?}",
+      "question": "{Vendredi, quelle erreur est-ce que Léa fait avec la monnaie ?}",
       "cue": "On Friday, what mistake does Léa make with the change?",
       "answer": "Elle rend dix euros, et pas cinq.",
       "accept": [
@@ -677,7 +674,7 @@
     {
       "id": "i-elle-a-tres-bien-travaille",
       "type": "comprehension",
-      "question": "{Samedi, pourquoi Karim dit « Félicitations ! » à Léa ?}",
+      "question": "{Samedi, pourquoi est-ce que Karim dit « Félicitations ! » à Léa ?}",
       "cue": "On Saturday, why does Karim congratulate Léa?",
       "answer": "Elle a très bien travaillé.",
       "accept": [

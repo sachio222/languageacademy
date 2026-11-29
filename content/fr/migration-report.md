@@ -24,7 +24,7 @@ English-to-French prompts by unit: a bare English sentence is a `translate` item
 | Section | Lines |
 |---|---|
 | Guide checks written by hand | 1 |
-| Spellings taught more than once | 407 |
+| Spellings taught more than once | 406 |
 | Item types to confirm | 223 |
 | Practice blanks that were in the wrong place | 51 |
 | Position words | 119 |
@@ -32,7 +32,7 @@ English-to-French prompts by unit: a bare English sentence is a `translate` item
 | English prompts written as respond items | 785 |
 | Passage words with no pop-up | 4 |
 | Estimates to confirm | 1 |
-| Hand edits kept | 3402 |
+| Hand edits kept | 3412 |
 | Live ids with no converted item | 379 (64 real misses) |
 | Fields with no place in a module file | 1954 |
 | Text written differently | 661 |
@@ -452,40 +452,36 @@ Each line proposes whether a spelling taught again is the same meaning (same wor
 - `vocabulary[23]` "j'ai voulu": same meaning as "I wanted" in 2024-06-02-passe-compose-irregular-2: kept j-ai-voulu-fr
 - `vocabulary[25]` "le temps": same meaning as "time/weather" in 2024-03-24-everyday-nouns: kept le-temps-fr
 - `vocabulary[30]` "près de": same meaning as "near, close to" in 2024-05-28-more-spatial-relations: kept pres-de-fr
-- `vocabulary[32]` "il y avait": same meaning as "there was / there were" in 2024-05-27-imparfait-all-verbs: kept il-y-avait-fr
-- `vocabulary[37]` "quand": same meaning as "when" in 2024-01-18-questions: kept quand-fr
-- `vocabulary[39]` "j'ai vu": same meaning as "I saw" in 2024-06-01-passe-compose-irregular-1: kept j-ai-vu-fr
-- `vocabulary[41]` "Pierre": same meaning as "Pierre (friend's name)" in 2024-06-05-reading-9: kept pierre-fr (written: pierre-fr.pierre)
-- `vocabulary[50]` "salut": same meaning as "hi / bye" in 2024-01-01-famous-words: kept salut-fr
-- `vocabulary[52]` "ici": same meaning as "here" in 2024-04-01-time-adverbs: kept ici-fr
-- `vocabulary[53]` "j'ai demandé": same meaning as "I asked" in 2024-05-30-passe-compose-er: kept j-ai-demande-fr
-- `vocabulary[68]` "car": same meaning as "for, because" in 2024-05-26-causal-words: kept car-fr
-- `vocabulary[69]` "j'ai eu": same meaning as "I had" in 2024-06-01-passe-compose-irregular-1: kept j-ai-eu-fr
-- `vocabulary[71]` "le problème": same meaning as "problem" in 2024-03-30-reading-4: kept le-probleme-fr
-- `vocabulary[73]` "ensuite": same meaning as "next / then" in 2024-05-07-reading-7: kept ensuite-fr
-- `vocabulary[74]` "comme": same meaning as "as, since" in 2024-05-26-causal-words: kept comme-fr
-- `vocabulary[80]` "en face de": same meaning as "across from, opposite" in 2024-05-28-more-spatial-relations: kept en-face-de-fr
-- `vocabulary[84]` "à côté de": same meaning as "next to, beside" in 2024-05-28-more-spatial-relations: kept a-cote-de-fr
-- `vocabulary[87]` "autour de": same meaning as "around" in 2024-05-28-more-spatial-relations: kept autour-de-fr
-- `vocabulary[88]` "partout": same meaning as "everywhere" in 2024-03-26-location-adverbs: kept partout-fr
-- `vocabulary[91]` "pendant que": same meaning as "while" in 2024-06-04-pc-vs-imparfait: kept pendant-que-fr
-- `vocabulary[94]` "Marie": same meaning as "Marie (friend's name)" in 2024-06-05-reading-9: kept marie-fr (written: marie-fr.marie)
-- `vocabulary[111]` "grâce à": same meaning as "thanks to" in 2024-05-26-causal-words: kept grace-a-fr
-- `vocabulary[117]` "ensemble": same meaning as "together" in 2024-03-29-parler: kept ensemble-fr
-- `vocabulary[118]` "nous sommes allés": same meaning as "we went" in 2024-05-29-passe-compose-agreement: kept nous-sommes-alles-fr
-- `vocabulary[126]` "la gare": new meaning "the station": la-gare-fr.the-station; met before as "the train station" (la-gare-fr, 2024-05-28-more-spatial-relations) (written: la-gare-fr)
-- `vocabulary[137]` "derrière": same meaning as "behind" in 2024-01-20-prepositions: kept derriere-fr
-- `vocabulary[138]` "nous avons mangé": same meaning as "we ate" in 2024-04-12-manger: kept nous-avons-mange-fr
-- `vocabulary[146]` "la vie": same meaning as "life" in 2024-03-24-everyday-nouns: kept la-vie-fr
-- `vocabulary[149]` "à cause de": same meaning as "because of" in 2024-05-26-causal-words: kept a-cause-de-fr
-- `vocabulary[160]` "finalement": same meaning as "finally" in 2024-05-07-reading-7: kept finalement-fr
-- `vocabulary[162]` "chez moi": same meaning as "to my place / home" in 2024-05-20-reading-8: kept chez-moi-fr
-- `vocabulary[167]` "heureux": same meaning as "happy" in 2024-01-02-etre: kept heureux-fr
-- `vocabulary[170]` "parfois": same meaning as "sometimes" in 2024-04-01-time-adverbs: kept parfois-fr
-
-**2024-01-25-emotion-phrases**
-
-- `vocabulary[0]` "je suis content que tu sois là": new meaning "I'm happy you're here": je-suis-content-que-tu-sois-la-fr.i-m-happy; met before as "I'm glad you're here" (je-suis-content-que-tu-sois-la-fr, 2024-06-05-reading-9) (written: je-suis-content-que-tu-sois-la-fr) (fixed by hand)
+- `vocabulary[31]` "il y avait": same meaning as "there was / there were" in 2024-05-27-imparfait-all-verbs: kept il-y-avait-fr
+- `vocabulary[36]` "quand": same meaning as "when" in 2024-01-18-questions: kept quand-fr
+- `vocabulary[38]` "j'ai vu": same meaning as "I saw" in 2024-06-01-passe-compose-irregular-1: kept j-ai-vu-fr
+- `vocabulary[40]` "Pierre": same meaning as "Pierre (friend's name)" in 2024-06-05-reading-9: kept pierre-fr (written: pierre-fr.pierre)
+- `vocabulary[49]` "salut": same meaning as "hi / bye" in 2024-01-01-famous-words: kept salut-fr
+- `vocabulary[51]` "ici": same meaning as "here" in 2024-04-01-time-adverbs: kept ici-fr
+- `vocabulary[52]` "j'ai demandé": same meaning as "I asked" in 2024-05-30-passe-compose-er: kept j-ai-demande-fr
+- `vocabulary[66]` "car": same meaning as "for, because" in 2024-05-26-causal-words: kept car-fr
+- `vocabulary[67]` "j'ai eu": same meaning as "I had" in 2024-06-01-passe-compose-irregular-1: kept j-ai-eu-fr
+- `vocabulary[69]` "le problème": same meaning as "problem" in 2024-03-30-reading-4: kept le-probleme-fr
+- `vocabulary[71]` "ensuite": same meaning as "next / then" in 2024-05-07-reading-7: kept ensuite-fr
+- `vocabulary[72]` "comme": same meaning as "as, since" in 2024-05-26-causal-words: kept comme-fr
+- `vocabulary[77]` "en face de": same meaning as "across from, opposite" in 2024-05-28-more-spatial-relations: kept en-face-de-fr
+- `vocabulary[80]` "à côté de": same meaning as "next to, beside" in 2024-05-28-more-spatial-relations: kept a-cote-de-fr
+- `vocabulary[83]` "autour de": same meaning as "around" in 2024-05-28-more-spatial-relations: kept autour-de-fr
+- `vocabulary[84]` "partout": same meaning as "everywhere" in 2024-03-26-location-adverbs: kept partout-fr
+- `vocabulary[87]` "pendant que": same meaning as "while" in 2024-06-04-pc-vs-imparfait: kept pendant-que-fr
+- `vocabulary[90]` "Marie": same meaning as "Marie (friend's name)" in 2024-06-05-reading-9: kept marie-fr (written: marie-fr.marie)
+- `vocabulary[106]` "grâce à": same meaning as "thanks to" in 2024-05-26-causal-words: kept grace-a-fr
+- `vocabulary[110]` "ensemble": same meaning as "together" in 2024-03-29-parler: kept ensemble-fr
+- `vocabulary[111]` "nous sommes allés": same meaning as "we went" in 2024-05-29-passe-compose-agreement: kept nous-sommes-alles-fr
+- `vocabulary[119]` "la gare": new meaning "the station": la-gare-fr.the-station; met before as "the train station" (la-gare-fr, 2024-05-28-more-spatial-relations) (written: la-gare-fr)
+- `vocabulary[130]` "derrière": same meaning as "behind" in 2024-01-20-prepositions: kept derriere-fr
+- `vocabulary[131]` "nous avons mangé": same meaning as "we ate" in 2024-04-12-manger: kept nous-avons-mange-fr
+- `vocabulary[139]` "la vie": same meaning as "life" in 2024-03-24-everyday-nouns: kept la-vie-fr
+- `vocabulary[141]` "à cause de": same meaning as "because of" in 2024-05-26-causal-words: kept a-cause-de-fr
+- `vocabulary[150]` "finalement": same meaning as "finally" in 2024-05-07-reading-7: kept finalement-fr
+- `vocabulary[152]` "chez moi": same meaning as "to my place / home" in 2024-05-20-reading-8: kept chez-moi-fr
+- `vocabulary[157]` "heureux": same meaning as "happy" in 2024-01-02-etre: kept heureux-fr
+- `vocabulary[160]` "parfois": same meaning as "sometimes" in 2024-04-01-time-adverbs: kept parfois-fr
 
 **2024-01-22-common-adverbs**
 
@@ -3956,8 +3952,18 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 - `title` "Reading 9 - Une Histoire du Passé" → "Reading - Une Histoire du Passé"
 - `description` "A story in the past using passé composé, imparfait, causal words, and spatial prepositions - bringing together all of Unit 9" → "A story in the past using passé composé, imparfait, causal words, and spatial prepositions - bringing together all of this unit"
 - `vocabulary[26].note` "(none)" → ""si here means so""
-- `vocabulary[151].fr` "vers 9h" → "vers 21h"
-- `vocabulary[163].fr` "vers 10h" → "vers 22h"
+- `vocabulary/ma-maison-fr` ""word_id":"ma-maison-fr","fr":"ma maison","gloss":"my house"" → "(removed)"
+- `vocabulary/je-suis-content-que-tu-sois-la-fr` ""word_id":"je-suis-content-que-tu-sois-la-fr","fr":"je suis content que tu sois là","gloss":"I'm glad you're here"" → "(removed)"
+- `vocabulary/en-face-du-parc-fr` ""word_id":"en-face-du-parc-fr","fr":"en face du parc","gloss":"across from the park"" → "(removed)"
+- `vocabulary/en-face-de-fr` ""word_id":"en-face-de-fr","fr":"en face de","gloss":"across from"" → "(removed)"
+- `vocabulary/notre-amie-fr` ""word_id":"notre-amie-fr","fr":"notre amie","gloss":"our friend"" → "(removed)"
+- `vocabulary/nous-avons-pu-etre-fr` ""word_id":"nous-avons-pu-etre-fr","fr":"nous avons pu être","gloss":"we were able to be"" → "(removed)"
+- `vocabulary/pour-l-apres-midi-fr` ""word_id":"pour-l-apres-midi-fr","fr":"pour l'après-midi","gloss":"for the afternoon"" → "(removed)"
+- `vocabulary/a-cause-du-temps-fr` ""word_id":"a-cause-du-temps-fr","fr":"à cause du temps","gloss":"because of the time"" → "(removed)"
+- `vocabulary/a-cause-de-fr` ""word_id":"a-cause-de-fr","fr":"à cause de","gloss":"because of"" → "(removed)"
+- `vocabulary[142].fr` "vers 9h" → "vers 21h"
+- `vocabulary/un-peu-plus-fr` ""word_id":"un-peu-plus-fr","fr":"un peu plus","gloss":"a bit more/longer"" → "(removed)"
+- `vocabulary[153].fr` "vers 10h" → "vers 22h"
 - `passage[2].fr` "Après mon café, je suis allé au Jardin du Luxembourg près de ma maison. J'aime beaucoup ce parc! Il y avait beaucoup de gens dans le jardin. C'était une belle journée." → "Après mon café, je suis allé au Jardin du Luxembourg près de chez moi. J'aime beaucoup ce parc! Il y avait beaucoup de gens dans le jardin. C'était une belle journée."
 - `passage[2].en` "After my coffee, I went to Jardin du Luxembourg near my house. I really like this park! There were many people in the garden. It was a beautiful day." → "After my coffee, I went to Jardin du Luxembourg near my place. I really like this park! There were many people in the garden. It was a beautiful day."
 - `passage[4].fr` "Je suis allé près du lac quand soudain j'ai vu mon ami Pierre. Il était assis sur un banc sous un grand arbre. Je suis allé vers lui et on a commencé à parler." → "J'étais près du lac quand soudain j'ai vu mon ami Pierre. Il était assis sur un banc sous un grand arbre. Je suis allé vers lui et on a commencé à parler."
@@ -3984,7 +3990,7 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 - `passage[20].fr` "Vers 10h, je rentre chez moi, fatigué mais heureux." → "Vers 22h, je rentre chez moi, fatigué mais heureux."
 - `passage[21].fr` "Parfois, les meilleures journées sont celles qu'on ne pense pas avoir. Grâce à ma sortie au Jardin du Luxembourg, j'ai eu une très belle journée avec mes amis." → "Parfois, les meilleures journées sont des surprises. Grâce à ma sortie au Jardin du Luxembourg, j'ai eu une très belle journée avec mes amis."
 - `passage[21].en` "Sometimes, the best days are the ones we don't think we'll have. Thanks to my outing to Jardin du Luxembourg, I had a very beautiful day with my friends." → "Sometimes the best days are surprises. Thanks to my outing to Jardin du Luxembourg, I had a very beautiful day with my friends."
-- `glossary` "["fr":"vers 9h","en":"around 9pm","fr":"vers 10h","en":"around 10pm"]" → "["fr":"qui est derrière le cinéma","en":"which is behind the cinema"]"
+- `glossary` "["fr":"ma maison","en":"my house","fr":"je suis content que tu sois là","en":"I'm glad you're here","fr":"en face du parc","en":"across from the park","fr":"en face de","en":"across from","fr":"notre amie","en":"our friend","fr":"nous avons pu être","en":"we were able to be","fr":"pour l'après-midi","en":"for the afternoon","fr":"à cause du temps","en":"because of the time","fr":"à cause de","en":"because of","fr":"vers 9h","en":"around 9pm","fr":"un peu plus","en":"a bit more/longer","fr":"vers 10h","en":"around 10pm"]" → "["fr":"qui est derrière le cinéma","en":"which is behind the cinema"]"
 - `items[1].accept` "["le weekend","weekend","week-end"]" → "["week-end"]"
 - `items[5].answer` "en face du parc" → "près du parc"
 - `items[5].accept[1]` "en face du jardin" → "près du jardin"

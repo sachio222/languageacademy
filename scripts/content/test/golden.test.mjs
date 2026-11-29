@@ -469,6 +469,25 @@ test('vocabulary cards removed by hand pass once content:migrate records them, a
   assert.ok(run(null, { modules: { [TARGET]: mod }, handFixes: half }).unexplained.length > 0);
 });
 
+// A live table can list one card twice (Reading 9 lists "j'ai eu" at two places); the converter keeps one row for
+// its word id. A card removed by hand from such a table passes once recorded, like any other removal, and an
+// unrecorded removal is still caught.
+test('a card removed by hand passes in a table whose live copy lists a card twice', () => {
+  const key = '2024-06-05-reading-9';
+  const live = snapshot.find((l) => l.moduleKey === key);
+  const twice = live.vocabularyReference.filter((c) => c.french === "j'ai eu" && c.english === 'I had');
+  assert.equal(twice.length, 2, "the live Reading 9 lists j'ai eu twice");
+  const mod = structuredClone(course.modules.get(key));
+  const recs = records[key]?.vocabulary ?? [];
+  const gone = mod.vocabulary.find((w) => w.word_id === 'samedi-fr');
+  assert.ok(gone && recs.some((r) => r.word_id === gone.word_id), 'samedi is a live card of Reading 9');
+  mod.vocabulary = mod.vocabulary.filter((w) => w !== gone);
+  const ofKey = (r) => r.unexplained.filter((d) => d.module_key === key).map(describe);
+  const recorded = { ...handFixes, [key]: { ...(handFixes[key] || {}), [`vocabulary/${gone.word_id}`]: null } };
+  assert.deepEqual(ofKey(run(null, { modules: { [key]: mod }, handFixes: recorded })), []);
+  assert.ok(ofKey(run(null, { modules: { [key]: mod }, handFixes })).length > 0, 'the unrecorded removal is caught');
+});
+
 // A rebuilt lesson can remove live cards and add more cards than it removed (vouloir's person forms gave way to the
 // words that fill its frame), so the lesson ends up longer than the live one. Both are recorded, and both pass.
 test('cards removed by hand pass beside more cards added by hand, once both are recorded', () => {

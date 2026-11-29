@@ -174,9 +174,9 @@
       "gloss": "near"
     },
     {
-      "word_id": "ma-maison-fr",
-      "fr": "ma maison",
-      "gloss": "my house"
+      "word_id": "pres-de-chez-moi-fr",
+      "fr": "près de chez moi",
+      "gloss": "near my place"
     },
     {
       "word_id": "il-y-avait-fr",
@@ -299,9 +299,9 @@
       "gloss": "outside"
     },
     {
-      "word_id": "je-suis-content-que-tu-sois-la-fr",
-      "fr": "je suis content que tu sois là",
-      "gloss": "I'm glad you're here"
+      "word_id": "je-suis-content-de-te-voir-fr",
+      "fr": "je suis content de te voir",
+      "gloss": "I'm glad to see you"
     },
     {
       "word_id": "il-a-dit-fr",
@@ -414,14 +414,9 @@
       "gloss": "that is / which is"
     },
     {
-      "word_id": "en-face-du-parc-fr",
-      "fr": "en face du parc",
-      "gloss": "across from the park"
-    },
-    {
-      "word_id": "en-face-de-fr",
-      "fr": "en face de",
-      "gloss": "across from"
+      "word_id": "pres-du-jardin-fr",
+      "fr": "près du jardin",
+      "gloss": "near the garden"
     },
     {
       "word_id": "le-cafe-etait-fr",
@@ -534,9 +529,9 @@
       "gloss": "you were here"
     },
     {
-      "word_id": "notre-amie-fr",
-      "fr": "notre amie",
-      "gloss": "our friend"
+      "word_id": "une-amie-de-la-sorbonne-fr",
+      "fr": "une amie de la Sorbonne",
+      "gloss": "a friend from the Sorbonne"
     },
     {
       "word_id": "de-l-universite-fr",
@@ -589,14 +584,9 @@
       "gloss": "the meeting"
     },
     {
-      "word_id": "nous-avons-pu-etre-fr",
-      "fr": "nous avons pu être",
-      "gloss": "we were able to be"
-    },
-    {
-      "word_id": "pour-l-apres-midi-fr",
-      "fr": "pour l'après-midi",
-      "gloss": "for the afternoon"
+      "word_id": "tout-l-apres-midi-fr",
+      "fr": "tout l'après-midi",
+      "gloss": "all afternoon"
     },
     {
       "word_id": "l-apres-midi-fr",
@@ -759,14 +749,9 @@
       "gloss": "what we want to do"
     },
     {
-      "word_id": "a-cause-du-temps-fr",
-      "fr": "à cause du temps",
-      "gloss": "because of the time"
-    },
-    {
-      "word_id": "a-cause-de-fr",
-      "fr": "à cause de",
-      "gloss": "because of"
+      "word_id": "comme-il-etait-tard-fr",
+      "fr": "comme il était tard",
+      "gloss": "as it was late"
     },
     {
       "word_id": "marie-a-du-partir-fr",
@@ -799,9 +784,9 @@
       "gloss": "stayed"
     },
     {
-      "word_id": "un-peu-plus-fr",
-      "fr": "un peu plus",
-      "gloss": "a bit more/longer"
+      "word_id": "encore-un-peu-fr",
+      "fr": "encore un peu",
+      "gloss": "a bit longer"
     },
     {
       "word_id": "nous-avons-pris-fr",

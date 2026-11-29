@@ -900,13 +900,16 @@ export function handFixCheck({ course, handFixes = {}, handFixed = new Map(), li
       // Cards removed by hand (a verb's person forms, now taught by its Verb forms step): each is recorded as
       // vocabulary/<word_id> null. The difference passes when every live card the module no longer has is a recorded
       // removal and the rest stand in their live order, each shown as itself or as its recorded rewrite, so a removal
-      // explains its own place and the shift after it, and nothing else.
+      // explains its own place and the shift after it, and nothing else. A live card listed twice (same text or same
+      // word id) counts once, at its first place, as the converter keeps one card per record.
       if (Array.isArray(d.cards?.live) && Array.isArray(d.cards?.converted)) {
         const removed = (card) => {
           const id = idOf(card);
           return !!id && handFixed.get(d.module_key)?.has(`vocabulary/${id}`) && handFixes[d.module_key]?.[`vocabulary/${id}`] === null && !vocab.some((x) => x.word_id === id);
         };
-        const kept = d.cards.live.filter((card) => !removed(card));
+        const cardIds = d.cards.live.map(idOf);
+        const once = d.cards.live.filter((card, k) => !d.cards.live.slice(0, k).some((c, j) => same(c, card) || (!!cardIds[k] && cardIds[j] === cardIds[k])));
+        const kept = once.filter((card) => !removed(card));
         // Cards added by hand (recorded, and no live card has their text or their word id) stand apart from the live order.
         const added = (card) => {
           const w = vocab.find((x) => normText(x.fr) === normText(card?.french) && normText(x.gloss) === normText(card?.english));

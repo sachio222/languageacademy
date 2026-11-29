@@ -18793,16 +18793,61 @@
       }
     },
     "title": "Reading - {Une Histoire du Passé}",
+    "vocabulary/a-cause-de-fr": null,
+    "vocabulary/a-cause-du-temps-fr": null,
     "vocabulary/celebre-fr": {
       "word_id": "celebre-fr",
       "fr": "célèbre",
       "gloss": "famous"
+    },
+    "vocabulary/comme-il-etait-tard-fr": {
+      "word_id": "comme-il-etait-tard-fr",
+      "fr": "comme il était tard",
+      "gloss": "as it was late"
+    },
+    "vocabulary/en-face-de-fr": null,
+    "vocabulary/en-face-du-parc-fr": null,
+    "vocabulary/encore-un-peu-fr": {
+      "word_id": "encore-un-peu-fr",
+      "fr": "encore un peu",
+      "gloss": "a bit longer"
+    },
+    "vocabulary/je-suis-content-de-te-voir-fr": {
+      "word_id": "je-suis-content-de-te-voir-fr",
+      "fr": "je suis content de te voir",
+      "gloss": "I'm glad to see you"
+    },
+    "vocabulary/je-suis-content-que-tu-sois-la-fr": null,
+    "vocabulary/ma-maison-fr": null,
+    "vocabulary/notre-amie-fr": null,
+    "vocabulary/nous-avons-pu-etre-fr": null,
+    "vocabulary/pour-l-apres-midi-fr": null,
+    "vocabulary/pres-de-chez-moi-fr": {
+      "word_id": "pres-de-chez-moi-fr",
+      "fr": "près de chez moi",
+      "gloss": "near my place"
+    },
+    "vocabulary/pres-du-jardin-fr": {
+      "word_id": "pres-du-jardin-fr",
+      "fr": "près du jardin",
+      "gloss": "near the garden"
     },
     "vocabulary/si-beau-fr": {
       "word_id": "si-beau-fr",
       "fr": "si beau",
       "gloss": "so nice",
       "note": "{si} here means so"
+    },
+    "vocabulary/tout-l-apres-midi-fr": {
+      "word_id": "tout-l-apres-midi-fr",
+      "fr": "tout l'après-midi",
+      "gloss": "all afternoon"
+    },
+    "vocabulary/un-peu-plus-fr": null,
+    "vocabulary/une-amie-de-la-sorbonne-fr": {
+      "word_id": "une-amie-de-la-sorbonne-fr",
+      "fr": "une amie de la Sorbonne",
+      "gloss": "a friend from the Sorbonne"
     },
     "vocabulary/vers-10h-fr": {
       "word_id": "vers-10h-fr",
