@@ -176,6 +176,24 @@ test('rerun keeps hand edits to a passage block and an item', () => {
   assert.deepEqual(forced.mod, edited);
 });
 
+// Drill finding 20: an item replaced by hand (a new id in an old item's place) is a hand fix, and --force gives it
+// back in its written place, never at the end of the list.
+test('--force keeps a replaced reading item in its place', () => {
+  const old = configs.get('2024-01-22-reading2');
+  const opts = { unitIndex: 2 };
+  const first = readingFrom(old, storyOf(2), opts);
+  assert.ok(first.mod.items.length >= 3);
+  const edited = clone(first.mod);
+  edited.items[1] = { id: 'reading-2-hand-replaced', type: 'comprehension', question: 'Replaced by hand?', answer: 'oui', accept: ['oui'], hint: '{Oui...}' };
+  const second = readingFrom(old, storyOf(2), { ...opts, existing: edited, record: first.record });
+  assert.deepEqual(second.mod.items.map((i) => i.id), edited.items.map((i) => i.id));
+  assert.ok(second.handFixes['items/reading-2-hand-replaced']);
+  // --force: from the source and the hand fixes, with the written file and record read for ids, as run.mjs does.
+  const forced = readingFrom(old, storyOf(2), { ...opts, handFixes: second.handFixes, written: second.mod, idRecord: second.record });
+  assert.deepEqual(forced.mod.items.map((i) => i.id), edited.items.map((i) => i.id));
+  assert.deepEqual(forced.mod, second.mod);
+});
+
 // Task 8 (L 20991bf) and C1: Reading 10's place cards are kept as info_card, credited from
 // content/fr/legacy/image-credits.json as "<author>, <licence>, via Wikimedia Commons".
 test('reading word cards keep their info card, credited from the credits file', async () => {

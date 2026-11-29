@@ -685,8 +685,8 @@
     },
     {
       "id": "b-mon-ami-marc-est",
-      "fr": "Mon ami Marc est arrivé au café. Il savait que j'aime ce café parce que c'est près de Notre-Dame. Je suis contente qu'il soit là! On se parle toujours de nos rêves.",
-      "en": "My friend Marc arrived at the café. He knew I like this café because it's near Notre-Dame. I'm glad he's here! We always talk to each other about our dreams."
+      "fr": "Mon ami Marc est arrivé au café. Il savait que j'aime ce café parce que c'est près de Notre-Dame. J'étais contente qu'il soit là! On se parle toujours de nos rêves.",
+      "en": "My friend Marc arrived at the café. He knew I like this café because it's near Notre-Dame. I was glad he was there! We always talk to each other about our dreams."
     },
     {
       "id": "b-salut-sophie-je-savais",
@@ -736,7 +736,7 @@
     },
     {
       "id": "b-je-suis-content-que",
-      "fr": "Marc a dit: \"Je suis content que tu aies ce rêve. Tu serais une excellente professeur.\"",
+      "fr": "Marc a dit: \"Je suis content que tu aies ce rêve. Tu serais un excellent professeur.\"",
       "en": "Marc said: \"I'm glad you have this dream. You'd be an excellent teacher.\""
     },
     {
@@ -807,8 +807,8 @@
     },
     {
       "id": "b-merci-marc-je-suis",
-      "fr": "J'ai dit: \"Merci Marc. Je suis reconnaissante que tu sois là pour moi. Toi aussi, tu dois continuer avec tes peintures.\"",
-      "en": "I said: \"Thank you Marc. I'm grateful you're here for me. You too, you must continue with your paintings.\""
+      "fr": "J'ai dit: \"Merci Marc. Je suis reconnaissante que tu sois là pour moi. Toi aussi, tu dois continuer la peinture.\"",
+      "en": "I said: \"Thank you Marc. I'm grateful you're here for me. You too, you must keep painting.\""
     },
     {
       "id": "b-en-rentrant-chez-moi",
@@ -925,7 +925,6 @@
       "answer": "que sa vie soit différente",
       "accept": [
         "soit différente",
-        "soit differente",
         "différente",
         "que ma vie soit différente"
       ],
@@ -965,9 +964,7 @@
       "answer": "professeur de français",
       "accept": [
         "français",
-        "francais",
-        "professeur",
-        "professeur de francais"
+        "professeur"
       ],
       "hint": "{Professeur de...}"
     },
@@ -979,7 +976,6 @@
       "answer": "elle avait essayé",
       "accept": [
         "essayé",
-        "essaye",
         "j'avais essayé",
         "j'ai essayé"
       ],
@@ -1024,7 +1020,6 @@
       "answer": "appeler l'université",
       "accept": [
         "l'université",
-        "l'universite",
         "université",
         "appeler",
         "elle va appeler l'université",

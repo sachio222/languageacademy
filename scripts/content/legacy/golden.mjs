@@ -872,43 +872,60 @@ export function handFixCheck({ course, handFixes = {}, handFixed = new Map(), li
         return !!w && holds(d.module_key, `vocabulary/${w.word_id}`, w);
       }
       // A paired card is the module row with the live card's text. When the recorded fix rewrote that text (C4b:
-      // Reading 7's "étudiant(s)" became "étudiant"), it is the row with the word id the migration record gives the
-      // live card, and only when that row is the converted card in the live card's own place: a card lost from the
-      // module moves a neighbour into that place, and the neighbour's fix never explains the loss.
+      // Reading 7's "étudiant(s)" became "étudiant"; Reading 9's "vers 9h" became "vers 21h"), it is the row with the
+      // word id the migration record gives the live card: matched by identity, as the converter matches cards
+      // (merge.mjs keys each card by its record), never by place, since a card added or removed by hand earlier in the
+      // table moves every later card. A card lost from the module has no row under its own word id, so a neighbour's
+      // fix never explains the loss.
       const live = d.cards?.live?.[i];
-      const conv = d.cards?.converted?.[i];
+      const vocab = m.vocabulary || [];
+      const idOf = (card) => {
+        const key = `${normText(card?.french)}|${normText(card?.english)}`;
+        const ids = (records[d.module_key]?.vocabulary ?? []).filter((r) => r.key === key).map((r) => r.word_id);
+        return ids.length === 1 ? ids[0] : null;
+      };
+      const same = (a, b) => normText(a?.french) === normText(b?.french) && normText(a?.english) === normText(b?.english);
+      // The module row a live card became: the row with its text, else the row with its recorded word id, rewritten
+      // by a recorded fix.
+      const rowOf = (card) => {
+        if (!card) return null;
+        const byText = vocab.find((x) => x.fr === card.french && x.gloss === card.english);
+        if (byText) return byText;
+        const id = idOf(card);
+        const row = id ? vocab.find((x) => x.word_id === id) : null;
+        return row && holds(d.module_key, `vocabulary/${row.word_id}`, row) ? row : null;
+      };
+      // The card the adapter draws from a row (vocabularyOf keeps the module's order).
+      const shownOf = (row) => (row ? d.cards?.converted?.[vocab.indexOf(row)] ?? null : null);
       // Cards removed by hand (a verb's person forms, now taught by its Verb forms step): each is recorded as
       // vocabulary/<word_id> null. The difference passes when every live card the module no longer has is a recorded
-      // removal and the rest stand in their live order, so a removal explains its own place and the shift after it, and
-      // nothing else.
+      // removal and the rest stand in their live order, each shown as itself or as its recorded rewrite, so a removal
+      // explains its own place and the shift after it, and nothing else.
       if (Array.isArray(d.cards?.live) && Array.isArray(d.cards?.converted)) {
-        const idOf = (card) => {
-          const key = `${normText(card?.french)}|${normText(card?.english)}`;
-          const ids = (records[d.module_key]?.vocabulary ?? []).filter((r) => r.key === key).map((r) => r.word_id);
-          return ids.length === 1 ? ids[0] : null;
-        };
         const removed = (card) => {
           const id = idOf(card);
-          return !!id && handFixed.get(d.module_key)?.has(`vocabulary/${id}`) && handFixes[d.module_key]?.[`vocabulary/${id}`] === null && !(m.vocabulary || []).some((x) => x.word_id === id);
+          return !!id && handFixed.get(d.module_key)?.has(`vocabulary/${id}`) && handFixes[d.module_key]?.[`vocabulary/${id}`] === null && !vocab.some((x) => x.word_id === id);
         };
-        const same = (a, b) => normText(a?.french) === normText(b?.french) && normText(a?.english) === normText(b?.english);
         const kept = d.cards.live.filter((card) => !removed(card));
-        // Cards added by hand (recorded, and no live card has their text) stand apart from the live order.
+        // Cards added by hand (recorded, and no live card has their text or their word id) stand apart from the live order.
         const added = (card) => {
-          const w = (m.vocabulary || []).find((x) => normText(x.fr) === normText(card?.french) && normText(x.gloss) === normText(card?.english));
-          return !!w && !d.cards.live.some((c) => same(c, card)) && holds(d.module_key, `vocabulary/${w.word_id}`, w);
+          const w = vocab.find((x) => normText(x.fr) === normText(card?.french) && normText(x.gloss) === normText(card?.english));
+          return !!w && !d.cards.live.some((c) => same(c, card) || idOf(c) === w.word_id) && holds(d.module_key, `vocabulary/${w.word_id}`, w);
         };
         const rest = d.cards.converted.filter((card) => !added(card));
-        if (d.cards.live.some(removed) && kept.length === rest.length && kept.every((card, k) => same(card, rest[k]))) return true;
+        const shownAs = (card, conv) => same(card, conv) || (!!rowOf(card) && same({ french: rowOf(card).fr, english: rowOf(card).gloss }, conv));
+        if (d.cards.live.some(removed) && kept.length === rest.length && kept.every((card, k) => shownAs(card, rest[k]))) return true;
       }
-      let w = (m.vocabulary || []).find((x) => x.fr === live?.french && x.gloss === live?.english);
-      if (!w && live) {
-        const key = `${normText(live.french)}|${normText(live.english)}`;
-        const ids = (records[d.module_key]?.vocabulary ?? []).filter((r) => r.key === key).map((r) => r.word_id);
-        const row = ids.length === 1 ? (m.vocabulary || []).find((x) => x.word_id === ids[0]) : null;
-        if (row && conv && conv.french === row.fr && conv.english === row.gloss) w = row;
-      }
-      return !!w && holds(d.module_key, `vocabulary/${w.word_id}`, w);
+      const w = rowOf(live);
+      if (!w || !holds(d.module_key, `vocabulary/${w.word_id}`, w)) return false;
+      // The difference's converted value is the row's own card as the adapter draws it: a field of it, the card itself,
+      // or nothing when the compare left the live card unpaired (the row's card then stands as added).
+      const shown = shownOf(w);
+      if (!shown) return false;
+      const field = /^vocabularyReference\[\d+\]\.(\w+)$/.exec(d.path)?.[1];
+      if (field) return JSON.stringify(d.converted ?? null) === JSON.stringify(shown[field] ?? null);
+      if (/^vocabularyReference\[\d+\]$/.test(d.path)) return d.converted === undefined || JSON.stringify(canon(d.converted)) === JSON.stringify(canon(shown));
+      return true;
     }
     if ((p = /^(?:exercises|sentences)\[\+?(\d+)\]/.exec(d.path))) {
       const n = d.exercise?.converted?.displayNumber ?? (d.path.startsWith('sentences') ? +p[1] + 1 : null);

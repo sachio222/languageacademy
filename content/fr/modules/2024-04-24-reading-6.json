@@ -85,8 +85,8 @@
     },
     {
       "word_id": "me-dis-fr",
-      "fr": "me dis",
-      "gloss": "tell me",
+      "fr": "tu me dis",
+      "gloss": "you tell me",
       "note": "with object pronoun"
     },
     {
@@ -464,8 +464,8 @@
     {
       "id": "b-je-suis-en-train",
       "speaker": "Le père",
-      "fr": "Je suis en train de prendre le train pour Paris. Nous allons partir dans une semaine!",
-      "en": "I'm in the process of taking the train to Paris. We're going to leave in a week!"
+      "fr": "Je regarde les billets de train pour Paris. Nous allons partir dans une semaine!",
+      "en": "I'm looking at the train tickets for Paris. We're going to leave in a week!"
     },
     {
       "id": "img-home",
@@ -586,7 +586,7 @@
     {
       "id": "b-nous-allons-voir-la",
       "speaker": "Le père",
-      "fr": "Nous allons voir la ville, manger dans de bons restaurants, et parler français beaucoup.",
+      "fr": "Nous allons voir la ville, manger dans de bons restaurants, et beaucoup parler français.",
       "en": "We're going to see the city, eat in good restaurants, and speak French a lot."
     },
     {
@@ -614,19 +614,28 @@
       "en": "Good idea! Now, I need to finish. We're going to have a beautiful year!"
     }
   ],
+  "glossary": [
+    {
+      "fr": "billets",
+      "en": "tickets"
+    }
+  ],
   "items": [
     {
       "id": "i-prendre-le-train",
       "type": "comprehension",
-      "question": "What is the father doing at the beginning?",
-      "cue": "What is the father doing?",
+      "question": "How is the family going to travel to Paris?",
+      "cue": "How will they get to Paris?",
       "answer": "prendre le train",
       "accept": [
+        "le train",
+        "en train",
+        "ils vont prendre le train",
+        "nous allons prendre le train",
         "il prend le train",
-        "je prends le train",
-        "il est en train de prendre le train"
+        "je prends le train"
       ],
-      "hint": "He says {je suis en train de...}"
+      "hint": "The father says {nous allons prendre...}"
     },
     {
       "id": "i-trois-heures",

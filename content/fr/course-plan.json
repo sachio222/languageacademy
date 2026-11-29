@@ -13684,14 +13684,6 @@
         "from": "talk-facon"
       },
       {
-        "id": "fr:lex:plan",
-        "carrier": "fr:cx:il-y-a",
-        "met_through": [
-          "fr:cx:il-y-a"
-        ],
-        "from": "talk-facon"
-      },
-      {
         "id": "fr:lex:propos",
         "carrier": "fr:cx:il-y-a",
         "met_through": [

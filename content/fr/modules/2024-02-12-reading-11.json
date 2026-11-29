@@ -73,6 +73,12 @@
       "note": "historic buildings"
     },
     {
+      "word_id": "plan-fr",
+      "fr": "plan",
+      "gloss": "map (of a town)",
+      "note": "masculine noun: {un plan de la ville}, a city map"
+    },
+    {
       "word_id": "lieux-fr",
       "fr": "lieux",
       "gloss": "places",
@@ -887,8 +893,8 @@
     },
     {
       "id": "b-paris-sa-capitale-compte",
-      "fr": "Paris, sa capitale, a plus de deux millions d'habitants. Cette ville magnifique attire des millions de visiteurs chaque année. Ils viennent admirer ses monuments célèbres comme la Tour Eiffel, Notre-Dame, le Louvre, et l'Arc de Triomphe sur les Champs-Élysées. Beaucoup visitent aussi le château de Versailles. Les touristes cherchent souvent des directions pour trouver ces lieux historiques.",
-      "en": "Paris, its capital, has more than two million inhabitants. This magnificent city attracts millions of visitors each year. They come to admire its famous monuments like the Eiffel Tower, Notre-Dame, the Louvre, and the Arc de Triomphe on the Champs-Élysées. Many also visit the Palace of Versailles. Tourists often look for directions to find these historic places."
+      "fr": "Paris, sa capitale, a plus de deux millions d'habitants. Cette ville magnifique attire des millions de visiteurs chaque année. Ils viennent admirer ses monuments célèbres comme la Tour Eiffel, Notre-Dame, le Louvre, et l'Arc de Triomphe sur les Champs-Élysées. Beaucoup visitent aussi le château de Versailles. Les touristes cherchent souvent un plan pour trouver ces lieux historiques.",
+      "en": "Paris, its capital, has more than two million inhabitants. This magnificent city attracts millions of visitors each year. They come to admire its famous monuments like the Eiffel Tower, Notre-Dame, the Louvre, and the Arc de Triomphe on the Champs-Élysées. Many also visit the Palace of Versailles. Tourists often look for a map to find these historic places."
     },
     {
       "id": "img-paris",
@@ -919,8 +925,8 @@
     },
     {
       "id": "b-la-culture-francaise-influence",
-      "fr": "La culture française influence le monde entier. Les artistes français comme Claude Monet, Auguste Renoir, et Vincent van Gogh ont créé des œuvres magnifiques. Ces peintres impressionnistes vivent encore dans la mémoire collective. Aujourd'hui, les nouveaux artistes vivent souvent dans des quartiers comme Montmartre, près du célèbre Moulin Rouge.",
-      "en": "French culture influences the entire world. French artists like Claude Monet, Auguste Renoir, and Vincent van Gogh created magnificent works. These Impressionist painters still live in collective memory. Today, new artists often live in neighborhoods like Montmartre, near the famous Moulin Rouge."
+      "fr": "La culture française influence le monde entier. Des artistes comme Claude Monet, Auguste Renoir, et Vincent van Gogh ont créé des œuvres magnifiques en France. Ces peintres vivent encore dans la mémoire collective. Aujourd'hui, les nouveaux artistes vivent souvent dans des quartiers comme Montmartre, près du célèbre Moulin Rouge.",
+      "en": "French culture influences the entire world. Artists like Claude Monet, Auguste Renoir, and Vincent van Gogh created magnificent works in France. These painters still live in collective memory. Today, new artists often live in neighborhoods like Montmartre, near the famous Moulin Rouge."
     },
     {
       "id": "b-la-cuisine-francaise-reste",
@@ -934,8 +940,8 @@
     },
     {
       "id": "b-le-transport-public-fonctionne",
-      "fr": "Le transport public fonctionne très bien en France. Les trains rapides connectent les grandes villes comme Lyon, Marseille, Bordeaux, et Nice. Les voyageurs peuvent arriver rapidement à leur destination. Dans Paris, le métro permet aux habitants de se déplacer facilement. Ils attendent quelques minutes seulement entre les trains.",
-      "en": "Public transportation works very well in France. Fast trains connect major cities like Lyon, Marseille, Bordeaux, and Nice. Travelers can arrive quickly at their destination. In Paris, the metro allows inhabitants to move around easily. They wait only a few minutes between trains."
+      "fr": "Les transports publics fonctionnent très bien en France. Les trains rapides connectent les grandes villes comme Lyon, Marseille, Bordeaux, et Nice. Les voyageurs peuvent arriver rapidement à leur destination. Dans Paris, le métro permet aux habitants de se déplacer facilement. Ils attendent quelques minutes seulement entre les trains.",
+      "en": "Public transport works very well in France. Fast trains connect major cities like Lyon, Marseille, Bordeaux, and Nice. Travelers can arrive quickly at their destination. In Paris, the metro allows inhabitants to move around easily. They wait only a few minutes between trains."
     },
     {
       "id": "img-tgv",
@@ -966,8 +972,8 @@
     },
     {
       "id": "b-la-technologie-change-aussi",
-      "fr": "La technologie change aussi la vie quotidienne en France. Les jeunes Français écoutent de la musique en ligne, regardent des films sur internet, et communiquent avec leurs amis via leurs téléphones. Cette génération vit différemment de leurs parents, mais elle garde les valeurs françaises importantes.",
-      "en": "Technology is also changing daily life in France. Young French people listen to music online, watch movies on the internet, and communicate with their friends via their phones. This generation lives differently from their parents, but keeps important French values."
+      "fr": "La technologie change aussi la vie quotidienne en France. Les jeunes Français écoutent de la musique en ligne, regardent des films sur internet, et communiquent avec leurs amis via leurs téléphones. Cette génération vit différemment de ses parents, mais elle garde les valeurs françaises importantes.",
+      "en": "Technology is also changing daily life in France. Young French people listen to music online, watch movies on the internet, and communicate with their friends via their phones. This generation lives differently from its parents, but keeps important French values."
     },
     {
       "id": "b-aujourd-hui-la-france",
@@ -992,8 +998,8 @@
     },
     {
       "id": "b-en-conclusion-la-france",
-      "fr": "En conclusion, la France moderne combine tradition et innovation. Elle préserve son patrimoine historique tout en embrassant les changements du vingt et unième siècle. Cette nation continue à jouer un rôle significatif sur la scène internationale, et ses contributions enrichissent notre monde.",
-      "en": "In conclusion, modern France combines tradition and innovation. It preserves its historic heritage while embracing the changes of the twenty-first century. This nation continues to play a significant role on the international stage, and its contributions enrich our world."
+      "fr": "En conclusion, la France moderne combine tradition et innovation. Elle préserve son patrimoine historique tout en regardant vers l'avenir. Cette nation continue à jouer un rôle important sur la scène internationale, et ses contributions enrichissent notre monde.",
+      "en": "In conclusion, modern France combines tradition and innovation. It preserves its historic heritage while looking to the future. This nation continues to play an important role on the international stage, and its contributions enrich our world."
     },
     {
       "id": "b-fin",
@@ -1042,6 +1048,14 @@
     {
       "fr": "au-delà",
       "en": "beyond"
+    },
+    {
+      "fr": "plan",
+      "en": "map"
+    },
+    {
+      "fr": "regardant",
+      "en": "looking"
     }
   ],
   "glosses": [
@@ -1070,16 +1084,17 @@
       "hint": "{Soixante-huit...}"
     },
     {
-      "id": "reading-11-2",
+      "id": "reading-11-2-comment",
       "type": "comprehension",
       "question": "{Que cherchent les touristes à Paris?}",
       "cue": "What do tourists look for in Paris?",
-      "answer": "directions",
+      "answer": "un plan",
       "accept": [
-        "des directions",
-        "les directions"
+        "plan",
+        "un plan de Paris",
+        "un plan pour trouver ces lieux"
       ],
-      "hint": "{Des... pour trouver les monuments}"
+      "hint": "{Un...}"
     },
     {
       "id": "reading-11-3",
@@ -1160,8 +1175,8 @@
     {
       "id": "reading-11-9",
       "type": "comprehension",
-      "question": "{Avec qui les diplomates français rencontrent-ils?}",
-      "cue": "Who do French diplomats meet with?",
+      "question": "{Qui les diplomates français rencontrent-ils?}",
+      "cue": "Who do French diplomats meet?",
       "answer": "homologues",
       "accept": [
         "homologues étrangers",

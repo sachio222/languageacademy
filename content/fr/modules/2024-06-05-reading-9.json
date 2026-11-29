@@ -150,7 +150,8 @@
     {
       "word_id": "si-beau-fr",
       "fr": "si beau",
-      "gloss": "so nice"
+      "gloss": "so nice",
+      "note": "{si} here means so"
     },
     {
       "word_id": "apres-mon-cafe-fr",
@@ -774,7 +775,7 @@
     },
     {
       "word_id": "vers-9h-fr",
-      "fr": "vers 9h",
+      "fr": "vers 21h",
       "gloss": "around 9pm"
     },
     {
@@ -834,7 +835,7 @@
     },
     {
       "word_id": "vers-10h-fr",
-      "fr": "vers 10h",
+      "fr": "vers 22h",
       "gloss": "around 10pm"
     },
     {
@@ -951,8 +952,8 @@
     },
     {
       "id": "b-apres-mon-cafe-je",
-      "fr": "Après mon café, je suis allé au Jardin du Luxembourg près de ma maison. J'aime beaucoup ce parc! Il y avait beaucoup de gens dans le jardin. C'était une belle journée.",
-      "en": "After my coffee, I went to Jardin du Luxembourg near my house. I really like this park! There were many people in the garden. It was a beautiful day."
+      "fr": "Après mon café, je suis allé au Jardin du Luxembourg près de chez moi. J'aime beaucoup ce parc! Il y avait beaucoup de gens dans le jardin. C'était une belle journée.",
+      "en": "After my coffee, I went to Jardin du Luxembourg near my place. I really like this park! There were many people in the garden. It was a beautiful day."
     },
     {
       "id": "img-jardin",
@@ -967,8 +968,8 @@
     },
     {
       "id": "b-je-suis-alle-pres",
-      "fr": "Je suis allé près du lac quand soudain j'ai vu mon ami Pierre. Il était assis sur un banc sous un grand arbre. Je suis allé vers lui et on a commencé à parler.",
-      "en": "I went near the lake when suddenly I saw my friend Pierre. He was sitting on a bench under a big tree. I went towards him and we started talking."
+      "fr": "J'étais près du lac quand soudain j'ai vu mon ami Pierre. Il était assis sur un banc sous un grand arbre. Je suis allé vers lui et on a commencé à parler.",
+      "en": "I was near the lake when suddenly I saw my friend Pierre. He was sitting on a bench under a big tree. I went towards him and we started talking."
     },
     {
       "id": "img-banc",
@@ -988,8 +989,8 @@
     },
     {
       "id": "b-bonjour-je-voulais-etre",
-      "fr": "Il a dit: \"Bonjour! Je voulais être dehors parce qu'il faisait si beau. Je suis content que tu sois là!\"",
-      "en": "He said: \"Hello! I wanted to be outside because it was so nice. I'm glad you're here!\""
+      "fr": "Il a dit: \"Bonjour! Je voulais être dehors parce qu'il faisait si beau. Je suis content de te voir!\"",
+      "en": "He said: \"Hello! I wanted to be outside because it was so nice. I'm glad to see you!\""
     },
     {
       "id": "b-nous-avons-parle-pendant",
@@ -998,8 +999,8 @@
     },
     {
       "id": "b-ensuite-comme-nous-avions",
-      "fr": "Ensuite, comme nous avions faim, nous avons décidé d'aller au Café de Flore qui est en face du jardin. Le Café de Flore est très bon et très célèbre à Paris! Il y avait beaucoup de gens - à côté des fenêtres, autour des tables, partout!",
-      "en": "Then, since we were hungry, we decided to go to Café de Flore which is across from the garden. Café de Flore is very good and very famous in Paris! There were many people - next to the windows, around the tables, everywhere!"
+      "fr": "Ensuite, comme nous avions faim, nous avons décidé d'aller au Café de Flore qui est près du jardin. Le Café de Flore est très bon et très célèbre à Paris! Il y avait beaucoup de gens - à côté des fenêtres, autour des tables, partout!",
+      "en": "Then, since we were hungry, we decided to go to Café de Flore which is near the garden. Café de Flore is very good and very famous in Paris! There were many people - next to the windows, around the tables, everywhere!"
     },
     {
       "id": "b-nous-avons-commande-des",
@@ -1024,8 +1025,8 @@
     },
     {
       "id": "b-marie-etait-notre-amie",
-      "fr": "Marie était notre amie de la Sorbonne. Nous ne la voyons pas souvent parce qu'elle habite maintenant à Lyon. Grâce à cette rencontre, nous avons pu être ensemble pour l'après-midi.",
-      "en": "Marie was our friend from the Sorbonne. We don't see her often because she now lives in Lyon. Thanks to this meeting, we were able to be together for the afternoon."
+      "fr": "Marie est une amie de la Sorbonne. Nous ne la voyons pas souvent parce qu'elle habite maintenant à Lyon. Grâce à cette rencontre, nous sommes restés ensemble tout l'après-midi.",
+      "en": "Marie is a friend from the Sorbonne. We don't see her often because she now lives in Lyon. Thanks to this meeting, we stayed together all afternoon."
     },
     {
       "id": "b-l-apres-midi-nous",
@@ -1034,8 +1035,8 @@
     },
     {
       "id": "b-le-film-etait-excellent",
-      "fr": "Le film était excellent! Nous avons beaucoup aimé Amélie. Après le film, nous avons décidé de manger ensemble au Restaurant Le Procope qui est derrière le cinéma. Le Procope est le plus vieux restaurant de Paris!",
-      "en": "The film was excellent! We really liked Amélie. After the film, we decided to eat together at Restaurant Le Procope which is behind the cinema. Le Procope is the oldest restaurant in Paris!"
+      "fr": "Le film était excellent! Nous avons beaucoup aimé Amélie. Après le film, nous avons décidé de manger ensemble au Restaurant Le Procope qui est derrière le cinéma. Le Procope est le plus vieux café de Paris!",
+      "en": "The film was excellent! We really liked Amélie. After the film, we decided to eat together at Restaurant Le Procope which is behind the cinema. Le Procope is the oldest café in Paris!"
     },
     {
       "id": "b-au-restaurant-nous-avons",
@@ -1044,8 +1045,8 @@
     },
     {
       "id": "img-procope",
-      "fr": "Le soir, au Procope, le plus vieux restaurant de Paris.",
-      "en": "In the evening at Le Procope, the oldest restaurant in Paris.",
+      "fr": "Le soir, au Procope, le plus vieux café de Paris.",
+      "en": "In the evening at Le Procope, the oldest café in Paris.",
       "img": {
         "src": "img/reading9/procope",
         "w": 1600,
@@ -1055,17 +1056,17 @@
     },
     {
       "id": "b-a-cause-du-temps",
-      "fr": "À cause du temps, Marie a dû partir vers 9h pour rentrer à Lyon. Pierre et moi sommes restés un peu plus. Nous avons pris un dernier café ensemble.",
-      "en": "Because of the time, Marie had to leave around 9pm to go back to Lyon. Pierre and I stayed a bit longer. We had one last coffee together."
+      "fr": "Comme il était tard, Marie a dû partir vers 21h pour rentrer à Lyon. Pierre et moi, nous sommes restés encore un peu. Nous avons pris un dernier café ensemble.",
+      "en": "As it was late, Marie had to leave around 9pm to go back to Lyon. Pierre and I stayed a bit longer. We had one last coffee together."
     },
     {
       "id": "b-finalement-je-suis-rentre",
-      "fr": "Finalement, je suis rentré chez moi vers 10h. J'étais fatigué mais très heureux. C'était une journée parfaite à Paris.",
+      "fr": "Finalement, je suis rentré chez moi vers 22h. J'étais fatigué mais très heureux. C'était une journée parfaite à Paris.",
       "en": "Finally, I went home around 10pm. I was tired but very happy. It was a perfect day in Paris."
     },
     {
       "id": "img-nuit",
-      "fr": "Vers 10h, je rentre chez moi, fatigué mais heureux.",
+      "fr": "Vers 22h, je rentre chez moi, fatigué mais heureux.",
       "en": "Around 10pm, I walk home, tired but happy.",
       "img": {
         "src": "img/reading9/nuit",
@@ -1091,6 +1092,12 @@
       "layout": "end"
     }
   ],
+  "glossary": [
+    {
+      "fr": "qui est derrière le cinéma",
+      "en": "which is behind the cinema"
+    }
+  ],
   "items": [
     {
       "id": "reading-9-1",
@@ -1111,8 +1118,6 @@
       "cue": "Why was he happy?",
       "answer": "le week-end",
       "accept": [
-        "le weekend",
-        "weekend",
         "week-end"
       ],
       "hint": "{Parce que c'était...}"
@@ -1160,13 +1165,13 @@
       "type": "comprehension",
       "question": "{Où est le café?}",
       "cue": "Where is the café?",
-      "answer": "en face du parc",
+      "answer": "près du parc",
       "accept": [
         "parc",
-        "en face du jardin",
+        "près du jardin",
         "Café de Flore"
       ],
-      "hint": "{En face du...}"
+      "hint": "{Près du...}"
     },
     {
       "id": "reading-9-7",
@@ -1186,9 +1191,7 @@
       "cue": "Where did they go in the afternoon?",
       "answer": "au cinéma",
       "accept": [
-        "cinéma",
-        "cinema",
-        "au cinema"
+        "cinéma"
       ],
       "hint": "{Ils sont allés au...}"
     },
@@ -1200,8 +1203,6 @@
       "answer": "derrière le cinéma",
       "accept": [
         "cinéma",
-        "cinema",
-        "derrière le cinema",
         "Le Procope"
       ],
       "hint": "{Derrière le...}"
@@ -1211,8 +1212,11 @@
       "type": "comprehension",
       "question": "{À quelle heure est-ce qu'il est rentré chez lui?}",
       "cue": "What time did he go home?",
-      "answer": "10h",
+      "answer": "22h",
       "accept": [
+        "vers 22h",
+        "22 heures",
+        "10h",
         "10 heures",
         "dix heures",
         "vers 10h",

@@ -22,7 +22,7 @@
       "word_id": "paul-gauguin-fr",
       "fr": "Paul Gauguin",
       "gloss": "Paul Gauguin",
-      "note": "French post-impressionist painter, Van Gogh's friend"
+      "note": "French post-impressionist painter and Van Gogh's friend. He reached Arles in October 1888, a month after Van Gogh painted Café Terrace at Night, so this evening together is imagined."
     },
     {
       "word_id": "arles-fr",
@@ -35,6 +35,12 @@
       "fr": "absinthe",
       "gloss": "absinthe",
       "note": "anise-flavored spirit popular with artists"
+    },
+    {
+      "word_id": "la-boisson-fr",
+      "fr": "la boisson",
+      "gloss": "drink",
+      "note": "{leur boisson favorite}, their favourite drink"
     },
     {
       "word_id": "artiste-fr",
@@ -250,6 +256,12 @@
       "gloss": "people say"
     },
     {
+      "word_id": "fait-voir-fr",
+      "fr": "fait voir",
+      "gloss": "makes you see",
+      "note": "taught whole: {elle fait voir des fées}, it makes you see fairies"
+    },
+    {
       "word_id": "il-demande-fr",
       "fr": "il demande",
       "gloss": "he asks"
@@ -372,8 +384,8 @@
     },
     {
       "id": "b-ce-cafe-est-tres",
-      "fr": "« Ce café est très beau, » il dit. « Je veux faire quelque chose. »",
-      "en": "\"This café is very beautiful,\" he says. \"I want to do something.\""
+      "fr": "« Ce café est très beau, » dit Vincent. « Je veux faire quelque chose. »",
+      "en": "\"This café is very beautiful,\" says Vincent. \"I want to do something.\""
     },
     {
       "id": "b-qu-est-ce-que-2",
@@ -470,8 +482,8 @@
     },
     {
       "id": "b-ils-boivent-beaucoup-de",
-      "fr": "Ils boivent beaucoup de leurs absinthes. Vincent continue son tableau du café la nuit.",
-      "en": "They drink a lot of their absinthes. Vincent continues his painting (tableau) of the café at night."
+      "fr": "Ils boivent beaucoup d'absinthe. Vincent continue son tableau du café la nuit.",
+      "en": "They drink a lot of absinthe. Vincent continues his painting (tableau) of the café at night."
     },
     {
       "id": "b-paul-dit-ce-tableau",
@@ -496,8 +508,8 @@
     },
     {
       "id": "b-c-est-une-bonne",
-      "fr": "C'est une bonne nuit à Arles.",
-      "en": "It's a good night in Arles."
+      "fr": "C'est une belle nuit à Arles.",
+      "en": "It's a beautiful night in Arles."
     },
     {
       "id": "b-je-l-appelle-terrasse",
@@ -611,7 +623,7 @@
       "answer": "étoiles",
       "accept": [
         "les étoiles",
-        "le cafe",
+        "le café",
         "les gens",
         "il voit le café, il voit les étoiles, il voit les gens",
         "il voit le café, les étoiles, les gens",

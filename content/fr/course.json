@@ -371,6 +371,10 @@
     {
       "unit_key": "unit14",
       "name": "Verbs at work",
+      "description": "Use every verb in -ir, let someone do something with laisser, take an order on the phone, and serve at a counter with servir, tenir and écrire.",
+      "can_do": "serve customers at a counter, take an order on the phone, run a shop for an hour, and say what you did at work each day",
+      "can_do_short": "serve at a counter",
+      "can_do_example_fr": "Bonjour, madame, vous désirez ? Tenez, voilà votre monnaie !",
       "entries": [
         "ir-verbs-like-finir",
         "re-verbs-like-attendre",
@@ -390,6 +394,10 @@
     {
       "unit_key": "unit15",
       "name": "Looking back and ahead",
+      "description": "Tell a trip after it happened: what you should have done, what had already happened when you arrived, what would have happened if, what was built and by whom, and what will be done by the time you get home.",
+      "can_do": "tell the story of a trip: what had already happened when you arrived, what would have happened if, what was built by whom, and what will be done by the time you get home",
+      "can_do_short": "tell the story of a trip",
+      "can_do_example_fr": "Quand nous sommes arrivés, Camille était déjà partie. Les murs ont été construits il y a huit cents ans.",
       "entries": [
         "past-conditional-with-avoir",
         "past-conditional-with-etre",

@@ -380,12 +380,6 @@
       "note": "noun"
     },
     {
-      "word_id": "meilleures-fr",
-      "fr": "meilleures",
-      "gloss": "better (fem plural)",
-      "note": "comparative"
-    },
-    {
       "word_id": "avec-le-temps-fr",
       "fr": "avec le temps",
       "gloss": "with time",
@@ -495,8 +489,8 @@
     },
     {
       "id": "b-bon-je-pense-que",
-      "fr": "Bon, je pense que l'apprentissage va avec une question. Quand on a une question, on veut étudier. On cherche une réponse. Donc, les questions sont très bonnes pour apprendre.",
-      "en": "Well, I think that learning goes with a question. When we have a question, we want to study. We look for an answer. So, questions are very good for learning."
+      "fr": "Bon, je pense que l'apprentissage commence par une question. Quand on a une question, on veut étudier. On cherche une réponse. Donc, les questions sont très bonnes pour apprendre.",
+      "en": "Well, I think that learning begins with a question. When we have a question, we want to study. We look for an answer. So, questions are very good for learning."
     },
     {
       "id": "b-mais-etudier-ce-n",
@@ -526,18 +520,18 @@
     },
     {
       "id": "b-ensuite-on-doit-etudier",
-      "fr": "Ensuite, on doit étudier bien. On ne peut pas apprendre si on étudie mal. L'étude demande du temps.",
+      "fr": "Ensuite, on doit bien étudier. On ne peut pas apprendre si on étudie mal. L'étude demande du temps.",
       "en": "Next, we must study well. We can't learn if we study poorly. Study requires time."
     },
     {
       "id": "b-apres-on-doit-reviser",
-      "fr": "Après, on doit réviser. La révision est très bonne. Quand on révise, on comprend mieux. On voit les choses entre les idées.",
-      "en": "After that, we must review. Review is very good. When we review, we understand better. We see the things between ideas."
+      "fr": "Après, on doit réviser. La révision est très bonne. Quand on révise, on comprend mieux. On voit comment les idées vont ensemble.",
+      "en": "After that, we must review. Review is very good. When we review, we understand better. We see how the ideas fit together."
     },
     {
       "id": "img-review",
-      "fr": "Elle révise. Elle voit les choses entre les idées.",
-      "en": "She reviews. She sees the things between ideas.",
+      "fr": "Elle révise. Elle voit comment les idées vont ensemble.",
+      "en": "She reviews. She sees how the ideas fit together.",
       "img": {
         "src": "img/reading7/review",
         "w": 1600,
@@ -547,18 +541,18 @@
     },
     {
       "id": "b-finalement-on-doit-croire",
-      "fr": "Finalement, on doit croire en soi. Si on ne croit pas qu'on peut apprendre, on ne va pas apprendre.",
-      "en": "Finally, we must believe in ourselves. If we don't believe we can learn, we're not going to learn."
+      "fr": "Finalement, on doit croire en soi. Si on pense qu'on ne peut pas apprendre, on ne va pas apprendre.",
+      "en": "Finally, we must believe in ourselves. If we think we can't learn, we're not going to learn."
     },
     {
       "id": "b-je-connais-beaucoup-d",
-      "fr": "Je connais beaucoup d'étudiants. Certains pensent qu'ils ne sont pas bons en apprentissage. Mais en fait, tout le monde peut apprendre. C'est une question de méthode.",
+      "fr": "Je connais beaucoup d'étudiants. Certains pensent qu'ils ne sont pas bons pour apprendre. Mais en fait, tout le monde peut apprendre. C'est une question de méthode.",
       "en": "I know many students. Some think they're not good at learning. But actually, everyone can learn. It's a question of method."
     },
     {
       "id": "b-meme-les-choses-sont",
-      "fr": "Même les choses sont meilleures avec le temps. Maintenant, je comprends beaucoup. Je sais parler un peu. Je connais des mots, des phrases, des idées.",
-      "en": "Even things are better with time. Now, I understand a lot. I know how to speak a little. I know words, phrases, ideas."
+      "fr": "Avec le temps, tout va mieux. Maintenant, je comprends beaucoup. Je sais parler un peu français. Je connais des mots, des phrases, des idées.",
+      "en": "Everything gets better with time. Now, I understand a lot. I know how to speak a little French. I know words, phrases, ideas."
     },
     {
       "id": "b-donc-l-apprentissage-est",
@@ -679,7 +673,7 @@
       "accept": [
         "nous comprenons mieux",
         "mieux",
-        "on voit les choses entre les idées"
+        "on voit comment les idées vont ensemble"
       ],
       "hint": "The text says {on comprend...}"
     },
@@ -721,17 +715,17 @@
       ]
     },
     {
-      "id": "reading-7-7",
+      "id": "reading-7-7-tout-va-mieux",
       "type": "comprehension",
-      "question": "Things do what over time according to the text?",
-      "cue": "Things are...",
-      "answer": "les choses sont meilleures avec le temps",
+      "question": "What happens with time, according to the text?",
+      "cue": "With time, everything...",
+      "answer": "tout va mieux",
       "accept": [
-        "meilleures",
-        "meilleures avec le temps",
-        "elles sont meilleures"
+        "mieux",
+        "ça va mieux",
+        "tout va mieux avec le temps"
       ],
-      "hint": "Look for {même les choses sont...}"
+      "hint": "Look for {avec le temps, tout va...}"
     },
     {
       "id": "reading-7-8",
@@ -760,9 +754,7 @@
         "comprenez mes idées",
         "comprenez les idées",
         "vous comprenez",
-        "je comprends mes idées",
-        "je comprends les idées",
-        "vous comprendez les idées"
+        "je comprends les idées"
       ],
       "hint": "Last paragraph: {C'est la preuve que...}",
       "mistakes": [

@@ -188,6 +188,9 @@ export function mergeList(m, name, fresh, { keyOf, makeId, samePlace = () => tru
   const idList = Array.isArray(m.idEx?.[name]) ? m.idEx[name] : [];
   const idRecList = Array.isArray(m.idRec?.lists?.[name]) ? m.idRec.lists[name] : [];
   const recIds = new Set(idRecList.map((r) => r.id));
+  // Where each element sits: the file's order, and under --force the written file's (read for ids), so --force gives
+  // the file back in its written order, hand-added elements in their places (as module.mjs does for items).
+  const sortIndex = m.ex ? fileIndex : new Map(idList.map((e, i) => [e?.id, i]));
   const srcInfo = fresh.map((f, at) => ({ at, src: hashOf(f.src), key: keyOf(f.value), f }));
   const pairs = m.idRec
     ? pairByContent(srcInfo, idRecList, [(s, r) => r.src === s.src, (s, r) => r.key === s.key], { samePlace })
@@ -214,7 +217,7 @@ export function mergeList(m, name, fresh, { keyOf, makeId, samePlace = () => tru
     const base = r ? { src: r.src, out: r.out } : m.rec ? { src: undefined } : null;
     const res = m.mergePart(`${prefix}${id}`, `${name}[${fileIndex.get(id) ?? '?'}]`, fileHas, fileList[fileIndex.get(id)], freshVal, base, s.src);
     outRecord.push({ id, src: res.src ?? s.src, key: s.key, out: res.out, at: s.at });
-    if (res.value) entries.push({ id, value: res.value, sort: fileIndex.get(id) ?? null, freshVal });
+    if (res.value) entries.push({ id, value: res.value, sort: sortIndex.get(id) ?? null, freshVal });
     else m.noteFix(`${prefix}${id}`, undefined, freshVal); // removed by hand: stays removed
   }
   // Recorded elements no source element pairs with: their source is gone, so they go too.
@@ -232,7 +235,7 @@ export function mergeList(m, name, fresh, { keyOf, makeId, samePlace = () => tru
   // --force: hand-added elements come back from the hand fixes.
   if (!m.ex)
     for (const [k, v] of Object.entries(m.fixes))
-      if (k.startsWith(prefix) && v !== null && !used.has(k.slice(prefix.length))) entries.push({ id: k.slice(prefix.length), value: clone(v), sort: Infinity, freshVal: undefined });
+      if (k.startsWith(prefix) && v !== null && !used.has(k.slice(prefix.length))) entries.push({ id: k.slice(prefix.length), value: clone(v), sort: sortIndex.get(k.slice(prefix.length)) ?? Infinity, freshVal: undefined });
 
   // Order: written order; a new element follows the element made from the source element before it.
   let prev = -1;
@@ -245,7 +248,7 @@ export function mergeList(m, name, fresh, { keyOf, makeId, samePlace = () => tru
       step = 0;
     }
   }
-  const ordered = m.ex ? [...entries].sort((a, b) => a.sort - b.sort) : entries;
+  const ordered = [...entries].sort((a, b) => a.sort - b.sort);
   ordered.forEach((e, i) => {
     diffs(e.value, e.freshVal, `${name}[${i}]`, m.handEdits);
     m.noteFix(`${prefix}${e.id}`, e.value, e.freshVal);

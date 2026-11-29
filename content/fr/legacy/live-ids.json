@@ -1037,7 +1037,6 @@
       "2024-02-09-directions-navigation.6": "i-tournez-a-gauche",
       "2024-02-09-directions-navigation.7": "i-tournez-a-droite",
       "2024-02-09-directions-navigation.8": "i-j-attends-le-bus",
-      "2024-02-09-directions-navigation.9": "i-le-train-arrive-a",
       "2024-02-09-directions-navigation.10": "i-ou-est-la-gare",
       "2024-02-09-directions-navigation.11": "i-allez-tout-droit-puis",
       "2024-02-09-directions-navigation.12": "i-excusez-moi-comment-aller",
@@ -1100,7 +1099,6 @@
   "2024-02-12-reading-11": {
     "items": {
       "2024-02-12-reading-11.1": "reading-11-1",
-      "2024-02-12-reading-11.2": "reading-11-2",
       "2024-02-12-reading-11.3": "reading-11-3",
       "2024-02-12-reading-11.4": "reading-11-4",
       "2024-02-12-reading-11.5": "reading-11-5",
@@ -2896,7 +2894,6 @@
       "2024-05-07-reading-7.4": "reading-7-4",
       "2024-05-07-reading-7.5": "reading-7-5",
       "2024-05-07-reading-7.6": "reading-7-6",
-      "2024-05-07-reading-7.7": "reading-7-7",
       "2024-05-07-reading-7.8": "reading-7-8",
       "2024-05-07-reading-7.9": "reading-7-9",
       "2024-05-07-reading-7.10": "reading-7-10"
@@ -3148,7 +3145,6 @@
       "2024-05-20-reading-8.2": "reading-8-2",
       "2024-05-20-reading-8.3": "reading-8-3",
       "2024-05-20-reading-8.4": "reading-8-4",
-      "2024-05-20-reading-8.5": "reading-8-5",
       "2024-05-20-reading-8.6": "reading-8-6",
       "2024-05-20-reading-8.7": "reading-8-7",
       "2024-05-20-reading-8.8": "reading-8-8",
@@ -3557,11 +3553,9 @@
       "2024-06-05-reading-9.3": "reading-9-3",
       "2024-06-05-reading-9.4": "reading-9-4",
       "2024-06-05-reading-9.5": "reading-9-5",
-      "2024-06-05-reading-9.6": "reading-9-6",
       "2024-06-05-reading-9.7": "reading-9-7",
       "2024-06-05-reading-9.8": "reading-9-8",
-      "2024-06-05-reading-9.9": "reading-9-9",
-      "2024-06-05-reading-9.10": "reading-9-10"
+      "2024-06-05-reading-9.9": "reading-9-9"
     },
     "concepts": {}
   },

@@ -474,5 +474,17 @@
   {
     "id": "fr:name:rosalie",
     "surface": "Rosalie"
+  },
+  {
+    "id": "fr:name:saint-malo",
+    "surface": "Saint-Malo"
+  },
+  {
+    "id": "fr:name:rennes",
+    "surface": "Rennes"
+  },
+  {
+    "id": "fr:name:anne",
+    "surface": "Anne"
   }
 ]

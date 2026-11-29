@@ -2,31 +2,742 @@
   "schema": "la-module@1",
   "module_key": "unit14-reading",
   "kind": "reading",
-  "status": "planned",
+  "status": "written",
   "title": "Reading · {Une semaine à la boulangerie}",
-  "plan": {
-    "words": [
-      "fr:lex:caisse",
-      "fr:lex:plein",
-      "fr:lex:vide",
-      "fr:lex:propre",
-      "fr:lex:garçon"
-    ],
-    "constructions": [
-      "fr:cx:verb.ir.present",
-      "fr:cx:verb.re.present",
-      "fr:cx:passe-compose.avoir",
-      "fr:cx:imparfait",
-      "fr:cx:futur-simple",
-      "fr:cx:frame.modal-infinitive",
-      "fr:cx:relative.qui",
-      "fr:cx:relative.que",
-      "fr:cx:si.present",
-      "fr:cx:imperative.vous",
-      "fr:cx:subj.il-faut-que",
-      "fr:cx:gerondif",
-      "fr:cx:pronoun.indirect-object"
-    ],
-    "source": "course-plan.json"
-  }
+  "description": "In July, Léa works her first summer job at Karim's bakery: a week of full shelves, phone orders, a birthday cake with her own writing on it, a small boy who wants every cake, an hour in charge of the shop, and a cake to take to her cousin's wedding.",
+  "can_do": [
+    "Follow a week at work told day by day",
+    "Recognise what a seller and a customer say at the counter and on the phone",
+    "Pick out what each customer chose and what went wrong"
+  ],
+  "story_id": "reading14",
+  "vocabulary": [
+    {
+      "word_id": "une-caisse-fr",
+      "fr": "une caisse",
+      "gloss": "a till, a checkout",
+      "note": "Feminine. {Le sac est sur la caisse}: the bag is on the till."
+    },
+    {
+      "word_id": "plein-fr",
+      "fr": "plein / pleine",
+      "gloss": "full",
+      "note": "{La boulangerie est pleine}: the bakery is full. The feminine is {pleine}."
+    },
+    {
+      "word_id": "vide-fr",
+      "fr": "vide",
+      "gloss": "empty",
+      "note": "The same for masculine and feminine: {le magasin est presque vide}, the shop is almost empty.",
+      "part_of_speech": "adjective"
+    },
+    {
+      "word_id": "propre-fr",
+      "fr": "propre",
+      "gloss": "clean",
+      "note": "After the noun or after {être}: {le magasin est propre}, the shop is clean."
+    },
+    {
+      "word_id": "garçon-fr",
+      "fr": "un garçon",
+      "gloss": "a boy",
+      "note": "Masculine. {Un petit garçon entre avec son papa}: a little boy comes in with his dad."
+    }
+  ],
+  "passage": [
+    {
+      "id": "b-juillet",
+      "fr": "En juillet, Léa a son premier travail d'été : pendant une semaine, elle aide Karim à la boulangerie, au coin de la rue où elle habite.",
+      "en": "In July, Léa has her first summer job: for a week, she helps Karim at the bakery on the corner of the street where she lives."
+    },
+    {
+      "id": "b-lundi",
+      "fr": "Lundi",
+      "en": "Monday",
+      "layout": "scene"
+    },
+    {
+      "id": "b-lundi-1",
+      "fr": "Lundi, Léa se lève à cinq heures. Elle se douche et elle descend la rue en chantant. Karim l'attend : « Tu es prête ? D'abord, il faut que tu remplisses les rayons avant que les clients arrivent. Allez, allons-y ! »",
+      "en": "On Monday, Léa gets up at five. She has a shower and walks down the street, singing. Karim is waiting for her: \"Ready? First, you need to fill the shelves before the customers arrive. Come on, let's go!\""
+    },
+    {
+      "id": "b-lundi-2",
+      "fr": "À sept heures, les premiers clients entrent. Madame Garnier arrive toujours la première. Karim explique : « Regarde bien ! Les clients qui viennent tous les jours, on les connaît. Madame Garnier choisit toujours la même chose. Monsieur Morel, lui, réfléchit dix minutes devant les gâteaux, et il prend un pain au chocolat. » C'est vrai ! Léa et Karim se regardent.",
+      "en": "At seven, the first customers come in. Madame Garnier always arrives first. Karim explains: \"Watch carefully! The customers who come every day, we know them. Madame Garnier always chooses the same thing. Monsieur Morel, now, thinks for ten minutes in front of the cakes, and takes a pain au chocolat.\" It's true! Léa and Karim look at each other."
+    },
+    {
+      "id": "b-lundi-3",
+      "fr": "À midi, le magasin est presque vide. Une vieille dame demande : « Vous n'avez plus de baguettes ? » « Désolée, madame, il n'y en a plus ! » Plus tard, Léa demande : « Qu'est-ce qui est le plus difficile, ici ? » « Ce qui est difficile, c'est de se lever à cinq heures ! »",
+      "en": "By noon, the shelves are almost empty. An old lady asks: \"Don't you have any baguettes left?\" \"Sorry, madame, there are none left!\" Later, Léa asks: \"What's the hardest thing here?\" \"What's hard is getting up at five!\""
+    },
+    {
+      "id": "b-mardi",
+      "fr": "Mardi",
+      "en": "Tuesday",
+      "layout": "scene"
+    },
+    {
+      "id": "b-mardi-1",
+      "fr": "Mardi, Karim est en train de faire le pain, alors il lui demande de répondre au téléphone.",
+      "en": "On Tuesday, Karim is in the middle of making bread, so he asks her to answer the phone."
+    },
+    {
+      "id": "b-mardi-2",
+      "fr": "« Allô, boulangerie Karim, bonjour ! » « Bonjour, je voudrais réserver un gâteau pour samedi. » « Très bien. C'est à quel nom ? » « Lefèvre. » « Pardon, vous pouvez répéter ? Il y a beaucoup de bruit. » « Lefèvre ! Je peux vous l'épeler, si vous voulez. » « Et votre prénom ? » « Anne. »",
+      "en": "\"Hello, Karim's bakery, good morning!\" \"Good morning, I'd like to order a cake for Saturday.\" \"Very good. What name is it under?\" \"Lefèvre.\" \"Sorry, could you say that again? It's very noisy.\" \"Lefèvre! I can spell it for you, if you like.\" \"And your first name?\" \"Anne.\""
+    },
+    {
+      "id": "b-mardi-3",
+      "fr": "Léa écrit le nom pour ne pas oublier. Elle ne sait pas si elle a bien compris, alors elle répète tout : « Un gâteau au chocolat pour huit personnes, samedi à dix heures. C'est bien ça ? » « Parfait, merci ! »",
+      "en": "Léa writes the name down so as not to forget. She isn't sure she understood properly, so she repeats everything: \"A chocolate cake for eight people, Saturday at ten. Is that right?\" \"Perfect, thank you!\""
+    },
+    {
+      "id": "b-mardi-4",
+      "fr": "Après, un monsieur téléphone pour Karim. « Il n'est pas là pour le moment. Vous souhaitez laisser un message ? » « Non, merci, je le rappelle ce soir. »",
+      "en": "Later, a man phones for Karim. \"He isn't here at the moment. Would you like to leave a message?\" \"No, thank you, I'll call him back this evening.\""
+    },
+    {
+      "id": "b-mercredi",
+      "fr": "Mercredi",
+      "en": "Wednesday",
+      "layout": "scene"
+    },
+    {
+      "id": "b-mercredi-1",
+      "fr": "Mercredi, Léa commence à dix heures : avant, elle emmène Noé à la piscine. À la boulangerie, un monsieur entre. Il a l'air perdu. « Aujourd'hui, c'est l'anniversaire de mon amie Claire. Elle a quarante ans, et j'ai oublié son gâteau ! Vous en avez un ? »",
+      "en": "On Wednesday, Léa starts at ten: before that, she takes Noé to the pool. At the bakery, a man comes in. He looks lost. \"Today is my partner Claire's birthday. She's forty, and I forgot her cake! Have you got one?\""
+    },
+    {
+      "id": "b-mercredi-2",
+      "fr": "Karim lui montre un gâteau aux fraises : « Voilà le gâteau dont tout le quartier parle ! » « Parfait ! Pouvez-vous écrire quelque chose dessus ? » « Léa écrit mieux que moi. Léa, tu sais écrire en chocolat ? » « Oui ! Qu'est-ce que je dois écrire ? »",
+      "en": "Karim shows him a strawberry cake: \"Here's the cake the whole neighbourhood talks about!\" \"Perfect! Can you write something on it?\" \"Léa writes better than me. Léa, can you write in chocolate?\" \"Yes! What should I write?\""
+    },
+    {
+      "id": "b-mercredi-3",
+      "fr": "Léa n'a jamais écrit sur un gâteau. Très lentement, elle écrit : « Bon anniversaire, Claire ! » Le monsieur regarde : « C'est magnifique ! Félicitations à l'artiste ! Claire sera très contente. » « Vous voulez des bougies ? » « Oui, mettez-en quatre. Quarante, c'est trop ! »",
+      "en": "Léa has never written on a cake. Very slowly, she writes: \"Happy birthday, Claire!\" The man looks: \"It's beautiful! Congratulations to the artist! Claire will be very pleased.\" \"Would you like candles?\" \"Yes, put four on. Forty is too many!\""
+    },
+    {
+      "id": "b-jeudi",
+      "fr": "Jeudi",
+      "en": "Thursday",
+      "layout": "scene"
+    },
+    {
+      "id": "b-jeudi-1",
+      "fr": "Jeudi, Karim laisse Léa servir les clients toute seule. « Bonjour, madame. Vous désirez ? » « Une baguette et deux croissants. » « Et avec ça ? » « Ce sera tout. » « Trois euros quarante, s'il vous plaît. » « Tenez, voilà cinq euros. » « Merci, et voilà votre monnaie. Bonne journée ! »",
+      "en": "On Thursday, Karim lets Léa serve the customers on her own. \"Good morning, madame. What would you like?\" \"A baguette and two croissants.\" \"Anything else?\" \"That will be all.\" \"Three euros forty, please.\" \"Here you are, five euros.\" \"Thank you, and here's your change. Have a good day!\""
+    },
+    {
+      "id": "b-jeudi-2",
+      "fr": "Ensuite, un petit garçon entre. Il tient la main de son papa. Pendant que son papa cherche de la monnaie, le garçon montre tous les gâteaux : « Je veux ça ! Et ça ! Et ça aussi ! » « Lucas, choisis-en un. Un seul ! » Son papa attend en regardant l'heure.",
+      "en": "Next, a little boy comes in. He is holding his dad's hand. While his dad looks for some change, the boy points at every cake: \"I want that! And that! And that too!\" \"Lucas, choose one. Just one!\" His dad waits, looking at the time."
+    },
+    {
+      "id": "b-jeudi-3",
+      "fr": "Léa demande à Lucas : « C'est difficile de choisir, hein ? Mais je ne pense pas qu'il y ait un mauvais gâteau ici. » Lucas prend le gâteau aux fraises. Son papa oublie son sac sur la caisse. « Monsieur, c'est le vôtre ? » « Ah non, ce n'est pas le mien. » « Papa, c'est le tien ! » Lucas a raison.",
+      "en": "Léa asks Lucas: \"It's hard to choose, isn't it? But I don't think there's a bad cake in here.\" Lucas takes the strawberry cake. His dad leaves his bag on the till. \"Monsieur, is this yours?\" \"Oh no, it's not mine.\" \"Dad, it's yours!\" Lucas is right."
+    },
+    {
+      "id": "b-vendredi",
+      "fr": "Vendredi",
+      "en": "Friday",
+      "layout": "scene"
+    },
+    {
+      "id": "b-vendredi-1",
+      "fr": "Vendredi, Karim doit aller à la banque. « Léa, je te laisse garder le magasin une heure. Il est possible que je sois en retard. Si quelqu'un te demande un gâteau, tu le sers. N'oublie pas de rendre la monnaie. Sois calme ! Il ne faut pas avoir peur. » « D'accord. Mais je doute que Madame Garnier soit contente de moi ! »",
+      "en": "On Friday, Karim has to go to the bank. \"Léa, I'm leaving you to look after the shop for an hour. I might be late. If someone asks you for a cake, you serve it. Don't forget to give the change. Stay calm! There's no need to be scared.\" \"All right. But I doubt Madame Garnier will be happy with me!\""
+    },
+    {
+      "id": "b-vendredi-2",
+      "fr": "Karim est parti. Au début, il n'y a personne, puis la boulangerie est vite pleine. Ce que Léa préfère, c'est le moment où les gens sortent avec leur pain chaud. Hugo et Maya sont passés, et Hugo a fait rire tout le monde. Léa pense : « Si j'avais une boulangerie, je ferais des gâteaux toute la journée ! »",
+      "en": "Karim has gone. At first there's nobody, then the bakery is soon full. What Léa likes best is the moment when people go out with their warm bread. Hugo and Maya have dropped in, and Hugo made everyone laugh. Léa thinks: \"If I had a bakery, I'd make cakes all day long!\""
+    },
+    {
+      "id": "b-vendredi-3",
+      "fr": "Une fois, Léa fait une erreur : elle rend dix euros, et pas cinq. La dame revient tout de suite : « Vous m'avez rendu trop d'argent. Tenez, je vous rends cinq euros. »",
+      "en": "Once, Léa makes a mistake: she gives back ten euros instead of five. The customer comes straight back: \"You gave me too much money. Here, I'm giving you back five euros.\""
+    },
+    {
+      "id": "b-vendredi-4",
+      "fr": "Quand Karim revient, le magasin est propre et la caisse est pleine. « Alors, qui est-ce que tu as vu ? » « Tout le quartier ! Et j'ai rendu trop d'argent à une dame, mais elle me l'a rendu. » « Ce n'est rien. Moi, la première semaine, j'ai mis du sel dans les gâteaux, et pas du sucre ! Madame Garnier en parle encore. »",
+      "en": "When Karim comes back, the shop is clean and the till is full. \"So, who did you see?\" \"The whole neighbourhood! And I gave a lady too much money, but she gave it back to me.\" \"That's nothing. Me, my first week, I put salt in the cakes instead of sugar! Madame Garnier still talks about it.\""
+    },
+    {
+      "id": "b-samedi",
+      "fr": "Samedi",
+      "en": "Saturday",
+      "layout": "scene"
+    },
+    {
+      "id": "b-samedi-1",
+      "fr": "Samedi, c'est le dernier jour. Cette semaine, Léa s'est levée très tôt presque tous les jours, et elle n'est jamais arrivée en retard. Avant qu'elle parte, Karim paie Léa : « Tu as très bien travaillé. Félicitations ! Bien que ce soit ton premier travail, tu n'as eu peur de rien. »",
+      "en": "On Saturday, it's the last day. This week, Léa got up very early almost every day, and she was never late. Before she leaves, Karim pays Léa: \"You've worked really well. Congratulations! Even though it's your first job, you weren't afraid of anything.\""
+    },
+    {
+      "id": "b-samedi-2",
+      "fr": "Puis il lui dit : « Pour le mariage de ta cousine, à Saint-Malo, je vais te faire un grand gâteau blanc avec des fraises, le gâteau que Camille préfère. Tu passes le chercher jeudi soir ? Un bon gâteau, ça rend les gens heureux. Et l'été prochain, tu reviens ? » « Merci ! Jeudi soir, c'est parfait. Et j'espère revenir, oui ! Camille va être très contente ! » « Je suis content que tu sois là cet été, et je veux que tu sois là l'été prochain aussi ! »",
+      "en": "Then he tells her: \"For your cousin's wedding, in Saint-Malo, I'm going to make you a big white cake with strawberries, the cake Camille likes best. Will you come and pick it up on Thursday evening? A good cake makes people happy. And next summer, are you coming back?\" \"Thank you! Thursday evening is perfect. And I hope to come back, yes! Camille is going to be really pleased!\" \"I'm glad you're here this summer, and I want you here next summer too!\""
+    },
+    {
+      "id": "b-samedi-3",
+      "fr": "Le soir, Noé demande : « Karim va faire un gâteau pour nous ? » « Non, c'est pour Camille, pas pour toi ! »",
+      "en": "In the evening, Noé asks: \"Is Karim going to make a cake for us?\" \"No, it's for Camille, not for you!\""
+    },
+    {
+      "id": "b-fin",
+      "fr": "Avant de dormir, Léa écrit à Hugo : « Des clients, des gâteaux, une erreur et beaucoup de baguettes. Bref, c'était la meilleure semaine de l'été. Vendredi prochain, je pars pour Saint-Malo avec le gâteau de Karim. Souhaite-moi bonne chance ! »",
+      "en": "Before going to sleep, Léa writes to Hugo: \"Customers, cakes, one mistake and a lot of baguettes. Anyway, it was the best week of the summer. Next Friday I'm leaving for Saint-Malo with Karim's cake. Wish me luck!\"",
+      "layout": "end"
+    }
+  ],
+  "glossary": [
+    {
+      "fr": "boulangerie",
+      "en": "bakery"
+    },
+    {
+      "fr": "coin",
+      "en": "corner"
+    },
+    {
+      "fr": "douche",
+      "en": "has a shower (se doucher)"
+    },
+    {
+      "fr": "descend",
+      "en": "goes down, walks down"
+    },
+    {
+      "fr": "chantant",
+      "en": "singing"
+    },
+    {
+      "fr": "attend",
+      "en": "waits, is waiting for"
+    },
+    {
+      "fr": "prête",
+      "en": "ready"
+    },
+    {
+      "fr": "remplisses",
+      "en": "fill (after il faut que)"
+    },
+    {
+      "fr": "rayons",
+      "en": "shelves"
+    },
+    {
+      "fr": "entrent",
+      "en": "come in"
+    },
+    {
+      "fr": "explique",
+      "en": "explains"
+    },
+    {
+      "fr": "connaît",
+      "en": "knows"
+    },
+    {
+      "fr": "choisit",
+      "en": "chooses"
+    },
+    {
+      "fr": "monsieur",
+      "en": "Mr; a man, a gentleman"
+    },
+    {
+      "fr": "réfléchit",
+      "en": "thinks it over"
+    },
+    {
+      "fr": "presque",
+      "en": "almost"
+    },
+    {
+      "fr": "baguettes",
+      "en": "baguettes, long loaves of bread"
+    },
+    {
+      "fr": "désolée",
+      "en": "sorry"
+    },
+    {
+      "fr": "répondre",
+      "en": "to answer"
+    },
+    {
+      "fr": "allô",
+      "en": "hello (on the phone)"
+    },
+    {
+      "fr": "réserver",
+      "en": "to order in advance, to book"
+    },
+    {
+      "fr": "répéter",
+      "en": "to say again, to repeat"
+    },
+    {
+      "fr": "bruit",
+      "en": "noise"
+    },
+    {
+      "fr": "épeler",
+      "en": "to spell"
+    },
+    {
+      "fr": "écrit",
+      "en": "writes; written"
+    },
+    {
+      "fr": "oublier",
+      "en": "to forget"
+    },
+    {
+      "fr": "répète",
+      "en": "repeats"
+    },
+    {
+      "fr": "souhaitez",
+      "en": "would like, wish"
+    },
+    {
+      "fr": "laisser",
+      "en": "to leave"
+    },
+    {
+      "fr": "message",
+      "en": "message"
+    },
+    {
+      "fr": "rappelle",
+      "en": "call back"
+    },
+    {
+      "fr": "emmène",
+      "en": "takes (someone somewhere)"
+    },
+    {
+      "fr": "piscine",
+      "en": "swimming pool"
+    },
+    {
+      "fr": "air",
+      "en": "look (avoir l'air: to look, to seem)"
+    },
+    {
+      "fr": "anniversaire",
+      "en": "birthday"
+    },
+    {
+      "fr": "oublié",
+      "en": "forgotten"
+    },
+    {
+      "fr": "fraises",
+      "en": "strawberries"
+    },
+    {
+      "fr": "dessus",
+      "en": "on it, on top"
+    },
+    {
+      "fr": "félicitations",
+      "en": "congratulations"
+    },
+    {
+      "fr": "bougies",
+      "en": "candles"
+    },
+    {
+      "fr": "mettez",
+      "en": "put"
+    },
+    {
+      "fr": "laisse",
+      "en": "lets; leaves"
+    },
+    {
+      "fr": "servir",
+      "en": "to serve"
+    },
+    {
+      "fr": "seule",
+      "en": "alone, on her own"
+    },
+    {
+      "fr": "désirez",
+      "en": "would like"
+    },
+    {
+      "fr": "croissants",
+      "en": "croissants"
+    },
+    {
+      "fr": "euros",
+      "en": "euros"
+    },
+    {
+      "fr": "tenez",
+      "en": "here you are (from tenir, to hold)"
+    },
+    {
+      "fr": "monnaie",
+      "en": "change (money)"
+    },
+    {
+      "fr": "tient",
+      "en": "holds"
+    },
+    {
+      "fr": "choisis",
+      "en": "choose"
+    },
+    {
+      "fr": "seul",
+      "en": "only one, single"
+    },
+    {
+      "fr": "regardant",
+      "en": "looking at"
+    },
+    {
+      "fr": "choisir",
+      "en": "to choose"
+    },
+    {
+      "fr": "hein",
+      "en": "eh, isn't it"
+    },
+    {
+      "fr": "mauvais",
+      "en": "bad"
+    },
+    {
+      "fr": "sac",
+      "en": "bag"
+    },
+    {
+      "fr": "garder",
+      "en": "to look after, to keep"
+    },
+    {
+      "fr": "magasin",
+      "en": "shop"
+    },
+    {
+      "fr": "possible",
+      "en": "possible"
+    },
+    {
+      "fr": "retard",
+      "en": "delay (en retard: late)"
+    },
+    {
+      "fr": "sers",
+      "en": "serve"
+    },
+    {
+      "fr": "calme",
+      "en": "calm"
+    },
+    {
+      "fr": "d'accord",
+      "en": "all right, OK"
+    },
+    {
+      "fr": "doute",
+      "en": "doubt"
+    },
+    {
+      "fr": "vite",
+      "en": "quickly, soon"
+    },
+    {
+      "fr": "chaud",
+      "en": "warm, hot"
+    },
+    {
+      "fr": "passés",
+      "en": "dropped in"
+    },
+    {
+      "fr": "rire",
+      "en": "to laugh (faire rire: to make laugh)"
+    },
+    {
+      "fr": "ferais",
+      "en": "would make"
+    },
+    {
+      "fr": "erreur",
+      "en": "mistake"
+    },
+    {
+      "fr": "rend",
+      "en": "gives back"
+    },
+    {
+      "fr": "rends",
+      "en": "give back"
+    },
+    {
+      "fr": "mis",
+      "en": "put"
+    },
+    {
+      "fr": "levée",
+      "en": "got up"
+    },
+    {
+      "fr": "arrivée",
+      "en": "arrived"
+    },
+    {
+      "fr": "donne",
+      "en": "gives"
+    },
+    {
+      "fr": "blanc",
+      "en": "white"
+    },
+    {
+      "fr": "mariage",
+      "en": "wedding"
+    },
+    {
+      "fr": "cousine",
+      "en": "cousin (a woman)"
+    },
+    {
+      "fr": "prochain",
+      "en": "next"
+    },
+    {
+      "fr": "reviens",
+      "en": "come back"
+    },
+    {
+      "fr": "espère",
+      "en": "hope"
+    },
+    {
+      "fr": "bref",
+      "en": "anyway, in short"
+    },
+    {
+      "fr": "souhaite",
+      "en": "wish"
+    },
+    {
+      "fr": "Saint-Malo",
+      "en": "a walled port town in Brittany"
+    },
+    {
+      "fr": "paie",
+      "en": "pays"
+    },
+    {
+      "fr": "prénom",
+      "en": "first name"
+    },
+    {
+      "fr": "parte",
+      "en": "leaves"
+    }
+  ],
+  "items": [
+    {
+      "id": "i-tu-dois-remplir-les-rayons",
+      "type": "comprehension",
+      "question": "{Lundi, Karim dit à Léa : « Il faut que tu remplisses les rayons. »} Say the same thing with {tu dois}.",
+      "cue": "On Monday, Karim tells Léa she needs to fill the shelves.",
+      "answer": "Tu dois remplir les rayons.",
+      "accept": [
+        "tu dois remplir les rayons",
+        "Léa, tu dois remplir les rayons.",
+        "tu dois remplir les rayons avant que les clients arrivent"
+      ],
+      "hint": "{Tu dois…}"
+    },
+    {
+      "id": "i-monsieur-morel-pain-au-chocolat",
+      "type": "comprehension",
+      "question": "{Monsieur Morel réfléchit dix minutes devant les gâteaux. À la fin, qu'est-ce qu'il prend ?}",
+      "cue": "Monsieur Morel thinks for ten minutes in front of the cakes. What does he take in the end?",
+      "answer": "un pain au chocolat",
+      "accept": [
+        "il prend un pain au chocolat",
+        "un pain au chocolat !",
+        "pain au chocolat",
+        "il choisit un pain au chocolat"
+      ],
+      "hint": "{Un pain…}"
+    },
+    {
+      "id": "i-vous-pouvez-repeter",
+      "type": "comprehension",
+      "question": "{Au téléphone, Léa n'entend pas bien le nom de la dame. Qu'est-ce qu'elle lui demande ?}",
+      "cue": "On the phone, Léa can't hear the customer's name well. What does she ask her?",
+      "answer": "Vous pouvez répéter ?",
+      "accept": [
+        "pardon, vous pouvez répéter ?",
+        "pouvez-vous répéter ?",
+        "de répéter",
+        "elle lui demande de répéter",
+        "vous pouvez répéter"
+      ],
+      "hint": "{Pardon, vous pouvez…}"
+    },
+    {
+      "id": "i-laisser-un-message",
+      "type": "comprehension",
+      "question": "{Un monsieur veut parler à Karim, mais Karim n'est pas là. Qu'est-ce que Léa propose au monsieur ?}",
+      "cue": "A man wants to speak to Karim, but Karim isn't there. What does Léa offer the man?",
+      "answer": "de laisser un message",
+      "accept": [
+        "laisser un message",
+        "vous souhaitez laisser un message ?",
+        "un message"
+      ],
+      "hint": "{Vous souhaitez…}"
+    },
+    {
+      "id": "i-bon-anniversaire-claire",
+      "type": "comprehension",
+      "question": "{Mercredi, qu'est-ce que Léa écrit en chocolat sur le gâteau ?}",
+      "cue": "On Wednesday, what does Léa write in chocolate on the cake?",
+      "answer": "Bon anniversaire, Claire !",
+      "accept": [
+        "bon anniversaire claire",
+        "bon anniversaire",
+        "elle écrit bon anniversaire, Claire"
+      ],
+      "hint": "{Bon…}"
+    },
+    {
+      "id": "i-tenez",
+      "type": "comprehension",
+      "question": "{Jeudi, une dame donne l'argent à Léa. Qu'est-ce que la dame dit ?}",
+      "cue": "On Thursday, a customer hands Léa the money. What does the customer say?",
+      "answer": "Tenez.",
+      "accept": [
+        "tenez !",
+        "tenez",
+        "tenez, voilà",
+        "tenez, voilà cinq euros"
+      ],
+      "hint": "The {vous} form of {tenir}."
+    },
+    {
+      "id": "i-il-montre-tous-les-gateaux",
+      "type": "comprehension",
+      "question": "{Pendant que son papa cherche de la monnaie, qu'est-ce que le petit garçon fait ?}",
+      "cue": "While his dad looks for some change, what does the little boy do?",
+      "answer": "Il montre tous les gâteaux.",
+      "accept": [
+        "il montre les gâteaux",
+        "il veut tous les gâteaux",
+        "il montre tous les gâteaux et il veut tout"
+      ],
+      "hint": "{Il montre…}"
+    },
+    {
+      "id": "i-je-te-laisse-garder",
+      "type": "comprehension",
+      "question": "{Vendredi, Karim part à la banque. Il dit : « Léa, je te laisse ___ le magasin une heure. » Quel mot manque ?}",
+      "cue": "On Friday, Karim goes to the bank. Which word is missing from what he tells Léa?",
+      "answer": "garder",
+      "accept": [
+        "je te laisse garder le magasin",
+        "Léa, je te laisse garder le magasin une heure."
+      ],
+      "hint": "A verb that means to look after."
+    },
+    {
+      "id": "i-elle-rend-dix-euros",
+      "type": "comprehension",
+      "question": "{Vendredi, quelle erreur Léa fait avec la monnaie ?}",
+      "cue": "On Friday, what mistake does Léa make with the change?",
+      "answer": "Elle rend dix euros, et pas cinq.",
+      "accept": [
+        "elle rend dix euros",
+        "elle rend trop d'argent",
+        "elle a rendu trop d'argent",
+        "elle rend dix euros et pas cinq",
+        "elle a rendu dix euros"
+      ],
+      "hint": "{Elle rend…}"
+    },
+    {
+      "id": "i-elle-a-tres-bien-travaille",
+      "type": "comprehension",
+      "question": "{Samedi, pourquoi Karim dit « Félicitations ! » à Léa ?}",
+      "cue": "On Saturday, why does Karim congratulate Léa?",
+      "answer": "Elle a très bien travaillé.",
+      "accept": [
+        "parce qu'elle a très bien travaillé",
+        "elle a bien travaillé",
+        "parce qu'elle a bien travaillé",
+        "elle n'a eu peur de rien"
+      ],
+      "hint": "{Elle a très bien…}"
+    },
+    {
+      "id": "i-un-gateau-pour-le-mariage",
+      "type": "comprehension",
+      "question": "{Qu'est-ce que Karim va faire pour le mariage ?}",
+      "cue": "What is Karim going to make for the wedding?",
+      "answer": "un grand gâteau blanc avec des fraises",
+      "accept": [
+        "un gâteau",
+        "un gâteau blanc",
+        "un grand gâteau blanc",
+        "un gâteau blanc avec des fraises",
+        "un gâteau pour le mariage",
+        "un gâteau pour Camille",
+        "il va faire un gâteau",
+        "il va faire un grand gâteau blanc avec des fraises",
+        "le gâteau que Camille préfère"
+      ],
+      "hint": "{Un grand gâteau…}"
+    }
+  ],
+  "glosses": [
+    {
+      "fr": "premiers",
+      "en": "first",
+      "note": "plural of {premier}"
+    },
+    {
+      "fr": "gâteaux",
+      "en": "cakes",
+      "note": "plural of {gâteau}"
+    },
+    {
+      "fr": "sera",
+      "en": "will be",
+      "note": "future of {être}"
+    },
+    {
+      "fr": "préfère",
+      "en": "likes best, prefers",
+      "note": "present of {préférer}"
+    },
+    {
+      "fr": "sortent",
+      "en": "go out",
+      "note": "present of {sortir}"
+    },
+    {
+      "fr": "rendu",
+      "en": "given back",
+      "note": "past participle of {rendre}"
+    }
+  ]
 }

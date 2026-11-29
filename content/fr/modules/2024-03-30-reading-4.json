@@ -448,8 +448,8 @@
     {
       "id": "b-les-editeurs-il-est",
       "speaker": "Paul",
-      "fr": "Les Éditeurs. Il est sur le carrefour de l'Odéon. Tu peux le voir de ta maison.",
-      "en": "Les Éditeurs. It's on Carrefour de l'Odéon. You can see it from your house."
+      "fr": "Les Éditeurs. Il est au carrefour de l'Odéon. Tu peux le voir de ta maison.",
+      "en": "Les Éditeurs. It's at Carrefour de l'Odéon. You can see it from your house."
     },
     {
       "id": "b-bon-maintenant-je-dois",
@@ -478,8 +478,8 @@
     {
       "id": "b-marie-tu-es-la",
       "speaker": "Paul",
-      "fr": "Marie ! Tu es là ! Viens, viens ! Nous allons voir la femme ici. Excusez-moi madame !",
-      "en": "Marie! You're here! Come, come! We're going to see the woman here. Excuse me madam!"
+      "fr": "Marie ! Tu es là ! Viens, viens ! Nous allons parler à la femme. Excusez-moi madame !",
+      "en": "Marie! You're here! Come, come! We're going to talk to the woman. Excuse me madam!"
     },
     {
       "id": "img-cafe",
@@ -847,7 +847,7 @@
       "answer": "Les Éditeurs",
       "accept": [
         "les éditeurs",
-        "editeurs"
+        "éditeurs"
       ],
       "hint": "The name of the café"
     },
@@ -855,15 +855,15 @@
       "id": "i-carrefour-de-l-odeon",
       "type": "comprehension",
       "question": "Where is Les Éditeurs located?",
-      "cue": "{Sur le carrefour de ___}",
+      "cue": "{Au carrefour de ___}",
       "answer": "carrefour de l'Odéon",
       "accept": [
         "odéon",
         "l'odéon",
         "carrefour de l'odéon",
-        "sur la carrefour",
-        "la carrefour",
-        "sur la carrefour de l'odéon"
+        "au carrefour",
+        "le carrefour",
+        "au carrefour de l'odéon"
       ],
       "hint": "Famous intersection in Saint-Germain"
     },
@@ -960,7 +960,7 @@
       "answer": "non",
       "accept": [
         "jamais",
-        "non, jamias",
+        "non, jamais",
         "je ne vais jamais partir",
         "elle ne va jamais partir"
       ],

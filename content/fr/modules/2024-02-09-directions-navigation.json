@@ -379,9 +379,10 @@
       "id": "i-le-train-arrive-a",
       "type": "translate",
       "prompt": "The train arrives at 3pm",
-      "answer": "le train arrive à trois heures",
+      "answer": "le train arrive à quinze heures",
       "accept": [
-        "le train arrive à 15h"
+        "le train arrive à 15h",
+        "le train arrive à 15 heures"
       ],
       "hint": "le train arrive + à + time"
     },

@@ -2,29 +2,817 @@
   "schema": "la-module@1",
   "module_key": "unit15-reading",
   "kind": "reading",
-  "status": "planned",
+  "status": "written",
   "title": "Reading · {Mon journal de Saint-Malo}",
-  "plan": {
-    "words": [
-      "fr:lex:plage",
-      "fr:lex:bateau",
-      "fr:lex:port",
-      "fr:lex:ile",
-      "fr:lex:diner"
-    ],
-    "constructions": [
-      "fr:cx:conditionnel-passe.avoir",
-      "fr:cx:conditionnel-passe.etre",
-      "fr:cx:plus-que-parfait.etre",
-      "fr:cx:plus-que-parfait.avoir",
-      "fr:cx:futur-anterieur",
-      "fr:cx:passive",
-      "fr:cx:si.plus-que-parfait-conditionnel-passe",
-      "fr:cx:passe-compose.reflexive",
-      "fr:cx:imparfait",
-      "fr:cx:relative.qui",
-      "fr:cx:relative.ou"
-    ],
-    "source": "course-plan.json"
-  }
+  "description": "Léa keeps a diary of the family trip to Saint-Malo for her cousin Camille's wedding: a late train that nearly made them miss it, a bride who had already left, tears of joy, a bouquet, a broken glass, the old town's walls, and what will have changed by the time she is home.",
+  "can_do": [
+    "Follow a diary told over five days",
+    "Tell what happened from what would have happened, and what had already happened when someone arrived",
+    "Pick out what was built or destroyed, when, and what will be done by the end of the summer"
+  ],
+  "story_id": "reading15",
+  "vocabulary": [
+    {
+      "word_id": "une-plage-fr",
+      "fr": "une plage",
+      "gloss": "a beach",
+      "note": "Feminine. {À la plage}: at the beach, to the beach."
+    },
+    {
+      "word_id": "un-bateau-fr",
+      "fr": "un bateau",
+      "gloss": "a boat",
+      "note": "Masculine. The plural takes an x: {les bateaux}."
+    },
+    {
+      "word_id": "un-port-fr",
+      "fr": "un port",
+      "gloss": "a port, a harbour",
+      "note": "Masculine. {Le port de Saint-Malo}: the port of Saint-Malo."
+    },
+    {
+      "word_id": "une-ile-fr",
+      "fr": "une île",
+      "gloss": "an island",
+      "note": "Feminine. {Une petite île}: a small island."
+    },
+    {
+      "word_id": "le-diner-fr",
+      "fr": "le dîner",
+      "gloss": "dinner, the evening meal",
+      "note": "Masculine. {Au dîner}: at dinner."
+    }
+  ],
+  "passage": [
+    {
+      "id": "b-vendredi-train",
+      "fr": "Vendredi 18 juillet, dans le train",
+      "en": "Friday 18 July, on the train",
+      "layout": "dateline"
+    },
+    {
+      "id": "b-train-1",
+      "fr": "Cher journal, c'est mon premier grand voyage de l'été, et j'adore écrire dans le train. Ce matin, après avoir quitté la maison à six heures, maman a vérifié trois fois les billets. Moi, j'avais le gâteau de Karim dans les mains, et maman n'a pas laissé Noé toucher le gâteau.",
+      "en": "Dear diary, it's my first big trip of the summer, and I love writing on the train. This morning, after leaving the house at six, Mum checked the tickets three times. Me, I had Karim's cake in my hands, and Mum didn't let Noé touch the cake."
+    },
+    {
+      "id": "b-train-2",
+      "fr": "Près de Paris, le train s'est arrêté pendant une heure, et personne n'a compris pourquoi. Maman s'inquiétait : « Il est possible que nous soyons en retard. On va manquer le train de Saint-Malo ! » Noé a neuf ans, et il demandait toutes les cinq minutes : « Est-ce qu'on est bientôt arrivés ? » Il n'y avait pas de café dans le train, alors maman était encore plus fatiguée que nous.",
+      "en": "Near Paris, the train stopped for an hour, and nobody understood why. Mum was worried: \"We may be late. We're going to miss the Saint-Malo train!\" Noé is nine, and he kept asking every five minutes: \"Are we nearly there?\" There was no coffee on the train, so Mum was even more tired than us."
+    },
+    {
+      "id": "b-train-3",
+      "fr": "Heureusement, le train de Saint-Malo nous a attendus. S'il n'avait pas attendu, nous serions arrivés à minuit, et nous aurions manqué le dîner ! Bien que le voyage ait été très long, Noé n'a pas arrêté de bouger. J'aurais dû prendre un livre pour lui. C'est difficile d'écrire quand il bouge ! Maintenant, il dort à côté de moi.",
+      "en": "Luckily, the Saint-Malo train waited for us. If it hadn't waited, we would have arrived at midnight, and we would have missed dinner! Even though the journey was very long, Noé didn't stop moving. I should have brought a book for him. It's hard to write when he moves! Now he's asleep next to me."
+    },
+    {
+      "id": "b-vendredi-hotel",
+      "fr": "Vendredi soir, à l'hôtel",
+      "en": "Friday evening, at the hotel",
+      "layout": "dateline"
+    },
+    {
+      "id": "b-hotel-1",
+      "fr": "Mon oncle Yann, qui habite à Saint-Malo, nous attendait sur le quai. Il nous a emmenés à l'hôtel, près de la plage. Nous y sommes arrivés à sept heures du soir. À l'accueil, maman a demandé : « Avez-vous vu Camille ? » « Elle est partie chez le coiffeur il y a une heure. »",
+      "en": "My uncle Yann, who lives in Saint-Malo, was waiting for us on the platform. He took us to the hotel, near the beach. We got there at seven in the evening. At reception, Mum asked: \"Have you seen Camille?\" \"She went to the hairdresser's an hour ago.\""
+    },
+    {
+      "id": "b-hotel-2",
+      "fr": "Quand nous sommes arrivés, Camille était déjà partie, et Julien était allé chercher son témoin à la gare. Nous n'avons vu Camille et Julien qu'au dîner. Camille a vingt-huit ans, et elle est magnifique. Elle a pris le gâteau qu'on avait apporté de Lyon, et elle a pleuré de joie. « Je veux que tu sois à côté de moi demain ! » « C'est promis ! »",
+      "en": "When we arrived, Camille had already left, and Julien had gone to fetch his best man from the station. We didn't see Camille and Julien until dinner. Camille is twenty-eight, and she's beautiful. She took the cake we had brought from Lyon, and she cried with joy. \"I want you next to me tomorrow!\" \"I promise!\""
+    },
+    {
+      "id": "b-hotel-3",
+      "fr": "Maman m'a regardée : « Il faut que tu te reposes avant demain. » Elle a raison. J'ai besoin de dormir !",
+      "en": "Mum looked at me: \"You need to rest before tomorrow.\" She's right. I need to sleep!"
+    },
+    {
+      "id": "b-samedi",
+      "fr": "Samedi 19 juillet, le grand jour",
+      "en": "Saturday 19 July, the big day",
+      "layout": "dateline"
+    },
+    {
+      "id": "b-samedi-1",
+      "fr": "Ce matin, Camille a épousé Julien devant le maire, à onze heures. Camille portait une robe magnifique. Le maire a demandé : « Camille, voulez-vous épouser Julien ? » Elle a répondu : « Oui ! » Et Julien aussi. Maman pleurait, Yann pleurait, tout le monde pleurait ! Moi aussi, mais c'étaient des larmes de joie.",
+      "en": "This morning, Camille married Julien in front of the mayor, at eleven. Camille was wearing a beautiful dress. The mayor asked: \"Camille, do you want to marry Julien?\" She answered: \"Yes!\" And so did Julien. Mum was crying, Yann was crying, everyone was crying! Me too, but they were tears of joy."
+    },
+    {
+      "id": "b-samedi-2",
+      "fr": "Après, les invités ont jeté des fleurs sur Camille et Julien. Le photographe nous a demandé de ne pas bouger pour la photo de famille, mais Noé a bougé, bien sûr. Au dîner, Yann a fait un discours très drôle. Et Julien ne sait pas danser ! Camille était si contente que tout le monde soit venu, et qu'on ait aimé le gâteau dont Karim était si fier !",
+      "en": "Afterwards, the guests threw flowers over Camille and Julien. The photographer asked us not to move for the family photo, but Noé moved, of course. At dinner, Yann made a very funny speech. And Julien can't dance! Camille was so happy that everyone had come, and that people had liked the cake Karim was so proud of!"
+    },
+    {
+      "id": "b-samedi-3",
+      "fr": "Le soir, Camille a jeté son bouquet, et il est tombé dans mes mains ! Maintenant, c'est le mien, et je le garde. Tout le monde pense que je serai la prochaine à me marier. Hugo, si tu lis ça un jour : ce n'est pas une promesse !",
+      "en": "In the evening, Camille threw her bouquet, and it fell into my hands! Now it's mine, and I'm keeping it. Everyone thinks I'll be the next to get married. Hugo, if you ever read this: it's not a promise!"
+    },
+    {
+      "id": "b-dimanche",
+      "fr": "Dimanche 20 juillet",
+      "en": "Sunday 20 July",
+      "layout": "dateline"
+    },
+    {
+      "id": "b-dimanche-1",
+      "fr": "Au petit déjeuner, il y a eu une petite aventure : un verre est tombé, et il y avait des morceaux de verre partout. « Qui est-ce qui a cassé ce verre ? » a demandé maman. Noé a caché les morceaux sous la table. « Je n'ai rien cassé ! Je ne mens jamais ! » Mais il ment très mal : il devient tout rouge.",
+      "en": "At breakfast, there was a little adventure: a glass fell, and there were pieces of glass everywhere. \"Who broke this glass?\" Mum asked. Noé hid the pieces under the table. \"I didn't break anything! I never lie!\" But he's very bad at lying: he goes all red."
+    },
+    {
+      "id": "b-dimanche-2",
+      "fr": "« Regarde-moi, Noé. Il faut dire la vérité. Qu'est-ce que tu as fait ? Qu'est-ce qui s'est passé exactement ? J'attends une explication ! » Alors Noé avoue qu'il a cassé le verre en jouant. Maman lui a pardonné, mais il a dû enlever les morceaux avec un serveur. Il jure qu'il ne va plus mentir. Je ne crois pas que ce soit vrai !",
+      "en": "\"Look at me, Noé. You have to tell the truth. What did you do? What exactly happened? I'm waiting for an explanation!\" So Noé admits he broke the glass while playing. Mum forgave him, but he had to clear up the pieces with a waiter. He swears he won't lie any more. I don't think that's true!"
+    },
+    {
+      "id": "b-dimanche-3",
+      "fr": "L'après-midi, Yann nous a fait visiter la vieille ville. Il connaît chaque rue : c'est la ville où il a toujours habité. Les premiers murs ont été construits il y a plus de huit cents ans. En 1944, pendant la guerre, la vieille ville a été presque toute détruite, mais les murs, eux, sont toujours là. Après la guerre, les maisons ont été construites comme avant.",
+      "en": "In the afternoon, Yann showed us round the old town. He knows every street: it's the town where he has always lived. The first walls were built more than eight hundred years ago. In 1944, during the war, the old town was almost completely destroyed, but the walls are still there. After the war, the houses were built again the way they were before."
+    },
+    {
+      "id": "b-dimanche-4",
+      "fr": "Depuis les murs, on voit la plage, le port, les bateaux et une petite île. Ce que je préfère à Saint-Malo, c'est la mer. Si j'habitais ici, j'irais à la plage tous les jours. J'espère revenir l'été prochain.",
+      "en": "From the walls you can see the beach, the port, the boats and a small island. What I like best in Saint-Malo is the sea. If I lived here, I'd go to the beach every day. I hope to come back next summer."
+    },
+    {
+      "id": "b-lundi",
+      "fr": "Lundi 21 juillet, dans le train du retour",
+      "en": "Monday 21 July, on the train home",
+      "layout": "dateline"
+    },
+    {
+      "id": "b-lundi-1",
+      "fr": "Nous avons quitté Saint-Malo ce matin. Yann nous a emmenés à la gare dans une très vieille bagnole. Il conduit plus lentement que maman, pour qu'elle ne s'inquiète pas. « Ne t'inquiète pas, on ne va pas manquer le train ! »",
+      "en": "We left Saint-Malo this morning. Yann took us to the station in a very old banger. He drives more slowly than Mum, so that she won't worry. \"Don't worry, we're not going to miss the train!\""
+    },
+    {
+      "id": "b-lundi-2",
+      "fr": "J'aurais dû prendre plus de photos. Et nous aurions dû rester une semaine de plus ! Camille et Julien sont partis en voyage, mais ils vont venir à Lyon cet hiver.",
+      "en": "I should have taken more photos. And we should have stayed one more week! Camille and Julien have gone away on a trip, but they're going to come to Lyon this winter."
+    },
+    {
+      "id": "b-lundi-3",
+      "fr": "Quand nous serons rentrés à Lyon, j'aurai fini ce journal. Dans six semaines, le lycée aura commencé, et j'aurai dépensé tout l'argent de la boulangerie ! Dès que je serai à la maison, je téléphonerai à Hugo. Il me manque. Je lui écris tous les jours, mais ce n'est pas la même chose.",
+      "en": "By the time we're back in Lyon, I'll have finished this diary. In six weeks, school will have started, and I'll have spent all my bakery money! As soon as I'm home, I'll call Hugo. I miss him. I write to him every day, but it's not the same."
+    },
+    {
+      "id": "b-fin",
+      "fr": "Bref, c'était le meilleur voyage de l'été. Et le bouquet est dans mon sac.",
+      "en": "Anyway, it was the best trip of the summer. And the bouquet is in my bag.",
+      "layout": "end"
+    }
+  ],
+  "glossary": [
+    {
+      "fr": "cher",
+      "en": "dear"
+    },
+    {
+      "fr": "journal",
+      "en": "diary"
+    },
+    {
+      "fr": "quitté",
+      "en": "left"
+    },
+    {
+      "fr": "vérifié",
+      "en": "checked"
+    },
+    {
+      "fr": "billets",
+      "en": "tickets"
+    },
+    {
+      "fr": "mains",
+      "en": "hands"
+    },
+    {
+      "fr": "laissé",
+      "en": "let"
+    },
+    {
+      "fr": "toucher",
+      "en": "to touch"
+    },
+    {
+      "fr": "arrêté",
+      "en": "stopped"
+    },
+    {
+      "fr": "inquiétait",
+      "en": "was worried (s'inquiéter)"
+    },
+    {
+      "fr": "possible",
+      "en": "possible"
+    },
+    {
+      "fr": "retard",
+      "en": "delay (en retard: late)"
+    },
+    {
+      "fr": "manquer",
+      "en": "to miss"
+    },
+    {
+      "fr": "bientôt",
+      "en": "soon, nearly"
+    },
+    {
+      "fr": "fatiguée",
+      "en": "tired"
+    },
+    {
+      "fr": "heureusement",
+      "en": "luckily, fortunately"
+    },
+    {
+      "fr": "manqué",
+      "en": "missed"
+    },
+    {
+      "fr": "mariage",
+      "en": "wedding"
+    },
+    {
+      "fr": "long",
+      "en": "long"
+    },
+    {
+      "fr": "bouger",
+      "en": "to move"
+    },
+    {
+      "fr": "bouge",
+      "en": "moves"
+    },
+    {
+      "fr": "oncle",
+      "en": "uncle"
+    },
+    {
+      "fr": "attendait",
+      "en": "was waiting for"
+    },
+    {
+      "fr": "quai",
+      "en": "platform"
+    },
+    {
+      "fr": "emmenés",
+      "en": "taken (somewhere)"
+    },
+    {
+      "fr": "accueil",
+      "en": "reception desk"
+    },
+    {
+      "fr": "coiffeur",
+      "en": "hairdresser"
+    },
+    {
+      "fr": "témoin",
+      "en": "witness; best man"
+    },
+    {
+      "fr": "pleuré",
+      "en": "cried"
+    },
+    {
+      "fr": "joie",
+      "en": "joy"
+    },
+    {
+      "fr": "promis",
+      "en": "promised"
+    },
+    {
+      "fr": "regardée",
+      "en": "looked at"
+    },
+    {
+      "fr": "reposes",
+      "en": "rest (se reposer)"
+    },
+    {
+      "fr": "épousé",
+      "en": "married"
+    },
+    {
+      "fr": "maire",
+      "en": "mayor"
+    },
+    {
+      "fr": "onze",
+      "en": "eleven"
+    },
+    {
+      "fr": "portait",
+      "en": "was wearing"
+    },
+    {
+      "fr": "robe",
+      "en": "dress"
+    },
+    {
+      "fr": "épouser",
+      "en": "to marry"
+    },
+    {
+      "fr": "répondu",
+      "en": "answered"
+    },
+    {
+      "fr": "pleurait",
+      "en": "was crying"
+    },
+    {
+      "fr": "larmes",
+      "en": "tears"
+    },
+    {
+      "fr": "invités",
+      "en": "guests"
+    },
+    {
+      "fr": "jeté",
+      "en": "thrown"
+    },
+    {
+      "fr": "fleurs",
+      "en": "flowers"
+    },
+    {
+      "fr": "photographe",
+      "en": "photographer"
+    },
+    {
+      "fr": "discours",
+      "en": "speech"
+    },
+    {
+      "fr": "drôle",
+      "en": "funny"
+    },
+    {
+      "fr": "danser",
+      "en": "to dance"
+    },
+    {
+      "fr": "fier",
+      "en": "proud"
+    },
+    {
+      "fr": "bouquet",
+      "en": "bouquet"
+    },
+    {
+      "fr": "tombé",
+      "en": "fallen"
+    },
+    {
+      "fr": "prochaine",
+      "en": "next"
+    },
+    {
+      "fr": "marier",
+      "en": "to marry (se marier: to get married)"
+    },
+    {
+      "fr": "lis",
+      "en": "read"
+    },
+    {
+      "fr": "promesse",
+      "en": "promise"
+    },
+    {
+      "fr": "déjeuner",
+      "en": "lunch (petit déjeuner: breakfast)"
+    },
+    {
+      "fr": "aventure",
+      "en": "adventure"
+    },
+    {
+      "fr": "verre",
+      "en": "glass"
+    },
+    {
+      "fr": "morceaux",
+      "en": "pieces"
+    },
+    {
+      "fr": "cassé",
+      "en": "broken"
+    },
+    {
+      "fr": "caché",
+      "en": "hidden"
+    },
+    {
+      "fr": "mens",
+      "en": "lie, tell lies"
+    },
+    {
+      "fr": "ment",
+      "en": "lies, tells lies"
+    },
+    {
+      "fr": "devient",
+      "en": "becomes, goes"
+    },
+    {
+      "fr": "vérité",
+      "en": "truth"
+    },
+    {
+      "fr": "passé",
+      "en": "happened (se passer)"
+    },
+    {
+      "fr": "exactement",
+      "en": "exactly"
+    },
+    {
+      "fr": "attends",
+      "en": "am waiting for"
+    },
+    {
+      "fr": "explication",
+      "en": "explanation"
+    },
+    {
+      "fr": "avoue",
+      "en": "admits, owns up"
+    },
+    {
+      "fr": "jouant",
+      "en": "playing"
+    },
+    {
+      "fr": "pardonné",
+      "en": "forgiven"
+    },
+    {
+      "fr": "enlever",
+      "en": "to take away, to clear up"
+    },
+    {
+      "fr": "jure",
+      "en": "swears"
+    },
+    {
+      "fr": "mentir",
+      "en": "to lie"
+    },
+    {
+      "fr": "crois",
+      "en": "believe, think"
+    },
+    {
+      "fr": "connaît",
+      "en": "knows"
+    },
+    {
+      "fr": "mur",
+      "en": "wall"
+    },
+    {
+      "fr": "construits",
+      "en": "built"
+    },
+    {
+      "fr": "cents",
+      "en": "hundred"
+    },
+    {
+      "fr": "guerre",
+      "en": "war"
+    },
+    {
+      "fr": "presque",
+      "en": "almost"
+    },
+    {
+      "fr": "détruite",
+      "en": "destroyed"
+    },
+    {
+      "fr": "murs",
+      "en": "walls"
+    },
+    {
+      "fr": "construites",
+      "en": "built"
+    },
+    {
+      "fr": "irais",
+      "en": "would go"
+    },
+    {
+      "fr": "espère",
+      "en": "hope"
+    },
+    {
+      "fr": "prochain",
+      "en": "next"
+    },
+    {
+      "fr": "retour",
+      "en": "return, way home"
+    },
+    {
+      "fr": "bagnole",
+      "en": "car, banger (slang)"
+    },
+    {
+      "fr": "conduit",
+      "en": "drives"
+    },
+    {
+      "fr": "inquiète",
+      "en": "worry (s'inquiéter)"
+    },
+    {
+      "fr": "partis",
+      "en": "gone, left"
+    },
+    {
+      "fr": "lycée",
+      "en": "high school"
+    },
+    {
+      "fr": "dépensé",
+      "en": "spent"
+    },
+    {
+      "fr": "boulangerie",
+      "en": "bakery"
+    },
+    {
+      "fr": "téléphonerai",
+      "en": "will phone"
+    },
+    {
+      "fr": "écris",
+      "en": "write"
+    },
+    {
+      "fr": "bref",
+      "en": "anyway, in short"
+    },
+    {
+      "fr": "sac",
+      "en": "bag"
+    },
+    {
+      "fr": "Saint-Malo",
+      "en": "a walled port town in Brittany"
+    },
+    {
+      "fr": "minuit",
+      "en": "midnight"
+    },
+    {
+      "fr": "dort",
+      "en": "sleeps, is asleep"
+    },
+    {
+      "fr": "semaines",
+      "en": "weeks"
+    }
+  ],
+  "items": [
+    {
+      "id": "i-nous-serions-arrives-trop-tard",
+      "type": "comprehension",
+      "question": "{Heureusement, le train de Saint-Malo a attendu.} Léa imagines the other case. Finish her sentence: {S'il n'avait pas attendu, nous…}",
+      "cue": "What would have happened if the Saint-Malo train had not waited?",
+      "answer": "nous serions arrivés à minuit",
+      "accept": [
+        "s'il n'avait pas attendu, nous serions arrivés à minuit",
+        "nous aurions manqué le dîner",
+        "s'il n'avait pas attendu, nous aurions manqué le dîner",
+        "serions arrivés à minuit",
+        "aurions manqué le dîner",
+        "nous serions arrivés trop tard"
+      ],
+      "hint": "{nous serions…}"
+    },
+    {
+      "id": "i-chez-le-coiffeur",
+      "type": "comprehension",
+      "question": "{Où est-ce que Camille était déjà partie ?}",
+      "cue": "When Léa and her family reached the hotel, where had Camille already gone?",
+      "answer": "chez le coiffeur",
+      "accept": [
+        "elle était partie chez le coiffeur",
+        "elle était déjà partie chez le coiffeur",
+        "le coiffeur"
+      ],
+      "hint": "{Chez le…}"
+    },
+    {
+      "id": "i-elle-a-repondu-que-oui",
+      "type": "comprehension",
+      "question": "{Le maire demande : « Camille, voulez-vous épouser Julien ? » Qu'est-ce qu'elle répond ?}",
+      "cue": "The mayor asks Camille if she wants to marry Julien. What does she answer?",
+      "answer": "oui",
+      "accept": [
+        "elle répond oui",
+        "oui !",
+        "elle a répondu oui",
+        "elle répond que oui"
+      ],
+      "hint": "{Elle répond…}"
+    },
+    {
+      "id": "i-des-larmes-de-joie",
+      "type": "comprehension",
+      "question": "{C'étaient des larmes de quoi ?}",
+      "cue": "Everyone was crying at the wedding. What kind of tears were they?",
+      "answer": "des larmes de joie",
+      "accept": [
+        "c'étaient des larmes de joie",
+        "de joie",
+        "des larmes de joie !"
+      ],
+      "hint": "{Des larmes de…}"
+    },
+    {
+      "id": "i-dans-les-mains-de-lea",
+      "type": "comprehension",
+      "question": "{Le soir, Camille jette son bouquet. Où est-ce qu'il tombe ?}",
+      "cue": "In the evening, Camille throws her bouquet. Where does it land?",
+      "answer": "dans les mains de Léa",
+      "accept": [
+        "il est tombé dans les mains de Léa",
+        "dans mes mains",
+        "il tombe dans les mains de Léa"
+      ],
+      "hint": "{Dans les mains…}"
+    },
+    {
+      "id": "i-il-les-a-caches-sous-la-table",
+      "type": "comprehension",
+      "question": "{Au petit déjeuner, un verre est tombé. Qu'est-ce que Noé a fait des morceaux ?}",
+      "cue": "At breakfast, a glass fell. What did Noé do with the pieces?",
+      "answer": "Il les a cachés sous la table.",
+      "accept": [
+        "il a caché les morceaux sous la table",
+        "sous la table",
+        "il les a cachés",
+        "il a caché les morceaux"
+      ],
+      "hint": "{Il les a…}"
+    },
+    {
+      "id": "i-il-avait-casse-le-verre",
+      "type": "comprehension",
+      "question": "{À la fin, Noé dit la vérité : « Noé avoue qu'il a ___ le verre. »} Which word is missing?",
+      "cue": "In the end, Noé owns up.",
+      "answer": "cassé",
+      "accept": [
+        "Noé avoue qu'il a cassé le verre",
+        "qu'il a cassé le verre",
+        "il a cassé le verre"
+      ],
+      "hint": "The past participle of {casser}."
+    },
+    {
+      "id": "i-il-y-a-huit-cents-ans",
+      "type": "comprehension",
+      "question": "{Quand est-ce que les premiers murs de Saint-Malo ont été construits ?}",
+      "cue": "When were Saint-Malo's first walls built?",
+      "answer": "il y a plus de huit cents ans",
+      "accept": [
+        "plus de huit cents ans",
+        "ils ont été construits il y a plus de huit cents ans",
+        "il y a huit cents ans",
+        "il y a 800 ans",
+        "huit cents ans",
+        "il y a plus de 800 ans"
+      ],
+      "hint": "{Il y a…}"
+    },
+    {
+      "id": "i-la-ville-a-ete-detruite",
+      "type": "comprehension",
+      "question": "{Qu'est-ce qui s'est passé en 1944, pendant la guerre ?}",
+      "cue": "What happened in 1944, during the war?",
+      "answer": "La vieille ville a été presque toute détruite.",
+      "accept": [
+        "la ville a été détruite",
+        "la vieille ville a été détruite",
+        "la ville a été presque toute détruite",
+        "la vieille ville a été presque détruite"
+      ],
+      "hint": "{La ville a été…}"
+    },
+    {
+      "id": "i-elle-aurait-du-prendre-plus-de-photos",
+      "type": "comprehension",
+      "question": "{Dans le train du retour, qu'est-ce que Léa aurait dû faire ?}",
+      "cue": "On the train home, what does Léa think she should have done?",
+      "answer": "prendre plus de photos",
+      "accept": [
+        "elle aurait dû prendre plus de photos",
+        "j'aurais dû prendre plus de photos",
+        "rester une semaine de plus",
+        "elle aurait dû rester une semaine de plus",
+        "nous aurions dû rester une semaine de plus"
+      ],
+      "hint": "{Elle aurait dû…}"
+    },
+    {
+      "id": "i-le-lycee-aura-commence",
+      "type": "comprehension",
+      "question": "{Dans six semaines, qu'est-ce qui aura commencé ?}",
+      "cue": "In six weeks, what will have started?",
+      "answer": "le lycée",
+      "accept": [
+        "le lycée aura commencé",
+        "le lycée !"
+      ],
+      "hint": "{Le…}"
+    }
+  ],
+  "glosses": [
+    {
+      "fr": "attendus",
+      "en": "waited for",
+      "note": "past participle of {attendre}"
+    },
+    {
+      "fr": "attendu",
+      "en": "waited",
+      "note": "past participle of {attendre}"
+    },
+    {
+      "fr": "serions",
+      "en": "would be",
+      "note": "conditional of {être}"
+    },
+    {
+      "fr": "aurions",
+      "en": "would have",
+      "note": "conditional of {avoir}"
+    },
+    {
+      "fr": "serai",
+      "en": "will be",
+      "note": "future of {être}"
+    },
+    {
+      "fr": "premiers",
+      "en": "first",
+      "note": "plural of {premier}"
+    },
+    {
+      "fr": "construits",
+      "en": "built",
+      "note": "past participle of {construire}"
+    },
+    {
+      "fr": "construites",
+      "en": "built",
+      "note": "past participle of {construire}"
+    },
+    {
+      "fr": "bateaux",
+      "en": "boats",
+      "note": "plural of {bateau}"
+    },
+    {
+      "fr": "préfère",
+      "en": "like best, prefer",
+      "note": "present of {préférer}"
+    },
+    {
+      "fr": "serons",
+      "en": "will be",
+      "note": "future of {être}"
+    },
+    {
+      "fr": "aurai",
+      "en": "will have",
+      "note": "future of {avoir}"
+    },
+    {
+      "fr": "aura",
+      "en": "will have",
+      "note": "future of {avoir}"
+    },
+    {
+      "fr": "construit",
+      "en": "built",
+      "note": "past participle of {construire}"
+    },
+    {
+      "fr": "construite",
+      "en": "built",
+      "note": "past participle of {construire}"
+    }
+  ]
 }

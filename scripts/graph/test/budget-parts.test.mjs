@@ -59,14 +59,17 @@ test('an issue that names the module it is charged to (budgetModuleKey) counts i
 // reading, practice set and exam are stubs, constructions its last lessons taught come due here; once they are written
 // they reuse most of them, so the bare lesson's misses are exactly the due entries whose window closes at its place.
 test('writing a clean Unit 13 lesson leaves every legacy count as it is', async (t) => {
-  // The test needs Unit 13 unwritten, so it puts every Unit 13 module back to a planned stub in a copy (base), and
-  // compares that copy with the lesson written (root).
+  // The test needs the written course to end at Unit 12, so it puts every module from Unit 13 onward (the new part)
+  // back to a planned stub in a copy (base), and compares that copy with the lesson written (root). A module written
+  // ahead in a later unit (Readings 14 and 15, written before their units' lessons) would otherwise stand on a stubbed
+  // Unit 13 and charge its own untaught words to the new part, which says nothing about this lesson.
   const base = mkdtempSync(join(tmpdir(), 'la-u13-base-'));
   const root = mkdtempSync(join(tmpdir(), 'la-u13-'));
   t.after(() => { rmSync(base, { recursive: true, force: true }); rmSync(root, { recursive: true, force: true }); });
   cpSync(CONTENT_ROOT, base, { recursive: true });
-  const unit13 = JSON.parse(readFileSync(join(base, 'course.json'), 'utf8')).units.find((u) => u.unit_key === 'unit13');
-  for (const e of unit13.entries) {
+  const newUnits = JSON.parse(readFileSync(join(base, 'course.json'), 'utf8')).units.filter((u) => budgetPartOf(u.unit_key) === 'new');
+  assert.equal(newUnits[0]?.unit_key, 'unit13', 'the new part starts at Unit 13');
+  for (const e of newUnits.flatMap((u) => u.entries)) {
     const file = join(base, 'modules', `${typeof e === 'string' ? e : e.module_key ?? e.module}.json`);
     const mod = JSON.parse(readFileSync(file, 'utf8'));
     if (mod.status === 'planned') continue;

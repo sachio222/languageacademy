@@ -194,7 +194,7 @@
     },
     {
       "id": "b-grand-pere-pourquoi-le",
-      "fr": "« Grand-père, pourquoi le ciel est-il bleu ? »",
+      "fr": "« Grand-père, pourquoi le ciel est bleu ? »",
       "en": "\"Grandpa, why is the sky blue?\""
     },
     {
@@ -274,8 +274,8 @@
     },
     {
       "id": "b-non-dit-son-grand",
-      "fr": "« Non ! dit son grand-père. Je doute que les poissons sachent voler ! Je ne pense pas qu'un poisson puisse vivre dans l'air. Chaque animal a sa place. »",
-      "en": "\"No!\" says her grandfather. \"I doubt fish know how to fly! I don't think a fish could live in the air. Every animal has its place.\""
+      "fr": "« Non ! dit son grand-père. Les poissons ne volent pas vraiment ! Je ne pense pas qu'un poisson puisse vivre dans l'air. Chaque animal a sa place. »",
+      "en": "\"No!\" says her grandfather. \"Fish don't really fly! I don't think a fish could live in the air. Every animal has its place.\""
     },
     {
       "id": "b-le-vent-souffle-et",
@@ -319,7 +319,7 @@
     },
     {
       "id": "b-pourquoi-les-etoiles-ne",
-      "fr": "« Pourquoi les étoiles ne tombent-elles pas ? N'ont-elles pas peur de tomber ? »",
+      "fr": "« Pourquoi les étoiles ne tombent pas ? Elles n'ont pas peur de tomber ? »",
       "en": "\"Why don't the stars fall? Aren't they afraid of falling?\""
     },
     {
@@ -403,6 +403,10 @@
       "en": "flies"
     },
     {
+      "fr": "volent",
+      "en": "fly"
+    },
+    {
       "fr": "au-dessus de",
       "en": "above, over"
     },
@@ -469,14 +473,6 @@
     {
       "fr": "poissons",
       "en": "fish"
-    },
-    {
-      "fr": "doute",
-      "en": "doubt"
-    },
-    {
-      "fr": "sachent",
-      "en": "know how to (subjunctive of savoir)"
     },
     {
       "fr": "souffle",
@@ -578,7 +574,6 @@
       "accept": [
         "son grand-père",
         "grand-père",
-        "chez son grand-pere",
         "elle est chez son grand-père"
       ],
       "hint": "{Chez son…}"
@@ -632,7 +627,6 @@
       "accept": [
         "l'écureuil",
         "écureuil",
-        "un ecureuil",
         "c'est un écureuil"
       ],
       "hint": "{Un…}"
@@ -686,8 +680,7 @@
       "answer": "à la mer",
       "accept": [
         "la mer",
-        "ils vont à la mer",
-        "a la mer"
+        "ils vont à la mer"
       ],
       "hint": "{À la…}"
     }
@@ -697,11 +690,6 @@
       "fr": "volerais",
       "en": "would fly",
       "note": "conditional of {voler}"
-    },
-    {
-      "fr": "sachent",
-      "en": "know how to",
-      "note": "subjunctive of {savoir}"
     },
     {
       "fr": "pleuve",

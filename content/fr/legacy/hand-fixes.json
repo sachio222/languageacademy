@@ -4409,6 +4409,34 @@
         "note": "future of {savoir}"
       }
     ],
+    "items/reading-10-10": {
+      "id": "reading-10-10",
+      "type": "comprehension",
+      "question": "{Qu'est-ce que Sophie va faire demain?}",
+      "cue": "What is Sophie going to do tomorrow?",
+      "answer": "appeler l'université",
+      "accept": [
+        "l'université",
+        "université",
+        "appeler",
+        "elle va appeler l'université",
+        "je vais appeler l'université"
+      ],
+      "hint": "{Elle va appeler...}"
+    },
+    "items/reading-10-3": {
+      "id": "reading-10-3",
+      "type": "comprehension",
+      "question": "{Qu'est-ce que Sophie voulait?}",
+      "cue": "What did Sophie want?",
+      "answer": "que sa vie soit différente",
+      "accept": [
+        "soit différente",
+        "différente",
+        "que ma vie soit différente"
+      ],
+      "hint": "{Je veux que ma vie...}"
+    },
     "items/reading-10-4": {
       "id": "reading-10-4",
       "type": "comprehension",
@@ -4422,6 +4450,31 @@
         "maison"
       ],
       "hint": "{Une petite maison à...}"
+    },
+    "items/reading-10-6": {
+      "id": "reading-10-6",
+      "type": "comprehension",
+      "question": "{Qu'est-ce que Sophie veut devenir?}",
+      "cue": "What does Sophie want to become?",
+      "answer": "professeur de français",
+      "accept": [
+        "français",
+        "professeur"
+      ],
+      "hint": "{Professeur de...}"
+    },
+    "items/reading-10-7": {
+      "id": "reading-10-7",
+      "type": "comprehension",
+      "question": "{Qu'est-ce que Sophie avait déjà fait?}",
+      "cue": "What had Sophie already done?",
+      "answer": "elle avait essayé",
+      "accept": [
+        "essayé",
+        "j'avais essayé",
+        "j'ai essayé"
+      ],
+      "hint": "{J'avais déjà...}"
     },
     "items/reading-10-8": {
       "id": "reading-10-8",
@@ -4473,7 +4526,7 @@
     },
     "passage/b-je-suis-content-que": {
       "id": "b-je-suis-content-que",
-      "fr": "Marc a dit: \"Je suis content que tu aies ce rêve. Tu serais une excellente professeur.\"",
+      "fr": "Marc a dit: \"Je suis content que tu aies ce rêve. Tu serais un excellent professeur.\"",
       "en": "Marc said: \"I'm glad you have this dream. You'd be an excellent teacher.\""
     },
     "passage/b-je-suis-heureux-que": {
@@ -4498,8 +4551,8 @@
     },
     "passage/b-merci-marc-je-suis": {
       "id": "b-merci-marc-je-suis",
-      "fr": "J'ai dit: \"Merci Marc. Je suis reconnaissante que tu sois là pour moi. Toi aussi, tu dois continuer avec tes peintures.\"",
-      "en": "I said: \"Thank you Marc. I'm grateful you're here for me. You too, you must continue with your paintings.\""
+      "fr": "J'ai dit: \"Merci Marc. Je suis reconnaissante que tu sois là pour moi. Toi aussi, tu dois continuer la peinture.\"",
+      "en": "I said: \"Thank you Marc. I'm grateful you're here for me. You too, you must keep painting.\""
     },
     "passage/b-moi-aussi-j-aimerais": {
       "id": "b-moi-aussi-j-aimerais",
@@ -4508,8 +4561,8 @@
     },
     "passage/b-mon-ami-marc-est": {
       "id": "b-mon-ami-marc-est",
-      "fr": "Mon ami Marc est arrivé au café. Il savait que j'aime ce café parce que c'est près de Notre-Dame. Je suis contente qu'il soit là! On se parle toujours de nos rêves.",
-      "en": "My friend Marc arrived at the café. He knew I like this café because it's near Notre-Dame. I'm glad he's here! We always talk to each other about our dreams."
+      "fr": "Mon ami Marc est arrivé au café. Il savait que j'aime ce café parce que c'est près de Notre-Dame. J'étais contente qu'il soit là! On se parle toujours de nos rêves.",
+      "en": "My friend Marc arrived at the café. He knew I like this café because it's near Notre-Dame. I was glad he was there! We always talk to each other about our dreams."
     },
     "passage/b-nous-avons-decide-d": {
       "id": "b-nous-avons-decide-d",
@@ -5108,6 +5161,17 @@
         ]
       }
     ],
+    "items/i-le-train-arrive-a": {
+      "id": "i-le-train-arrive-a",
+      "type": "translate",
+      "prompt": "The train arrives at 3pm",
+      "answer": "le train arrive à quinze heures",
+      "accept": [
+        "le train arrive à 15h",
+        "le train arrive à 15 heures"
+      ],
+      "hint": "le train arrive + à + time"
+    },
     "vocabulary/jusqu-a-fr": {
       "word_id": "jusqu-a-fr",
       "fr": "jusqu'à",
@@ -5378,6 +5442,14 @@
       {
         "fr": "au-delà",
         "en": "beyond"
+      },
+      {
+        "fr": "plan",
+        "en": "map"
+      },
+      {
+        "fr": "regardant",
+        "en": "looking"
       }
     ],
     "glosses": [
@@ -5392,6 +5464,20 @@
         "note": "feminine plural of {français}"
       }
     ],
+    "items/reading-11-2": null,
+    "items/reading-11-2-comment": {
+      "id": "reading-11-2-comment",
+      "type": "comprehension",
+      "question": "{Que cherchent les touristes à Paris?}",
+      "cue": "What do tourists look for in Paris?",
+      "answer": "un plan",
+      "accept": [
+        "plan",
+        "un plan de Paris",
+        "un plan pour trouver ces lieux"
+      ],
+      "hint": "{Un...}"
+    },
     "items/reading-11-5": {
       "id": "reading-11-5",
       "type": "comprehension",
@@ -5408,10 +5494,42 @@
       ],
       "hint": "{Les services, l'industrie ou...}"
     },
+    "items/reading-11-9": {
+      "id": "reading-11-9",
+      "type": "comprehension",
+      "question": "{Qui les diplomates français rencontrent-ils?}",
+      "cue": "Who do French diplomats meet?",
+      "answer": "homologues",
+      "accept": [
+        "homologues étrangers",
+        "leurs homologues"
+      ],
+      "hint": "{Leurs... étrangers}"
+    },
+    "passage/b-en-conclusion-la-france": {
+      "id": "b-en-conclusion-la-france",
+      "fr": "En conclusion, la France moderne combine tradition et innovation. Elle préserve son patrimoine historique tout en regardant vers l'avenir. Cette nation continue à jouer un rôle important sur la scène internationale, et ses contributions enrichissent notre monde.",
+      "en": "In conclusion, modern France combines tradition and innovation. It preserves its historic heritage while looking to the future. This nation continues to play an important role on the international stage, and its contributions enrich our world."
+    },
+    "passage/b-la-culture-francaise-influence": {
+      "id": "b-la-culture-francaise-influence",
+      "fr": "La culture française influence le monde entier. Des artistes comme Claude Monet, Auguste Renoir, et Vincent van Gogh ont créé des œuvres magnifiques en France. Ces peintres vivent encore dans la mémoire collective. Aujourd'hui, les nouveaux artistes vivent souvent dans des quartiers comme Montmartre, près du célèbre Moulin Rouge.",
+      "en": "French culture influences the entire world. Artists like Claude Monet, Auguste Renoir, and Vincent van Gogh created magnificent works in France. These painters still live in collective memory. Today, new artists often live in neighborhoods like Montmartre, near the famous Moulin Rouge."
+    },
+    "passage/b-la-technologie-change-aussi": {
+      "id": "b-la-technologie-change-aussi",
+      "fr": "La technologie change aussi la vie quotidienne en France. Les jeunes Français écoutent de la musique en ligne, regardent des films sur internet, et communiquent avec leurs amis via leurs téléphones. Cette génération vit différemment de ses parents, mais elle garde les valeurs françaises importantes.",
+      "en": "Technology is also changing daily life in France. Young French people listen to music online, watch movies on the internet, and communicate with their friends via their phones. This generation lives differently from its parents, but keeps important French values."
+    },
+    "passage/b-le-transport-public-fonctionne": {
+      "id": "b-le-transport-public-fonctionne",
+      "fr": "Les transports publics fonctionnent très bien en France. Les trains rapides connectent les grandes villes comme Lyon, Marseille, Bordeaux, et Nice. Les voyageurs peuvent arriver rapidement à leur destination. Dans Paris, le métro permet aux habitants de se déplacer facilement. Ils attendent quelques minutes seulement entre les trains.",
+      "en": "Public transport works very well in France. Fast trains connect major cities like Lyon, Marseille, Bordeaux, and Nice. Travelers can arrive quickly at their destination. In Paris, the metro allows inhabitants to move around easily. They wait only a few minutes between trains."
+    },
     "passage/b-paris-sa-capitale-compte": {
       "id": "b-paris-sa-capitale-compte",
-      "fr": "Paris, sa capitale, a plus de deux millions d'habitants. Cette ville magnifique attire des millions de visiteurs chaque année. Ils viennent admirer ses monuments célèbres comme la Tour Eiffel, Notre-Dame, le Louvre, et l'Arc de Triomphe sur les Champs-Élysées. Beaucoup visitent aussi le château de Versailles. Les touristes cherchent souvent des directions pour trouver ces lieux historiques.",
-      "en": "Paris, its capital, has more than two million inhabitants. This magnificent city attracts millions of visitors each year. They come to admire its famous monuments like the Eiffel Tower, Notre-Dame, the Louvre, and the Arc de Triomphe on the Champs-Élysées. Many also visit the Palace of Versailles. Tourists often look for directions to find these historic places."
+      "fr": "Paris, sa capitale, a plus de deux millions d'habitants. Cette ville magnifique attire des millions de visiteurs chaque année. Ils viennent admirer ses monuments célèbres comme la Tour Eiffel, Notre-Dame, le Louvre, et l'Arc de Triomphe sur les Champs-Élysées. Beaucoup visitent aussi le château de Versailles. Les touristes cherchent souvent un plan pour trouver ces lieux historiques.",
+      "en": "Paris, its capital, has more than two million inhabitants. This magnificent city attracts millions of visitors each year. They come to admire its famous monuments like the Eiffel Tower, Notre-Dame, the Louvre, and the Arc de Triomphe on the Champs-Élysées. Many also visit the Palace of Versailles. Tourists often look for a map to find these historic places."
     },
     "passage/img-avenir": {
       "id": "img-avenir",
@@ -5484,6 +5602,12 @@
       "word_id": "peintre-fr",
       "fr": "peintre",
       "gloss": "painter"
+    },
+    "vocabulary/plan-fr": {
+      "word_id": "plan-fr",
+      "fr": "plan",
+      "gloss": "map (of a town)",
+      "note": "masculine noun: {un plan de la ville}, a city map"
     },
     "vocabulary/plusieurs-fr": {
       "word_id": "plusieurs-fr",
@@ -9569,6 +9693,48 @@
   },
   "2024-03-30-reading-4": {
     "description": "A natural conversation using all your vocabulary.",
+    "items/i-carrefour-de-l-odeon": {
+      "id": "i-carrefour-de-l-odeon",
+      "type": "comprehension",
+      "question": "Where is Les Éditeurs located?",
+      "cue": "{Au carrefour de ___}",
+      "answer": "carrefour de l'Odéon",
+      "accept": [
+        "odéon",
+        "l'odéon",
+        "carrefour de l'odéon",
+        "au carrefour",
+        "le carrefour",
+        "au carrefour de l'odéon"
+      ],
+      "hint": "Famous intersection in Saint-Germain"
+    },
+    "items/i-les-editeurs": {
+      "id": "i-les-editeurs",
+      "type": "comprehension",
+      "question": "What café do they go to in Saint-Germain?",
+      "cue": "{Les ___}",
+      "answer": "Les Éditeurs",
+      "accept": [
+        "les éditeurs",
+        "éditeurs"
+      ],
+      "hint": "The name of the café"
+    },
+    "items/i-non-2": {
+      "id": "i-non-2",
+      "type": "comprehension",
+      "question": "Will Marie ever leave?",
+      "cue": "{Je ne vais ___ partir}",
+      "answer": "non",
+      "accept": [
+        "jamais",
+        "non, jamais",
+        "je ne vais jamais partir",
+        "elle ne va jamais partir"
+      ],
+      "hint": "Never (with ne)"
+    },
     "items/i-travail": {
       "id": "i-travail",
       "type": "comprehension",
@@ -9581,6 +9747,18 @@
         "elle doit travailler"
       ],
       "hint": "Look at what Marie must do"
+    },
+    "passage/b-les-editeurs-il-est": {
+      "id": "b-les-editeurs-il-est",
+      "speaker": "Paul",
+      "fr": "Les Éditeurs. Il est au carrefour de l'Odéon. Tu peux le voir de ta maison.",
+      "en": "Les Éditeurs. It's at Carrefour de l'Odéon. You can see it from your house."
+    },
+    "passage/b-marie-tu-es-la": {
+      "id": "b-marie-tu-es-la",
+      "speaker": "Paul",
+      "fr": "Marie ! Tu es là ! Viens, viens ! Nous allons parler à la femme. Excusez-moi madame !",
+      "en": "Marie! You're here! Come, come! We're going to talk to the woman. Excuse me madam!"
     },
     "passage/b-mmmh-j-aime-cette": {
       "id": "b-mmmh-j-aime-cette",
@@ -12261,6 +12439,46 @@
   },
   "2024-04-13-reading-5": {
     "description": "A story about Vincent van Gogh painting his famous 'Café Terrace at Night' in Arles with Paul Gauguin.",
+    "items/i-etoiles": {
+      "id": "i-etoiles",
+      "type": "comprehension",
+      "question": "What does Vincent see at night?",
+      "cue": "{Je vois le café, je vois les ___}",
+      "answer": "étoiles",
+      "accept": [
+        "les étoiles",
+        "le café",
+        "les gens",
+        "il voit le café, il voit les étoiles, il voit les gens",
+        "il voit le café, les étoiles, les gens",
+        "il voit le gens, les étoiles, le café",
+        "il voit les gens, le café, les étoiles",
+        "il voit les étoiles, les gens, le café",
+        "il voit les étoiles, le café, les gens",
+        "le café, les étoiles, les gens",
+        "le café, les gens, les étoiles",
+        "le gens, les étoiles, le café",
+        "les gens, le café, les étoiles",
+        "les étoiles, les gens, le café",
+        "les étoiles, le café, les gens"
+      ],
+      "hint": "In the night sky"
+    },
+    "passage/b-c-est-une-bonne": {
+      "id": "b-c-est-une-bonne",
+      "fr": "C'est une belle nuit à Arles.",
+      "en": "It's a beautiful night in Arles."
+    },
+    "passage/b-ce-cafe-est-tres": {
+      "id": "b-ce-cafe-est-tres",
+      "fr": "« Ce café est très beau, » dit Vincent. « Je veux faire quelque chose. »",
+      "en": "\"This café is very beautiful,\" says Vincent. \"I want to do something.\""
+    },
+    "passage/b-ils-boivent-beaucoup-de": {
+      "id": "b-ils-boivent-beaucoup-de",
+      "fr": "Ils boivent beaucoup d'absinthe. Vincent continue son tableau du café la nuit.",
+      "en": "They drink a lot of absinthe. Vincent continues his painting (tableau) of the café at night."
+    },
     "title": "Reading Comprehension - {La fée verte} (The Green Fairy)",
     "vocabulary/aimer-fr": {
       "word_id": "aimer-fr",
@@ -12308,6 +12526,12 @@
       "fr": "faire",
       "gloss": "to do/make"
     },
+    "vocabulary/fait-voir-fr": {
+      "word_id": "fait-voir-fr",
+      "fr": "fait voir",
+      "gloss": "makes you see",
+      "note": "taught whole: {elle fait voir des fées}, it makes you see fairies"
+    },
     "vocabulary/il-apporte-fr": {
       "word_id": "il-apporte-fr",
       "fr": "il apporte",
@@ -12337,6 +12561,12 @@
       "word_id": "je-l-appelle-fr",
       "fr": "je l'appelle",
       "gloss": "I call it"
+    },
+    "vocabulary/la-boisson-fr": {
+      "word_id": "la-boisson-fr",
+      "fr": "la boisson",
+      "gloss": "drink",
+      "note": "{leur boisson favorite}, their favourite drink"
     },
     "vocabulary/les-gens-fr": {
       "word_id": "les-gens-fr",
@@ -12369,6 +12599,12 @@
       "word_id": "partir-fr",
       "fr": "partir",
       "gloss": "to leave"
+    },
+    "vocabulary/paul-gauguin-fr": {
+      "word_id": "paul-gauguin-fr",
+      "fr": "Paul Gauguin",
+      "gloss": "Paul Gauguin",
+      "note": "French post-impressionist painter and Van Gogh's friend. He reached Arles in October 1888, a month after Van Gogh painted Café Terrace at Night, so this evening together is imagined."
     },
     "vocabulary/plus-tard-fr": {
       "word_id": "plus-tard-fr",
@@ -13414,6 +13650,40 @@
   },
   "2024-04-24-reading-6": {
     "description": "A family plans a trip to Paris. Uses this unit's vocabulary: progressive tenses, dire, prendre, mettre, demander, commander, besoin.",
+    "glossary": [
+      {
+        "fr": "billets",
+        "en": "tickets"
+      }
+    ],
+    "items/i-prendre-le-train": {
+      "id": "i-prendre-le-train",
+      "type": "comprehension",
+      "question": "How is the family going to travel to Paris?",
+      "cue": "How will they get to Paris?",
+      "answer": "prendre le train",
+      "accept": [
+        "le train",
+        "en train",
+        "ils vont prendre le train",
+        "nous allons prendre le train",
+        "il prend le train",
+        "je prends le train"
+      ],
+      "hint": "The father says {nous allons prendre...}"
+    },
+    "passage/b-je-suis-en-train": {
+      "id": "b-je-suis-en-train",
+      "speaker": "Le père",
+      "fr": "Je regarde les billets de train pour Paris. Nous allons partir dans une semaine!",
+      "en": "I'm looking at the train tickets for Paris. We're going to leave in a week!"
+    },
+    "passage/b-nous-allons-voir-la": {
+      "id": "b-nous-allons-voir-la",
+      "speaker": "Le père",
+      "fr": "Nous allons voir la ville, manger dans de bons restaurants, et beaucoup parler français.",
+      "en": "We're going to see the city, eat in good restaurants, and speak French a lot."
+    },
     "title": "Reading Comprehension - {Un Voyage en Famille}",
     "vocabulary/avoir-fr": {
       "word_id": "avoir-fr",
@@ -13474,6 +13744,12 @@
       "word_id": "manger-fr",
       "fr": "manger",
       "gloss": "to eat"
+    },
+    "vocabulary/me-dis-fr": {
+      "word_id": "me-dis-fr",
+      "fr": "tu me dis",
+      "gloss": "you tell me",
+      "note": "with object pronoun"
     },
     "vocabulary/merci-fr": {
       "word_id": "merci-fr",
@@ -14697,6 +14973,94 @@
         }
       ]
     },
+    "items/reading-7-4": {
+      "id": "reading-7-4",
+      "type": "comprehension",
+      "question": "What happens when we review?",
+      "cue": "When we review, we understand...",
+      "answer": "on comprend mieux",
+      "accept": [
+        "nous comprenons mieux",
+        "mieux",
+        "on voit comment les idées vont ensemble"
+      ],
+      "hint": "The text says {on comprend...}"
+    },
+    "items/reading-7-7": null,
+    "items/reading-7-7-tout-va-mieux": {
+      "id": "reading-7-7-tout-va-mieux",
+      "type": "comprehension",
+      "question": "What happens with time, according to the text?",
+      "cue": "With time, everything...",
+      "answer": "tout va mieux",
+      "accept": [
+        "mieux",
+        "ça va mieux",
+        "tout va mieux avec le temps"
+      ],
+      "hint": "Look for {avec le temps, tout va...}"
+    },
+    "items/reading-7-9": {
+      "id": "reading-7-9",
+      "type": "comprehension",
+      "question": "What is the proof that you can learn?",
+      "cue": "The proof is that you...",
+      "answer": "vous comprenez mes idées",
+      "accept": [
+        "comprenez mes idées",
+        "comprenez les idées",
+        "vous comprenez",
+        "je comprends les idées"
+      ],
+      "hint": "Last paragraph: {C'est la preuve que...}",
+      "mistakes": [
+        {
+          "answer": "parlez français",
+          "feedback": "The proof is that you understand the ideas"
+        }
+      ]
+    },
+    "passage/b-apres-on-doit-reviser": {
+      "id": "b-apres-on-doit-reviser",
+      "fr": "Après, on doit réviser. La révision est très bonne. Quand on révise, on comprend mieux. On voit comment les idées vont ensemble.",
+      "en": "After that, we must review. Review is very good. When we review, we understand better. We see how the ideas fit together."
+    },
+    "passage/b-bon-je-pense-que": {
+      "id": "b-bon-je-pense-que",
+      "fr": "Bon, je pense que l'apprentissage commence par une question. Quand on a une question, on veut étudier. On cherche une réponse. Donc, les questions sont très bonnes pour apprendre.",
+      "en": "Well, I think that learning begins with a question. When we have a question, we want to study. We look for an answer. So, questions are very good for learning."
+    },
+    "passage/b-ensuite-on-doit-etudier": {
+      "id": "b-ensuite-on-doit-etudier",
+      "fr": "Ensuite, on doit bien étudier. On ne peut pas apprendre si on étudie mal. L'étude demande du temps.",
+      "en": "Next, we must study well. We can't learn if we study poorly. Study requires time."
+    },
+    "passage/b-finalement-on-doit-croire": {
+      "id": "b-finalement-on-doit-croire",
+      "fr": "Finalement, on doit croire en soi. Si on pense qu'on ne peut pas apprendre, on ne va pas apprendre.",
+      "en": "Finally, we must believe in ourselves. If we think we can't learn, we're not going to learn."
+    },
+    "passage/b-je-connais-beaucoup-d": {
+      "id": "b-je-connais-beaucoup-d",
+      "fr": "Je connais beaucoup d'étudiants. Certains pensent qu'ils ne sont pas bons pour apprendre. Mais en fait, tout le monde peut apprendre. C'est une question de méthode.",
+      "en": "I know many students. Some think they're not good at learning. But actually, everyone can learn. It's a question of method."
+    },
+    "passage/b-meme-les-choses-sont": {
+      "id": "b-meme-les-choses-sont",
+      "fr": "Avec le temps, tout va mieux. Maintenant, je comprends beaucoup. Je sais parler un peu français. Je connais des mots, des phrases, des idées.",
+      "en": "Everything gets better with time. Now, I understand a lot. I know how to speak a little French. I know words, phrases, ideas."
+    },
+    "passage/img-review": {
+      "id": "img-review",
+      "fr": "Elle révise. Elle voit comment les idées vont ensemble.",
+      "en": "She reviews. She sees how the ideas fit together.",
+      "img": {
+        "src": "img/reading7/review",
+        "w": 1600,
+        "h": 1067,
+        "alt": "The student reviews loose pages of notes spread across her table by candlelight, a bust of a philosopher behind her."
+      }
+    },
     "title": "Reading - {L'Art d'Apprendre}",
     "vocabulary/apprendre-fr": {
       "word_id": "apprendre-fr",
@@ -14739,6 +15103,7 @@
       "fr": "étudier",
       "gloss": "to study"
     },
+    "vocabulary/meilleures-fr": null,
     "vocabulary/meme-fr": {
       "word_id": "meme-fr",
       "fr": "même",
@@ -15824,6 +16189,14 @@
       {
         "fr": "comprenais",
         "en": "understood (was understanding)"
+      },
+      {
+        "fr": "Écoutez",
+        "en": "listen"
+      },
+      {
+        "fr": "Pensez",
+        "en": "think"
       }
     ],
     "glosses": [
@@ -15847,6 +16220,34 @@
       "hint": "What cycle does her day show from morning to evening?"
     },
     "items/reading-8-10": null,
+    "items/reading-8-5": {
+      "id": "reading-8-5",
+      "type": "comprehension",
+      "question": "What does Marie's professor emphasize for language learning?",
+      "cue": "The three key actions are...",
+      "answer": "écoutez pensez parlez",
+      "accept": [
+        "écoutez bien pensez en français parlez avec vos amis",
+        "Écoutez bien! Pensez en français! Parlez avec vos amis!",
+        "écoute pense parle"
+      ],
+      "hint": "Three imperatives the professor gives"
+    },
+    "passage/b-a-la-sorbonne-j": {
+      "id": "b-a-la-sorbonne-j",
+      "fr": "À la Sorbonne, j'étudie le français. J'aime mes cours. Je comprends bien maintenant. Avant, je ne comprenais pas tout, mais maintenant, je sais beaucoup de choses. Mon professeur nous dit: \"Écoutez bien! Pensez en français! Parlez avec vos amis!\"",
+      "en": "At the Sorbonne, I study French. I like my classes. I understand well now. Before, I didn't understand everything, but now, I know many things. My teacher tells us: \"Listen well! Think in French! Speak with your friends!\""
+    },
+    "passage/b-ensuite-je-me-leve": {
+      "id": "b-ensuite-je-me-leve",
+      "fr": "Ensuite, je me lève. Je vais dans la cuisine. Je prends mon café. Avant le café, je ne peux pas bien penser!",
+      "en": "Then, I get up. I go to the kitchen. I have my coffee. Before coffee, I can't think well!"
+    },
+    "passage/b-pendant-le-cours-on": {
+      "id": "b-pendant-le-cours-on",
+      "fr": "Pendant le cours, on apprend de nouveaux mots. On pose beaucoup de questions. On s'amuse aussi. Les étudiants s'aident. Nous nous comprenons bien.",
+      "en": "During class, we learn new words. We ask a lot of questions. We have fun too. The students help each other. We understand each other well."
+    },
     "title": "Reading - {Ma Journée}",
     "vocabulary/parce-que-fr": {
       "word_id": "parce-que-fr",
@@ -18239,15 +18640,115 @@
   },
   "2024-06-05-reading-9": {
     "description": "A story in the past using passé composé, imparfait, causal words, and spatial prepositions - bringing together all of this unit",
+    "glossary": [
+      {
+        "fr": "qui est derrière le cinéma",
+        "en": "which is behind the cinema"
+      }
+    ],
+    "items/reading-9-10": {
+      "id": "reading-9-10",
+      "type": "comprehension",
+      "question": "{À quelle heure est-ce qu'il est rentré chez lui?}",
+      "cue": "What time did he go home?",
+      "answer": "22h",
+      "accept": [
+        "vers 22h",
+        "22 heures",
+        "10h",
+        "10 heures",
+        "dix heures",
+        "vers 10h",
+        "10"
+      ],
+      "hint": "{Vers...}"
+    },
+    "items/reading-9-2": {
+      "id": "reading-9-2",
+      "type": "comprehension",
+      "question": "{Pourquoi était-il content?}",
+      "cue": "Why was he happy?",
+      "answer": "le week-end",
+      "accept": [
+        "week-end"
+      ],
+      "hint": "{Parce que c'était...}"
+    },
+    "items/reading-9-6": {
+      "id": "reading-9-6",
+      "type": "comprehension",
+      "question": "{Où est le café?}",
+      "cue": "Where is the café?",
+      "answer": "près du parc",
+      "accept": [
+        "parc",
+        "près du jardin",
+        "Café de Flore"
+      ],
+      "hint": "{Près du...}"
+    },
+    "items/reading-9-8": {
+      "id": "reading-9-8",
+      "type": "comprehension",
+      "question": "{Où sont-ils allés l'après-midi?}",
+      "cue": "Where did they go in the afternoon?",
+      "answer": "au cinéma",
+      "accept": [
+        "cinéma"
+      ],
+      "hint": "{Ils sont allés au...}"
+    },
+    "items/reading-9-9": {
+      "id": "reading-9-9",
+      "type": "comprehension",
+      "question": "{Où est le restaurant?}",
+      "cue": "Where is the restaurant?",
+      "answer": "derrière le cinéma",
+      "accept": [
+        "cinéma",
+        "Le Procope"
+      ],
+      "hint": "{Derrière le...}"
+    },
+    "passage/b-a-cause-du-temps": {
+      "id": "b-a-cause-du-temps",
+      "fr": "Comme il était tard, Marie a dû partir vers 21h pour rentrer à Lyon. Pierre et moi, nous sommes restés encore un peu. Nous avons pris un dernier café ensemble.",
+      "en": "As it was late, Marie had to leave around 9pm to go back to Lyon. Pierre and I stayed a bit longer. We had one last coffee together."
+    },
+    "passage/b-apres-mon-cafe-je": {
+      "id": "b-apres-mon-cafe-je",
+      "fr": "Après mon café, je suis allé au Jardin du Luxembourg près de chez moi. J'aime beaucoup ce parc! Il y avait beaucoup de gens dans le jardin. C'était une belle journée.",
+      "en": "After my coffee, I went to Jardin du Luxembourg near my place. I really like this park! There were many people in the garden. It was a beautiful day."
+    },
     "passage/b-bonjour-je-voulais-etre": {
       "id": "b-bonjour-je-voulais-etre",
-      "fr": "Il a dit: \"Bonjour! Je voulais être dehors parce qu'il faisait si beau. Je suis content que tu sois là!\"",
-      "en": "He said: \"Hello! I wanted to be outside because it was so nice. I'm glad you're here!\""
+      "fr": "Il a dit: \"Bonjour! Je voulais être dehors parce qu'il faisait si beau. Je suis content de te voir!\"",
+      "en": "He said: \"Hello! I wanted to be outside because it was so nice. I'm glad to see you!\""
+    },
+    "passage/b-ensuite-comme-nous-avions": {
+      "id": "b-ensuite-comme-nous-avions",
+      "fr": "Ensuite, comme nous avions faim, nous avons décidé d'aller au Café de Flore qui est près du jardin. Le Café de Flore est très bon et très célèbre à Paris! Il y avait beaucoup de gens - à côté des fenêtres, autour des tables, partout!",
+      "en": "Then, since we were hungry, we decided to go to Café de Flore which is near the garden. Café de Flore is very good and very famous in Paris! There were many people - next to the windows, around the tables, everywhere!"
+    },
+    "passage/b-finalement-je-suis-rentre": {
+      "id": "b-finalement-je-suis-rentre",
+      "fr": "Finalement, je suis rentré chez moi vers 22h. J'étais fatigué mais très heureux. C'était une journée parfaite à Paris.",
+      "en": "Finally, I went home around 10pm. I was tired but very happy. It was a perfect day in Paris."
+    },
+    "passage/b-je-suis-alle-pres": {
+      "id": "b-je-suis-alle-pres",
+      "fr": "J'étais près du lac quand soudain j'ai vu mon ami Pierre. Il était assis sur un banc sous un grand arbre. Je suis allé vers lui et on a commencé à parler.",
+      "en": "I was near the lake when suddenly I saw my friend Pierre. He was sitting on a bench under a big tree. I went towards him and we started talking."
+    },
+    "passage/b-le-film-etait-excellent": {
+      "id": "b-le-film-etait-excellent",
+      "fr": "Le film était excellent! Nous avons beaucoup aimé Amélie. Après le film, nous avons décidé de manger ensemble au Restaurant Le Procope qui est derrière le cinéma. Le Procope est le plus vieux café de Paris!",
+      "en": "The film was excellent! We really liked Amélie. After the film, we decided to eat together at Restaurant Le Procope which is behind the cinema. Le Procope is the oldest café in Paris!"
     },
     "passage/b-marie-etait-notre-amie": {
       "id": "b-marie-etait-notre-amie",
-      "fr": "Marie était notre amie de la Sorbonne. Nous ne la voyons pas souvent parce qu'elle habite maintenant à Lyon. Grâce à cette rencontre, nous avons pu être ensemble pour l'après-midi.",
-      "en": "Marie was our friend from the Sorbonne. We don't see her often because she now lives in Lyon. Thanks to this meeting, we were able to be together for the afternoon."
+      "fr": "Marie est une amie de la Sorbonne. Nous ne la voyons pas souvent parce qu'elle habite maintenant à Lyon. Grâce à cette rencontre, nous sommes restés ensemble tout l'après-midi.",
+      "en": "Marie is a friend from the Sorbonne. We don't see her often because she now lives in Lyon. Thanks to this meeting, we stayed together all afternoon."
     },
     "passage/b-nous-avons-parle-pendant": {
       "id": "b-nous-avons-parle-pendant",
@@ -18269,11 +18770,49 @@
       "fr": "J'ai demandé: \"Salut Pierre! Qu'est-ce que tu fais ici?\"",
       "en": "I asked: \"Hi Pierre! What are you doing here?\""
     },
+    "passage/img-nuit": {
+      "id": "img-nuit",
+      "fr": "Vers 22h, je rentre chez moi, fatigué mais heureux.",
+      "en": "Around 10pm, I walk home, tired but happy.",
+      "img": {
+        "src": "img/reading9/nuit",
+        "w": 1600,
+        "h": 1067,
+        "alt": "Impressionist painting of the narrator walking home alone at night along a tree-lined Paris street lit by gas lamps, smiling."
+      }
+    },
+    "passage/img-procope": {
+      "id": "img-procope",
+      "fr": "Le soir, au Procope, le plus vieux café de Paris.",
+      "en": "In the evening at Le Procope, the oldest café in Paris.",
+      "img": {
+        "src": "img/reading9/procope",
+        "w": 1600,
+        "h": 1067,
+        "alt": "Impressionist painting of the three friends laughing at a round table in a red restaurant with chandeliers and gilt frames."
+      }
+    },
     "title": "Reading - {Une Histoire du Passé}",
     "vocabulary/celebre-fr": {
       "word_id": "celebre-fr",
       "fr": "célèbre",
       "gloss": "famous"
+    },
+    "vocabulary/si-beau-fr": {
+      "word_id": "si-beau-fr",
+      "fr": "si beau",
+      "gloss": "so nice",
+      "note": "{si} here means so"
+    },
+    "vocabulary/vers-10h-fr": {
+      "word_id": "vers-10h-fr",
+      "fr": "vers 22h",
+      "gloss": "around 10pm"
+    },
+    "vocabulary/vers-9h-fr": {
+      "word_id": "vers-9h-fr",
+      "fr": "vers 21h",
+      "gloss": "around 9pm"
     }
   },
   "2024-06-06-reciprocal-reflexives": {

@@ -486,6 +486,56 @@ test('cards removed by hand pass beside more cards added by hand, once both are 
   assert.ok(ofTarget(run(null, { modules: { [TARGET]: mod }, handFixes: addedOnly })).length > 0);
 });
 
+// A card rewritten by hand is matched to its live card by identity (the migration record's word id for the live card),
+// not by place: a card added or removed by hand earlier in the table moves every later card by one, so the converted
+// card in the live card's own place is a neighbour. Reading 9's "vers 9h" and "vers 10h" cards (the passage says
+// "vers 21h" and "vers 22h") sit after "célèbre", added by hand near the top of the table.
+const rewriteCards = (key, changes) => {
+  const mod = structuredClone(course.modules.get(key));
+  const parts = {};
+  mod.vocabulary = mod.vocabulary.map((w) => {
+    if (!changes[w.word_id]) return w;
+    const next = { ...w, ...changes[w.word_id] };
+    parts[`vocabulary/${w.word_id}`] = next;
+    return next;
+  });
+  assert.equal(Object.keys(parts).length, Object.keys(changes).length, `${key} has every card to rewrite`);
+  return { mod, parts, fixes: { ...handFixes, [key]: { ...(handFixes[key] || {}), ...parts } } };
+};
+test('a card rewritten by hand after a card added by hand passes once recorded (matched by identity, not by place)', () => {
+  const key = '2024-06-05-reading-9';
+  const ofKey = (r) => r.unexplained.filter((d) => d.module_key === key).map(describe);
+  const m = course.modules.get(key);
+  // The shift this test is about: a card added by hand stands before the rewritten ones.
+  const added = m.vocabulary.findIndex((w) => w.word_id === 'celebre-fr');
+  assert.ok(added >= 0 && added < m.vocabulary.findIndex((w) => w.word_id === 'vers-9h-fr'), 'célèbre stands before vers 9h');
+  const { mod, parts, fixes } = rewriteCards(key, { 'vers-9h-fr': { fr: 'vers 21h' }, 'vers-10h-fr': { fr: 'vers 22h' } });
+  // Unrecorded: the module's fixes without these two parts (the committed files may already record them).
+  const unrecorded = { ...handFixes, [key]: Object.fromEntries(Object.entries(fixes[key]).filter(([p]) => !(p in parts))) };
+  assert.ok(ofKey(run(null, { modules: { [key]: mod }, handFixes: unrecorded })).length > 0, 'the unrecorded rewrite is caught');
+  assert.deepEqual(ofKey(run(null, { modules: { [key]: mod }, handFixes: fixes })), []);
+  // A module that differs from its recorded fix is still caught.
+  const drifted = { ...fixes, [key]: { ...fixes[key], 'vocabulary/vers-9h-fr': { ...fixes[key]['vocabulary/vers-9h-fr'], fr: 'vers 20h' } } };
+  assert.ok(ofKey(run(null, { modules: { [key]: mod }, handFixes: drifted })).length > 0, 'a module that is not its fix');
+});
+test('a card rewritten by hand after a card removed by hand passes once both are recorded', () => {
+  const mod = structuredClone(course.modules.get(TARGET));
+  const recs = records[TARGET]?.vocabulary ?? [];
+  // A live card (one the migration record names) a few places after the first card.
+  const at = mod.vocabulary.findIndex((w, i) => i >= 2 && recs.filter((r) => r.word_id === w.word_id).length === 1);
+  assert.ok(at >= 2, 'the target lesson has a live card to rewrite after the first two');
+  const gone = mod.vocabulary[0];
+  const target = mod.vocabulary[at];
+  const next = { ...target, fr: `${target.fr} (réécrit)` };
+  mod.vocabulary = mod.vocabulary.slice(1).map((w) => (w.word_id === target.word_id ? next : w));
+  const ofTarget = (r) => r.unexplained.filter((d) => d.module_key === TARGET).map(describe);
+  const both = { ...handFixes, [TARGET]: { ...(handFixes[TARGET] || {}), [`vocabulary/${gone.word_id}`]: null, [`vocabulary/${target.word_id}`]: next } };
+  assert.deepEqual(ofTarget(run(null, { modules: { [TARGET]: mod }, handFixes: both })), []);
+  // The rewrite unrecorded: still caught.
+  const removalOnly = { ...handFixes, [TARGET]: { ...(handFixes[TARGET] || {}), [`vocabulary/${gone.word_id}`]: null } };
+  assert.ok(ofTarget(run(null, { modules: { [TARGET]: mod }, handFixes: removalOnly })).length > 0);
+});
+
 // A rebuilt lesson can remove live exercises and move a live one later (vouloir's frame lesson). Each is recorded:
 // a removed item as items/<id> null, a moved item as its own items/<id> fix. The exercises then pass, and the live ones
 // numbered later by the move pass too. An unrecorded removal is still caught.

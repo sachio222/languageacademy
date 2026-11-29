@@ -30,11 +30,11 @@ English-to-French prompts by unit: a bare English sentence is a `translate` item
 | Position words | 119 |
 | Exercises rewritten as Jake ruled | 2 |
 | English prompts written as respond items | 785 |
-| Passage words with no pop-up | 5 |
+| Passage words with no pop-up | 4 |
 | Estimates to confirm | 1 |
-| Hand edits kept | 3307 |
-| Live ids with no converted item | 373 (58 real misses) |
-| Fields with no place in a module file | 1953 |
+| Hand edits kept | 3402 |
+| Live ids with no converted item | 379 (64 real misses) |
+| Fields with no place in a module file | 1954 |
 | Text written differently | 661 |
 | Notes | 3 |
 | Outline | 16 |
@@ -315,9 +315,9 @@ Each line proposes whether a spelling taught again is the same meaning (same wor
 - `vocabulary[55]` "demander": same meaning as "to ask / to ask for" in 2024-04-19-demander: kept demander-fr (fixed by hand)
 - `vocabulary[60]` "bons": same meaning as "good (plural)" in 2024-01-09-reading1: kept bons-fr
 - `vocabulary[62]` "meilleures": same meaning as "better (plural)" in 2024-04-13-reading-5: kept meilleures-fr
-- `vocabulary[64]` "maintenant": same meaning as "now" in 2024-01-15-vouloir: kept maintenant-fr
-- `vocabulary[65]` "beaucoup": same meaning as "a lot / very much" in 2024-03-31-survival-phrases: kept beaucoup-fr
-- `vocabulary[75]` "déjà": same meaning as "already" in 2024-04-01-time-adverbs: kept deja-fr
+- `vocabulary[63]` "maintenant": same meaning as "now" in 2024-01-15-vouloir: kept maintenant-fr
+- `vocabulary[64]` "beaucoup": same meaning as "a lot / very much" in 2024-03-31-survival-phrases: kept beaucoup-fr
+- `vocabulary[74]` "déjà": same meaning as "already" in 2024-04-01-time-adverbs: kept deja-fr
 
 **2024-05-23-temporal-words**
 
@@ -1728,7 +1728,7 @@ Each word below appears in the reading’s passage and has no dictionary entry (
 
 **2024-04-13-reading-5**
 
-- 5 words: boisson, favorite, fées, vertes, Terrasse
+- 4 words: favorite, fées, vertes, Terrasse
 
 ## Estimates to confirm
 
@@ -2540,8 +2540,18 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 
 - `title` "Reading Comprehension 4 - La nouvelle époque de Marie" → "Reading Comprehension - La nouvelle époque de Marie"
 - `description` "Unit 4 mastery! A natural conversation using all your vocabulary." → "A natural conversation using all your vocabulary."
+- `passage[14].fr` "Les Éditeurs. Il est sur le carrefour de l'Odéon. Tu peux le voir de ta maison." → "Les Éditeurs. Il est au carrefour de l'Odéon. Tu peux le voir de ta maison."
+- `passage[14].en` "Les Éditeurs. It's on Carrefour de l'Odéon. You can see it from your house." → "Les Éditeurs. It's at Carrefour de l'Odéon. You can see it from your house."
+- `passage[19].fr` "Marie ! Tu es là ! Viens, viens ! Nous allons voir la femme ici. Excusez-moi madame !" → "Marie ! Tu es là ! Viens, viens ! Nous allons parler à la femme. Excusez-moi madame !"
+- `passage[19].en` "Marie! You're here! Come, come! We're going to see the woman here. Excuse me madam!" → "Marie! You're here! Come, come! We're going to talk to the woman. Excuse me madam!"
 - `passage[31].fr` "Mmmh! J'aime cette ville. Je ne vais jamais partir !" → "C'est beau ! J'aime cette ville. Je ne vais jamais partir !"
 - `passage[31].en` "Mmmh! I love this city. I'll never leave!" → "It's beautiful! I love this city. I'll never leave!"
+- `items[4].accept[1]` "editeurs" → "éditeurs"
+- `items[5].cue` "Sur le carrefour de ___" → "Au carrefour de ___"
+- `items[5].accept[3]` "sur la carrefour" → "au carrefour"
+- `items[5].accept[4]` "la carrefour" → "le carrefour"
+- `items[5].accept[5]` "sur la carrefour de l'odéon" → "au carrefour de l'odéon"
+- `items[12].accept[1]` "non, jamias" → "non, jamais"
 - `items[16]` "(none)" → ""id":"i-travail","type":"comprehension","question":"Why can't Marie go with Paul now?","cue":"Je dois aller au ___","answer":"travail","accept":["au travail","elle doit aller au travail","elle doit travailler"],"hint":"Look at what Marie must do""
 
 **2024-04-03-unit-4-practice**
@@ -2775,6 +2785,7 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 
 - `title` "Reading Comprehension 5 - La fée verte (The Green Fairy)" → "Reading Comprehension - La fée verte (The Green Fairy)"
 - `description` "Unit 5 mastery! A story about Vincent van Gogh painting his famous 'Café Terrace at Night' in Arles with Paul Gauguin." → "A story about Vincent van Gogh painting his famous 'Café Terrace at Night' in Arles with Paul Gauguin."
+- `vocabulary[1].note` "French post-impressionist painter, Van Gogh's friend" → "French post-impressionist painter and Van Gogh's friend. He reached Arles in October 1888, a month after Van Gogh painted Café Terrace at Night, so this evening together is imagined."
 - `vocabulary[15].note` ""Unit 5 verb"" → "(removed)"
 - `vocabulary[16].note` ""Unit 4 verb"" → "(removed)"
 - `vocabulary[17].note` ""Unit 5 verb"" → "(removed)"
@@ -2788,6 +2799,13 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 - `vocabulary[25].note` ""Unit 4 verb"" → "(removed)"
 - `vocabulary[26].note` ""Unit 4 verb"" → "(removed)"
 - `vocabulary[37].note` "Unit 4 - polite expression" → "polite expression"
+- `passage[13].fr` "« Ce café est très beau, » il dit. « Je veux faire quelque chose. »" → "« Ce café est très beau, » dit Vincent. « Je veux faire quelque chose. »"
+- `passage[13].en` ""This café is very beautiful," he says. "I want to do something."" → ""This café is very beautiful," says Vincent. "I want to do something.""
+- `passage[30].fr` "Ils boivent beaucoup de leurs absinthes. Vincent continue son tableau du café la nuit." → "Ils boivent beaucoup d'absinthe. Vincent continue son tableau du café la nuit."
+- `passage[30].en` "They drink a lot of their absinthes. Vincent continues his painting (tableau) of the café at night." → "They drink a lot of absinthe. Vincent continues his painting (tableau) of the café at night."
+- `passage[34].fr` "C'est une bonne nuit à Arles." → "C'est une belle nuit à Arles."
+- `passage[34].en` "It's a good night in Arles." → "It's a beautiful night in Arles."
+- `items[8].accept[1]` "le cafe" → "le café"
 
 **2024-04-15-unit-5-practice**
 
@@ -3001,6 +3019,8 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 - `title` "Reading Comprehension 6 - Un Voyage en Famille" → "Reading Comprehension - Un Voyage en Famille"
 - `description` "A family plans a trip to Paris. Uses Unit 6 vocabulary: progressive tenses, dire, prendre, mettre, demander, commander, besoin." → "A family plans a trip to Paris. Uses this unit's vocabulary: progressive tenses, dire, prendre, mettre, demander, commander, besoin."
 - `vocabulary[9].note` ""Unit 5 verb"" → "(removed)"
+- `vocabulary[12].fr` "me dis" → "tu me dis"
+- `vocabulary[12].gloss` "tell me" → "you tell me"
 - `vocabulary[29].note` "feminine; from Unit 4 everyday-nouns" → "feminine"
 - `vocabulary[38].note` ""from Unit 6 mettre module"" → "(removed)"
 - `vocabulary[39].note` ""from Unit 1"" → "(removed)"
@@ -3021,6 +3041,15 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 - `vocabulary[71].note` "from Unit 2 adjectives (beau)" → "feminine of beau"
 - `vocabulary[72].note` "superlative from Unit 5" → "superlative"
 - `vocabulary[74].note` ""Unit 2 prepositions"" → "(removed)"
+- `passage[1].fr` "Je suis en train de prendre le train pour Paris. Nous allons partir dans une semaine!" → "Je regarde les billets de train pour Paris. Nous allons partir dans une semaine!"
+- `passage[1].en` "I'm in the process of taking the train to Paris. We're going to leave in a week!" → "I'm looking at the train tickets for Paris. We're going to leave in a week!"
+- `passage[18].fr` "Nous allons voir la ville, manger dans de bons restaurants, et parler français beaucoup." → "Nous allons voir la ville, manger dans de bons restaurants, et beaucoup parler français."
+- `glossary[0].fr` "me dis" → "billets"
+- `glossary[0].en` "tell me" → "tickets"
+- `items[0].question` "What is the father doing at the beginning?" → "How is the family going to travel to Paris?"
+- `items[0].cue` "What is the father doing?" → "How will they get to Paris?"
+- `items[0].accept` "["il prend le train","je prends le train","il est en train de prendre le train"]" → "["le train","en train","ils vont prendre le train","nous allons prendre le train","il prend le train","je prends le train"]"
+- `items[0].hint` "He says je suis en train de..." → "The father says nous allons prendre..."
 
 **2024-04-27-unit-6-practice**
 
@@ -3314,9 +3343,25 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 - `vocabulary[25].note` ""Unit 6 verb"" → "(removed)"
 - `vocabulary[43].note` "modifier" → "adverb or adjective"
 - `vocabulary[55].note` ""Unit 6 verb"" → "(removed)"
+- `vocabulary/meilleures-fr` ""word_id":"meilleures-fr","fr":"meilleures","gloss":"better (fem plural)","note":"comparative"" → "(removed)"
+- `passage[2].fr` "Bon, je pense que l'apprentissage va avec une question. Quand on a une question, on veut étudier. On cherche une réponse. Donc, les questions sont très bonnes pour apprendre." → "Bon, je pense que l'apprentissage commence par une question. Quand on a une question, on veut étudier. On cherche une réponse. Donc, les questions sont très bonnes pour apprendre."
+- `passage[2].en` "Well, I think that learning goes with a question. When we have a question, we want to study. We look for an answer. So, questions are very good for learning." → "Well, I think that learning begins with a question. When we have a question, we want to study. We look for an answer. So, questions are very good for learning."
+- `passage[7].fr` "Ensuite, on doit étudier bien. On ne peut pas apprendre si on étudie mal. L'étude demande du temps." → "Ensuite, on doit bien étudier. On ne peut pas apprendre si on étudie mal. L'étude demande du temps."
+- `passage[8].fr` "Après, on doit réviser. La révision est très bonne. Quand on révise, on comprend mieux. On voit les choses entre les idées." → "Après, on doit réviser. La révision est très bonne. Quand on révise, on comprend mieux. On voit comment les idées vont ensemble."
+- `passage[8].en` "After that, we must review. Review is very good. When we review, we understand better. We see the things between ideas." → "After that, we must review. Review is very good. When we review, we understand better. We see how the ideas fit together."
+- `passage[9].fr` "Elle révise. Elle voit les choses entre les idées." → "Elle révise. Elle voit comment les idées vont ensemble."
+- `passage[9].en` "She reviews. She sees the things between ideas." → "She reviews. She sees how the ideas fit together."
+- `passage[10].fr` "Finalement, on doit croire en soi. Si on ne croit pas qu'on peut apprendre, on ne va pas apprendre." → "Finalement, on doit croire en soi. Si on pense qu'on ne peut pas apprendre, on ne va pas apprendre."
+- `passage[10].en` "Finally, we must believe in ourselves. If we don't believe we can learn, we're not going to learn." → "Finally, we must believe in ourselves. If we think we can't learn, we're not going to learn."
+- `passage[11].fr` "Je connais beaucoup d'étudiants. Certains pensent qu'ils ne sont pas bons en apprentissage. Mais en fait, tout le monde peut apprendre. C'est une question de méthode." → "Je connais beaucoup d'étudiants. Certains pensent qu'ils ne sont pas bons pour apprendre. Mais en fait, tout le monde peut apprendre. C'est une question de méthode."
+- `passage[12].fr` "Même les choses sont meilleures avec le temps. Maintenant, je comprends beaucoup. Je sais parler un peu. Je connais des mots, des phrases, des idées." → "Avec le temps, tout va mieux. Maintenant, je comprends beaucoup. Je sais parler un peu français. Je connais des mots, des phrases, des idées."
+- `passage[12].en` "Even things are better with time. Now, I understand a lot. I know how to speak a little. I know words, phrases, ideas." → "Everything gets better with time. Now, I understand a lot. I know how to speak a little French. I know words, phrases, ideas."
 - `glossary` "["fr":"étudiant(s)","en":"student(s)","fr":"poser des questions","en":"to ask questions","fr":"demande du temps","en":"takes time"]" → "["fr":"poser des questions","en":"to ask questions","fr":"demande du temps","en":"takes time"]"
 - `glosses` "(none)" → "["fr":"étudiante","en":"student (a woman)","note":"feminine of étudiant","fr":"étudiants","en":"students","note":"plural of étudiant","fr":"pose","en":"asks","note":"present of poser: Socrate pose des questions"]"
 - `items[2].answer` "demander des questions" → "poser des questions"
+- `items[3].accept[2]` "on voit les choses entre les idées" → "on voit comment les idées vont ensemble"
+- `items[6]` "(none)" → ""id":"reading-7-7-tout-va-mieux","type":"comprehension","question":"What happens with time, according to the text?","cue":"With time, everything...","answer":"tout va mieux","accept":["mieux","ça va mieux","tout va mieux avec le temps"],"hint":"Look for avec le temps, tout va...""
+- `items[8].accept` "["comprenez mes idées","comprenez les idées","vous comprenez","je comprends mes idées","je comprends les idées","vous comprendez les idées"]" → "["comprenez mes idées","comprenez les idées","vous comprenez","je comprends les idées"]"
 
 **2024-05-11-unit-7-practice**
 
@@ -3520,8 +3565,15 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 - `title` "Reading 8 - Ma Journée" → "Reading - Ma Journée"
 - `description` "A story about a typical day. Uses temporal words, reflexive verbs, and all Unit 8 vocabulary!" → "A story about a typical day. Uses temporal words, reflexive verbs, and all this unit's vocabulary!"
 - `vocabulary[32].note` "profession" → "a job"
-- `glossary` "(none)" → "["fr":"comprenais","en":"understood (was understanding)"]"
+- `passage[3].fr` "Ensuite, je me lève. Je vais dans la cuisine. Je prends mon café. Avant le café, je ne peux pas penser bien!" → "Ensuite, je me lève. Je vais dans la cuisine. Je prends mon café. Avant le café, je ne peux pas bien penser!"
+- `passage[6].fr` "À la Sorbonne, j'étudie le français. J'aime mes cours. Je comprends bien maintenant. Avant, je ne comprenais pas tout, mais maintenant, je sais beaucoup de choses. Mon professeur me dit: "Écoute bien! Pense en français! Parle avec tes amis!"" → "À la Sorbonne, j'étudie le français. J'aime mes cours. Je comprends bien maintenant. Avant, je ne comprenais pas tout, mais maintenant, je sais beaucoup de choses. Mon professeur nous dit: "Écoutez bien! Pensez en français! Parlez avec vos amis!""
+- `passage[6].en` "At the Sorbonne, I study French. I like my classes. I understand well now. Before, I didn't understand everything, but now, I know many things. My teacher tells me: "Listen well! Think in French! Speak with your friends!"" → "At the Sorbonne, I study French. I like my classes. I understand well now. Before, I didn't understand everything, but now, I know many things. My teacher tells us: "Listen well! Think in French! Speak with your friends!""
+- `passage[7].fr` "Pendant le cours, on apprend des mots nouveaux. On se pose des questions. On s'amuse aussi. Les étudiants s'aident. Nous nous comprenons bien." → "Pendant le cours, on apprend de nouveaux mots. On pose beaucoup de questions. On s'amuse aussi. Les étudiants s'aident. Nous nous comprenons bien."
+- `passage[7].en` "During class, we learn new words. We ask ourselves questions. We have fun too. The students help each other. We understand each other well." → "During class, we learn new words. We ask a lot of questions. We have fun too. The students help each other. We understand each other well."
+- `glossary` "(none)" → "["fr":"comprenais","en":"understood (was understanding)","fr":"Écoutez","en":"listen","fr":"Pensez","en":"think"]"
 - `glosses` "(none)" → "["fr":"comprenais","en":"understood","note":"imparfait of comprendre"]"
+- `items[4].answer` "écoute pense parle" → "écoutez pensez parlez"
+- `items[4].accept` "["écoute bien pense en français parle avec tes amis","Écoute bien! Pense en français! Parle avec tes amis!"]" → "["écoutez bien pensez en français parlez avec vos amis","Écoutez bien! Pensez en français! Parlez avec vos amis!","écoute pense parle"]"
 - `items[9]` "(none)" → ""id":"i-pense-a-demain","type":"comprehension","question":"What pattern shows Marie's daily commitment to learning?","cue":"She goes from morning preparation to...","answer":"elle rentre contente et pense à demain","accept":["je rentre contente et pense à demain","contente et pense à demain","elle pense à demain"],"hint":"What cycle does her day show from morning to evening?""
 
 **2024-05-25-unit-8-practice**
@@ -3903,18 +3955,44 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 
 - `title` "Reading 9 - Une Histoire du Passé" → "Reading - Une Histoire du Passé"
 - `description` "A story in the past using passé composé, imparfait, causal words, and spatial prepositions - bringing together all of Unit 9" → "A story in the past using passé composé, imparfait, causal words, and spatial prepositions - bringing together all of this unit"
+- `vocabulary[26].note` "(none)" → ""si here means so""
+- `vocabulary[151].fr` "vers 9h" → "vers 21h"
+- `vocabulary[163].fr` "vers 10h" → "vers 22h"
+- `passage[2].fr` "Après mon café, je suis allé au Jardin du Luxembourg près de ma maison. J'aime beaucoup ce parc! Il y avait beaucoup de gens dans le jardin. C'était une belle journée." → "Après mon café, je suis allé au Jardin du Luxembourg près de chez moi. J'aime beaucoup ce parc! Il y avait beaucoup de gens dans le jardin. C'était une belle journée."
+- `passage[2].en` "After my coffee, I went to Jardin du Luxembourg near my house. I really like this park! There were many people in the garden. It was a beautiful day." → "After my coffee, I went to Jardin du Luxembourg near my place. I really like this park! There were many people in the garden. It was a beautiful day."
+- `passage[4].fr` "Je suis allé près du lac quand soudain j'ai vu mon ami Pierre. Il était assis sur un banc sous un grand arbre. Je suis allé vers lui et on a commencé à parler." → "J'étais près du lac quand soudain j'ai vu mon ami Pierre. Il était assis sur un banc sous un grand arbre. Je suis allé vers lui et on a commencé à parler."
+- `passage[4].en` "I went near the lake when suddenly I saw my friend Pierre. He was sitting on a bench under a big tree. I went towards him and we started talking." → "I was near the lake when suddenly I saw my friend Pierre. He was sitting on a bench under a big tree. I went towards him and we started talking."
 - `passage[6].fr` ""Salut Pierre! Qu'est-ce que tu fais ici?" j'ai demandé." → "J'ai demandé: "Salut Pierre! Qu'est-ce que tu fais ici?""
 - `passage[6].en` ""Hi Pierre! What are you doing here?" I asked." → "I asked: "Hi Pierre! What are you doing here?""
-- `passage[7].fr` ""Bonjour! Je voulais être dehors parce qu'il faisait si beau. Je suis content que tu sois là!" il a dit." → "Il a dit: "Bonjour! Je voulais être dehors parce qu'il faisait si beau. Je suis content que tu sois là!""
-- `passage[7].en` ""Hello! I wanted to be outside because it was so nice. I'm glad you're here!" he said." → "He said: "Hello! I wanted to be outside because it was so nice. I'm glad you're here!""
+- `passage[7].fr` ""Bonjour! Je voulais être dehors parce qu'il faisait si beau. Je suis content que tu sois là!" il a dit." → "Il a dit: "Bonjour! Je voulais être dehors parce qu'il faisait si beau. Je suis content de te voir!""
+- `passage[7].en` ""Hello! I wanted to be outside because it was so nice. I'm glad you're here!" he said." → "He said: "Hello! I wanted to be outside because it was so nice. I'm glad to see you!""
 - `passage[8].fr` "Nous avons parlé pendant une heure. Il m'a dit qu'il voulait un nouveau travail à la Sorbonne parce qu'il n'aimait pas son travail. Je lui ai dit que je comprenais car j'ai eu le même problème l'année dernière." → "Nous avons parlé pendant une heure. Pierre voulait un nouveau travail à la Sorbonne parce qu'il n'aimait pas son travail. Je le comprenais, car j'ai eu le même problème l'année dernière."
 - `passage[8].en` "We talked for an hour. He told me he wanted a new job at the Sorbonne because he didn't like his job. I told him that I understood because I had the same problem last year." → "We talked for an hour. Pierre wanted a new job at the Sorbonne because he didn't like his job. I understood him, because I had the same problem last year."
+- `passage[9].fr` "Ensuite, comme nous avions faim, nous avons décidé d'aller au Café de Flore qui est en face du jardin. Le Café de Flore est très bon et très célèbre à Paris! Il y avait beaucoup de gens - à côté des fenêtres, autour des tables, partout!" → "Ensuite, comme nous avions faim, nous avons décidé d'aller au Café de Flore qui est près du jardin. Le Café de Flore est très bon et très célèbre à Paris! Il y avait beaucoup de gens - à côté des fenêtres, autour des tables, partout!"
+- `passage[9].en` "Then, since we were hungry, we decided to go to Café de Flore which is across from the garden. Café de Flore is very good and very famous in Paris! There were many people - next to the windows, around the tables, everywhere!" → "Then, since we were hungry, we decided to go to Café de Flore which is near the garden. Café de Flore is very good and very famous in Paris! There were many people - next to the windows, around the tables, everywhere!"
 - `passage[12].fr` ""Quelle surprise!" elle a dit. "Je ne savais pas que vous étiez ici!"" → "Elle a dit: "Quelle surprise! Je ne savais pas que vous étiez ici!""
 - `passage[12].en` ""What a surprise!" she said. "I didn't know you were here!"" → "She said: "What a surprise! I didn't know you were here!""
-- `passage[13].fr` "Marie était notre amie de la Sorbonne. Nous ne l'avons pas vue depuis six mois parce qu'elle est maintenant à Lyon. Grâce à cette rencontre, nous avons pu être ensemble pour l'après-midi." → "Marie était notre amie de la Sorbonne. Nous ne la voyons pas souvent parce qu'elle habite maintenant à Lyon. Grâce à cette rencontre, nous avons pu être ensemble pour l'après-midi."
-- `passage[13].en` "Marie was our friend from the Sorbonne. We haven't seen her for six months because she's now in Lyon. Thanks to this meeting, we were able to be together for the afternoon." → "Marie was our friend from the Sorbonne. We don't see her often because she now lives in Lyon. Thanks to this meeting, we were able to be together for the afternoon."
+- `passage[13].fr` "Marie était notre amie de la Sorbonne. Nous ne l'avons pas vue depuis six mois parce qu'elle est maintenant à Lyon. Grâce à cette rencontre, nous avons pu être ensemble pour l'après-midi." → "Marie est une amie de la Sorbonne. Nous ne la voyons pas souvent parce qu'elle habite maintenant à Lyon. Grâce à cette rencontre, nous sommes restés ensemble tout l'après-midi."
+- `passage[13].en` "Marie was our friend from the Sorbonne. We haven't seen her for six months because she's now in Lyon. Thanks to this meeting, we were able to be together for the afternoon." → "Marie is a friend from the Sorbonne. We don't see her often because she now lives in Lyon. Thanks to this meeting, we stayed together all afternoon."
+- `passage[15].fr` "Le film était excellent! Nous avons beaucoup aimé Amélie. Après le film, nous avons décidé de manger ensemble au Restaurant Le Procope qui est derrière le cinéma. Le Procope est le plus vieux restaurant de Paris!" → "Le film était excellent! Nous avons beaucoup aimé Amélie. Après le film, nous avons décidé de manger ensemble au Restaurant Le Procope qui est derrière le cinéma. Le Procope est le plus vieux café de Paris!"
+- `passage[15].en` "The film was excellent! We really liked Amélie. After the film, we decided to eat together at Restaurant Le Procope which is behind the cinema. Le Procope is the oldest restaurant in Paris!" → "The film was excellent! We really liked Amélie. After the film, we decided to eat together at Restaurant Le Procope which is behind the cinema. Le Procope is the oldest café in Paris!"
+- `passage[17].fr` "Le soir, au Procope, le plus vieux restaurant de Paris." → "Le soir, au Procope, le plus vieux café de Paris."
+- `passage[17].en` "In the evening at Le Procope, the oldest restaurant in Paris." → "In the evening at Le Procope, the oldest café in Paris."
+- `passage[18].fr` "À cause du temps, Marie a dû partir vers 9h pour rentrer à Lyon. Pierre et moi sommes restés un peu plus. Nous avons pris un dernier café ensemble." → "Comme il était tard, Marie a dû partir vers 21h pour rentrer à Lyon. Pierre et moi, nous sommes restés encore un peu. Nous avons pris un dernier café ensemble."
+- `passage[18].en` "Because of the time, Marie had to leave around 9pm to go back to Lyon. Pierre and I stayed a bit longer. We had one last coffee together." → "As it was late, Marie had to leave around 9pm to go back to Lyon. Pierre and I stayed a bit longer. We had one last coffee together."
+- `passage[19].fr` "Finalement, je suis rentré chez moi vers 10h. J'étais fatigué mais très heureux. C'était une journée parfaite à Paris." → "Finalement, je suis rentré chez moi vers 22h. J'étais fatigué mais très heureux. C'était une journée parfaite à Paris."
+- `passage[20].fr` "Vers 10h, je rentre chez moi, fatigué mais heureux." → "Vers 22h, je rentre chez moi, fatigué mais heureux."
 - `passage[21].fr` "Parfois, les meilleures journées sont celles qu'on ne pense pas avoir. Grâce à ma sortie au Jardin du Luxembourg, j'ai eu une très belle journée avec mes amis." → "Parfois, les meilleures journées sont des surprises. Grâce à ma sortie au Jardin du Luxembourg, j'ai eu une très belle journée avec mes amis."
 - `passage[21].en` "Sometimes, the best days are the ones we don't think we'll have. Thanks to my outing to Jardin du Luxembourg, I had a very beautiful day with my friends." → "Sometimes the best days are surprises. Thanks to my outing to Jardin du Luxembourg, I had a very beautiful day with my friends."
+- `glossary` "["fr":"vers 9h","en":"around 9pm","fr":"vers 10h","en":"around 10pm"]" → "["fr":"qui est derrière le cinéma","en":"which is behind the cinema"]"
+- `items[1].accept` "["le weekend","weekend","week-end"]" → "["week-end"]"
+- `items[5].answer` "en face du parc" → "près du parc"
+- `items[5].accept[1]` "en face du jardin" → "près du jardin"
+- `items[5].hint` "En face du..." → "Près du..."
+- `items[7].accept` "["cinéma","cinema","au cinema"]" → "["cinéma"]"
+- `items[8].accept` "["cinéma","cinema","derrière le cinema","Le Procope"]" → "["cinéma","Le Procope"]"
+- `items[9].answer` "10h" → "22h"
+- `items[9].accept` "["10 heures","dix heures","vers 10h","10"]" → "["vers 22h","22 heures","10h","10 heures","dix heures","vers 10h","10"]"
 
 **2024-06-10-unit-9-practice**
 
@@ -4137,8 +4215,8 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 
 - `title` "Reading 10 - Mes Rêves et Mes Espoirs" → "Reading - Mes Rêves et Mes Espoirs"
 - `description` "A story about dreams and ambitions using Unit 10's advanced expressions: wishes (je veux que...), emotions (je suis content que...), hypotheticals (si j'étais...), and more" → "A story about dreams and ambitions using this unit's advanced expressions: wishes (je veux que...), emotions (je suis content que...), hypotheticals (si j'étais...), and more"
-- `passage[6].fr` "Mon ami Marc est arrivé au café. Il savait que j'aime ce café parce que c'est près de Notre-Dame. Je suis contente qu'il soit venu! On se parle toujours de nos rêves." → "Mon ami Marc est arrivé au café. Il savait que j'aime ce café parce que c'est près de Notre-Dame. Je suis contente qu'il soit là! On se parle toujours de nos rêves."
-- `passage[6].en` "My friend Marc arrived at the café. He knew I like this café because it's near Notre-Dame. I'm glad he came! We always talk to each other about our dreams." → "My friend Marc arrived at the café. He knew I like this café because it's near Notre-Dame. I'm glad he's here! We always talk to each other about our dreams."
+- `passage[6].fr` "Mon ami Marc est arrivé au café. Il savait que j'aime ce café parce que c'est près de Notre-Dame. Je suis contente qu'il soit venu! On se parle toujours de nos rêves." → "Mon ami Marc est arrivé au café. Il savait que j'aime ce café parce que c'est près de Notre-Dame. J'étais contente qu'il soit là! On se parle toujours de nos rêves."
+- `passage[6].en` "My friend Marc arrived at the café. He knew I like this café because it's near Notre-Dame. I'm glad he came! We always talk to each other about our dreams." → "My friend Marc arrived at the café. He knew I like this café because it's near Notre-Dame. I was glad he was there! We always talk to each other about our dreams."
 - `passage[7].fr` ""Salut Sophie! Je savais que tu serais ici," il a dit." → "Il a dit: "Salut Sophie! Je savais que tu serais ici.""
 - `passage[7].en` ""Hi Sophie! I knew you'd be here," he said." → "He said: "Hi Sophie! I knew you'd be here.""
 - `passage[8].fr` ""Bonjour Marc! Je suis heureuse que tu sois là. J'étais en train de penser à mes rêves," j'ai dit." → "J'ai dit: "Bonjour Marc! Je suis heureuse que tu sois là. J'étais en train de penser à mes rêves.""
@@ -4153,7 +4231,7 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 - `passage[13].en` ""I understand. But you have to try! If you don't do anything, you'll never know," I said." → "I said: "I understand. But you have to try! If you don't do anything, you'll never know.""
 - `passage[14].fr` "Nous avons parlé pendant une heure. Je lui ai dit que je voulais être professeur de français. J'aimerais que mes étudiants adorent la langue française comme moi." → "Nous avons parlé pendant une heure. Je lui ai parlé de mon rêve: être professeur de français. J'aimerais que mes étudiants adorent la langue française comme moi."
 - `passage[14].en` "We talked for an hour. I told him I wanted to be a French teacher. I'd like my students to love the French language like me." → "We talked for an hour. I talked to him about my dream: to be a French teacher. I'd like my students to love the French language like me."
-- `passage[15].fr` ""Je suis content que tu aies ce rêve. Tu serais une excellente professeur," Marc a dit." → "Marc a dit: "Je suis content que tu aies ce rêve. Tu serais une excellente professeur.""
+- `passage[15].fr` ""Je suis content que tu aies ce rêve. Tu serais une excellente professeur," Marc a dit." → "Marc a dit: "Je suis content que tu aies ce rêve. Tu serais un excellent professeur.""
 - `passage[15].en` ""I'm glad you have this dream. You'd be an excellent teacher," Marc said." → "Marc said: "I'm glad you have this dream. You'd be an excellent teacher.""
 - `passage[16].fr` ""Merci! Mais j'ai peur que ce soit trop difficile. J'avais déjà essayé l'année dernière mais je n'ai pas réussi," j'ai dit." → "J'ai dit: "Merci! Mais j'ai peur que ce soit trop difficile. J'avais déjà essayé l'année dernière mais je n'ai pas réussi.""
 - `passage[16].en` ""Thank you! But I'm afraid it might be too difficult. I had already tried last year but I didn't succeed," I said." → "I said: "Thank you! But I'm afraid it might be too difficult. I had already tried last year but I didn't succeed.""
@@ -4170,18 +4248,22 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 - `passage[25].en` ""Yes! I love Paris at night. That's why I want to stay here all my life," I said." → "I said: "Yes! I love Paris at night. That's why I want to stay here all my life.""
 - `passage[27].fr` ""Sophie, il faut que tu saches une chose: tes rêves sont importants. Je veux que tu continues à essayer," il a dit." → "Il a dit: "Sophie, il faut que tu saches une chose: tes rêves sont importants. Je veux que tu continues à essayer.""
 - `passage[27].en` ""Sophie, you need to know one thing: your dreams are important. I want you to keep trying," he said." → "He said: "Sophie, you need to know one thing: your dreams are important. I want you to keep trying.""
-- `passage[28].fr` ""Merci Marc. Je suis reconnaissante que tu m'aies dit ça. Toi aussi, tu dois continuer avec tes peintures," j'ai dit." → "J'ai dit: "Merci Marc. Je suis reconnaissante que tu sois là pour moi. Toi aussi, tu dois continuer avec tes peintures.""
-- `passage[28].en` ""Thank you Marc. I'm grateful you told me that. You too, you must continue with your paintings," I said." → "I said: "Thank you Marc. I'm grateful you're here for me. You too, you must continue with your paintings.""
+- `passage[28].fr` ""Merci Marc. Je suis reconnaissante que tu m'aies dit ça. Toi aussi, tu dois continuer avec tes peintures," j'ai dit." → "J'ai dit: "Merci Marc. Je suis reconnaissante que tu sois là pour moi. Toi aussi, tu dois continuer la peinture.""
+- `passage[28].en` ""Thank you Marc. I'm grateful you told me that. You too, you must continue with your paintings," I said." → "I said: "Thank you Marc. I'm grateful you're here for me. You too, you must keep painting.""
 - `passage[29].fr` "En rentrant chez moi, j'ai pensé à notre conversation. Je regrette que j'aie perdu espoir avant. Mais maintenant, je suis contente que Marc soit mon ami." → "En rentrant chez moi, j'ai pensé à notre conversation. Avant, j'avais perdu espoir, et je le regrette. Mais maintenant, je suis contente que Marc soit mon ami."
 - `passage[29].en` "Walking home, I thought about our conversation. I regret that I lost hope before. But now, I'm glad Marc is my friend." → "Walking home, I thought about our conversation. Before, I had lost hope, and I regret it. But now, I'm glad Marc is my friend."
 - `passage[34].fr` "Comme Marc a dit: il faut essayer! Si on ne fait rien, on ne saura jamais. Et moi, je veux savoir si mes rêves peuvent devenir réalité." → "Comme Marc l'a dit: il faut essayer! Si on ne fait rien, on ne saura jamais. Et moi, je veux savoir si mes rêves peuvent devenir réalité."
 - `glossary` "(none)" → "["fr":"assise","en":"sitting (feminine)","fr":"savait","en":"knew","fr":"saura","en":"will know","fr":"achèterait","en":"would buy"]"
 - `glosses` "(none)" → "["fr":"assise","en":"sitting","note":"past participle of asseoir","fr":"savait","en":"knew","note":"imparfait of savoir","fr":"saura","en":"will know","note":"future of savoir"]"
+- `items[2].accept` "["soit différente","soit differente","différente","que ma vie soit différente"]" → "["soit différente","différente","que ma vie soit différente"]"
 - `items[3].question` "Si Sophie était riche, qu'est-ce qu'elle achèterait?" → "Si tu étais Sophie, qu'est-ce que tu achèterais ?"
 - `items[3].cue` "If Sophie were rich, what would she buy?" → "If you were Sophie, what would you buy?"
+- `items[5].accept` "["français","francais","professeur","professeur de francais"]" → "["français","professeur"]"
+- `items[6].accept` "["essayé","essaye","j'avais essayé","j'ai essayé"]" → "["essayé","j'avais essayé","j'ai essayé"]"
 - `items[7].answer` "aider l'un l'autre" → "s'aider"
 - `items[7].accept` "["l'un l'autre","s'aider","aider","ils ont décidé de s'aider"]" → "["s'aider l'un l'autre","se aider","l'un l'autre","aider","nous aider","de s'aider","ils ont décidé de s'aider","ils ont décidé de s'aider l'un l'autre"]"
 - `items[7].hint` "Aider..." → "Ils ont décidé de s'..."
+- `items[9].accept` "["l'université","l'universite","université","appeler","elle va appeler l'université","je vais appeler l'université"]" → "["l'université","université","appeler","elle va appeler l'université","je vais appeler l'université"]"
 
 **2024-02-05-unit-10-practice**
 
@@ -4318,23 +4400,36 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 - `concepts[4].definition` "How to ask for help when lost" → "Start with excusez-moi, then ask where the place is or how to get there."
 - `concepts[4].examples` "(none)" → "["fr":"Excusez-moi, où est la gare ?","en":"Excuse me, where is the station?","fr":"Excusez-moi, comment aller au musée ?","en":"Excuse me, how do I get to the museum?","fr":"C'est loin ?","en":"Is it far?"]"
 - `concepts[4].example` ""Excusez-moi, où est...? (Excuse me, where is...?), Comment aller à...? (How do you get to...?)"" → "(removed)"
+- `items[8].answer` "le train arrive à trois heures" → "le train arrive à quinze heures"
+- `items[8].accept` "["le train arrive à 15h"]" → "["le train arrive à 15h","le train arrive à 15 heures"]"
 
 **2024-02-12-reading-11**
 
 - `title` "Reading 11 - La France Moderne" → "Reading - La France Moderne"
-- `passage[1].fr` "Paris, sa capitale, compte plus de deux millions de personnes. Cette ville magnifique attire des millions de visiteurs chaque année. Ils viennent admirer ses monuments célèbres comme la Tour Eiffel, Notre-Dame, le Louvre, et l'Arc de Triomphe sur les Champs-Élysées. Beaucoup visitent aussi le château de Versailles. Les touristes cherchent souvent des directions pour trouver ces lieux historiques." → "Paris, sa capitale, a plus de deux millions d'habitants. Cette ville magnifique attire des millions de visiteurs chaque année. Ils viennent admirer ses monuments célèbres comme la Tour Eiffel, Notre-Dame, le Louvre, et l'Arc de Triomphe sur les Champs-Élysées. Beaucoup visitent aussi le château de Versailles. Les touristes cherchent souvent des directions pour trouver ces lieux historiques."
-- `passage[1].en` "Paris, its capital, has more than two million people. This magnificent city attracts millions of visitors each year. They come to admire its famous monuments like the Eiffel Tower, Notre-Dame, the Louvre, and the Arc de Triomphe on the Champs-Élysées. Many also visit the Palace of Versailles. Tourists often look for directions to find these historic places." → "Paris, its capital, has more than two million inhabitants. This magnificent city attracts millions of visitors each year. They come to admire its famous monuments like the Eiffel Tower, Notre-Dame, the Louvre, and the Arc de Triomphe on the Champs-Élysées. Many also visit the Palace of Versailles. Tourists often look for directions to find these historic places."
+- `passage[1].fr` "Paris, sa capitale, compte plus de deux millions de personnes. Cette ville magnifique attire des millions de visiteurs chaque année. Ils viennent admirer ses monuments célèbres comme la Tour Eiffel, Notre-Dame, le Louvre, et l'Arc de Triomphe sur les Champs-Élysées. Beaucoup visitent aussi le château de Versailles. Les touristes cherchent souvent des directions pour trouver ces lieux historiques." → "Paris, sa capitale, a plus de deux millions d'habitants. Cette ville magnifique attire des millions de visiteurs chaque année. Ils viennent admirer ses monuments célèbres comme la Tour Eiffel, Notre-Dame, le Louvre, et l'Arc de Triomphe sur les Champs-Élysées. Beaucoup visitent aussi le château de Versailles. Les touristes cherchent souvent un plan pour trouver ces lieux historiques."
+- `passage[1].en` "Paris, its capital, has more than two million people. This magnificent city attracts millions of visitors each year. They come to admire its famous monuments like the Eiffel Tower, Notre-Dame, the Louvre, and the Arc de Triomphe on the Champs-Élysées. Many also visit the Palace of Versailles. Tourists often look for directions to find these historic places." → "Paris, its capital, has more than two million inhabitants. This magnificent city attracts millions of visitors each year. They come to admire its famous monuments like the Eiffel Tower, Notre-Dame, the Louvre, and the Arc de Triomphe on the Champs-Élysées. Many also visit the Palace of Versailles. Tourists often look for a map to find these historic places."
+- `passage[5].fr` "La culture française influence le monde entier. Les artistes français comme Claude Monet, Auguste Renoir, et Vincent van Gogh ont créé des œuvres magnifiques. Ces peintres impressionnistes vivent encore dans la mémoire collective. Aujourd'hui, les nouveaux artistes vivent souvent dans des quartiers comme Montmartre, près du célèbre Moulin Rouge." → "La culture française influence le monde entier. Des artistes comme Claude Monet, Auguste Renoir, et Vincent van Gogh ont créé des œuvres magnifiques en France. Ces peintres vivent encore dans la mémoire collective. Aujourd'hui, les nouveaux artistes vivent souvent dans des quartiers comme Montmartre, près du célèbre Moulin Rouge."
+- `passage[5].en` "French culture influences the entire world. French artists like Claude Monet, Auguste Renoir, and Vincent van Gogh created magnificent works. These Impressionist painters still live in collective memory. Today, new artists often live in neighborhoods like Montmartre, near the famous Moulin Rouge." → "French culture influences the entire world. Artists like Claude Monet, Auguste Renoir, and Vincent van Gogh created magnificent works in France. These painters still live in collective memory. Today, new artists often live in neighborhoods like Montmartre, near the famous Moulin Rouge."
+- `passage[8].fr` "Le transport public fonctionne très bien en France. Les trains rapides connectent les grandes villes comme Lyon, Marseille, Bordeaux, et Nice. Les voyageurs peuvent arriver rapidement à leur destination. Dans Paris, le métro permet aux habitants de se déplacer facilement. Ils attendent quelques minutes seulement entre les trains." → "Les transports publics fonctionnent très bien en France. Les trains rapides connectent les grandes villes comme Lyon, Marseille, Bordeaux, et Nice. Les voyageurs peuvent arriver rapidement à leur destination. Dans Paris, le métro permet aux habitants de se déplacer facilement. Ils attendent quelques minutes seulement entre les trains."
+- `passage[8].en` "Public transportation works very well in France. Fast trains connect major cities like Lyon, Marseille, Bordeaux, and Nice. Travelers can arrive quickly at their destination. In Paris, the metro allows inhabitants to move around easily. They wait only a few minutes between trains." → "Public transport works very well in France. Fast trains connect major cities like Lyon, Marseille, Bordeaux, and Nice. Travelers can arrive quickly at their destination. In Paris, the metro allows inhabitants to move around easily. They wait only a few minutes between trains."
 - `passage[9].fr` "Un train rapide traverse la campagne vers le sud." → "Un train rapide part vers le sud."
 - `passage[9].en` "A fast train crosses the countryside toward the south." → "A fast train leaves for the south."
 - `passage[11].fr` "L'été à Nice, au bord de la Méditerranée." → "L'été à Nice, près de la mer."
 - `passage[11].en` "Summer in Nice, on the Mediterranean." → "Summer in Nice, by the sea."
+- `passage[12].fr` "La technologie change aussi la vie quotidienne en France. Les jeunes Français écoutent de la musique en ligne, regardent des films sur internet, et communiquent avec leurs amis via leurs téléphones. Cette génération vit différemment de leurs parents, mais elle garde les valeurs françaises importantes." → "La technologie change aussi la vie quotidienne en France. Les jeunes Français écoutent de la musique en ligne, regardent des films sur internet, et communiquent avec leurs amis via leurs téléphones. Cette génération vit différemment de ses parents, mais elle garde les valeurs françaises importantes."
+- `passage[12].en` "Technology is also changing daily life in France. Young French people listen to music online, watch movies on the internet, and communicate with their friends via their phones. This generation lives differently from their parents, but keeps important French values." → "Technology is also changing daily life in France. Young French people listen to music online, watch movies on the internet, and communicate with their friends via their phones. This generation lives differently from its parents, but keeps important French values."
 - `passage[14].fr` "À vélo et en tram, la France pense à l'avenir." → "Les jeunes pensent à l'avenir de la France."
 - `passage[14].en` "By bike and by tram, France thinks about the future." → "Young people think about the future of France."
-- `glossary` "(none)" → "["fr":"attire","en":"attracts","fr":"lieux","en":"places","fr":"étrangères","en":"foreign","fr":"peintres","en":"painters","fr":"mémoire","en":"memory","fr":"également","en":"also, as well","fr":"inoubliables","en":"unforgettable","fr":"plusieurs","en":"several","fr":"françaises","en":"French","fr":"au-delà","en":"beyond"]"
+- `passage[16].fr` "En conclusion, la France moderne combine tradition et innovation. Elle préserve son patrimoine historique tout en embrassant les changements du vingt et unième siècle. Cette nation continue à jouer un rôle significatif sur la scène internationale, et ses contributions enrichissent notre monde." → "En conclusion, la France moderne combine tradition et innovation. Elle préserve son patrimoine historique tout en regardant vers l'avenir. Cette nation continue à jouer un rôle important sur la scène internationale, et ses contributions enrichissent notre monde."
+- `passage[16].en` "In conclusion, modern France combines tradition and innovation. It preserves its historic heritage while embracing the changes of the twenty-first century. This nation continues to play a significant role on the international stage, and its contributions enrich our world." → "In conclusion, modern France combines tradition and innovation. It preserves its historic heritage while looking to the future. This nation continues to play an important role on the international stage, and its contributions enrich our world."
+- `glossary` "(none)" → "["fr":"attire","en":"attracts","fr":"lieux","en":"places","fr":"étrangères","en":"foreign","fr":"peintres","en":"painters","fr":"mémoire","en":"memory","fr":"également","en":"also, as well","fr":"inoubliables","en":"unforgettable","fr":"plusieurs","en":"several","fr":"françaises","en":"French","fr":"au-delà","en":"beyond","fr":"plan","en":"map","fr":"regardant","en":"looking"]"
 - `glosses` "(none)" → "["fr":"étrangères","en":"foreign","note":"feminine plural of étranger","fr":"françaises","en":"French","note":"feminine plural of français"]"
+- `items[1]` "(none)" → ""id":"reading-11-2-comment","type":"comprehension","question":"Que cherchent les touristes à Paris?","cue":"What do tourists look for in Paris?","answer":"un plan","accept":["plan","un plan de Paris","un plan pour trouver ces lieux"],"hint":"Un...""
 - `items[4].question` "Dans quels secteurs travaillent les Français?" → "Où travaillent les Français?"
 - `items[4].cue` "In which sectors do French people work?" → "Where do French people work?"
 - `items[4].accept` "["agriculture","les services","l'industrie"]" → "["agriculture","les services","l'industrie","dans les services","dans l'industrie","dans l'agriculture"]"
+- `items[8].question` "Avec qui les diplomates français rencontrent-ils?" → "Qui les diplomates français rencontrent-ils?"
+- `items[8].cue` "Who do French diplomats meet with?" → "Who do French diplomats meet?"
 
 **2024-02-16-unit-11-practice**
 
@@ -5616,6 +5711,7 @@ The live app stores answers under these exercise ids and concept indexes, and no
 **2024-05-07-reading-7**
 
 - `2024-05-07-reading-7.3` exercise "First, we must..." → "demander des questions"
+- `2024-05-07-reading-7.7` exercise "Things are..." → "les choses sont meilleures avec le temps"
 
 **2024-05-10-unit-7-exam**
 
@@ -5628,6 +5724,7 @@ The live app stores answers under these exercise ids and concept indexes, and no
 
 **2024-05-20-reading-8**
 
+- `2024-05-20-reading-8.5` exercise "The three key actions are..." → "écoute pense parle"
 - `2024-05-20-reading-8.10` exercise "She goes from morning preparation to..." → "elle rentre contente et pense au lendemain"
 
 **2024-05-26-causal-words**
@@ -5655,6 +5752,11 @@ The live app stores answers under these exercise ids and concept indexes, and no
 
 - `2024-06-04-pc-vs-imparfait.18` exercise "Complete: Il ___ du café quand je suis arrivé (He was drinking coffee when I arrived) - Choose correct tense for 'boire'" → "buvait"
 
+**2024-06-05-reading-9**
+
+- `2024-06-05-reading-9.6` exercise "Where is the café?" → "en face du parc"
+- `2024-06-05-reading-9.10` exercise "What time did he go home?" → "10h"
+
 **2024-06-09-unit-9-exam**
 
 - `2024-06-09-unit-9-exam.36` exercise "je _____ (lire) quand il a téléphoné" → "lisais"
@@ -5673,6 +5775,14 @@ The live app stores answers under these exercise ids and concept indexes, and no
 **2024-02-04-unit-10-exam**
 
 - `2024-02-04-unit-10-exam.37` exercise "Si on ne fait rien, on ne _____ jamais" → "saura"
+
+**2024-02-09-directions-navigation**
+
+- `2024-02-09-directions-navigation.9` exercise "The train arrives at 3pm" → "le train arrive à trois heures"
+
+**2024-02-12-reading-11**
+
+- `2024-02-12-reading-11.2` exercise "What do tourists look for in Paris?" → "directions"
 
 ### Reference word lists
 
@@ -6476,6 +6586,7 @@ Today’s objects hold these, and the module schema has no field for them.
 - `concepts[2]` concept "Fluency Integration": a reading has no concept cards
 - `skipStudyMode` true (Study Mode belongs to lessons only)
 - `readingPassage.title` "Un Voyage en Famille" (the story's title comes from stories/)
+- `glossary` 1 story glossary notes (a glossary row holds fr and en)
 - `exerciseConfig.items[5].prompt` "What will Marie see for the first time?" (repeats the question)
 
 **2024-04-27-unit-6-practice**
