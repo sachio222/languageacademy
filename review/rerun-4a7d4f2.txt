@@ -1,0 +1,24 @@
+commit 4a7d4f25c120b0549acf35c920e493ed9e5fd672
+node v26.7.0, pnpm 10.33.0, Darwin arm64
+clean copy <work>/repo; logs <work>/logs
+PROVEN   the locked dependencies install (pnpm install --frozen-lockfile --ignore-scripts)  [logs/install.txt]
+FLAG     @clerk/shared@3.47.4 declares postinstall: node ./scripts/postinstall.mjs (not run)
+FLAG     core-js@3.49.0 declares postinstall: node -e "try{require('./postinstall')}catch(e){}" (not run)
+FLAG     esbuild@0.18.20 declares postinstall: node install.js (not run)
+FLAG     sharp@0.34.5 declares install: node install/check.js || npm run build (not run)
+PROVEN   the fr frequency file matches its pin  [sha256 790a8feaa06780f5402b41d910851d9aa68d06c1ec5e81dbf70b9807fcc0e7ad]
+PROVEN   the nb frequency file matches its pin  [sha256 8c8b1ab64cfb117847b35adb5b2f5af57b1565a6c4638e5834d745289093a045]
+PROVEN   pack-check fr: the fr pack is whole and every cross-reference resolves  [exit 0, ok, logs/pack-check-fr.txt 2b1610c45609]
+PROVEN   pack-check nb: the nb pack is whole and every cross-reference resolves  [exit 0, ok, logs/pack-check-nb.txt 44b32b09c6e7]
+PROVEN   every file the French runs read has the checksum content/fr/orders/SHA256SUMS records  [557 files OK]
+PROVEN   SHA256SUMS names every file a French run reads (a traced run in the clean copy)  [traced unit15.json 15: 528 files inside the checkout; 557 lines in content/fr/orders/SHA256SUMS]
+PROVEN   verify fr: every recorded fr run reproduces  [REPRODUCED: all 15 runs match EXPECTED.txt]
+PROVEN   verify nb: every recorded nb run reproduces  [REPRODUCED: all 1 runs match EXPECTED.txt]
+PROVEN   verify zz: the made-up test language's runs reproduce  [REPRODUCED: all 2 runs match EXPECTED.txt]
+PROVEN   proof case: accept fr withdrawn.json 2 prints PASS  [exit 0, ACCEPTANCE Unit 2: PASS   (content/fr/or]
+PROVEN   proof case: accept fr withdrawn.json 10 prints FAIL  [exit 1, ACCEPTANCE Unit 10: FAIL   (content/fr/o]
+FAILED   pnpm plan:test passes  [exit 1; 134 pass, 1 fail, 0 todo, 0 skipped; failing: every file a French acceptance run reads has a line in the reproduction lists; this machine has the team's planning notes at the path that test names, so it traced the team's working copy, not the clean copy; the trace claim above makes its check on the clean copy]
+PROVEN   pnpm graph:test passes  [708 pass, 0 fail, 13 todo, 0 skipped]
+PROVEN 13, FAILED 1, UNKNOWN 0
+summary: <work>/logs/summary.txt (sha256 114fd5d18bf8086d5d59ebec195a3bcdb345faa82dd324859f23b4cc0a8ec41f)
+exit 1

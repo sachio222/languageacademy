@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "la-review-record@1",
+  "title": "Signed review record",
+  "description": "One reviewer's record of one review: who reviewed (by role and qualification; personal details only when the reviewer chooses to give them), when, which commit, the sha256 of each file reviewed at that commit, each finding with its resolution, and a verdict. A record is kept for good; review/check-records.mjs says whether it can still be cited (every file it lists is unchanged). Saved as review/records/<lang>/<YYYY-MM-DD>-<label>.json, or review/records/shared/ for a review of the tools.",
+  "type": "object",
+  "required": ["schema", "reviewer", "date", "commit", "scope", "files", "findings", "verdict", "signed"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": { "const": "la-review-record@1" },
+    "reviewer": {
+      "type": "object",
+      "required": ["role", "qualification"],
+      "additionalProperties": false,
+      "properties": {
+        "role": {
+          "enum": ["native-speaker", "outside-model", "outside-engineer", "team-model"],
+          "description": "native-speaker: a native speaker of the language reviewed, with a qualification such as teacher or translator. outside-model: a model from outside the team, run by the team or by the reviewer. outside-engineer: a software engineer outside the team. team-model: the team's own model reviewing its own work; such a record is kept but never marks a pack file reviewed."
+        },
+        "qualification": { "type": "string", "minLength": 3, "description": "Why this reviewer can judge what they checked: 'native speaker of Bokmål from Bergen, upper-secondary teacher', or a model's provider and version." },
+        "model": { "type": "string", "minLength": 1, "description": "For a model: provider, model name and version, exactly as run." },
+        "name": { "type": "string", "minLength": 1, "description": "Optional. Only when the reviewer chooses to give it." },
+        "contact": { "type": "string", "minLength": 1, "description": "Optional. Only when the reviewer chooses to give it." }
+      }
+    },
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$", "description": "The full hash of the commit the reviewer checked out." },
+    "scope": { "type": "string", "minLength": 3, "description": "What was reviewed, in one or two sentences: 'genders and forms of every word Norwegian Unit 1 teaches'." },
+    "files": {
+      "type": "array",
+      "description": "Each file reviewed, with its sha256 at the commit. A file whose current sha256 differs makes the record stale.",
+      "items": {
+        "type": "object",
+        "required": ["path", "sha256", "checked"],
+        "additionalProperties": false,
+        "properties": {
+          "path": { "type": "string", "pattern": "^[^/].*[^/]$", "description": "Relative to the repository root." },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "checked": { "enum": ["all", "sample", "listed lines"], "description": "all: every item in the file; sample: a sample, described in note; listed lines: only the checklist lines the record lists." },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "commands": {
+      "type": "array",
+      "description": "Optional: each command the reviewer reran, with the sha256 of its output.",
+      "items": {
+        "type": "object",
+        "required": ["command", "exit", "outputSha256"],
+        "additionalProperties": false,
+        "properties": {
+          "command": { "type": "string", "minLength": 1 },
+          "exit": { "type": "integer" },
+          "outputSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+        }
+      }
+    },
+    "checklist": {
+      "type": "array",
+      "description": "Optional: the native-speaker checklist lines answered, by their id (N1, N2 ... in review/native-checklist-<lang>.md). A line not listed was not checked.",
+      "items": {
+        "type": "object",
+        "required": ["id", "answer"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "answer": { "enum": ["yes", "no", "fix", "not checked"] },
+          "fix": { "type": "string" }
+        }
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "where", "evidence", "resolution"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "file": { "type": "string", "description": "The file the finding is about, as listed under files." },
+          "where": { "type": "string", "minLength": 1, "description": "Lesson, example, word or line." },
+          "rule": { "type": "string", "description": "The rule of the method or of the language the finding is about." },
+          "class": { "type": "string", "description": "Optional: the failure class, as model-review.md names them." },
+          "evidence": { "type": "string", "minLength": 1 },
+          "severity": { "enum": ["blocks", "fix", "note"] },
+          "resolution": {
+            "type": "object",
+            "required": ["status"],
+            "additionalProperties": false,
+            "properties": {
+              "status": { "enum": ["open", "fixed", "no-change", "disputed"], "description": "open: not yet acted on. fixed: changed, with the commit. no-change: the team keeps it, with the reason. disputed: the team and the reviewer disagree; it blocks 'reviewed' like open." },
+              "commit": { "type": "string", "pattern": "^[0-9a-f]{7,40}$" },
+              "note": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "verdict": { "type": "string", "minLength": 3 },
+    "signed": {
+      "type": "object",
+      "required": ["by", "statement"],
+      "additionalProperties": false,
+      "properties": {
+        "by": { "type": "string", "minLength": 3 },
+        "statement": { "type": "string", "minLength": 10 },
+        "signature": { "type": "string", "description": "Optional: a detached signature over the record without this field, or the hash of a signed commit that adds the record." }
+      }
+    }
+  }
+}

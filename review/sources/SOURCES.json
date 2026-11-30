@@ -1,0 +1,60 @@
+{
+  "schema": "la-review-sources@1",
+  "about": "Snapshots of the planning notes, copied into the repository so a reviewer can read them here. \"from\" is the path in the team's planning notes, which are not in this repository. node review/sources.mjs checks each snapshot against its sha256.",
+  "files": [
+    {
+      "name": "PLANNING-METHOD.md",
+      "from": "projects/product/curriculum/research/course-plan/unit-plans/PLANNING-METHOD.md",
+      "what": "The method: how a course is planned, how a plan is scored (S and J), and the rules every lesson follows.",
+      "sha256": "5cffe74a740cc6957bfb353f5ce11a4cd224bd3eea59a892389c3c0af39676ae"
+    },
+    {
+      "name": "WORKED-EXAMPLES.md",
+      "from": "projects/product/curriculum/research/course-plan/unit-plans/WORKED-EXAMPLES.md",
+      "what": "How French Units 3 and 4 were planned, with the cause of each lesson and the loop every unit goes through.",
+      "sha256": "edf443f49032394e9ee17f3b7cd7d27511da6b1cca5bb7770f9e9da4c859ce89"
+    },
+    {
+      "name": "fr-units-1-12.md",
+      "from": "projects/product/curriculum/research/course-plan/unit-plans/units-1-12.md",
+      "what": "French Units 1 to 12 as planned and written up: every lesson, its words, the cause of its place, its example sentences and culture notes.",
+      "sha256": "6fe359a9ab996773681b36adb4c923c8a7a76dd6a410faa29ddc7853ae951823"
+    },
+    {
+      "name": "fr-units-13-15.md",
+      "from": "projects/product/curriculum/research/course-plan/unit-plans/units-13-on.md",
+      "what": "French Units 13 to 15, written up the same way.",
+      "sha256": "b2dc9a166aaae11303cc0e1dc3cc7da079954360a8100a6d0b383641b16b5c87"
+    },
+    {
+      "name": "fr-predictions.md",
+      "from": "projects/product/curriculum/research/course-plan/unit-plans/accept/predictions.md",
+      "what": "The French record: every prediction written before a run, its result, and every review (\"drill\") of a unit.",
+      "sha256": "c7f9a2f774fc933921b3fa5d7fa1827dfae4ed21395e042c7bf198de7f202426"
+    },
+    {
+      "name": "nb-unit-1.md",
+      "from": "projects/product/curriculum/research/course-plan/unit-plans/pilots/norwegian-unit-1.md",
+      "what": "Norwegian Unit 1 as planned and written up, with its sentence counts and its own native-speaker list.",
+      "sha256": "c96e2e3a8140be5a05fd7100ad1136d03e0dea4c87b9e5c9c79a07256ecf7b4c"
+    },
+    {
+      "name": "any-language-design.md",
+      "from": "notes/plans/2026-11-29-any-language-pipeline.md",
+      "what": "The design for running the tools on any language: the language pack, hard cases, contracts and proof table, build stages, and what each stage proved.",
+      "sha256": "854e84dca49dc057d2f02fe1d6eda1ab4462f7dbce9734aa7b867da85e8dd61e"
+    },
+    {
+      "name": "failure-classes.md",
+      "from": "agents/skills/plan-language-course/references/failure-classes.md",
+      "what": "Each kind of planning error found so far, how to spot it, how to check for it, and the case behind it.",
+      "sha256": "50d7cdfee5b46a2d20eed873bd9581e63c91495bcb13aa4b88744b0d330e6dd1"
+    },
+    {
+      "name": "plan-language-course-SKILL.md",
+      "from": "agents/skills/plan-language-course/SKILL.md",
+      "what": "The procedure the team's model follows to plan, review and present a unit.",
+      "sha256": "fbdf0c87578a4588996d3e9f77e81511fd6220b503aef0e36cb727430b6914d6"
+    }
+  ]
+}
