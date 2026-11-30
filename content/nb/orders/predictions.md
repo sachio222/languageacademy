@@ -403,3 +403,182 @@ The one miss is the same in both units: the book order fed in as the plan no lon
 **Conclusion.** No reordering of Unit 2's lessons passes, and the order the method gives is the order already scored. A version B with no teaching cause would be a change made to pass, which the method does not allow, so none was made. The part that would have to change is Unit 1's span: the plan teaches *skal*, the object pronouns and the infinitive frames after the whole of Unit 1, where LearnNoW teaches them in its first three and sixth chapters. That is a question about Unit 1, which Jake approved; it goes to him with these numbers through the reviewer.
 
 The verdict does not rest on the new pattern moves a reviewer may question (*liker å*, *pleier å* and *har lyst til å* at chapter 6, *fordi* at chapter 8, *i dag* and *på* with a day at chapter 10, *hvor mange* at chapter 1): the earlier probe, which moved only the six Unit 2 patterns and placed *fordi* at chapter 11, also gave 0.95 on this variant.
+
+## Version B of Units 1 and 2: the planning rule, written before any planning (2026-11-30, 11:06 UTC)
+
+Version A stays on record unchanged: `unit1.json`, `unit2.json` and both write-ups. Version B is a second order of the same lessons, made by the one rule below. When this was written, no lesson had been ordered, no gain counted and no example checked for version B.
+
+**The rule.** Version B orders lessons by the largest gain per study minute, where the minutes are the worst case across the four cost variants.
+
+How the rule is applied:
+
+- **Lessons.** The lessons of version A's Units 1 and 2 as A writes them: the same words, forms, patterns and examples.
+- **Each step.** Every remaining lesson is tried next, and the one with the largest gain in S per worst-case minute goes next. S is counted by the run's slot rules (S = VP × (1 + K) + F, the 101 cognates known from the start) with the hand count that reproduced both recorded runs (scratchpad `nbbase/hc/sim.py`). Ties go to version A's order.
+- **Worst-case minutes.** A lesson's minutes under each of the four variants the run prints: as fitted (19.8 a lesson, 1.25 a word or form, 2.63 a pattern); no fixed lesson cost (0, 3.04, 7.54, the cost grid fitted through zero); no reading, practice or exam time (as fitted, for a lesson); forms free (as fitted, forms at 0). The largest of the four is the lesson's minutes; for a lesson it is the larger of the first two. The 25.0 minutes of a reading, practice set and exam fall on every tenth teaching lesson, whatever lesson stands there, so they belong to no lesson.
+- **What must come first.** A lesson can go next only when every pattern its patterns need is taught by then. A word its patterns need that a later lesson or a reading's table teaches (*å* and *til* for *har lyst til å*) moves into it, so the frame is taught whole.
+- **Guides** add nothing to S and are not ranked. Each stays beside what it explains: the noun-forms guide (2.3) right after the definite plural, and the verb-second guide (1.14) right after the lesson that puts a time word first (1.11), the last word-order rule it gathers.
+- **Units.** Unit 1 keeps version A's number of teaching lessons, eleven with the warm-up, and Unit 2 takes the other fourteen. A guide goes with the lesson before it. Reading 1, its practice set and its exam end Unit 1; Reading 2, its practice set and its exam end Unit 2.
+- **Examples.** A moved lesson keeps its examples. An example or reading line that uses a word not taught by then is rewritten with taught words, keeping its sense where it can, or the word joins the reading's table (at most ten words). The write-up lists each change.
+- **Scoring.** The rule reads the plan's own S and costs, never the book order, the app order or J. Version B is scored once per unit under the second freeze in `FREEZE.md`. If it fails, the cause is traced backward from the saved numbers, and no version C is made in this pass.
+
+Limits that still bind:
+
+- Lesson 1.1, the warm-up, stays first and unchanged.
+- Lessons 1.2 to 1.5 keep the order Jake approved on 2026-11-29 as the start of the course (`pilots/norwegian-lessons-1-5.md`), with the guides 1.4 and 1.6 where they are; the rule starts after Lesson 1.6.
+- Jake's rulings: teach *en*, *ei* and *et*; cognates are words the learner recognises by ear.
+- Every word and pattern of Units 1 and 2 stays in the two units, unless the rule moves one between them.
+- The readings stay.
+- Each lesson takes at most 35 first-pass minutes.
+
+## Version B: the order the rule gave, and predictions written before the runs (2026-11-30, 11:14 UTC)
+
+### The order
+
+The rule was applied by `greedyB.py` (scratchpad `nbB/`, on the hand count of `nbbase/hc/`); its output is in `nbB/greedyB.out`. Lessons 1.1 to 1.6 stay as they are. Then, step by step (A's lesson, gain in S, worst-case minutes and the variant that sets them, gain a minute, runner-up):
+
+| Step | A lesson | Gain in S | Worst-case minutes | Gain a minute | Runner-up |
+|---|---|---|---|---|---|
+| 1 | 1.7 plurals | 8,060 | 37.9 (no fixed cost) | 213 | 1.9 (168) |
+| 2 | 2.1 *pleier å*, *har lyst til å* | 9,293 | 39.4 (no fixed cost) | 236 | 1.8 (178) |
+| 3 | 1.9 definite | 12,759 | 48.5 (no fixed cost) | 263 | 1.10 (226) |
+| 4 | 1.10 everyday verbs, *liker å* | 14,891 | 44.0 (no fixed cost) | 339 | 2.2 (334) |
+| 5 | 2.2 definite plural | 17,612 | 37.9 (no fixed cost) | 465 | 1.8 (355) |
+| 6 | 1.8 *kan*, *vil* | 27,928 | 59.1 (no fixed cost) | 473 | 2.5 (453) |
+| 7 | 2.5 *skal* | 20,179 | 37.9 (no fixed cost) | 532 | 2.4 (491) |
+| 8 | 2.4 possessives | 29,600 | 50.1 (no fixed cost) | 591 | 1.11 (542) |
+| 9 | 1.11 *må*, time word first | 28,845 | 45.5 (no fixed cost) | 635 | 2.6 (528) |
+| 10 | 2.6 travel verbs | 20,264 | 32.3 (as fitted) | 627 | 2.8 (520) |
+| 11 | 2.8 *lage* | 22,115 | 39.5 (no fixed cost) | 560 | 2.7 (541) |
+| 12 | 2.7 *hete* | 25,470 | 45.6 (no fixed cost) | 559 | 2.9 (549) |
+| 13 | 2.9 object pronouns | 22,278 | 36.3 (no fixed cost) | 613 | 2.11 (558) |
+| 14 | 2.11 days | 19,754 | 32.4 (as fitted) | 609 | 2.10 (566) |
+| 15 | 2.10 visiting | 19,528 | 32.3 (as fitted) | 605 | 2.12 (412) |
+| 16 | 2.12 winter | 18,614 | 42.5 (no fixed cost) | 438 | 1.12 (436) |
+| 17 | 1.12 adjectives | 20,406 | 45.5 (no fixed cost) | 449 | 2.13 (261) |
+| 18 | 2.13 *gjøre* | 7,524 | 27.3 (as fitted) | 276 | 2.14 (252) |
+| 19 | 2.14 *vite* | 6,924 | 27.4 (as fitted) | 252 | 2.15 (224) |
+| 20 | 2.15 *bli* | 8,838 | 39.4 (no fixed cost) | 224 | 1.13 (82) |
+| 21 | 1.13 numbers | 3,182 | 37.9 (no fixed cost) | 84 | |
+
+The two guides follow their lessons (2.3 after 2.2, 1.14 after 1.11). The frame of step 2 pulls *til* out of Reading 1's table and *å* out of Lesson 1.10. Unit 1 takes the first eleven teaching lessons, so version B's units are:
+
+- Unit 1: A's 1.1 to 1.7, then 2.1, 1.9, 1.10, 2.2, the guide 2.3, 1.8 and 2.5 (B 1.1 to 1.14), Reading 1, practice set, exam.
+- Unit 2: A's 2.4, 1.11, the guide 1.14, 2.6, 2.8, 2.7, 2.9, 2.11, 2.10, 2.12, 1.12, 2.13, 2.14, 2.15, 1.13 (B 2.1 to 2.15), Reading 2, practice set, exam.
+
+Order files: `unit1.B.json` (Unit 1) and `unit2.B.json` (Units 1 and 2), written by `nbB/genB.py`; each lesson names its A lesson in `fromA`. Every one of the 358 spellings and every pattern of A is in B, in the same lessons except *til* and *å*. 50 example lines and 9 of Reading 1's 14 lines were rewritten (`nbB/fixesB.json`), and 3 example lines dropped, because they used a word, a form or a word order B has not taught by then. A word check of every line (`nbB/checkB.py`, the audit's rule written out) finds 0 words not known by their lesson, and a scan for the time-word-first order and adjective *-t* forms before their lessons (`nbB/scanB.py`) finds none.
+
+### How the numbers were counted
+
+`nbB/predictB.py` runs the hand count of `nbbase/hc/` (`sim.py`, `control.py`, the variants of `variants.py`) on another order file; it calls none of the run's scoring code. On `unit2.json` it gives version A's recorded predictions exactly (Unit 1: 29,029 against 16,554; Unit 2: 138,214 against 97,705, no fixed lesson cost 0.918). Outputs: `nbB/predictB.out`, `nbB/chainB1.out`.
+
+### Unit 1, version B (`unit1.B.json`, 1)
+
+The item set changes: B's Unit 1 lists the words and patterns of A's 2.1, 2.2 and 2.5, so the run's items are 104 words, 24 patterns and 39 forms (A: 89, 20, 35). The core list `nb-A1.json` still holds every item of A's Unit 1, so *må*, the time word first, the adjectives and the numbers stay in the item set, and B teaches them only in Unit 2.
+
+| Measure | Prediction |
+|---|---|
+| Hours to the end of Unit 1 | 7.9 (472.8 minutes) |
+| S, VP, K, F at the end | 118,994; 400, 296, 194 |
+| S at 2.5 / 5 / 7.5 / 10 h | plan 279 / 38,382 / 98,813 / 118,994; book 18 / 15,652 / 59,746 / 127,264 |
+| J of the plan; of the book order; plan ÷ book | 30,683; 17,274; 1.78 |
+| J of the app order | 28,276 (1.09) |
+| Sensitivity variants (plan ÷ book) | as fitted 1.78, faster; **no fixed lesson cost 0.83, slower** (window 9.38 h, 30,466 against 36,792); no reading, practice or exam time 1.64, faster; forms free 2.17, faster |
+| Size check | pass: longest 1.3 at 35; B 1.8 (A 2.1 with *til* and *å*) 28, B 1.10 (A 1.10 less *å*) 31 |
+| Order problems; words in the graph; warm-up | plan 0, pass; pass; pass |
+| Book order as the plan | fails, J about equal to the book's (14,774 both by the hand count; the run's control reads three homograph forms differently, so a gap of about 1% is expected, as in A) |
+| Random order, seed 1 | fails, 5,988 against 15,063 (0.40) |
+| Verdict | **FAIL**, on "every sensitivity variant faster than the book order" alone |
+
+Why, by the chain on the hand count (`chainB1.out`): with no fixed lesson cost, B's Unit 1 window is 9.38 hours and the plan falls 59,324 sentence-hours short, 57,545 of them after 6 hours. The book order teaches *kan* and *vil* at 3.8 hours, *må* at 4.1 and *skal* at 5.6; B teaches *kan* and *vil* at 8.7 and *skal* at 9.3, and *må* not in Unit 1. The rule put *kan* and *vil* sixth: their lesson charges twelve spellings and three patterns (the headwords *kunne* and *ville* and the chunk *i dag* among them), 59.1 minutes at the worst case, the most of any lesson.
+
+### Unit 2, version B (`unit2.B.json`, 2)
+
+The item set, the outside orders and the controls are those of A's Unit 2 run: the same 187 words, 31 patterns and 76 forms, and the same total minutes, so the window is the same 16.6 hours and the controls the same numbers.
+
+| Measure | Prediction |
+|---|---|
+| Hours to the end of Unit 2 | 16.6 (995.3 minutes) |
+| S, VP, K, F at the end | 376,790; 636, 591, 278 |
+| S at 10 / 20 h | plan 197,703 / 376,790; book 106,206 / 376,790 |
+| J of the plan; of the book order; plan ÷ book | 152,864; 97,752 as recorded for A (hand count 97,705); 1.56 |
+| J of the app order; level order | 119,145 (1.28); 122,136 (1.25), both as recorded for A |
+| Sensitivity variants (plan ÷ book) | as fitted 1.56; **no fixed lesson cost 1.035** (144,811 against 139,933), the least sure; no reading, practice or exam time 1.53; forms free 1.70: all faster |
+| Size check | pass: longest 1.3 at 35; Unit 2 longest 33 (B 2.1, 2.6, 2.10) |
+| Order problems; words in the graph; warm-up | plan 0, pass; pass; pass |
+| Book order as the plan | fails: 93,297 against 93,859, as recorded for A |
+| Random order, seed 1 | fails: 72,100 against 85,131, as recorded for A |
+| Verdict | **PASS** |
+
+### Audit and record (predicted)
+
+- `audit.mjs nb unit1.B.json 1`: Reading 1, 14 lines, 0 words not known; at least 14 of the 19 patterns listed by then shown; examples of Unit 1, 0 not known.
+- `audit.mjs nb unit2.B.json 2`: Reading 2 as in A (22 lines, 273 words, 0 not known, 28 of 31 patterns); examples of Units 1 and 2, 310 lines, 0 not known.
+- After `runs.json` lists both B runs: `verify nb --record`, then `verify nb`: REPRODUCED, 4 runs; A's two records unchanged.
+
+## Version B: results (each unit run once at 11:14 UTC, after `freeze-check.mjs` printed `freeze ok: 24 files match FREEZE.md`; output kept in scratchpad `nbB/run-u1.txt` and `run-u2.txt`, recorded in `EXPECTED.txt`)
+
+```
+ACCEPTANCE Unit 1: FAIL   (content/nb/orders/unit1.B.json; reference: book order, no written course; cf = 1.25; c0 19.8, cw 1.25, cp 2.63, 25.0 min every 10)
+  pass  J over the first 7.9 h (to the end of Unit 1) beats the book order: 30686 vs 17289
+  FAIL  every sensitivity variant faster than the book order: as fitted: faster; no fixed lesson cost: SLOWER; no reading, practice, exam time: faster; forms free (cf = 0): faster
+  pass  no lesson over 35 first-pass minutes: none (longest 1.3, 35 min)
+  pass  order problems not above the book order: 0 vs 8
+  pass  every listed word in the graph: 0 not found
+  pass  the first lesson teaches only warm-up words: yes
+  pass  negative controls fail: book order as the plan FAIL (J 14844 vs 14926); random order, seed 1 FAIL (J 5973 vs 15225)
+  end of Unit 1: plan 7.9 h, S 118994, VP 400, K 296, F 194 | book at the same hours: S 69854, VP 262, K 265, F 162
+  plan 30686, book 17289 (1.77), duolingo 28298 (1.08), level 16356 (1.88)
+  S by study hours 2.5 / 5 / 7.5 / 10: plan 279 / 38382 / 98813 / 143116; book 18 / 15652 / 59746 / 127264
+
+ACCEPTANCE Unit 2: PASS   (content/nb/orders/unit2.B.json; same costs)
+  pass  J over the first 16.6 h (to the end of Unit 2) beats the book order: 152863 vs 97752
+  pass  every sensitivity variant faster than the book order: as fitted: faster; no fixed lesson cost: faster; no reading, practice, exam time: faster; forms free (cf = 0): faster
+  pass  no lesson over 35 first-pass minutes: none (longest 1.3, 35 min)
+  pass  order problems not above the book order: 0 vs 9
+  pass  every listed word in the graph: 0 not found
+  pass  the first lesson teaches only warm-up words: yes
+  pass  negative controls fail: book order as the plan FAIL (J 93297 vs 93859); random order, seed 1 FAIL (J 72100 vs 85131)
+  end of Unit 2: plan 16.6 h, S 376790, VP 636, K 591, F 278 | book at the same hours: S 317602, 160 words, VP 636, K 498, F 238
+  plan 152863, book 97752 (1.56), duolingo 119145 (1.28), level 122136 (1.25)
+  S by study hours 10 / 20: plan 197703 / 376790; book 106206 / 376790
+```
+
+| Measure | Predicted | Run | Score |
+|---|---|---|---|
+| Unit 1: hours; S, VP, K, F | 7.9; 118,994, 400, 296, 194 | the same | HIT |
+| Unit 1: J plan; book; plan ÷ book | 30,683; 17,274; 1.78 | 30,686; 17,289; 1.77 | HIT |
+| Unit 1: app | 28,276 | 28,298 | HIT |
+| Unit 1: S at 2.5 / 5 / 7.5 h, plan and book; book at 10 h | as predicted | the same | HIT |
+| Unit 1: plan S at 10 h | 118,994 | 143,116 | MISS: the hand count stops at the end of Unit 1; the run goes on to teach the rest of the item set in the level-by-level order. No J or verdict uses it (every window ends by 9.4 h) |
+| Unit 1: sensitivity variants | no fixed lesson cost slower (0.83), the rest faster | the same (the run prints no ratio) | HIT |
+| Unit 1: size, order problems, words, warm-up | pass (1.3 at 35; B 1.8 at 28, B 1.10 at 31), plan 0 | the same; 0 vs 8 | HIT |
+| Unit 1: book order as the plan | fails, J about equal, gap about 1% | fails, 14,844 against 14,926 (0.5%) | HIT |
+| Unit 1: random order, seed 1 | fails, 5,988 against 15,063 | fails, 5,973 against 15,225 | HIT |
+| Unit 1: verdict | FAIL on the sensitivity check alone | FAIL on the sensitivity check alone | HIT |
+| Unit 2: hours; S, VP, K, F | 16.6; 376,790, 636, 591, 278 | the same | HIT |
+| Unit 2: J plan; book; plan ÷ book | 152,864; 97,752; 1.56 | 152,863; 97,752; 1.56 | HIT |
+| Unit 2: app; level | 119,145; 122,136 | the same | HIT |
+| Unit 2: S at 10 / 20 h | plan 197,703 / 376,790; book 106,206 / 376,790 | the same | HIT |
+| Unit 2: sensitivity variants | all faster, no fixed lesson cost the least sure (1.035) | all faster | HIT |
+| Unit 2: size, order problems, words, warm-up | pass, plan 0 | pass, 0 vs 9 | HIT |
+| Unit 2: controls | 93,297 against 93,859; 72,100 against 85,131 | the same | HIT |
+| Unit 2: verdict | PASS | PASS | HIT |
+
+### Audit and record
+
+- `audit.mjs nb unit1.B.json 1`: Reading 1, 14 lines and 165 words, 0 not known; it shows 17 of the 19 patterns listed by then (not shown: the present paradigm, which has no detector, and *pleier å*); examples of Unit 1, 122 lines, 0 not known. HIT (predicted 0 not known and at least 14 of 19).
+- `audit.mjs nb unit2.B.json 2`: Reading 2, 22 lines and 273 words, 0 not known, 28 of 31 patterns; examples of Units 1 and 2, 310 lines and 1,878 words, 0 not known. HIT.
+- `runs.json` lists `unit1.B.json 1` and `unit2.B.json 2` after A's two runs. `verify.mjs nb --record`, then `verify.mjs nb`: `REPRODUCED: all 4 runs match EXPECTED.txt`. A's 22 recorded lines are unchanged (the diff of `EXPECTED.txt` only adds lines). HIT.
+- `review/make-checklist.mjs nb` reads the last run in `runs.json`, so it now takes `unit2.B.json`. `--write` regenerated `review/native-checklist-nb.md` (3,723 lines to check), and `--check` prints in step. The English for its sentences still comes only from the Unit 1 write-up snapshot (`review/sources/nb-unit-1.md`), so B's rewritten lines and every Unit 2 line carry no English there; the write-ups have it.
+- `node --test content/nb/orders/*.test.mjs` (11 pass) and `node --test review/test/*.test.mjs` (20 pass).
+
+### Why B's Unit 1 fails "no fixed lesson cost": the backward chain (on the hand count, which matched every printed number above to within 1.1%)
+
+1. **Outcome.** With no fixed cost a lesson, B's Unit 1 window is 9.38 hours. J is 30,466 for the plan and 36,792 for the book order, 0.83. The plan is 59,324 sentence-hours short.
+2. **Where.** 57,545 of them (97%) build up after 6 hours: 21,022 from 6 to 8 hours and 36,523 from 8 hours to the end.
+3. **Why there.** At 8 hours the book order has 347 verb phrases against the plan's 259, at 9 hours 406 against 351. Under this variant the book teaches *kan* and *vil* at 3.8 hours, *må* at 4.1 and *skal* at 5.6. B teaches *pleier å* and *har lyst til å* at 4.9, *liker å* at 6.5, *kan* and *vil* at 8.7, *skal* at 9.3, and *må* only in Unit 2.
+4. **Why *kan* and *vil* come late.** The rule ranked their lesson sixth. It charges twelve spellings (*kan*, *vil* and their headwords *kunne*, *ville* among them) and three patterns, one of them the chunk *i dag*, which adds no sentence. At the worst case that is 59.1 minutes, the most of any lesson, so its gain a minute (178 at step 2, 355 at step 5) stayed below the frames, the definite forms and the definite plural until step 6.
+5. **Why the comparison is harder than for A's Unit 1.** B's Unit 1 lists A's 2.1, 2.2 and 2.5, so the run's item set for Unit 1 now holds *skal*, *pleier å*, *har lyst til å* and the definite plural, which LearnNoW teaches in its chapters 3 and 6. Under this variant the book order's J over Unit 1 rises from 24,361 (A's item set, window 9.71 h) to 36,792. The core list `nb-A1.json` also keeps *må*, the time word first, the adjectives and the numbers in Unit 1's item set, and the book teaches *må* at 4.1 hours, while B teaches them in Unit 2.
+6. **What the learner gets.** Counted on one item set, B is ahead of A at every point (`nbB/abB.py`, a hand count made after the runs, not predicted): J over the first 9.38 hours with no fixed lesson cost is 30,484 for B and 26,532 for A (1.15); at the ends of A's and B's Units 1 and 2 under all four variants, B's J is 1.09 to 1.18 times A's.
+
+What the chain finds: B's Unit 1 fails because the rule puts the *kan* and *vil* lesson after four cheaper lessons, and because moving A's 2.1, 2.2 and 2.5 into Unit 1 brings their textbook chapters into Unit 1's comparison. To tie, the plan would need an average S 6,326 higher over the 9.38 hours, nearly all of it after 6 hours. No version C was made; the rule allows none in this pass.

@@ -20,3 +20,25 @@ ACCEPTANCE Unit 2: FAIL   (json; reference: book order, no written course; cf = 
   book     97752 / 282640 / 329715   plan ÷ this: 1.41 / 1.05 / 1.02
   duolingo 119145 / 290791 / 333790   plan ÷ this: 1.16 / 1.02 / 1.01
   level    122136 / 292361 / 334576   plan ÷ this: 1.13 / 1.02 / 1.01
+## unit1.B.json 1
+ACCEPTANCE Unit 1: FAIL   (json; reference: book order, no written course; cf = 1.25; c0 19.8, cw 1.25, cp 2.63, 25.0 min every 10)
+  pass  J over the first 7.9 h (to the end of Unit 1) beats the book order: 30686 vs 17289
+  pass  J over the first 50 h (judged once the plan reaches 50 h): not yet: plan ends at 7.9 h
+  pass  J over the first 100 h (judged once the plan reaches 100 h): not yet: plan ends at 7.9 h
+  pass  no lesson over 35 first-pass minutes: none (longest 1.3, 35 min)
+  pass  negative controls fail: book order as the plan FAIL (J 14844 vs 14926); random order, seed 1 FAIL (J 5973 vs 15225)
+  plan     30686 / 124886 / 134001   plan ÷ this: 1.00 / 1.00 / 1.00
+  book     17289 / 121455 / 132285   plan ÷ this: 1.77 / 1.03 / 1.01
+  duolingo 28298 / 124266 / 133691   plan ÷ this: 1.08 / 1.00 / 1.00
+  level    16356 / 122248 / 132682   plan ÷ this: 1.88 / 1.02 / 1.01
+## unit2.B.json 2
+ACCEPTANCE Unit 2: PASS   (json; reference: book order, no written course; cf = 1.25; c0 19.8, cw 1.25, cp 2.63, 25.0 min every 10)
+  pass  J over the first 16.6 h (to the end of Unit 2) beats the book order: 152863 vs 97752
+  pass  J over the first 50 h (judged once the plan reaches 50 h): not yet: plan ends at 16.6 h
+  pass  J over the first 100 h (judged once the plan reaches 100 h): not yet: plan ends at 16.6 h
+  pass  no lesson over 35 first-pass minutes: none (longest 1.3, 35 min)
+  pass  negative controls fail: book order as the plan FAIL (J 93297 vs 93859); random order, seed 1 FAIL (J 72100 vs 85131)
+  plan     152863 / 302549 / 339669   plan ÷ this: 1.00 / 1.00 / 1.00
+  book     97752 / 282640 / 329715   plan ÷ this: 1.56 / 1.07 / 1.03
+  duolingo 119145 / 290791 / 333790   plan ÷ this: 1.28 / 1.04 / 1.02
+  level    122136 / 292361 / 334576   plan ÷ this: 1.25 / 1.03 / 1.02
