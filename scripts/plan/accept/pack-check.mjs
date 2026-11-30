@@ -164,6 +164,16 @@ export async function checkPack({ repoRoot, lang, native: nativeArg, frequencyDi
       if (m?.quote === null && text(m?.at)) notes.push(`${file}: move ${i} (${m.pattern}) has no quote; at: ${m.at}`);
       else if (!text(m?.quote)) bad(file, `move ${i} (${m?.pattern}): needs a quote, the source's own words for the item`);
     });
+    // Optional word moves, from the source's own word lists: each names a headword, a unit of its level, the
+    // source's row as printed (quote) and where the source lists it (at).
+    if (b.words !== undefined && !Array.isArray(b.words)) bad(file, 'words must be a list of { id, level, unit, quote, at }');
+    (Array.isArray(b.words) ? b.words : []).forEach((m, i) => {
+      const units = b.levels?.[m?.level]?.units;
+      if (!Number.isInteger(units) || units < 1) bad(file, `word ${i} (${m?.id}): level ${m?.level} has no unit count`);
+      else if (!(Number.isInteger(m.unit) && m.unit >= 1 && m.unit <= units)) bad(file, `word ${i} (${m?.id}): unit ${m?.unit} is outside 1 to ${units}`);
+      if (!text(m?.quote)) bad(file, `word ${i} (${m?.id}): needs a quote, the source's row as printed`);
+      if (!text(m?.at)) bad(file, `word ${i} (${m?.id}): needs at, where the source lists the word`);
+    });
   }
   for (const key of ['exponents', 'reading-limits']) if (has(key)) list(key, { empty: true });
   for (const key of ['level-A1', 'level-A2', 'level-B1']) {
@@ -315,6 +325,7 @@ export async function checkPack({ repoRoot, lang, native: nativeArg, frequencyDi
       if (el && !cxIds.has(el)) bad(P('settings'), `regularForms.elision names ${el}, which is no pattern of the graph`);
     }
     for (const key of ['book', 'app']) if (has(key)) for (const m of get(key).moves ?? []) if (!cxIds.has(m?.pattern)) bad(P(key), `a move names ${m?.pattern}, which is no pattern of the graph`);
+    for (const key of ['book', 'app']) if (has(key) && Array.isArray(get(key).words)) for (const m of get(key).words) if (!hwIds.has(m?.id)) bad(P(key), `a word move names ${m?.id}, which is no headword of the graph`);
     // fallbacks
     if (has('fallbacks')) for (const part of ['kept', 'unreadable']) for (const [s, e] of Object.entries(get('fallbacks')[part] ?? {})) for (const id of e?.ids ?? []) if (!hwIds.has(id)) bad(P('fallbacks'), `${part} ${s} names ${id}, which is no headword`);
     // script: every character of every spelling is listed

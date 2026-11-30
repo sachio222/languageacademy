@@ -1,5 +1,5 @@
-// Inflection rules of Norwegian Bokmål for the word builder (scripts/graph/add-words.mjs, run for nb through
-// build-words.mjs): which paradigms a new word takes, and the spellings no paradigm builds, as [cell, spelling] pairs.
+// Inflection rules of Norwegian Bokmål for the word builder (scripts/graph/add-words.mjs, `pnpm graph:add-words nb`):
+// which paradigms a new word takes, and the spellings no paradigm builds, as [cell, spelling] pairs.
 //   verb        the present paradigm (infinitive + -r) unless the word list gives a present form of its own (være er,
 //               kunne kan), and the past class the word list names in `class` (et, te, dde); a strong or irregular
 //               verb gives its past in `forms`

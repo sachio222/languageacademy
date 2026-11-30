@@ -5,7 +5,7 @@
 //
 // A word-list entry:
 //   lemma, pos, level, gloss   required; level is A1 to C2
-//   gender                     nouns only: m, f or m/f (one form for both)
+//   gender                     nouns only: m, f, m/f (one form for both) or n (neuter, as Norwegian et)
 //   register                   spoken (said, seldom written) or slang; left out for neutral words
 //   use                        recognize: the learner reads and hears the word but is never asked to produce it
 //   class                      an inflection class the language's rules know (French: ir, re, double)
@@ -25,19 +25,28 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { fold } from './fold.mjs';
-import { defaultLanguage } from './language.mjs';
+import { defaultLanguage, language, moduleFile } from './language.mjs';
 import { LEVELS } from './levels-data.mjs';
 import { writeSortedJson } from './write-json.mjs';
 
 export const REGISTERS = ['spoken', 'slang'];
 export const USES = ['recognize'];
-const GENDERS = ['m', 'f', 'm/f'];
+const GENDERS = ['m', 'f', 'm/f', 'n'];
 const FIELDS = new Set(['lemma', 'pos', 'level', 'gloss', 'gender', 'register', 'use', 'class', 'like', 'paradigms', 'forms', 'id', 'source']);
 const DEFAULT_SOURCE = 'agent: judgment';
 
-// A lemma's ID key, the same rule in every language so IDs stay plain: folded, spaces and apostrophes as hyphens.
-export const keyOf = (lemma) => fold(lemma).replace(/[\s']+/g, '-');
-export const idOf = (lang, entry) => entry.id ?? `${lang}:lex:${keyOf(entry.lemma)}`;
+// A lemma's ID key, the same rule in every language so IDs stay plain: folded with the language's own fold
+// (scripts/graph/<lang>/language.mjs, or the shared fold for a language with no module there), spaces and apostrophes
+// as hyphens. A language's fold keeps the letters it keeps apart: Norwegian keeps æ, ø and å, so skål and skal get two
+// IDs; French folds every accent away, as the shared fold does.
+const idFolds = new Map();
+export function idFold(lang) {
+  if (!lang) return fold;
+  if (!idFolds.has(lang)) idFolds.set(lang, existsSync(moduleFile(lang)) ? language(lang).fold : fold);
+  return idFolds.get(lang);
+}
+export const keyOf = (lemma, lang) => idFold(lang)(lemma).replace(/[\s']+/g, '-');
+export const idOf = (lang, entry) => entry.id ?? `${lang}:lex:${keyOf(entry.lemma, lang)}`;
 const byId = (a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
 
 // Problems in the list itself, as lines of text; an empty list means it can be built.

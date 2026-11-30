@@ -1,150 +1,150 @@
 ## withdrawn.json 2
 ACCEPTANCE Unit 2: PASS   (json; cf = 2.58; c0 29.2, cw 2.58, cp 1.37, 54.5 min every 10)
-  pass  J over the first 18.0 h (to the end of Unit 2) beats today: 57482 vs 50965
+  pass  J over the first 18.0 h (to the end of Unit 2) beats today: 57609 vs 51072
   pass  J over the first 50 h (judged once the plan reaches 50 h): not yet: plan ends at 18.0 h
   pass  J over the first 100 h (judged once the plan reaches 100 h): not yet: plan ends at 18.0 h
   pass  no lesson over 35 first-pass minutes: none; in locked units, reported only: 2.4 37 min
-  plan     57482 / 1572734 / 13020512   plan ÷ this: 1.00 / 1.00 / 1.00
-  today    50965 / 1776756 / 13756835   plan ÷ this: 1.13 / 0.89 / 0.95
-  book     5123 / 916269 / 9208794   plan ÷ this: 11.22 / 1.72 / 1.41
-  duolingo 4195 / 498258 / 6670092   plan ÷ this: 13.70 / 3.16 / 1.95
+  plan     57609 / 1573492 / 13020891   plan ÷ this: 1.00 / 1.00 / 1.00
+  today    51072 / 1777496 / 13757205   plan ÷ this: 1.13 / 0.89 / 0.95
+  book     5063 / 873492 / 8986050   plan ÷ this: 11.38 / 1.80 / 1.45
+  duolingo 2022 / 433080 / 6118052   plan ÷ this: 28.49 / 3.63 / 2.13
 ## withdrawn.json 10
 ACCEPTANCE Unit 10: FAIL   (json; cf = 2.58; c0 29.2, cw 2.58, cp 1.37, 54.5 min every 10)
-  FAIL  J over the first 121.2 h (to the end of Unit 10) beats today: 7692337 vs 16916936
-  FAIL  J over the first 50 h beats today: 985413 vs 1509594
-  FAIL  J over the first 100 h beats today: 5077724 vs 8241111
+  FAIL  J over the first 121.1 h (to the end of Unit 10) beats today: 7695071 vs 16894366
+  FAIL  J over the first 50 h beats today: 988579 vs 1510147
+  FAIL  J over the first 100 h beats today: 5084554 vs 8241388
   FAIL  no lesson over 35 first-pass minutes: 3.4 36 min; in locked units, reported only: 2.4 37 min
-  plan     7692337 / 985413 / 5077724   plan ÷ this: 1.00 / 1.00 / 1.00
-  today    16916936 / 1509594 / 8241111   plan ÷ this: 0.45 / 0.65 / 0.62
-  book     16142659 / 916269 / 9208794   plan ÷ this: 0.48 / 1.08 / 0.55
-  duolingo 12295287 / 498258 / 6670092   plan ÷ this: 0.63 / 1.98 / 0.76
+  plan     7695071 / 988579 / 5084554   plan ÷ this: 1.00 / 1.00 / 1.00
+  today    16894366 / 1510147 / 8241388   plan ÷ this: 0.46 / 0.65 / 0.62
+  book     15774171 / 873492 / 8986050   plan ÷ this: 0.49 / 1.13 / 0.57
+  duolingo 11341200 / 433080 / 6118052   plan ÷ this: 0.68 / 2.28 / 0.83
 ## unit3.json 3
 ACCEPTANCE Unit 3: PASS   (json; cf = 2.58; c0 29.2, cw 2.58, cp 1.37, 54.5 min every 10)
-  pass  J over the first 29.5 h (to the end of Unit 3) beats today: 513033 vs 217938
-  pass  J over the first 50 h (judged once the plan reaches 50 h): not yet: plan ends at 29.5 h
-  pass  J over the first 100 h (judged once the plan reaches 100 h): not yet: plan ends at 29.5 h
+  pass  J over the first 29.4 h (to the end of Unit 3) beats today: 513777 vs 218247
+  pass  J over the first 50 h (judged once the plan reaches 50 h): not yet: plan ends at 29.4 h
+  pass  J over the first 100 h (judged once the plan reaches 100 h): not yet: plan ends at 29.4 h
   pass  no lesson over 35 first-pass minutes: none (longest 3.1, 35 min); in locked units, reported only: 2.4 37 min
-  plan     513033 / 1963764 / 11906261   plan ÷ this: 1.00 / 1.00 / 1.00
-  today    217938 / 1721044 / 13440859   plan ÷ this: 2.35 / 1.14 / 0.89
-  book     118825 / 916269 / 9208794   plan ÷ this: 4.32 / 2.14 / 1.29
-  duolingo 82413 / 498258 / 6670092   plan ÷ this: 6.23 / 3.94 / 1.79
+  plan     513777 / 1969196 / 11926804   plan ÷ this: 1.00 / 1.00 / 1.00
+  today    218247 / 1721784 / 13441229   plan ÷ this: 2.35 / 1.14 / 0.89
+  book     106432 / 873492 / 8986050   plan ÷ this: 4.83 / 2.25 / 1.33
+  duolingo 70780 / 433080 / 6118052   plan ÷ this: 7.26 / 4.55 / 1.95
 ## unit4.json 4
 ACCEPTANCE Unit 4: PASS   (json; cf = 2.58; c0 29.2, cw 2.58, cp 1.37, 54.5 min every 10)
-  pass  J over the first 37.5 h (to the end of Unit 4) beats today: 984054 vs 713513
+  pass  J over the first 37.5 h (to the end of Unit 4) beats today: 985180 vs 711117
   pass  J over the first 50 h (judged once the plan reaches 50 h): not yet: plan ends at 37.5 h
   pass  J over the first 100 h (judged once the plan reaches 100 h): not yet: plan ends at 37.5 h
   pass  no lesson over 35 first-pass minutes: none (longest 3.1, 35 min); in locked units, reported only: 2.4 37 min
-  plan     984054 / 2080399 / 12469496   plan ÷ this: 1.00 / 1.00 / 1.00
-  today    713513 / 1841119 / 13789016   plan ÷ this: 1.38 / 1.13 / 0.90
-  book     299031 / 916269 / 9208794   plan ÷ this: 3.29 / 2.27 / 1.35
-  duolingo 182491 / 498258 / 6670092   plan ÷ this: 5.39 / 4.18 / 1.87
+  plan     985180 / 2086441 / 12490672   plan ÷ this: 1.00 / 1.00 / 1.00
+  today    711117 / 1841663 / 13789288   plan ÷ this: 1.39 / 1.13 / 0.91
+  book     281510 / 873492 / 8986050   plan ÷ this: 3.50 / 2.39 / 1.39
+  duolingo 164119 / 433080 / 6118052   plan ÷ this: 6.00 / 4.82 / 2.04
 ## unit5.json 5
 ACCEPTANCE Unit 5: PASS   (json; cf = 2.58; c0 29.2, cw 2.58, cp 1.37, 54.5 min every 10)
-  pass  J over the first 48.5 h (to the end of Unit 5) beats today: 1777461 vs 1332642
+  pass  J over the first 48.5 h (to the end of Unit 5) beats today: 1779035 vs 1329721
   pass  J over the first 50 h (judged once the plan reaches 50 h): not yet: plan ends at 48.5 h
   pass  J over the first 100 h (judged once the plan reaches 100 h): not yet: plan ends at 48.5 h
   pass  no lesson over 35 first-pass minutes: none (longest 3.1, 35 min); in locked units, reported only: 2.4 37 min
-  plan     1777461 / 1910169 / 12065774   plan ÷ this: 1.00 / 1.00 / 1.00
-  today    1332642 / 1461198 / 12549858   plan ÷ this: 1.33 / 1.31 / 0.96
-  book     804841 / 916269 / 9208794   plan ÷ this: 2.21 / 2.08 / 1.31
-  duolingo 447860 / 498258 / 6670092   plan ÷ this: 3.97 / 3.83 / 1.81
+  plan     1779035 / 1915717 / 12086292   plan ÷ this: 1.00 / 1.00 / 1.00
+  today    1329721 / 1461747 / 12550132   plan ÷ this: 1.34 / 1.31 / 0.96
+  book     762159 / 873492 / 8986050   plan ÷ this: 2.33 / 2.19 / 1.35
+  duolingo 389195 / 433080 / 6118052   plan ÷ this: 4.57 / 4.42 / 1.98
 ## unit6.json 6
 ACCEPTANCE Unit 6: PASS   (json; cf = 2.58; c0 29.2, cw 2.58, cp 1.37, 54.5 min every 10)
-  pass  J over the first 62.0 h (to the end of Unit 6) beats today: 3323082 vs 2897867
-  pass  J over the first 50 h beats today: 1918898 vs 1520399
-  pass  J over the first 100 h (judged once the plan reaches 100 h): not yet: plan ends at 62.0 h
+  pass  J over the first 61.9 h (to the end of Unit 6) beats today: 3325391 vs 2892138
+  pass  J over the first 50 h beats today: 1924603 vs 1520952
+  pass  J over the first 100 h (judged once the plan reaches 100 h): not yet: plan ends at 61.9 h
   pass  no lesson over 35 first-pass minutes: none (longest 3.1, 35 min); in locked units, reported only: 2.4 37 min
-  plan     3323082 / 1918898 / 11354144   plan ÷ this: 1.00 / 1.00 / 1.00
-  today    2897867 / 1520399 / 12498359   plan ÷ this: 1.15 / 1.26 / 0.91
-  book     1900128 / 916269 / 9208794   plan ÷ this: 1.75 / 2.09 / 1.23
-  duolingo 1210485 / 498258 / 6670092   plan ÷ this: 2.75 / 3.85 / 1.70
+  plan     3325391 / 1924603 / 11373820   plan ÷ this: 1.00 / 1.00 / 1.00
+  today    2892138 / 1520952 / 12498636   plan ÷ this: 1.15 / 1.27 / 0.91
+  book     1831557 / 873492 / 8986050   plan ÷ this: 1.82 / 2.20 / 1.27
+  duolingo 1056309 / 433080 / 6118052   plan ÷ this: 3.15 / 4.44 / 1.86
 ## unit7.json 7
 ACCEPTANCE Unit 7: PASS   (json; cf = 2.58; c0 29.2, cw 2.58, cp 1.37, 54.5 min every 10)
-  pass  J over the first 70.7 h (to the end of Unit 7) beats today: 4756837 vs 4061126
-  pass  J over the first 50 h beats today: 1918898 vs 1538632
+  pass  J over the first 70.7 h (to the end of Unit 7) beats today: 4759733 vs 4054830
+  pass  J over the first 50 h beats today: 1924603 vs 1539189
   pass  J over the first 100 h (judged once the plan reaches 100 h): not yet: plan ends at 70.7 h
   pass  no lesson over 35 first-pass minutes: none (longest 3.1, 35 min); in locked units, reported only: 2.4 37 min
-  plan     4756837 / 1918898 / 12629327   plan ÷ this: 1.00 / 1.00 / 1.00
-  today    4061126 / 1538632 / 11613855   plan ÷ this: 1.17 / 1.25 / 1.09
-  book     2894065 / 916269 / 9208794   plan ÷ this: 1.64 / 2.09 / 1.37
-  duolingo 2050498 / 498258 / 6670092   plan ÷ this: 2.32 / 3.85 / 1.89
+  plan     4759733 / 1924603 / 12651575   plan ÷ this: 1.00 / 1.00 / 1.00
+  today    4054830 / 1539189 / 11614133   plan ÷ this: 1.17 / 1.25 / 1.09
+  book     2801487 / 873492 / 8986050   plan ÷ this: 1.70 / 2.20 / 1.41
+  duolingo 1821392 / 433080 / 6118052   plan ÷ this: 2.61 / 4.44 / 2.07
 ## unit8.json 8
 ACCEPTANCE Unit 8: PASS   (json; cf = 2.58; c0 29.2, cw 2.58, cp 1.37, 54.5 min every 10)
-  pass  J over the first 80.7 h (to the end of Unit 8) beats today: 7406497 vs 6085825
-  pass  J over the first 50 h beats today: 1954527 vs 1538632
+  pass  J over the first 80.7 h (to the end of Unit 8) beats today: 7410448 vs 6075369
+  pass  J over the first 50 h beats today: 1960232 vs 1539189
   pass  J over the first 100 h (judged once the plan reaches 100 h): not yet: plan ends at 80.7 h
   pass  no lesson over 35 first-pass minutes: none (longest 3.1, 35 min); in locked units, reported only: 2.4 37 min
-  plan     7406497 / 1954527 / 14108501   plan ÷ this: 1.00 / 1.00 / 1.00
-  today    6085825 / 1538632 / 11963295   plan ÷ this: 1.22 / 1.27 / 1.18
-  book     4720227 / 916269 / 9208794   plan ÷ this: 1.57 / 2.13 / 1.53
-  duolingo 3329434 / 498258 / 6670092   plan ÷ this: 2.22 / 3.92 / 2.12
+  plan     7410448 / 1960232 / 14131205   plan ÷ this: 1.00 / 1.00 / 1.00
+  today    6075369 / 1539189 / 11963573   plan ÷ this: 1.22 / 1.27 / 1.18
+  book     4558823 / 873492 / 8986050   plan ÷ this: 1.63 / 2.24 / 1.57
+  duolingo 3022137 / 433080 / 6118052   plan ÷ this: 2.45 / 4.53 / 2.31
 ## unit9.json 9
 ACCEPTANCE Unit 9: PASS   (json; cf = 2.58; c0 29.2, cw 2.58, cp 1.37, 54.5 min every 10)
-  pass  J over the first 89.4 h (to the end of Unit 9) beats today: 10088206 vs 8194103
-  pass  J over the first 50 h beats today: 1954527 vs 1550999
+  pass  J over the first 89.4 h (to the end of Unit 9) beats today: 10093066 vs 8183259
+  pass  J over the first 50 h beats today: 1960232 vs 1551556
   pass  J over the first 100 h (judged once the plan reaches 100 h): not yet: plan ends at 89.4 h
   pass  no lesson over 35 first-pass minutes: none (longest 3.1, 35 min); in locked units, reported only: 2.4 37 min
-  plan     10088206 / 1954527 / 13835526   plan ÷ this: 1.00 / 1.00 / 1.00
-  today    8194103 / 1550999 / 11517570   plan ÷ this: 1.23 / 1.26 / 1.20
-  book     6537489 / 916269 / 9208794   plan ÷ this: 1.54 / 2.13 / 1.50
-  duolingo 4710984 / 498258 / 6670092   plan ÷ this: 2.14 / 3.92 / 2.07
+  plan     10093066 / 1960232 / 13858936   plan ÷ this: 1.00 / 1.00 / 1.00
+  today    8183259 / 1551556 / 11517848   plan ÷ this: 1.23 / 1.26 / 1.20
+  book     6340038 / 873492 / 8986050   plan ÷ this: 1.59 / 2.24 / 1.54
+  duolingo 4264873 / 433080 / 6118052   plan ÷ this: 2.37 / 4.53 / 2.27
 ## unit10.json 10
 ACCEPTANCE Unit 10: PASS   (json; cf = 2.58; c0 29.2, cw 2.58, cp 1.37, 54.5 min every 10)
-  pass  J over the first 102.6 h (to the end of Unit 10) beats today: 15200685 vs 12645784
-  pass  J over the first 50 h beats today: 1954527 vs 1547513
-  pass  J over the first 100 h beats today: 14053519 vs 11670810
+  pass  J over the first 102.6 h (to the end of Unit 10) beats today: 15207066 vs 12629740
+  pass  J over the first 50 h beats today: 1960232 vs 1548070
+  pass  J over the first 100 h beats today: 14078283 vs 11671088
   pass  no lesson over 35 first-pass minutes: none (longest 3.1, 35 min); in locked units, reported only: 2.4 37 min
-  plan     15200685 / 1954527 / 14053519   plan ÷ this: 1.00 / 1.00 / 1.00
-  today    12645784 / 1547513 / 11670810   plan ÷ this: 1.20 / 1.26 / 1.20
-  book     9927804 / 916269 / 9208794   plan ÷ this: 1.53 / 2.13 / 1.53
-  duolingo 7214963 / 498258 / 6670092   plan ÷ this: 2.11 / 3.92 / 2.11
+  plan     15207066 / 1960232 / 14078283   plan ÷ this: 1.00 / 1.00 / 1.00
+  today    12629740 / 1548070 / 11671088   plan ÷ this: 1.20 / 1.27 / 1.21
+  book     9683946 / 873492 / 8986050   plan ÷ this: 1.57 / 2.24 / 1.57
+  duolingo 6621703 / 433080 / 6118052   plan ÷ this: 2.30 / 4.53 / 2.30
 ## unit11.json 11
 ACCEPTANCE Unit 11: PASS   (json; cf = 2.58; c0 29.2, cw 2.58, cp 1.37, 54.5 min every 10)
-  pass  J over the first 113.9 h (to the end of Unit 11) beats today: 20561246 vs 17359760
-  pass  J over the first 50 h beats today: 1954527 vs 1562879
-  pass  J over the first 100 h beats today: 14053519 vs 11807914
+  pass  J over the first 113.8 h (to the end of Unit 11) beats today: 20569024 vs 17330487
+  pass  J over the first 50 h beats today: 1960232 vs 1563457
+  pass  J over the first 100 h beats today: 14078283 vs 11808203
   pass  no lesson over 35 first-pass minutes: none (longest 3.1, 35 min); in locked units, reported only: 2.4 37 min
-  plan     20561246 / 1954527 / 14053519   plan ÷ this: 1.00 / 1.00 / 1.00
-  today    17359760 / 1562879 / 11807914   plan ÷ this: 1.18 / 1.25 / 1.19
-  book     13382505 / 916269 / 9208794   plan ÷ this: 1.54 / 2.13 / 1.53
-  duolingo 9942329 / 498258 / 6670092   plan ÷ this: 2.07 / 3.92 / 2.11
+  plan     20569024 / 1960232 / 14078283   plan ÷ this: 1.00 / 1.00 / 1.00
+  today    17330487 / 1563457 / 11808203   plan ÷ this: 1.19 / 1.25 / 1.19
+  book     13065848 / 873492 / 8986050   plan ÷ this: 1.57 / 2.24 / 1.57
+  duolingo 9152847 / 433080 / 6118052   plan ÷ this: 2.25 / 4.53 / 2.30
 ## unit12.json 12
 ACCEPTANCE Unit 12: PASS   (json; cf = 2.58; c0 29.2, cw 2.58, cp 1.37, 54.5 min every 10)
-  pass  J over the first 123.0 h (to the end of Unit 12) beats today: 25583574 vs 21510914
-  pass  J over the first 50 h beats today: 1954527 vs 1562223
-  pass  J over the first 100 h beats today: 14053519 vs 11827143
+  pass  J over the first 123.0 h (to the end of Unit 12) beats today: 25592533 vs 21390494
+  pass  J over the first 50 h beats today: 1960232 vs 1562803
+  pass  J over the first 100 h beats today: 14078283 vs 11827433
   pass  no lesson over 35 first-pass minutes: none (longest 3.1, 35 min); in locked units, reported only: 2.4 37 min
-  plan     25583574 / 1954527 / 14053519   plan ÷ this: 1.00 / 1.00 / 1.00
-  today    21510914 / 1562223 / 11827143   plan ÷ this: 1.19 / 1.25 / 1.19
-  book     16914580 / 916269 / 9208794   plan ÷ this: 1.51 / 2.13 / 1.53
-  duolingo 12901063 / 498258 / 6670092   plan ÷ this: 1.98 / 3.92 / 2.11
+  plan     25592533 / 1960232 / 14078283   plan ÷ this: 1.00 / 1.00 / 1.00
+  today    21390494 / 1562803 / 11827433   plan ÷ this: 1.20 / 1.25 / 1.19
+  book     16530950 / 873492 / 8986050   plan ÷ this: 1.55 / 2.24 / 1.57
+  duolingo 11925131 / 433080 / 6118052   plan ÷ this: 2.15 / 4.53 / 2.30
 ## unit13.json 13
 ACCEPTANCE Unit 13: PASS   (json; cf = 2.58; c0 29.2, cw 2.58, cp 1.37, 54.5 min every 10)
-  pass  J over the first 131.1 h (to the end of Unit 13) beats today: 31984511 vs 26390467
-  pass  J over the first 50 h beats today: 1954527 vs 1562223
-  pass  J over the first 100 h beats today: 14053519 vs 11828430
+  pass  J over the first 131.0 h (to the end of Unit 13) beats today: 31995022 vs 26002156
+  pass  J over the first 50 h beats today: 1960232 vs 1562803
+  pass  J over the first 100 h beats today: 14078283 vs 11828720
   pass  no lesson over 35 first-pass minutes: none (longest 3.1, 35 min); in locked units, reported only: 2.4 37 min
-  plan     31984511 / 1954527 / 14053519   plan ÷ this: 1.00 / 1.00 / 1.00
-  today    26390467 / 1562223 / 11828430   plan ÷ this: 1.21 / 1.25 / 1.19
-  book     20316835 / 916269 / 9208794   plan ÷ this: 1.57 / 2.13 / 1.53
-  duolingo 15914734 / 498258 / 6670092   plan ÷ this: 2.01 / 3.92 / 2.11
+  plan     31995022 / 1960232 / 14078283   plan ÷ this: 1.00 / 1.00 / 1.00
+  today    26002156 / 1562803 / 11828720   plan ÷ this: 1.23 / 1.25 / 1.19
+  book     19898673 / 873492 / 8986050   plan ÷ this: 1.61 / 2.24 / 1.57
+  duolingo 14711753 / 433080 / 6118052   plan ÷ this: 2.17 / 4.53 / 2.30
 ## unit14.json 14
 ACCEPTANCE Unit 14: PASS   (json; cf = 2.58; c0 29.2, cw 2.58, cp 1.37, 54.5 min every 10)
-  pass  J over the first 140.2 h (to the end of Unit 14) beats today: 40166622 vs 34051623
-  pass  J over the first 50 h beats today: 1954527 vs 1616941
-  pass  J over the first 100 h beats today: 14053519 vs 11941199
+  pass  J over the first 140.1 h (to the end of Unit 14) beats today: 40178968 vs 33522047
+  pass  J over the first 50 h beats today: 1960232 vs 1617550
+  pass  J over the first 100 h beats today: 14078283 vs 11941504
   pass  no lesson over 35 first-pass minutes: none (longest 3.1, 35 min); in locked units, reported only: 2.4 37 min
-  plan     40166622 / 1954527 / 14053519   plan ÷ this: 1.00 / 1.00 / 1.00
-  today    34051623 / 1616941 / 11941199   plan ÷ this: 1.18 / 1.21 / 1.18
-  book     24630340 / 916269 / 9208794   plan ÷ this: 1.63 / 2.13 / 1.53
-  duolingo 19697912 / 498258 / 6670092   plan ÷ this: 2.04 / 3.92 / 2.11
+  plan     40178968 / 1960232 / 14078283   plan ÷ this: 1.00 / 1.00 / 1.00
+  today    33522047 / 1617550 / 11941504   plan ÷ this: 1.20 / 1.21 / 1.18
+  book     24158500 / 873492 / 8986050   plan ÷ this: 1.66 / 2.24 / 1.57
+  duolingo 18303770 / 433080 / 6118052   plan ÷ this: 2.20 / 4.53 / 2.30
 ## unit15.json 15
 ACCEPTANCE Unit 15: PASS   (json; cf = 2.58; c0 29.2, cw 2.58, cp 1.37, 54.5 min every 10)
-  pass  J over the first 152.2 h (to the end of Unit 15) beats today: 51961292 vs 47504123
-  pass  J over the first 50 h beats today: 1954527 vs 1800869
-  pass  J over the first 100 h beats today: 14048225 vs 12727738
+  pass  J over the first 152.3 h (to the end of Unit 15) beats today: 52089631 vs 46924547
+  pass  J over the first 50 h beats today: 1960232 vs 1801557
+  pass  J over the first 100 h beats today: 14072989 vs 12728081
   pass  no lesson over 35 first-pass minutes: none (longest 3.1, 35 min); in locked units, reported only: 2.4 37 min
-  plan     51961292 / 1954527 / 14048225   plan ÷ this: 1.00 / 1.00 / 1.00
-  today    47504123 / 1800869 / 12727738   plan ÷ this: 1.09 / 1.09 / 1.10
-  book     30989467 / 916269 / 9208794   plan ÷ this: 1.68 / 2.13 / 1.53
-  duolingo 26246943 / 498258 / 6670092   plan ÷ this: 1.98 / 3.92 / 2.11
+  plan     52089631 / 1960232 / 14072989   plan ÷ this: 1.00 / 1.00 / 1.00
+  today    46924547 / 1801557 / 12728081   plan ÷ this: 1.11 / 1.09 / 1.11
+  book     30508785 / 873492 / 8986050   plan ÷ this: 1.71 / 2.24 / 1.57
+  duolingo 24211608 / 433080 / 6118052   plan ÷ this: 2.15 / 4.53 / 2.30

@@ -14,13 +14,13 @@
       "status": "checked",
       "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
       "date": "2026-11-30",
-      "source": "built from word-list.json by scripts/graph/nb/build-words.mjs (the shared add-words builder, with neuter nouns passed through; add-words itself refuses gender n)"
+      "source": "built from word-list.json by the shared builder (pnpm graph:add-words nb)"
     },
     "curriculum-graph/languages/nb/forms.json": {
       "status": "checked",
       "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
       "date": "2026-11-30",
-      "source": "built from word-list.json by scripts/graph/nb/build-words.mjs: the irregular forms (er, kan, vil, må, menn, bøker, nytt, past tenses of strong verbs)"
+      "source": "built from word-list.json by the shared builder (pnpm graph:add-words nb): the irregular forms (er, kan, vil, må, menn, bøker, nytt, past tenses of strong verbs)"
     },
     "curriculum-graph/languages/nb/paradigms.json": {
       "status": "checked",

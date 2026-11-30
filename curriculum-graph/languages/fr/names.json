@@ -486,5 +486,9 @@
   {
     "id": "fr:name:anne",
     "surface": "Anne"
+  },
+  {
+    "id": "fr:name:loire",
+    "surface": "Loire"
   }
 ]

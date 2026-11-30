@@ -40,13 +40,14 @@ function legacy(graph) {
   return { resolve, whole, strip: (s) => norm(s).replace(SUBJ, '') };
 }
 
-const show = (r) => (r ? `${[...new Set(r.ids)].join(',')}${r.isForm ? ' (form)' : ''}${r.unread?.length ? ` unread: ${r.unread.join(' ')}` : ''}` : 'not read');
+const show = (r) => (r?.name ? 'name' : r ? `${[...new Set(r.ids)].join(',')}${r.isForm ? ' (form)' : ''}${r.unread?.length ? ` unread: ${r.unread.join(' ')}` : ''}` : 'not read');
 
 // Every difference between the legacy reader and the form-index reader on the inputs above, as "(input class) <input>:
 // legacy => now". Every other difference the two readers have is settled: the graph gained the forms the index could
 // not read (feminine avocate, demie, étudiante, infirmière, patiente; participles mariée, mariés), and
 // curriculum-graph/languages/fr/spelling-fallbacks.json holds 14 kept readings, for spellings the index reads two ways
-// or wrongly where every order and table means one, and 3 rows with no right graph form.
+// or wrongly where every order and table means one. The 3 rows with no right graph form (France, and onze and jeunes
+// cut to ze and unes by the old strip) need none since names are read and the strip keeps word boundaries.
 // The graph correctness pass of 2026-11-30 fixed the legacy reader's misreadings, which earlier kept readings had
 // carried so that the recorded runs reproduced: those are the differences below, each now read as its lesson or table
 // means it (donne as donner, not the noun don; c'est as ce + être, not the letter c + the noun est; marie, the name in
@@ -83,7 +84,6 @@ const DIFFERENCES = [
   '(c) fonctionne: fr:lex:fonction (form) => fr:lex:fonctionner (form)',
   '(c) mangeras: not read => fr:lex:manger (form)',
   '(c) marcherions: not read => fr:lex:marcher (form)',
-  '(c) marie: fr:lex:mari (form) => not read',
   '(c) regarde: fr:lex:regard (form) => fr:lex:regarder (form)',
   '(c) regardes: fr:lex:regard (form) => fr:lex:regarder (form)',
   '(c) tourne: fr:lex:tour (form) => fr:lex:tourner (form)',
@@ -110,6 +110,82 @@ const DIFFERENCES = [
     'venue [venir]: fr:lex:venue => fr:lex:venir (form)',
     'été [être]: fr:lex:ete => fr:lex:etre (form)',
   ].flatMap((d) => [`(a) ${d}`, `(b) ${d}`]),
+  // Since 2026-11-30 the run's row prefix comes off only as a whole word (onze, jeunes, jette and ils parlent keep their
+  // start, where the legacy strip cut on, je and il off them), and a capitalised spelling names.json holds reads as a
+  // name (France, which a fallback read as the noun franc, Marie, Paris). Each line: legacy strip -> run strip.
+  "(b)  -> elle: not read => fr:lex:elle,fr:lex:elle.pronoun",
+  "(b)  -> il: not read => fr:lex:il",
+  "(b)  -> je: not read => fr:lex:je",
+  "(b)  -> nous: not read => fr:lex:nous,fr:lex:nous.pronoun",
+  "(b)  -> on: not read => fr:lex:on",
+  "(b)  -> tu: not read => fr:lex:tu",
+  "(b)  -> vous: not read => fr:lex:vous,fr:lex:vous.pronoun",
+  "(b) an -> jean: fr:lex:an => not read",
+  "(b) cle -> oncle: not read => fr:lex:oncle",
+  "(b) s -> elles: fr:lex:s => fr:lex:elles",
+  "(b) s -> ils: fr:lex:s => fr:lex:ils",
+  "(b) t -> ont: fr:lex:t => fr:lex:avoir (form)",
+  "(b) ter -> jeter: not read => fr:lex:jeter",
+  "(b) tte -> jette: not read => fr:lex:jeter (form)",
+  "(b) ttent -> jettent: not read => fr:lex:jeter (form)",
+  "(b) ttes -> jettes: not read => fr:lex:jeter (form)",
+  "(b) une -> jeune: fr:lex:un (form) => fr:lex:jeune",
+  "(b) ze -> onze: fr:lex:z (form) => fr:lex:onze",
+  "(c) Amélie: not read => name",
+  "(c) Arles: not read => name",
+  "(c) Bordeaux: not read => name",
+  "(c) Cannes: not read => name",
+  "(c) Champs-Élysées: not read => name",
+  "(c) Europe: not read => name",
+  "(c) France: fr:lex:franc (form) => name",
+  "(c) Louvre: not read => name",
+  "(c) Lyon: not read => name",
+  "(c) Marc: not read => name",
+  "(c) Marie: fr:lex:mari (form) => name",
+  "(c) Marseille: not read => name",
+  "(c) Montmartre: not read => name",
+  "(c) Méditerranée: not read => name",
+  "(c) Nice: not read => name",
+  "(c) Notre-Dame: not read => name",
+  "(c) Paris: not read => name",
+  "(c) Pierre: not read => name",
+  "(c) Saint-Germain: not read => name",
+  "(c) Socrate: not read => name",
+  "(c) Sophie: not read => name",
+  "(c) Versailles: not read => name",
+  "(c) s arrivent -> arrivent: not read => fr:lex:arriver (form)",
+  "(c) s attendent -> attendent: not read => fr:lex:attendre (form)",
+  "(c) s brillent -> brillent: not read => fr:lex:briller (form)",
+  "(c) s cherchent -> cherchent: not read => fr:lex:chercher (form)",
+  "(c) s comprennent -> comprennent: not read => fr:lex:comprendre (form)",
+  "(c) s courent -> courent: not read => fr:lex:courir (form)",
+  "(c) s doivent -> doivent: not read => fr:lex:devoir (form)",
+  "(c) s donnent -> donnent: not read => fr:lex:donner (form)",
+  "(c) s dorment -> dorment: not read => fr:lex:dormir (form)",
+  "(c) s font -> font: not read => fr:lex:faire (form)",
+  "(c) s grimpent -> grimpent: not read => fr:lex:grimper (form)",
+  "(c) s marchent -> marchent: not read => fr:lex:marcher (form)",
+  "(c) s nagent -> nagent: not read => fr:lex:nager (form)",
+  "(c) s ont -> ont: not read => fr:lex:avoir (form)",
+  "(c) s parlent -> parlent: not read => fr:lex:parler (form)",
+  "(c) s peuvent -> peuvent: not read => fr:lex:pouvoir (form)",
+  "(c) s poussent -> poussent: not read => fr:lex:pousser (form)",
+  "(c) s regardent -> regardent: not read => fr:lex:regarder (form)",
+  "(c) s rendent -> rendent: not read => fr:lex:rendre (form)",
+  "(c) s restent -> restent: not read => fr:lex:rester (form)",
+  "(c) s reviennent -> reviennent: not read => fr:lex:revenir (form)",
+  "(c) s sautent -> sautent: not read => fr:lex:sauter (form)",
+  "(c) s sont -> sont: not read => fr:lex:etre (form)",
+  "(c) s soufflent -> soufflent: not read => fr:lex:souffler (form)",
+  "(c) s travaillent -> travaillent: not read => fr:lex:travailler (form)",
+  "(c) s trouvent -> trouvent: not read => fr:lex:trouver (form)",
+  "(c) s viennent -> viennent: not read => fr:lex:venir (form)",
+  "(c) s vivent -> vivent: not read => fr:lex:vivre (form)",
+  "(c) s voient -> voient: not read => fr:lex:voir (form)",
+  "(c) s volent -> volent: not read => fr:lex:voler (form)",
+  "(c) s vont -> vont: not read => fr:lex:aller (form)",
+  "(c) s écoutent -> écoutent: not read => fr:lex:ecouter (form)",
+  "(c) unes -> jeunes: fr:lex:un (form) => fr:lex:jeune (form)",
 ];
 
 test('every French spelling and row reads as before, except the listed differences', async () => {
@@ -130,11 +206,14 @@ test('every French spelling and row reads as before, except the listed differenc
     let json; try { json = JSON.parse(readFileSync(join(paths.content, 'modules', `${m.key}.json`), 'utf8')); } catch { continue; }
     for (const v of json.vocabulary ?? []) if (v.fr) rows.add(v.fr);
   }
+  // The legacy strip took a prefix off with no word boundary (onze as on + ze); the run's strip takes it off only as a
+  // whole word, and keeps a row with no prefix as written, so a name keeps its capital. Where the two strips differ, the
+  // difference is listed as "legacy strip -> run strip".
   for (const s of rows) {
-    const k = old.strip(s);
-    assert.equal(now.strip(s), k, `the row prefix strip reads ${JSON.stringify(s)} as before`);
-    const a = old.resolve(now.bare(k)); const b = now.word(k);
-    if (show(a) !== show(b)) found.add(`(${inputs.has(s) ? 'b' : 'c'}) ${k}: ${show(a)} => ${show(b)}`);
+    const k0 = old.strip(s); const k = now.strip(s);
+    const label = now.norm(k) === k0 ? k : `${k0} -> ${k}`;
+    const a = old.resolve(now.bare(k0)); const b = now.word(k);
+    if (show(a) !== show(b)) found.add(`(${inputs.has(s) ? 'b' : 'c'}) ${label}: ${show(a)} => ${show(b)}`);
   }
   assert.deepEqual([...found].sort(), [...DIFFERENCES].sort());
 });
@@ -162,5 +241,40 @@ test('every French fallback is needed: an unreadable entry is one the form index
     assert.notEqual(show(index), show(e.ids.length ? { ids: e.ids, isForm: e.form, unread: e.unread ?? [] } : null), `${s}: the form index reads it the same way, so it needs no kept reading`);
     assert.ok(e.why, `${s}: a kept reading says why`);
   }
-  assert.deepEqual([Object.keys(kept).length, Object.keys(unreadable).length], [14, 3]);
+  assert.deepEqual([Object.keys(kept).length, Object.keys(unreadable).length], [19, 0]);
+});
+
+test("importe, the verb of n'importe, reads as importer, a regular -er verb", async () => {
+  const { graph, pack } = await build({ repoRoot: REPO, lang: 'fr' });
+  const R = makeResolver({ graph, pack });
+  for (const f of ['importe', 'importes', 'importent', 'importons', 'importez']) assert.deepEqual(R.word(f), { ids: ['fr:lex:importer'], isForm: true }, f);
+  assert.deepEqual(R.read("n'importe quoi").unread, []);
+});
+
+test('the Unit 17 graph gaps: tel and gros forms, the contracted forms of lequel, papi and mamie, the name Loire', async () => {
+  const { graph, pack } = await build({ repoRoot: REPO, lang: 'fr' });
+  const R = makeResolver({ graph, pack });
+  for (const f of ['telle', 'tels', 'telles']) assert.deepEqual(R.word(f), { ids: ['fr:lex:tel'], isForm: true }, f);
+  for (const f of ['grosse', 'grosses']) assert.deepEqual(R.word(f), { ids: ['fr:lex:gros'], isForm: true }, f);
+  for (const [f, p] of [['auquel', 'fr:lex:a.preposition'], ['auxquels', 'fr:lex:a.preposition'], ['auxquelles', 'fr:lex:a.preposition'], ['duquel', 'fr:lex:de'], ['desquels', 'fr:lex:de'], ['desquelles', 'fr:lex:de']]) {
+    assert.deepEqual(R.word(f), { ids: [p, 'fr:lex:lequel'], isForm: true }, f);
+  }
+  assert.deepEqual(R.word('laquelle'), { ids: ['fr:lex:lequel'], isForm: true }, 'the uncontracted forms read as before');
+  const hw = new Map(graph.headwords.map((h) => [h.id, h]));
+  assert.deepEqual(['papi', 'mamie'].map((l) => { const h = hw.get(`fr:lex:${l}`); return [h?.pos, h?.gender, h?.register]; }), [['noun', 'm', 'spoken'], ['noun', 'f', 'spoken']]);
+  assert.deepEqual(R.word('papis'), { ids: ['fr:lex:papi'], isForm: true });
+  assert.deepEqual(R.word('Loire'), { ids: [], isForm: false, name: true });
+});
+
+// normal is not added: the course converter reads course labels such as "That's the normal form!" differently once
+// normal is a French headword (content:migrate --check then finds a conflict in 2024-01-24-common-special-forms-2).
+test('three more Unit 17 words: recette, four, fiancée and fiancées of fiancé; normal stays out', async () => {
+  const { graph, pack } = await build({ repoRoot: REPO, lang: 'fr' });
+  const R = makeResolver({ graph, pack });
+  const hw = new Map(graph.headwords.map((h) => [h.id, h]));
+  assert.deepEqual(['recette', 'four'].map((l) => { const h = hw.get(`fr:lex:${l}`); return [h?.pos, h?.gender ?? null]; }), [['noun', 'f'], ['noun', 'm']]);
+  assert.equal(hw.has('fr:lex:normal'), false);
+  for (const f of ['fiancée', 'fiancées']) assert.deepEqual(R.word(f), { ids: ['fr:lex:fiance'], isForm: true }, f);
+  assert.deepEqual(R.word('recettes'), { ids: ['fr:lex:recette'], isForm: true });
+  assert.deepEqual(R.word('fours'), { ids: ['fr:lex:four'], isForm: true });
 });

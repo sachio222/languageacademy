@@ -7,14 +7,14 @@
   },
   {
     "cell": "n.sg",
-    "id": "nb:form:bla.n.sg",
-    "of": "nb:lex:bla",
+    "id": "nb:form:blå.n.sg",
+    "of": "nb:lex:blå",
     "surface": "blått"
   },
   {
     "cell": "pl",
-    "id": "nb:form:bla.pl",
-    "of": "nb:lex:bla",
+    "id": "nb:form:blå.pl",
+    "of": "nb:lex:blå",
     "surface": "blå"
   },
   {
@@ -60,12 +60,6 @@
     "surface": "frie"
   },
   {
-    "cell": "pst",
-    "id": "nb:form:ga.pst",
-    "of": "nb:lex:ga",
-    "surface": "gikk"
-  },
-  {
     "cell": "n.sg",
     "id": "nb:form:glad.n.sg",
     "of": "nb:lex:glad",
@@ -79,27 +73,33 @@
   },
   {
     "cell": "pst",
+    "id": "nb:form:gå.pst",
+    "of": "nb:lex:gå",
+    "surface": "gikk"
+  },
+  {
+    "cell": "pst",
     "id": "nb:form:ha.pst",
     "of": "nb:lex:ha",
     "surface": "hadde"
-  },
-  {
-    "cell": "def.pl",
-    "id": "nb:form:hand.def.pl",
-    "of": "nb:lex:hand",
-    "surface": "hendene"
-  },
-  {
-    "cell": "pl",
-    "id": "nb:form:hand.pl",
-    "of": "nb:lex:hand",
-    "surface": "hender"
   },
   {
     "cell": "pst",
     "id": "nb:form:hjelpe.pst",
     "of": "nb:lex:hjelpe",
     "surface": "hjalp"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:hånd.def.pl",
+    "of": "nb:lex:hånd",
+    "surface": "hendene"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:hånd.pl",
+    "of": "nb:lex:hånd",
+    "surface": "hender"
   },
   {
     "cell": "def.pl",
@@ -156,18 +156,6 @@
     "surface": "menn"
   },
   {
-    "cell": "prs",
-    "id": "nb:form:matte.prs",
-    "of": "nb:lex:matte",
-    "surface": "må"
-  },
-  {
-    "cell": "pst",
-    "id": "nb:form:matte.pst",
-    "of": "nb:lex:matte",
-    "surface": "måtte"
-  },
-  {
     "cell": "pl",
     "id": "nb:form:mus.pl",
     "of": "nb:lex:mus",
@@ -190,6 +178,18 @@
     "id": "nb:form:museum.pl",
     "of": "nb:lex:museum",
     "surface": "museer"
+  },
+  {
+    "cell": "prs",
+    "id": "nb:form:måtte.prs",
+    "of": "nb:lex:måtte",
+    "surface": "må"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:måtte.pst",
+    "of": "nb:lex:måtte",
+    "surface": "måtte"
   },
   {
     "cell": "def.pl",
@@ -300,18 +300,6 @@
     "surface": "teatre"
   },
   {
-    "cell": "prs",
-    "id": "nb:form:vaere.prs",
-    "of": "nb:lex:vaere",
-    "surface": "er"
-  },
-  {
-    "cell": "pst",
-    "id": "nb:form:vaere.pst",
-    "of": "nb:lex:vaere",
-    "surface": "var"
-  },
-  {
     "cell": "pl",
     "id": "nb:form:velkommen.pl",
     "of": "nb:lex:velkommen",
@@ -346,5 +334,17 @@
     "id": "nb:form:vinter.pl",
     "of": "nb:lex:vinter",
     "surface": "vintrer"
+  },
+  {
+    "cell": "prs",
+    "id": "nb:form:være.prs",
+    "of": "nb:lex:være",
+    "surface": "er"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:være.pst",
+    "of": "nb:lex:være",
+    "surface": "var"
   }
 ]

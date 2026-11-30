@@ -8,6 +8,9 @@
 //   Item set    the pack's core lists through the order's targetLevel (A1 when the order names none), every item any
 //               lesson of the order file lists, and what those patterns need. Items after Unit N follow the
 //               level-by-level order in every compared order, so they never help one side.
+//   Known       the cognates of the language pair (curriculum-graph/pairs/<native>-<lang>/cognates.json) are known
+//               from the start in every compared order, as the course-mode run counts them (base.mjs): a guide that
+//               lists them is charged its reading time, and no order pays for teaching them.
 //   Costs       the recipe time constants (content/<lang>/recipes/time.json) on a fixed grid of lesson sizes, never a
 //               fit to written lessons: a lesson of w words and p patterns costs its first pass and reviews as the
 //               time model counts a planned lesson; a reading, a practice set and an exam come every UNIT_EVERY
@@ -35,7 +38,7 @@ import { checkPack } from './pack-check.mjs';
 import { codeDir, packFiles } from './pack-contract.mjs';
 import { checkFrequency, PackError, readPack } from './pack.mjs';
 import { makeResolver, spellings } from './resolve.mjs';
-import { baselineLessons, GUIDE_MINUTES, J, makeSentences, movesOf, placedOrder, timed } from './score.mjs';
+import { baselineLessons, GUIDE_MINUTES, J, makeSentences, movesOf, placedOrder, timed, wordMovesOf } from './score.mjs';
 
 // Method constants of this mode: teaching lessons between two unit overheads (a reading, a practice set and an exam),
 // and the seed of the random control.
@@ -136,7 +139,9 @@ async function setup({ repoRoot, lang, order }) {
   while (need.length) for (const n of byId.get(need.pop())?.needs ?? []) if (!items.has(n) && (byId.has(n) || hwById.has(n))) { items.add(n); if (byId.has(n)) need.push(n); }
   // Neutral positions, the same for every order: ids sorted, so no order's sequence leaks into the textbook order.
   const taughtAt = new Map([...items].sort().map((id, i) => [id, i + 1]));
-  const U = universe({ graph, table, taughtAt, free: new Set(), ranks: readRanks(lang), core: {} });
+  // The pair's cognates: known in every order from the start, never taught.
+  const free = new Set((graph.pair?.words ?? []).map((w) => w.id).filter((id) => hwById.has(id)));
+  const U = universe({ graph, table, taughtAt, free, ranks: readRanks(lang), core: {} });
   const formsOf = new Map(); // headword -> Map(spelling -> 0)
   for (const k of formCell.keys()) { const [w, s] = k.split('|'); if (!U.words.has(w)) continue; if (!formsOf.has(w)) formsOf.set(w, new Map()); formsOf.get(w).set(s, 0); }
   const formPattern = (cell) => { const p = String(cell).split('.')[0]; return Object.hasOwn(pack.formPatterns, p) ? pack.formPatterns[p] : undefined; };
@@ -176,7 +181,8 @@ function asOrder(lessons, ctx, tag, { N = 1, hours = Infinity } = {}) {
 function outsideOrders(ctx) {
   const { U, formsOf, formCell, formPattern, pack } = ctx;
   const pk = (seq) => baselineLessons(seq, { U, formsOf, formCell, formPattern });
-  return { book: pk(placedOrder(U, movesOf(pack.baselines.book))), app: pk(placedOrder(U, movesOf(pack.baselines.app))), level: pk(textbookOrder(U)) };
+  const placed = (b) => placedOrder(U, movesOf(b), wordMovesOf(b));
+  return { book: pk(placed(pack.baselines.book)), app: pk(placed(pack.baselines.app)), level: pk(textbookOrder(U)) };
 }
 
 /**
@@ -320,7 +326,7 @@ export async function runAcceptBook({ repoRoot, lang, order, orderFile, N, args 
   for (const k of KEYS) out.push(`  ${NAMES[k].padEnd(8)} ${cmpH.map((h) => Jw(k, h).toFixed(0)).join(' / ')}   plan ÷ this: ${cmpH.map((h) => (Jw(k, h) ? (Jw('plan', h) / Jw(k, h)).toFixed(2) : '-')).join(' / ')}`);
   out.push(`  words taught at ${cmpH.map((h) => `${h.toFixed(1)} h`).join(' / ')}: ${KEYS.map((k) => `${NAMES[k]} ${cmpH.map((h) => valueAt(M.series[k], 'minutes', h * 60, 'words')).join('/')}`).join('; ')}`);
   if (S.outOfGraph.length) out.push(`not in the graph: ${S.outOfGraph.join('; ')}`);
-  out.push(`item set: core lists through ${ctx.targetLevel} (${ctx.coreWords} words, ${ctx.corePatterns} patterns) and every item the order lists, with what its patterns need: ${ctx.U.words.size} words, ${ctx.U.patterns.size} patterns, ${ctx.formCell.size} spelled forms; words known from the start: none`);
+  out.push(`item set: core lists through ${ctx.targetLevel} (${ctx.coreWords} words, ${ctx.corePatterns} patterns) and every item the order lists, with what its patterns need: ${ctx.U.words.size} words, ${ctx.U.patterns.size} patterns, ${ctx.formCell.size} spelled forms; words known from the start: ${ctx.U.free.size || 'none'}`);
   out.push(`costs: recipe time constants on lessons of ${GRID_WORDS[0]} to ${GRID_WORDS.at(-1)} words and ${GRID_PATTERNS[0]} to ${GRID_PATTERNS.at(-1)} patterns (fit r2 ${cost.r2.toFixed(3)}); every ${cost.every} teaching lessons a reading ${cost.parts.reading} min, a practice set ${cost.parts.practice} min and an exam ${cost.parts.unit_exam} min`);
   out.push(`repo commit: ${ctx.commit}; pack sha256: ${ctx.digest}`);
   out.push(`frequency file: ${ctx.frequency.sha256 ? `sha256 ${ctx.frequency.sha256}${ctx.frequency.pinned ? ', as pinned' : ', no pin'}` : 'none'}`);

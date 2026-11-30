@@ -24416,6 +24416,23 @@
     "senses": []
   },
   {
+    "cefr": "A2",
+    "cefrSource": "agent: judgment (frequency band of the pinned file: between the graph's B1 and B2 words; A2 as an everyday word; Wiktionary, read 2026-11-30, for gender and forms)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "fr:lex:four",
+    "lemma": "four",
+    "paradigms": [
+      "fr:cx:noun.plural"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "oven"
+      }
+    ]
+  },
+  {
     "cefr": "A1",
     "cefrSource": "agent: frequency + Eaquals",
     "dictionaryId": null,
@@ -27635,6 +27652,28 @@
     "senses": [
       {
         "gloss": "import"
+      }
+    ]
+  },
+  {
+    "cefr": "A2",
+    "cefrSource": "agent: judgment (n'importe quoi, peu importe: everyday phrases; Wiktionary, read 2026-11-30, gives the senses and the regular first-group present)",
+    "dictionaryId": null,
+    "id": "fr:lex:importer",
+    "lemma": "importer",
+    "paradigms": [
+      "fr:cx:verb.er.present",
+      "fr:cx:ptcp.er",
+      "fr:cx:verb.er.impf",
+      "fr:cx:verb.future",
+      "fr:cx:verb.conditional",
+      "fr:cx:verb.er.subjunctive",
+      "fr:cx:prsptcp.er"
+    ],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to matter (n'importe quoi, peu importe); to import"
       }
     ]
   },
@@ -32505,6 +32544,24 @@
     "senses": []
   },
   {
+    "cefr": "A2",
+    "cefrSource": "agent: judgment (Wiktionary, read 2026-11-30: noun, usually childish; plural in -s)",
+    "dictionaryId": null,
+    "gender": "f",
+    "id": "fr:lex:mamie",
+    "lemma": "mamie",
+    "paradigms": [
+      "fr:cx:noun.plural"
+    ],
+    "pos": "noun",
+    "register": "spoken",
+    "senses": [
+      {
+        "gloss": "grandma"
+      }
+    ]
+  },
+  {
     "cefr": "B1",
     "cefrSource": "agent: frequency + Eaquals",
     "dictionaryId": null,
@@ -37292,6 +37349,24 @@
     ],
     "pos": "noun",
     "senses": []
+  },
+  {
+    "cefr": "A2",
+    "cefrSource": "agent: judgment (Wiktionary, read 2026-11-30: noun, usually childish; plural in -s)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "fr:lex:papi",
+    "lemma": "papi",
+    "paradigms": [
+      "fr:cx:noun.plural"
+    ],
+    "pos": "noun",
+    "register": "spoken",
+    "senses": [
+      {
+        "gloss": "grandpa"
+      }
+    ]
   },
   {
     "cefr": "A2",
@@ -43843,6 +43918,23 @@
     "senses": [
       {
         "gloss": "recession"
+      }
+    ]
+  },
+  {
+    "cefr": "A2",
+    "cefrSource": "agent: judgment (frequency band of the pinned file: between the graph's B1 and B2 words; A2 as an everyday word; Wiktionary, read 2026-11-30, for gender and forms)",
+    "dictionaryId": null,
+    "gender": "f",
+    "id": "fr:lex:recette",
+    "lemma": "recette",
+    "paradigms": [
+      "fr:cx:noun.plural"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "recipe"
       }
     ]
   },

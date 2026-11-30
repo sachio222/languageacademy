@@ -3,54 +3,6 @@
     "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
-    "id": "nb:lex:a",
-    "lemma": "å",
-    "paradigms": [],
-    "pos": "particle",
-    "senses": [
-      {
-        "gloss": "to (before an infinitive: liker å lese)"
-      }
-    ]
-  },
-  {
-    "cefr": "A1",
-    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
-    "dictionaryId": null,
-    "id": "nb:lex:apne",
-    "lemma": "åpne",
-    "paradigms": [
-      "nb:cx:verb.present",
-      "nb:cx:verb.past.et"
-    ],
-    "pos": "verb",
-    "senses": [
-      {
-        "gloss": "to open"
-      }
-    ]
-  },
-  {
-    "cefr": "A1",
-    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
-    "dictionaryId": null,
-    "gender": "n",
-    "id": "nb:lex:ar",
-    "lemma": "år",
-    "paradigms": [
-      "nb:cx:noun.n-short"
-    ],
-    "pos": "noun",
-    "senses": [
-      {
-        "gloss": "year; with a number, years old"
-      }
-    ]
-  },
-  {
-    "cefr": "A1",
-    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
-    "dictionaryId": null,
     "gender": "m",
     "id": "nb:lex:arm",
     "lemma": "arm",
@@ -61,20 +13,6 @@
     "senses": [
       {
         "gloss": "arm"
-      }
-    ]
-  },
-  {
-    "cefr": "A1",
-    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
-    "dictionaryId": null,
-    "id": "nb:lex:atte",
-    "lemma": "åtte",
-    "paradigms": [],
-    "pos": "numeral",
-    "senses": [
-      {
-        "gloss": "eight"
       }
     ]
   },
@@ -151,23 +89,6 @@
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "gender": "m",
-    "id": "nb:lex:bat",
-    "lemma": "båt",
-    "paradigms": [
-      "nb:cx:noun.m"
-    ],
-    "pos": "noun",
-    "senses": [
-      {
-        "gloss": "boat"
-      }
-    ]
-  },
-  {
-    "cefr": "A1",
-    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
-    "dictionaryId": null,
-    "gender": "m",
     "id": "nb:lex:bil",
     "lemma": "bil",
     "paradigms": [
@@ -184,7 +105,7 @@
     "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
-    "id": "nb:lex:bla",
+    "id": "nb:lex:blå",
     "lemma": "blå",
     "paradigms": [],
     "pos": "adjective",
@@ -307,6 +228,23 @@
     "senses": [
       {
         "gloss": "town, city"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:båt",
+    "lemma": "båt",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "boat"
       }
     ]
   },
@@ -757,22 +695,6 @@
     "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
-    "id": "nb:lex:ga",
-    "lemma": "gå",
-    "paradigms": [
-      "nb:cx:verb.present"
-    ],
-    "pos": "verb",
-    "senses": [
-      {
-        "gloss": "to go, to walk"
-      }
-    ]
-  },
-  {
-    "cefr": "A1",
-    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
-    "dictionaryId": null,
     "id": "nb:lex:gjerne",
     "lemma": "gjerne",
     "paradigms": [],
@@ -872,6 +794,22 @@
     "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
+    "id": "nb:lex:gå",
+    "lemma": "gå",
+    "paradigms": [
+      "nb:cx:verb.present"
+    ],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to go, to walk"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
+    "dictionaryId": null,
     "id": "nb:lex:ha",
     "lemma": "ha",
     "paradigms": [
@@ -895,23 +833,6 @@
     "senses": [
       {
         "gloss": "he"
-      }
-    ]
-  },
-  {
-    "cefr": "A1",
-    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
-    "dictionaryId": null,
-    "gender": "f",
-    "id": "nb:lex:hand",
-    "lemma": "hånd",
-    "paradigms": [
-      "nb:cx:noun.f"
-    ],
-    "pos": "noun",
-    "senses": [
-      {
-        "gloss": "hand"
       }
     ]
   },
@@ -1125,6 +1046,23 @@
     "senses": [
       {
         "gloss": "cabin, holiday cottage"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
+    "dictionaryId": null,
+    "gender": "f",
+    "id": "nb:lex:hånd",
+    "lemma": "hånd",
+    "paradigms": [
+      "nb:cx:noun.f"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "hand"
       }
     ]
   },
@@ -1602,20 +1540,6 @@
     "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
-    "id": "nb:lex:matte",
-    "lemma": "måtte",
-    "paradigms": [],
-    "pos": "verb",
-    "senses": [
-      {
-        "gloss": "must, to have to"
-      }
-    ]
-  },
-  {
-    "cefr": "A1",
-    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
-    "dictionaryId": null,
     "gender": "f",
     "id": "nb:lex:melk",
     "lemma": "melk",
@@ -1729,27 +1653,13 @@
     "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
-    "id": "nb:lex:na",
-    "lemma": "nå",
+    "id": "nb:lex:måtte",
+    "lemma": "måtte",
     "paradigms": [],
-    "pos": "adverb",
+    "pos": "verb",
     "senses": [
       {
-        "gloss": "now"
-      }
-    ]
-  },
-  {
-    "cefr": "A1",
-    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
-    "dictionaryId": null,
-    "id": "nb:lex:nar",
-    "lemma": "når",
-    "paradigms": [],
-    "pos": "interrogative",
-    "senses": [
-      {
-        "gloss": "when"
+        "gloss": "must, to have to"
       }
     ]
   },
@@ -1879,6 +1789,34 @@
     "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
+    "id": "nb:lex:nå",
+    "lemma": "nå",
+    "paradigms": [],
+    "pos": "adverb",
+    "senses": [
+      {
+        "gloss": "now"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
+    "dictionaryId": null,
+    "id": "nb:lex:når",
+    "lemma": "når",
+    "paradigms": [],
+    "pos": "interrogative",
+    "senses": [
+      {
+        "gloss": "when"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
+    "dictionaryId": null,
     "id": "nb:lex:og",
     "lemma": "og",
     "paradigms": [],
@@ -1893,27 +1831,13 @@
     "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
-    "id": "nb:lex:ogsa",
+    "id": "nb:lex:også",
     "lemma": "også",
     "paradigms": [],
     "pos": "adverb",
     "senses": [
       {
         "gloss": "also, too"
-      }
-    ]
-  },
-  {
-    "cefr": "A1",
-    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
-    "dictionaryId": null,
-    "id": "nb:lex:pa",
-    "lemma": "på",
-    "paradigms": [],
-    "pos": "preposition",
-    "senses": [
-      {
-        "gloss": "on, at (på hytta, at the cabin; gå på tur, go for a walk)"
       }
     ]
   },
@@ -1988,7 +1912,7 @@
     "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
-    "id": "nb:lex:populaer",
+    "id": "nb:lex:populær",
     "lemma": "populær",
     "paradigms": [
       "nb:cx:adj.neuter-t",
@@ -2032,6 +1956,20 @@
     "senses": [
       {
         "gloss": "programme"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
+    "dictionaryId": null,
+    "id": "nb:lex:på",
+    "lemma": "på",
+    "paradigms": [],
+    "pos": "preposition",
+    "senses": [
+      {
+        "gloss": "on, at (på hytta, at the cabin; gå på tur, go for a walk)"
       }
     ]
   },
@@ -2100,20 +2038,6 @@
     "senses": [
       {
         "gloss": "red"
-      }
-    ]
-  },
-  {
-    "cefr": "A1",
-    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
-    "dictionaryId": null,
-    "id": "nb:lex:sa",
-    "lemma": "så",
-    "paradigms": [],
-    "pos": "adverb",
-    "senses": [
-      {
-        "gloss": "then; so"
       }
     ]
   },
@@ -2263,20 +2187,6 @@
     "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
-    "id": "nb:lex:skal",
-    "lemma": "skål",
-    "paradigms": [],
-    "pos": "interjection",
-    "senses": [
-      {
-        "gloss": "cheers (a toast)"
-      }
-    ]
-  },
-  {
-    "cefr": "A1",
-    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
-    "dictionaryId": null,
     "gender": "m",
     "id": "nb:lex:ski",
     "lemma": "ski",
@@ -2321,6 +2231,20 @@
     "senses": [
       {
         "gloss": "shoe"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
+    "dictionaryId": null,
+    "id": "nb:lex:skål",
+    "lemma": "skål",
+    "paradigms": [],
+    "pos": "interjection",
+    "senses": [
+      {
+        "gloss": "cheers (a toast)"
       }
     ]
   },
@@ -2555,6 +2479,20 @@
     "senses": [
       {
         "gloss": "to sing"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
+    "dictionaryId": null,
+    "id": "nb:lex:så",
+    "lemma": "så",
+    "paradigms": [],
+    "pos": "adverb",
+    "senses": [
+      {
+        "gloss": "then; so"
       }
     ]
   },
@@ -2802,37 +2740,6 @@
     "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
-    "gender": "n",
-    "id": "nb:lex:vaer",
-    "lemma": "vær",
-    "paradigms": [
-      "nb:cx:noun.n-short"
-    ],
-    "pos": "noun",
-    "senses": [
-      {
-        "gloss": "weather"
-      }
-    ]
-  },
-  {
-    "cefr": "A1",
-    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
-    "dictionaryId": null,
-    "id": "nb:lex:vaere",
-    "lemma": "være",
-    "paradigms": [],
-    "pos": "verb",
-    "senses": [
-      {
-        "gloss": "to be"
-      }
-    ]
-  },
-  {
-    "cefr": "A1",
-    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
-    "dictionaryId": null,
     "id": "nb:lex:varm",
     "lemma": "varm",
     "paradigms": [
@@ -3014,6 +2921,99 @@
     "senses": [
       {
         "gloss": "winter"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
+    "dictionaryId": null,
+    "gender": "n",
+    "id": "nb:lex:vær",
+    "lemma": "vær",
+    "paradigms": [
+      "nb:cx:noun.n-short"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "weather"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
+    "dictionaryId": null,
+    "id": "nb:lex:være",
+    "lemma": "være",
+    "paradigms": [],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to be"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
+    "dictionaryId": null,
+    "id": "nb:lex:å",
+    "lemma": "å",
+    "paradigms": [],
+    "pos": "particle",
+    "senses": [
+      {
+        "gloss": "to (before an infinitive: liker å lese)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
+    "dictionaryId": null,
+    "id": "nb:lex:åpne",
+    "lemma": "åpne",
+    "paradigms": [
+      "nb:cx:verb.present",
+      "nb:cx:verb.past.et"
+    ],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to open"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
+    "dictionaryId": null,
+    "gender": "n",
+    "id": "nb:lex:år",
+    "lemma": "år",
+    "paradigms": [
+      "nb:cx:noun.n-short"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "year; with a number, years old"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
+    "dictionaryId": null,
+    "id": "nb:lex:åtte",
+    "lemma": "åtte",
+    "paradigms": [],
+    "pos": "numeral",
+    "senses": [
+      {
+        "gloss": "eight"
       }
     ]
   }

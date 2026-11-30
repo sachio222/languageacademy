@@ -35,7 +35,7 @@ export const ENGLISH_ONLY = new Set(`
   very too much many more most some any all each every other another such own same both either neither
   good bad well new old big small first last little great high right left next better worse bigger smaller less
   hello hi bye goodbye please thanks thank sorry okay ok
-  one two three four five seven eight nine ten second third
+  one two three five seven eight nine ten second third
   say says said use uses used using mean means meant meaning like likes ask asks tell tells know knows
   word words sentence sentences paragraph section divider verb verbs noun nouns adjective adjectives adverb
   pronoun pronouns article articles answer form forms ending endings tense present past future

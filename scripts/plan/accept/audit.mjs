@@ -6,19 +6,23 @@
 // 3. (--next only) Today's Unit N+1.
 // The target-language text of a module sits under the key named by the language code (vocabulary[].<lang>, ...); the
 // regular forms counted as known from their headword come from the pack's regularForms.
+// A pack whose settings.json says acceptance.reference "book" has no written course: the audit is audit-book.mjs,
+// which reads the order file alone.
 import { readFileSync } from 'node:fs';
 import { dirname, join, resolve as resolvePath } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { detectConstructions } from '../../graph/detect.mjs';
 import { languageName } from '../../graph/pairs.mjs';
 import { build } from './base.mjs';
-import { PackError } from './pack.mjs';
+import { runAuditBook } from './audit-book.mjs';
+import { PackError, readPack } from './pack.mjs';
 import { makeResolver } from './resolve.mjs';
 
 const REPO_ROOT = resolvePath(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
 const short = (id) => id.replace(/^[a-z]+:cx:/, '');
 
 export async function runAudit({ repoRoot = REPO_ROOT, lang, order, orderFile, N, next = false }) {
+  if (readPack(repoRoot, lang).reference === 'book') return runAuditBook({ repoRoot, lang, order, orderFile, N });
   const { U, ours, graph, taughtAt, pack, plan } = await build({ repoRoot, lang });
   const unitNo = (u) => Number(String(u).replace(/\D/g, ''));
   const readingMods = ours.filter((m) => unitNo(m.unit) === N && m.kind === 'reading');

@@ -1,8 +1,56 @@
 {
   "schema": "la-spelling-fallbacks@1",
   "language": "fr",
-  "about": "How the acceptance tools read the French spellings the form index reads differently from the ending table the tools used before stage (a) of the any-language design (scripts/plan/accept/resolve.mjs). kept: read this way before the form index, because the form index reads the spelling another way: a spelling it reads as two headwords, or as the wrong one, where every order and table that lists it means one (since the graph correctness pass of 2026-11-30, which dropped the misreadings the old ending table had left here and recorded the runs again); an entry with no ids keeps a name unread. unreadable: read this way only because the form index cannot read the spelling (forms the graph lacks). An entry with no ids keeps a spelling unread. scripts/plan/test/fr-accept-parity.test.mjs lists every difference between the two readers.",
+  "about": "How the acceptance tools read the French spellings the form index reads differently from the ending table the tools used before stage (a) of the any-language design (scripts/plan/accept/resolve.mjs). kept: read this way before the form index, because the form index reads the spelling another way: a spelling it reads as two headwords, or as the wrong one, where every order and table that lists it means one (since the graph correctness pass of 2026-11-30, which dropped the misreadings the old ending table had left here and recorded the runs again); an entry with no ids keeps a spelling unread. A name (names.json) written with a capital is read as a name before any of these (France, Marie), and a row prefix comes off only as a whole word, so no fallback is needed for them. unreadable: read this way only because the form index cannot read the spelling (forms the graph lacks). An entry with no ids keeps a spelling unread. scripts/plan/test/fr-accept-parity.test.mjs lists every difference between the two readers.",
   "kept": {
+    "auquel": {
+      "ids": [
+        "fr:lex:a.preposition",
+        "fr:lex:lequel"
+      ],
+      "form": true,
+      "why": "the contraction à + lequel: read as both parts, as c'est reads as ce + être; the form index reads it as lequel alone (forms.json)"
+    },
+    "auxquels": {
+      "ids": [
+        "fr:lex:a.preposition",
+        "fr:lex:lequel"
+      ],
+      "form": true,
+      "why": "the contraction à + lesquels: read as both parts, as c'est reads as ce + être; the form index reads it as lequel alone (forms.json)"
+    },
+    "auxquelles": {
+      "ids": [
+        "fr:lex:a.preposition",
+        "fr:lex:lequel"
+      ],
+      "form": true,
+      "why": "the contraction à + lesquelles: read as both parts, as c'est reads as ce + être; the form index reads it as lequel alone (forms.json)"
+    },
+    "duquel": {
+      "ids": [
+        "fr:lex:de",
+        "fr:lex:lequel"
+      ],
+      "form": true,
+      "why": "the contraction de + lequel: read as both parts, as c'est reads as ce + être; the form index reads it as lequel alone (forms.json)"
+    },
+    "desquels": {
+      "ids": [
+        "fr:lex:de",
+        "fr:lex:lequel"
+      ],
+      "form": true,
+      "why": "the contraction de + lesquels: read as both parts, as c'est reads as ce + être; the form index reads it as lequel alone (forms.json)"
+    },
+    "desquelles": {
+      "ids": [
+        "fr:lex:de",
+        "fr:lex:lequel"
+      ],
+      "form": true,
+      "why": "the contraction de + lesquelles: read as both parts, as c'est reads as ce + être; the form index reads it as lequel alone (forms.json)"
+    },
     "aides": {
       "ids": [
         "fr:lex:aider"
@@ -32,11 +80,6 @@
       ],
       "form": true,
       "why": "read as the noun invité: the withdrawn plan's arriver lesson (10.2) means the guests (les invités arrivent); the form index reads both invité and inviter"
-    },
-    "marie": {
-      "ids": [],
-      "form": false,
-      "why": "the name Marie, lowercased in today's Reading 9 table: no headword. The form index reads it as marier (je marie); before the present of marier joined the graph, the run read it as the noun mari"
     },
     "occupée": {
       "ids": [
@@ -106,27 +149,5 @@
       "why": "read as the noun téléphone: today's Reading 11 table lists it (leurs téléphones); the form index reads both téléphone and téléphoner"
     }
   },
-  "unreadable": {
-    "france": {
-      "ids": [
-        "fr:lex:franc"
-      ],
-      "form": true,
-      "why": "the name France, lowercased; read as the noun franc"
-    },
-    "unes": {
-      "ids": [
-        "fr:lex:un"
-      ],
-      "form": true,
-      "why": "the end of jeunes once the row prefix je is stripped (the prefix strip needs no word boundary); read as a form of un"
-    },
-    "ze": {
-      "ids": [
-        "fr:lex:z"
-      ],
-      "form": true,
-      "why": "the end of onze once the row prefix on is stripped (the prefix strip needs no word boundary); read as the letter z"
-    }
-  }
+  "unreadable": {}
 }

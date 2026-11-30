@@ -64,7 +64,7 @@ test('checkPairShape lists every problem', () => {
   assert.ok(problems.some((p) => /words\[1\].*kind/.test(p)));
   assert.ok(problems.some((p) => /fr:lex:b.*twice/.test(p)));
   assert.ok(problems.some((p) => /falseFriends\[0\].*means/.test(p)));
-  assert.deepEqual(COGNATE_KINDS, ['exact', 'accent', 'ending', 'close']);
+  assert.deepEqual(COGNATE_KINDS, ['exact', 'accent', 'ending', 'close', 'sound']);
 });
 
 test('a bad cognates.allowIn setting fails to load', () => {

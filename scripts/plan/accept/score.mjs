@@ -94,12 +94,25 @@ export const J = (s, H) => { H *= 60; let a = 0; let pt = 0; let pr = 0; for (co
 //   goes to that unit's share of its level's words, its needs first. Every other pattern keeps its textbook place.
 //   The pack's baselines/book.json and app.json give each move: pattern, level, unit of the level's units, and the
 //   source's words for it.
+//   A baseline may also list its words (`words`: { id, level, unit, quote, at }, in the source's order), from the
+//   source's own word lists. Then each listed word of the item set goes to the first unit that lists it, in the
+//   list's order, ahead of the level's other words, which keep their frequency order; and a moved pattern goes after
+//   the words of its unit, the place the share rule gives it. With no `words`, the order is as before.
 export const movesOf = (b) => b.moves.map((m) => [m.pattern, LEVELS.indexOf(m.level), m.unit / b.levels[m.level].units]);
+export const wordMovesOf = (b) => (b.words ?? []).map((m) => [m.id, LEVELS.indexOf(m.level), m.unit / b.levels[m.level].units]);
 
-export function placedOrder(U, moves) {
+export function placedOrder(U, moves, wordMoves = []) {
+  const listed = new Map(); for (const [id, lv, f] of wordMoves) if (U.words.has(id) && !listed.has(id)) listed.set(id, { lv, f, i: listed.size });
+  if (listed.size) {
+    // Listed words first in their level, in the list's order: a weight above every frequency weight, falling with place.
+    const top = Math.max(0, ...[...U.words.values()].map((w) => w.z)) + 1;
+    U = { ...U, words: new Map([...U.words].map(([id, w]) => { const m = listed.get(id); return [id, m ? { ...w, level: m.lv, z: top + listed.size - m.i } : w]; })) };
+  }
   const tb = textbookOrder(U); const movedP = new Map(moves.filter(([p]) => U.patterns.has(p)).map(([p, lv, f]) => [p, [lv, f]]));
   const lvWords = (lv) => tb.filter((id) => U.words.get(id)?.level === lv);
-  const slot = new Map(); for (const [p, [lv, f]] of movedP) { const ws = lvWords(lv); const anchor = ws[Math.min(ws.length - 1, Math.round(f * ws.length))]; if (!slot.has(anchor)) slot.set(anchor, []); slot.get(anchor).push(p); }
+  // With word lists, a pattern at share f goes before the first word of its level that no unit up to f lists.
+  const anchorOf = (ws, f) => (listed.size ? ws.find((id) => !(listed.get(id)?.f <= f + 1e-9)) ?? ws.at(-1) : ws[Math.min(ws.length - 1, Math.round(f * ws.length))]);
+  const slot = new Map(); for (const [p, [lv, f]] of movedP) { const ws = lvWords(lv); const anchor = anchorOf(ws, f); if (!slot.has(anchor)) slot.set(anchor, []); slot.get(anchor).push(p); }
   const seq = []; const done = new Set();
   const put = (id) => { if (done.has(id)) return; const p = U.patterns.get(id); if (p) for (const n of p.needs) if (U.patterns.has(n)) put(n); done.add(id); seq.push(id); };
   for (const id of tb) { for (const p of slot.get(id) ?? []) put(p); if (movedP.has(id) && !done.has(id)) continue; put(id); }

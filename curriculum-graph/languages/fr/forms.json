@@ -13992,6 +13992,18 @@
     "surface": "favorites"
   },
   {
+    "cell": "f",
+    "id": "fr:form:fiance.f",
+    "of": "fr:lex:fiance",
+    "surface": "fiancée"
+  },
+  {
+    "cell": "fpl",
+    "id": "fr:form:fiance.fpl",
+    "of": "fr:lex:fiance",
+    "surface": "fiancées"
+  },
+  {
     "cell": "impf.1sg",
     "id": "fr:form:financer.impf.1sg",
     "of": "fr:lex:financer",
@@ -14404,6 +14416,18 @@
     "id": "fr:form:gerer.sbjv.3sg",
     "of": "fr:lex:gerer",
     "surface": "gère"
+  },
+  {
+    "cell": "f",
+    "id": "fr:form:gros.f",
+    "of": "fr:lex:gros",
+    "surface": "grosse"
+  },
+  {
+    "cell": "fpl",
+    "id": "fr:form:gros.fpl",
+    "of": "fr:lex:gros",
+    "surface": "grosses"
   },
   {
     "cell": "cond.1pl",
@@ -16282,6 +16306,42 @@
     "id": "fr:form:le.pronoun.pl",
     "of": "fr:lex:le.pronoun",
     "surface": "les"
+  },
+  {
+    "cell": "a",
+    "id": "fr:form:lequel.a",
+    "of": "fr:lex:lequel",
+    "surface": "auquel"
+  },
+  {
+    "cell": "a.fpl",
+    "id": "fr:form:lequel.a.fpl",
+    "of": "fr:lex:lequel",
+    "surface": "auxquelles"
+  },
+  {
+    "cell": "a.pl",
+    "id": "fr:form:lequel.a.pl",
+    "of": "fr:lex:lequel",
+    "surface": "auxquels"
+  },
+  {
+    "cell": "de",
+    "id": "fr:form:lequel.de",
+    "of": "fr:lex:lequel",
+    "surface": "duquel"
+  },
+  {
+    "cell": "de.fpl",
+    "id": "fr:form:lequel.de.fpl",
+    "of": "fr:lex:lequel",
+    "surface": "desquelles"
+  },
+  {
+    "cell": "de.pl",
+    "id": "fr:form:lequel.de.pl",
+    "of": "fr:lex:lequel",
+    "surface": "desquels"
   },
   {
     "cell": "f",
@@ -29776,6 +29836,24 @@
     "id": "fr:form:te.elided",
     "of": "fr:lex:te",
     "surface": "t'"
+  },
+  {
+    "cell": "f",
+    "id": "fr:form:tel.f",
+    "of": "fr:lex:tel",
+    "surface": "telle"
+  },
+  {
+    "cell": "fpl",
+    "id": "fr:form:tel.fpl",
+    "of": "fr:lex:tel",
+    "surface": "telles"
+  },
+  {
+    "cell": "pl",
+    "id": "fr:form:tel.pl",
+    "of": "fr:lex:tel",
+    "surface": "tels"
   },
   {
     "cell": "cond.1pl",

@@ -29,7 +29,7 @@ import { isGuide } from './guides.mjs';
 import { PackError, readPack } from './pack.mjs';
 import { runAcceptBook } from './book.mjs';
 import { makeResolver } from './resolve.mjs';
-import { baselineLessons, GUIDE_MINUTES, J, makeSentences, movesOf, PACK_SPELLINGS, placedOrder, timed } from './score.mjs';
+import { baselineLessons, GUIDE_MINUTES, J, makeSentences, movesOf, PACK_SPELLINGS, placedOrder, timed, wordMovesOf } from './score.mjs';
 
 export const REPO_ROOT = resolvePath(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
 
@@ -210,7 +210,7 @@ export async function runAccept({ repoRoot = REPO_ROOT, lang, order, orderFile, 
   for (const f of formList) if (U.free.has(f.w)) loose.push([f.pos / maxPos, f.key]);
   for (const [pos, ks] of todayRegular) for (const k of ks) if (!U.words.has(k.split('|')[0])) loose.push([pos / maxPos, k]);
   const baseline = (seq) => baselineLessons(seq, { U, formsOf, formCell, formPattern, regByWord, loose });
-  const BASE = { book: baseline(placedOrder(U, BOOK)), app: baseline(placedOrder(U, APP)) };
+  const BASE = { book: baseline(placedOrder(U, BOOK, wordMovesOf(pack.baselines.book))), app: baseline(placedOrder(U, APP, wordMovesOf(pack.baselines.app))) };
   // The app order is printed under the name the record has always used for it.
   const NAMES = { plan: 'plan', today: 'today', book: 'book', app: pack.baselines.app.label ?? 'app' };
   function measure(c) {

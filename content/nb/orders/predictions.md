@@ -76,3 +76,94 @@ What the chain shows: the run's rule for the book order (A1 words by frequency, 
 - `verify.mjs nb --record`, then `verify.mjs nb`: `REPRODUCED: all 1 runs match EXPECTED.txt`.
 - The same pack copied onto a clean `git archive` of course-main at `68fef6f` (no other uncommitted change): `pack-check nb` ok, `verify nb` REPRODUCED, `verify fr` REPRODUCED (15 runs), `verify zz` REPRODUCED (2 runs), `plan:test` 118 pass, `graph:test` 697 pass, 13 todo, 0 fail. So the Norwegian result needs no change to shared code and moves no French or test-pack run.
 - `audit.mjs nb` does not run: it reads a written course plan (`content/nb/course-plan.json`) and stops with an uncaught error. Reading 1 was checked instead by reading every line of it, and every example of Lessons 1 to 14, through the run's spelling reader: no word is outside the graph, and none is untaught by its lesson.
+
+## Unit 1, version A, second run: the book order from the book's own word lists (written 2026-11-30, 07:10 UTC, before the run)
+
+The plan is unchanged (`unit1.json`). Three things changed since the first run, and this run is the first to see them together:
+
+1. The no-course run now counts the 101 words of the pair file (`curriculum-graph/pairs/en-nb/cognates.json`) as known from the start in every compared order, as the French run counts its cognates. The guide in Lesson 4 is charged its 10 reading minutes, and no order pays to teach those words.
+2. Norwegian ids keep æ, ø and å (`nb:lex:skål` beside `nb:lex:skal`). No number depends on an id's spelling.
+3. The book order takes its words from the book.
+
+### The rule for an outside order's words, written before the order was built
+
+The source is the vocabulary list of each LearnNoW chapter, `https://www.ntnu.edu/learnnow/<chapter>/vocabulary`, chapters 1 to 12, read on 2026-11-30 at 06:56 UTC. Each row gives the word, its transcription, its inflection, its English, the text where it is first used (01A to 12D) and a word class (n, v, a, d, p). The app order uses the same rule on duome.eu's word list by skill (`https://duome.eu/vocabulary/en/nb/skills`, read 2026-11-30 at 06:57 UTC), skills 1 to 62, the share the app baseline already counts as A1.
+
+- **Which headword a row names.** The row's word, read whole the way the run reads a spelling (`resolve.mjs`, `word`): a lemma or a form of one. A verb printed as a form with its infinitive in brackets, *er (å være)*, names the infinitive. A bracketed note, *å (infinitive marker)*, is dropped. Where the row gives a word class, a headword of that class is chosen over a homograph. A proper name, and a row that reads to no headword (a phrase such as *hyggelig å hilse på deg!*, or a word the pack does not hold), names none.
+- **Where a word goes.** At the first chapter whose list names it. Inside a chapter, by the text where the book first uses it (01A before 01B), then in the list's own order. On duome.eu, by skill, then in the list's order.
+- **Words no list names** follow the last listed chapter in the level-by-level order (frequency inside a level), as every word did before.
+- **Patterns.** Each pattern the book's grammar list names keeps its chapter, as before, and now goes after that chapter's words: the place the share rule gave it (chapter *i* of 12 at share *i*/12 of the level's words) is the end of chapter *i*. Every other pattern keeps its level-by-level place among the words.
+- Each word's place is a move in `baselines/book.json` (and `app.json`) with the row quoted as printed and the chapter and text named.
+
+Nothing in this rule looks at the plan, at S or at J. It was written, and the moves built, before any run on them.
+
+### What the moves hold
+
+LearnNoW's lists name 158 of the pack's 190 headwords. Of the 89 words the plan teaches (the 190 less the 101 the pair file makes known), they name 84: 10 in chapter 1 (*du, hei, hva, jeg, på, å, være, norsk, fra, hvor*), 33 in chapter 2 (among them *bo, ha, snakke, han, hun, vi, en, ei, et, ikke, ja, nei, takk, gutt, jente*), 19 in chapter 3 (*jobbe, spise, kunne, ville, måtte, venn, bil, hus*, the numbers to six), 9 in chapter 4, 7 in chapter 5, and 6 in chapters 6 to 9. The five it does not name are warm-up words: *fjord, skål, ski, troll, viking*. duome.eu's first 62 skills name 83 of the 89, spread over 34 skills.
+
+### Predicted numbers
+
+The plan's costs and S series are those of the first run, less the guide's 126.25 minutes. Its words in the guide are now known in every order before Lesson 1, which raises S by a few hundred before the present tense and changes nothing from Lesson 5 on (S after Lesson 5 already counted them).
+
+| Measure | Prediction | Arithmetic |
+|---|---|---|
+| Hours to the end of Unit 1 | 8.0 | 606.7 − 126.25 = 480.4 minutes |
+| S at the end, VP, K, F | 79,440; 312, 253, 192 | the same items known at the end |
+| J of the plan over 8.0 h | about 29,000 | S after Lessons 5 to 15 held over each lesson's minutes: 8,270 × 44.9 + 16,330 × 42.7 + 26,818 × 38.8 + 40,172 × 38.7 + 55,508 × 37.6 + 69,758 × 62.6 + 78,188 × 34.9 + 79,126 × 13.8 = 13.94 million, divided by 480.4 |
+| J of the book order | about 25,000, range 20,000 to 30,000, the least sure number here | 89 words, 35 spelled forms and 20 patterns in lessons of 12 spellings and 2 patterns: about 12 lessons, 12 × 19.8 + 124 × 1.25 + 20 × 2.63 + 25.0 = 471 minutes, so the book order also teaches every item in about 7.9 hours. The present tense comes at the end of chapter 2, after 43 words, about 3.0 hours in; then the 29 verbs the pair file makes known can head a sentence, and S is about 165 × 67 = 11,000 (five verb-slot patterns × 33 verbs, times 56 nouns and 10 adverbs plus one), against 8,270 for the plan at 2.8 hours. The infinitive frames come at the end of chapter 3, about 4.8 hours in, against 4.2 for the plan |
+| J plan ÷ book | about 1.15, range 0.95 to 1.45 | |
+| J check against the book | pass, the least sure verdict here | the ratio's range reaches below 1 |
+| 50 h, 100 h | not judged | the plan ends at 8.0 h |
+| Sensitivity variants | all faster, least sure for "no fixed lesson cost" | |
+| Size check | pass: the guide at 10 minutes; Lessons 1.2 and 1.3 at 35 | |
+| Order problems, words in the graph, warm-up | pass, pass, pass | |
+| Book order as the plan | fails, J equal to the book's | the same order scored twice |
+| Random order, seed 1 | fails, J about half the book's | a random order puts the present tense at a random place among 109 items, on average after half of them, about 4 hours in, and mixes in the 13 adverbs and the numbers before the verbs |
+| Negative controls check | pass | both fail |
+| App order (printed only) | J below the book's | duome.eu spreads the same words over 34 skills, so the app reaches the infinitive frames later |
+| Verdict | **PASS**, least sure on the J check against the book | |
+
+If the random control passes again, the cause is found by backward chain before anything is changed.
+
+### Result (run at 07:11 UTC; recorded in `EXPECTED.txt`)
+
+```
+ACCEPTANCE Unit 1: PASS   (unit1.json; reference: book order, no written course; cf = 1.25; c0 19.8, cw 1.25, cp 2.63, 25.0 min every 10)
+  pass  J over the first 8.0 h (to the end of Unit 1) beats the book order: 29031 vs 18453
+  pass  every sensitivity variant faster than the book order: as fitted: faster; no fixed lesson cost: faster; no reading, practice, exam time: faster; forms free (cf = 0): faster
+  pass  no lesson over 35 first-pass minutes: none (longest 1.3, 35 min)
+  pass  order problems not above the book order: 0 vs 2
+  pass  every listed word in the graph: 0 not found
+  pass  the first lesson teaches only warm-up words: yes
+  pass  negative controls fail: book order as the plan FAIL (J 18236 vs 18236); random order, seed 1 FAIL (J 13408 vs 15839)
+  plan 29031, book 18453 (1.57), duolingo 24703 (1.18), level 17228 (1.69)
+  S by study hours 2.5 / 5 / 7.5 / 10: plan 279 / 40172 / 78188 / 79440; book 36 / 13001 / 73812 / 79440
+item set: 89 words, 20 patterns, 35 spelled forms; words known from the start: 101
+```
+
+| Measure | Predicted | Run | Score |
+|---|---|---|---|
+| Hours to the end of Unit 1 | 8.0 | 8.0 | HIT |
+| S, VP, K, F at the end | 79,440; 312, 253, 192 | the same | HIT |
+| J of the plan | about 29,000 | 29,031 | HIT |
+| J of the book order | about 25,000 (20,000 to 30,000) | 18,453 | MISS, 26% low |
+| J plan ÷ book | about 1.15 (0.95 to 1.45) | 1.57 | MISS |
+| J check, sensitivity variants | pass, all faster | pass, all faster | HIT |
+| Size check | pass, guide 10 min | pass, guide 10 min, longest lesson 1.3 at 35 | HIT |
+| Order problems, words in the graph, warm-up | pass | pass (0 against 2), pass, pass | HIT |
+| Book order as the plan | fails, J equal | fails, 18,236 against 18,236 | HIT |
+| Random order, seed 1 | fails, J about half the book's | fails, 13,408 against 15,839 (0.85) | HIT on the verdict, MISS on the number |
+| App order | J below the book's | 24,703, above the book's 18,453 | MISS |
+| Verdict | PASS | PASS | HIT |
+
+The three misses have one cause. The book order as the run builds it (`controlOrders`, listed lesson by lesson) reaches the present tense in its fifth lesson, at 2.96 hours, as predicted. Its infinitive frames come in its ninth and tenth lessons, at 5.25 and 6.08 hours, not at 4.8: chapter 3 lists 19 of the taught words, and with their 11 spelled forms (*jobber*, *biler*, *bilen*, *huset* and others, which the book order charges with their nouns and verbs) they fill two lessons of 12 spellings before the chapter's grammar comes, and the tenth lesson holds two patterns and no word because a lesson takes at most two. So the book's S is 13,001 at 5 hours against 40,172 for the plan, which has *kan* and *vil* in Lesson 8 at 4.2 hours. The app baseline moves the present tense to skill 3 and moves none of the infinitive frames, so its frames keep their evenly spread level-by-level places, which come before the end of the book's chapter 3; the prediction assumed the opposite without listing the app order.
+
+The random control fails by a smaller margin than predicted (0.85 of the book's J, not 0.5) because seed 1 puts the present tense in its third lesson, at 1.86 hours, and *vil* + infinitive in its second.
+
+### What the first run's random control was telling (2026-11-30, 07:20 UTC)
+
+The first run's backward chain blamed the core list. The record now says otherwise. Between the two runs, a snapshot of every run was taken after the pair file's cognates became known words and before the book took its words from its lists (scratchpad `nbfollow/after12/`, not predicted on its own). In it, with the old frequency fill, the book order's J was already 26,215 and the random control already failed (13,408 against 24,419). So the random order passed in the first run because the 101 cognates were charged as taught words: the frequency fill put them late in the book order, after the function words, and a random order spread them through. Once every order knows them from the start, the frequency fill is no longer weaker than chance. That snapshot also failed the sensitivity check ("no fixed lesson cost": slower), so the frequency-filled book was a stronger reference than the book's own lists are; the book's lists are what the book teaches, which is the reason to use them.
+
+### Record and reruns (2026-11-30)
+
+- `verify.mjs nb --record`, then `verify.mjs nb`: REPRODUCED.

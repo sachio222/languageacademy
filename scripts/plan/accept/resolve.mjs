@@ -11,6 +11,8 @@
 //                   1. the pack's kept readings (spelling-fallbacks.json kept), so the recorded runs reproduce; a
 //                      kept entry with no ids keeps the spelling unread;
 //                   2. a headword's lemma: every headword with that lemma, and no form;
+//                   2a. a name: a spelling written with a capital whose fold the graph's names hold (names.json) reads
+//                      as a name, { ids: [], isForm: false, name: true }: known, with no headword;
 //                   3. an irregular form in the graph's forms: the first headword the forms file lists it under;
 //                   4. the language's form index: every headword whose paradigms generate the spelling;
 //                   5. the pack's fallbacks for what the form index cannot read (spelling-fallbacks.json unreadable).
@@ -19,7 +21,9 @@
 //                 language's own tokens, each read by word(). A token the graph
 //                 cannot read is returned in unread, so the run reports the spelling instead of reading it as if
 //                 the token were not there. -> { ids, isForm, unread } or null when no token reads.
-//   strip(s)      a vocabulary row with its leading row prefix taken off (the pack's rowPrefixes, tried in order).
+//   strip(s)      a vocabulary row with its leading row prefix taken off (the pack's rowPrefixes): a prefix comes off
+//                 only as a whole word, before a space or straight after an apostrophe (j'ai), so onze and jeunes keep
+//                 their start. A row with no prefix comes back as written, trimmed, so a name keeps its capital.
 //   spellings(c)  a lesson's spellings cell as a list: an array as it is, or text split on commas outside brackets,
 //                 with bracketed notes and asterisks dropped.
 //   norm(s)       the language's written form, trimmed: the key every lookup uses.
@@ -59,7 +63,9 @@ export function makeResolver({ graph, pack }) {
   const kept = table(pack.fallbacks?.kept, (v) => !v.phrase);
   const keptPhrase = table(pack.fallbacks?.kept, (v) => !!v.phrase);
   const unreadable = table(pack.fallbacks?.unreadable);
-  const prefix = pack.rowPrefixes?.length ? new RegExp(`^(${pack.rowPrefixes.map(escape).join('|')})\\s*`) : null;
+  const prefix = pack.rowPrefixes?.length ? new RegExp(`^(?:${pack.rowPrefixes.map(escape).join('|')})(?:\\s+|(?<='))`) : null;
+  const names = graph.names ?? new Set();
+  const isName = (s) => /^\p{Lu}/u.test(String(s).trim()) && names.has(L.fold(String(s).trim()));
   const hwIds = new Set(graph.headwords.map((h) => h.id));
 
   // The headwords a bracketed name points to: a headword id, then the key of an id, then every headword with that lemma.
@@ -90,6 +96,7 @@ export function makeResolver({ graph, pack }) {
     const w = norm(s);
     if (kept.has(w)) return kept.get(w).ids.length ? entry(kept.get(w)) : null; // a kept entry with no ids keeps it unread
     if (byLemma.has(w)) return { ids: byLemma.get(w), isForm: false };
+    if (isName(s)) return { ids: [], isForm: false, name: true };
     if (irregular.has(w)) return { ids: [irregular.get(w)], isForm: true };
     const toks = L.tokenize(w, { isWord });
     if (toks.length === 1 && toks[0].norm === w) {
@@ -112,7 +119,7 @@ export function makeResolver({ graph, pack }) {
     return ids.length ? { ids, isForm: false, unread: toks.filter((t, i) => !parts[i]).map((t) => t.surface) } : null;
   }
 
-  const strip = (s) => (prefix ? norm(s).replace(prefix, '') : norm(s));
+  const strip = (s) => { const n = norm(s); const m = prefix?.exec(n); return m ? n.slice(m[0].length) : String(s ?? '').trim(); };
   const key = (s) => norm(bare(s));
   return { norm, word, read, strip, spellings, bare, key, language: L, index, isWord };
 }

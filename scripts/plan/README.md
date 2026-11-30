@@ -87,10 +87,11 @@ same items, a textbook's and an app's. The tools hold no language's words, ids o
 | Command (from the repository) | What it does | Exit |
 |---|---|---|
 | `node scripts/plan/accept/accept.mjs <lang> <order.json> <N> [--series h] [--why] [--lessons]` | Scores Units 1 to N of an order file and prints `ACCEPTANCE Unit N: PASS` or `FAIL`, one line per check | 0 PASS, 1 FAIL, 2 bad input |
-| `node scripts/plan/accept/audit.mjs <lang> <order.json> <N> [--next]` | Unit N's reading against what the order has taught, and forms no lesson spells | 0, 2 bad input |
+| `node scripts/plan/accept/audit.mjs <lang> <order.json> <N> [--next]` | Unit N's reading against what the order has taught, and forms no lesson spells. For a language with no written course (`acceptance.reference` `book`) it reads the order file alone: every example of every lesson and Unit N's reading against what the order has taught by then, and the listed patterns the reading shows | 0, 2 bad input |
 | `node scripts/plan/accept/guide-sweep.mjs <lang> [--writeups a.md,b.md] [--generators dir]` | No guide is credited with nothing | 0, 1 on a finding |
 | `node scripts/plan/accept/reuse.mjs <lang> [N] [--list]` | Whether each word comes back in the next three units | 0 |
 | `node scripts/plan/accept/verify.mjs <lang> [--record]` | Reruns every recorded run and compares it with `content/<lang>/orders/EXPECTED.txt` | 0 REPRODUCED, 1 different, 2 bad input |
+| `node scripts/plan/accept/sha-list.mjs <lang>` | Traces `verify <lang>` with `trace-loads.mjs` (every module loaded and file read) and writes `content/<lang>/orders/SHA256SUMS` from it; `scripts/plan/test/accept-sha-list.test.mjs` fails when a file a French run reads has no line there | 0 |
 | `node scripts/plan/accept/pack-check.mjs <lang> [--native <code>]` (`pnpm pack:check <lang>`) | Checks the language's pack against its contract: one line per problem, naming the file, then `ok` | 0 ok, 1 problems, 2 no such pack |
 | `node scripts/plan/accept/new-language.mjs <lang> --native <code>` (`pnpm pack:new <lang> --native <code>`) | Writes a starter pack and its `PACK-BRIEF.md`; refuses a language that has a pack | 0 written, 1 refused |
 
@@ -113,7 +114,10 @@ For the acceptance run a language also supplies:
    - optionally `whyPatterns`, the patterns `--why` places.
 2. `curriculum-graph/languages/<lang>/baselines/book.json` and `app.json` (`la-baseline@1`): the source with its URL
    and retrieval date, each level's number of units, and each move as `{ pattern, level, unit, quote }`, with the
-   source's words for that grammar item in `quote`.
+   source's words for that grammar item in `quote`. Optionally `words`, the source's own word lists, one move per word
+   as `{ id, level, unit, quote, at }` in the source's order: each listed word goes to the first unit that lists it,
+   ahead of the level's other words (which keep their frequency order), and a moved pattern goes after its unit's
+   words. Norwegian takes them from LearnNoW's chapter vocabulary lists and duome.eu's skill lists.
 3. Optionally `curriculum-graph/languages/<lang>/spelling-fallbacks.json`: `unreadable` readings for spellings the form
    index cannot read, and `kept` readings that keep a recorded run as it was; each entry says why.
 4. Optionally `curriculum-graph/languages/<lang>/frequency.json`, the frequency file's pin: `{ file, sha256, source }`.
@@ -124,7 +128,8 @@ For the acceptance run a language also supplies:
 French has all of these. A reviewer outside the team gets the French frequency file from the team (it is never
 committed) and puts it at `~/.languageacademy/frequency/fr.tsv`, or in the folder `LA_FREQUENCY_DIR` names; its sha256
 is in `curriculum-graph/languages/fr/frequency.json`. Then `node scripts/plan/accept/verify.mjs fr` prints
-`REPRODUCED: all 15 runs match EXPECTED.txt`.
+`REPRODUCED: all 15 runs match EXPECTED.txt`. `shasum -a 256 -c content/fr/orders/SHA256SUMS` from the repository root
+checks every file those runs read, as a trace of the runs lists them (`sha-list.mjs fr`).
 
 The contracts of these tools (boundaries, data, state, failure and the proof of each claim) are in the design
 `notes/plans/2026-11-29-any-language-pipeline.md` of the planning notes, section 6.
@@ -157,6 +162,8 @@ acceptance run, record it. Every command runs from the repository root, reads on
    - scores the plan by S and J against the book order, over the hours to the end of Unit N and over 50 and 100
      hours once reached, under the four cost variants, with the app order and the level-by-level order beside it;
    - takes costs from the recipe time constants on a fixed grid of lesson sizes, not from written lessons;
+   - counts the cognates of the pair file (`curriculum-graph/pairs/<native>-<lang>/cognates.json`) as known from the
+     start in every compared order, as the course-mode run does, so a guide that lists them costs its reading time;
    - runs two negative controls, the book order fed in as the plan and a seeded random order, each cut at the plan's
      hours to the end of Unit N; both must fail, or the unit fails, since the run could not reject an order;
    - judges a unit where every order still has S = 0 (a script unit) by its other checks, so J and the controls

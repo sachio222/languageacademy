@@ -9,8 +9,9 @@ import { join } from 'node:path';
 
 // exact: same spelling. accent: differs only by accents. ending: a regular ending swap (-ie/-y, -ique/-ic, -eur/-or,
 // -iste/-ist, -ité/-ity, -el/-al, -aire/-ary, -eux/-ous, -isme/-ism, -er/-e on verbs). close: recognizable but
-// irregular (musée/museum, idée/idea).
-export const COGNATE_KINDS = ['exact', 'accent', 'ending', 'close'];
+// irregular (musée/museum, idée/idea). sound: recognised when heard, whatever the spelling (Norwegian melk/milk,
+// kjøkken/kitchen; Japanese katakana loanwords), design section 4.7.
+export const COGNATE_KINDS = ['exact', 'accent', 'ending', 'close', 'sound'];
 
 // Where a cognate may appear before it is taught: only in French the learner reads or hears, or also in French the
 // learner types.

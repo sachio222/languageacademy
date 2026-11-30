@@ -44,6 +44,10 @@ function baselineOf(file) {
     if (!b.levels?.[m.level]?.units) throw new PackError(`${file}: a move of ${m.pattern} names level ${m.level}, which has no unit count`);
     if (!(m.unit >= 0 && m.unit <= b.levels[m.level].units)) throw new PackError(`${file}: ${m.pattern} sits at unit ${m.unit} of ${m.level}, outside 0 to ${b.levels[m.level].units}`);
   }
+  for (const m of b.words ?? []) {
+    if (!b.levels?.[m.level]?.units) throw new PackError(`${file}: the word move of ${m.id} names level ${m.level}, which has no unit count`);
+    if (!(m.unit >= 1 && m.unit <= b.levels[m.level].units)) throw new PackError(`${file}: ${m.id} sits at unit ${m.unit} of ${m.level}, outside 1 to ${b.levels[m.level].units}`);
+  }
   return b;
 }
 

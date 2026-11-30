@@ -23,7 +23,7 @@
     "cefr": "A1",
     "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Det as subject\")",
     "needs": [],
-    "detect": [{ "headword": "nb:lex:det" }, { "headword": "nb:lex:vaere" }, { "any": [{ "pos": "noun" }, { "pos": "adjective" }], "skip": 2 }],
+    "detect": [{ "headword": "nb:lex:det" }, { "headword": "nb:lex:være" }, { "any": [{ "pos": "noun" }, { "pos": "adjective" }], "skip": 2 }],
     "examples": { "match": ["Det er en fjord.", "Det er ikke et hus, det er ei hytte.", "Det er perfekt!"], "noMatch": ["Jeg er her.", "Dette er hytta."] }
   },
   {
@@ -50,7 +50,7 @@
     "cefr": "A1",
     "cefrSource": "agent: judgment (LearnNoW chapter 1, \"Questions\")",
     "needs": ["nb:cx:pronoun.subject"],
-    "detect": [{ "start": true, "any": [{ "headword": "nb:lex:hva" }, { "headword": "nb:lex:hvor" }, { "headword": "nb:lex:hvem" }, { "headword": "nb:lex:nar" }, { "headword": "nb:lex:hvordan" }] }, { "pos": "verb" }],
+    "detect": [{ "start": true, "any": [{ "headword": "nb:lex:hva" }, { "headword": "nb:lex:hvor" }, { "headword": "nb:lex:hvem" }, { "headword": "nb:lex:når" }, { "headword": "nb:lex:hvordan" }] }, { "pos": "verb" }],
     "examples": { "match": ["Hvor kommer du fra?", "Hva drikker du?", "Når kommer du?"], "noMatch": ["Du kommer fra Bergen."] }
   },
   {
@@ -113,7 +113,7 @@
     "cefr": "A1",
     "cefrSource": "agent: judgment",
     "needs": [],
-    "detect": [{ "headword": "nb:lex:dette" }, { "headword": "nb:lex:vaere" }, { "any": [{ "pos": "noun" }, { "pos": "adjective" }], "skip": 2 }],
+    "detect": [{ "headword": "nb:lex:dette" }, { "headword": "nb:lex:være" }, { "any": [{ "pos": "noun" }, { "pos": "adjective" }], "skip": 2 }],
     "examples": { "match": ["Dette er hytta.", "Dette er et fint hus."], "noMatch": ["Det er hytta."] }
   },
   {
@@ -121,8 +121,8 @@
     "label": "liker å with another verb in its plain form: like doing (jeg liker å lese)",
     "cefr": "A1",
     "cefrSource": "agent: judgment",
-    "needs": ["nb:cx:pronoun.subject", "nb:lex:a"],
-    "detect": [{ "headword": "nb:lex:like" }, { "headword": "nb:lex:a", "skip": 1 }, { "pos": "verb", "via": "lemma" }],
+    "needs": ["nb:cx:pronoun.subject", "nb:lex:å"],
+    "detect": [{ "headword": "nb:lex:like" }, { "headword": "nb:lex:å", "skip": 1 }, { "pos": "verb", "via": "lemma" }],
     "examples": { "match": ["Jeg liker å lese.", "Hun liker også å svømme."], "noMatch": ["Jeg liker kaffe."] }
   },
   {
@@ -131,7 +131,7 @@
     "cefr": "A1",
     "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Auxiliary verbs\")",
     "needs": ["nb:cx:pronoun.subject"],
-    "detect": [{ "headword": "nb:lex:matte", "cell": "prs" }, { "pos": "verb", "via": "lemma", "skip": 2 }],
+    "detect": [{ "headword": "nb:lex:måtte", "cell": "prs" }, { "pos": "verb", "via": "lemma", "skip": 2 }],
     "examples": { "match": ["Må du jobbe i dag?", "Først må vi gå på tur sammen."], "noMatch": ["Nå må jeg hjem."] }
   },
   {

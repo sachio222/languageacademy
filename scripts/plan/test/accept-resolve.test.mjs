@@ -84,3 +84,29 @@ test('naming a headword changes nothing else: the spelling splits, strips and ke
   assert.equal(R.key('Blipi [blop]'), 'blipi');
   assert.deepEqual(R.word(R.strip('Mi blipi [blop]')), { ids: ['zz:lex:blop'], isForm: true });
 });
+
+// A row prefix comes off only as a whole word: before a space, or straight after an apostrophe. French found the
+// strip without a boundary reading onze as on + ze, jeunes as je + unes and ils parlent as il + s parlent.
+const P = makeResolver({ graph, pack: { ...pack, rowPrefixes: ['mi', "m'", 'ka', 'kas'] } });
+
+test('a row prefix comes off only before a space or after an apostrophe', () => {
+  assert.equal(P.strip('mi blip'), 'blip');
+  assert.equal(P.strip("m'blip"), 'blip');
+  assert.equal(P.strip('mila'), 'mila', 'a word that starts with a prefix keeps its start');
+  assert.equal(P.strip('kas blop'), 'blop', 'the longer prefix is tried when the shorter one is no whole word');
+  assert.equal(P.strip('kala'), 'kala');
+});
+
+// A spelling written with a capital that the graph's names hold, and that is no headword's lemma, is a name: read,
+// with no headword, before the forms and the fallbacks (French: France, which a fallback read as the noun franc, and
+// Marie, which the form index reads as a form of marier).
+const N = makeResolver({ graph: { ...graph, names: new Set(['blop', 'ana', 'kalo']) }, pack });
+
+test('a capitalised spelling the names hold reads as a name, with no headword; lower case reads as before', () => {
+  assert.deepEqual(N.word('Ana'), { ids: [], isForm: false, name: true });
+  assert.deepEqual(N.read('Ana'), { ids: [], isForm: false, name: true, unread: [] });
+  assert.deepEqual(N.word('Blop'), { ids: ['zz:lex:blop'], isForm: false }, 'a lemma wins over a name');
+  assert.deepEqual(N.word('Kalo'), { ids: [], isForm: false, name: true }, 'a name wins over a generated form');
+  assert.deepEqual(N.word('kalo'), { ids: ['zz:lex:kala'], isForm: true });
+  assert.equal(N.word('ana'), null);
+});
