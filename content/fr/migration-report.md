@@ -32,9 +32,9 @@ English-to-French prompts by unit: a bare English sentence is a `translate` item
 | English prompts written as respond items | 785 |
 | Passage words with no pop-up | 4 |
 | Estimates to confirm | 1 |
-| Hand edits kept | 3412 |
-| Live ids with no converted item | 379 (64 real misses) |
-| Fields with no place in a module file | 1954 |
+| Hand edits kept | 3427 |
+| Live ids with no converted item | 380 (65 real misses) |
+| Fields with no place in a module file | 1955 |
 | Text written differently | 661 |
 | Notes | 3 |
 | Outline | 16 |
@@ -375,15 +375,15 @@ Each line proposes whether a spelling taught again is the same meaning (same wor
 - `vocabulary[13]` "je me dépêche": new meaning "I hurry": je-me-depeche-fr.i-hurry; met before as "I'm hurrying" (je-me-depeche-fr, 2024-05-16-daily-reflexives)
 - `vocabulary[14]` "je me souviens": same meaning as "I remember" in 2024-05-16-daily-reflexives: kept je-me-souviens-fr
 - `vocabulary[15]` "on s'amuse": new meaning "we have fun": on-s-amuse-fr.we-have-fun; met before as "we're having fun" (on-s-amuse-fr, 2024-05-16-daily-reflexives)
-- `vocabulary[19]` "on se voit": same meaning as "we see each other" in 2024-06-06-reciprocal-reflexives: kept on-se-voit-fr
-- `vocabulary[22]` "Pense!": same meaning as "think(s)" in 2024-05-07-reading-7: kept pense-fr
-- `vocabulary[23]` "Parle!": same meaning as "Speak!" in 2024-05-13-commands-tu: kept parle-fr
-- `vocabulary[28]` "quelques": same meaning as "some/a few" in 2024-04-24-reading-6: kept quelques-fr
-- `vocabulary[31]` "café": same meaning as "coffee" in 2024-01-01-famous-words: kept cafe-fr
-- `vocabulary[39]` "contente": same meaning as "happy" in 2024-04-24-reading-6: kept contente-fr
-- `vocabulary[40]` "encore": same meaning as "more; another" in 2024-01-15-vouloir: kept encore-fr (written: encore-fr.more)
-- `vocabulary[42]` "voilà": new meaning "there is / that's": voila-fr.there-is; met before as "there it is / here you go" (voila-fr, 2024-01-01-famous-words); "there you go" (voila-fr.there-you-go, 2024-03-30-reading-4)
-- `vocabulary[43]` "votre": same meaning as "your (singular, formal)" in 2024-01-31-possessive-adjectives: kept votre-fr
+- `vocabulary[18]` "on se voit": same meaning as "we see each other" in 2024-06-06-reciprocal-reflexives: kept on-se-voit-fr
+- `vocabulary[20]` "Pense!": same meaning as "think(s)" in 2024-05-07-reading-7: kept pense-fr
+- `vocabulary[20]` "Parle!": same meaning as "Speak!" in 2024-05-13-commands-tu: kept parle-fr
+- `vocabulary[24]` "quelques": same meaning as "some/a few" in 2024-04-24-reading-6: kept quelques-fr
+- `vocabulary[27]` "café": same meaning as "coffee" in 2024-01-01-famous-words: kept cafe-fr
+- `vocabulary[34]` "contente": same meaning as "happy" in 2024-04-24-reading-6: kept contente-fr
+- `vocabulary[35]` "encore": same meaning as "more; another" in 2024-01-15-vouloir: kept encore-fr (written: encore-fr.more)
+- `vocabulary[37]` "voilà": new meaning "there is / that's": voila-fr.there-is; met before as "there it is / here you go" (voila-fr, 2024-01-01-famous-words); "there you go" (voila-fr.there-you-go, 2024-03-30-reading-4)
+- `vocabulary[38]` "votre": same meaning as "your (singular, formal)" in 2024-01-31-possessive-adjectives: kept votre-fr
 
 **2024-05-26-causal-words**
 
@@ -504,12 +504,12 @@ Each line proposes whether a spelling taught again is the same meaning (same wor
 - `vocabulary[76]` "réussisse": same meaning as "succeeds/succeed (subjunctive)" in 2024-02-01-reading-10: kept reussisse-fr (written: reussisse-fr.succeeds)
 - `vocabulary[80]` "magnifique": same meaning as "magnificent" in 2024-05-07-reading-7: kept magnifique-fr
 - `vocabulary[84]` "toute la nuit": same meaning as "all night" in 2024-04-13-reading-5: kept toute-la-nuit-fr
-- `vocabulary[90]` "continuer": same meaning as "to continue" in 2024-04-13-reading-5: kept continuer-fr
-- `vocabulary[97]` "demain": same meaning as "tomorrow" in 2024-04-01-time-adverbs: kept demain-fr
-- `vocabulary[98]` "appeler": same meaning as "to call" in 2024-04-13-reading-5: kept appeler-fr
-- `vocabulary[100]` "demande": same meaning as "ask(s)" in 2024-05-07-reading-7: kept demande-fr
-- `vocabulary[105]` "grâce à": same meaning as "thanks to" in 2024-05-26-causal-words: kept grace-a-fr
-- `vocabulary[111]` "savoir": same meaning as "to know (facts/skills)" in 2024-05-08-savoir: kept savoir-fr
+- `vocabulary[89]` "continuer": same meaning as "to continue" in 2024-04-13-reading-5: kept continuer-fr
+- `vocabulary[95]` "demain": same meaning as "tomorrow" in 2024-04-01-time-adverbs: kept demain-fr
+- `vocabulary[96]` "appeler": same meaning as "to call" in 2024-04-13-reading-5: kept appeler-fr
+- `vocabulary[98]` "demande": same meaning as "ask(s)" in 2024-05-07-reading-7: kept demande-fr
+- `vocabulary[103]` "grâce à": same meaning as "thanks to" in 2024-05-26-causal-words: kept grace-a-fr
+- `vocabulary[109]` "savoir": same meaning as "to know (facts/skills)" in 2024-05-08-savoir: kept savoir-fr
 
 **2024-02-10-donner**
 
@@ -3352,7 +3352,10 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 - `passage[11].fr` "Je connais beaucoup d'étudiants. Certains pensent qu'ils ne sont pas bons en apprentissage. Mais en fait, tout le monde peut apprendre. C'est une question de méthode." → "Je connais beaucoup d'étudiants. Certains pensent qu'ils ne sont pas bons pour apprendre. Mais en fait, tout le monde peut apprendre. C'est une question de méthode."
 - `passage[12].fr` "Même les choses sont meilleures avec le temps. Maintenant, je comprends beaucoup. Je sais parler un peu. Je connais des mots, des phrases, des idées." → "Avec le temps, tout va mieux. Maintenant, je comprends beaucoup. Je sais parler un peu français. Je connais des mots, des phrases, des idées."
 - `passage[12].en` "Even things are better with time. Now, I understand a lot. I know how to speak a little. I know words, phrases, ideas." → "Everything gets better with time. Now, I understand a lot. I know how to speak a little French. I know words, phrases, ideas."
-- `glossary` "["fr":"étudiant(s)","en":"student(s)","fr":"poser des questions","en":"to ask questions","fr":"demande du temps","en":"takes time"]" → "["fr":"poser des questions","en":"to ask questions","fr":"demande du temps","en":"takes time"]"
+- `glossary[0].fr` "étudiant(s)" → "poser des questions"
+- `glossary[0].en` "student(s)" → "to ask questions"
+- `glossary[1].fr` "poser des questions" → "essentielles"
+- `glossary[1].en` "to ask questions" → "essential"
 - `glosses` "(none)" → "["fr":"étudiante","en":"student (a woman)","note":"feminine of étudiant","fr":"étudiants","en":"students","note":"plural of étudiant","fr":"pose","en":"asks","note":"present of poser: Socrate pose des questions"]"
 - `items[2].answer` "demander des questions" → "poser des questions"
 - `items[3].accept[2]` "on voit les choses entre les idées" → "on voit comment les idées vont ensemble"
@@ -3560,13 +3563,18 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 
 - `title` "Reading 8 - Ma Journée" → "Reading - Ma Journée"
 - `description` "A story about a typical day. Uses temporal words, reflexive verbs, and all Unit 8 vocabulary!" → "A story about a typical day. Uses temporal words, reflexive verbs, and all this unit's vocabulary!"
-- `vocabulary[32].note` "profession" → "a job"
+- `vocabulary/on-se-pose-des-questions-fr` ""word_id":"on-se-pose-des-questions-fr","fr":"on se pose des questions","gloss":"we ask ourselves questions","note":"reciprocal"" → "(removed)"
+- `vocabulary/ecoute-bien-fr` ""word_id":"ecoute-bien-fr","fr":"Écoute bien!","gloss":"Listen well!","note":"command"" → "(removed)"
+- `vocabulary/pense-fr` ""word_id":"pense-fr","fr":"Pense!","gloss":"Think!","note":"command"" → "(removed)"
+- `vocabulary/parle-fr` ""word_id":"parle-fr","fr":"Parle!","gloss":"Speak!","note":"command"" → "(removed)"
+- `vocabulary[28].note` "profession" → "a job"
+- `vocabulary/tes-amis-fr` ""word_id":"tes-amis-fr","fr":"tes amis","gloss":"your friends","note":"possessive"" → "(removed)"
 - `passage[3].fr` "Ensuite, je me lève. Je vais dans la cuisine. Je prends mon café. Avant le café, je ne peux pas penser bien!" → "Ensuite, je me lève. Je vais dans la cuisine. Je prends mon café. Avant le café, je ne peux pas bien penser!"
 - `passage[6].fr` "À la Sorbonne, j'étudie le français. J'aime mes cours. Je comprends bien maintenant. Avant, je ne comprenais pas tout, mais maintenant, je sais beaucoup de choses. Mon professeur me dit: "Écoute bien! Pense en français! Parle avec tes amis!"" → "À la Sorbonne, j'étudie le français. J'aime mes cours. Je comprends bien maintenant. Avant, je ne comprenais pas tout, mais maintenant, je sais beaucoup de choses. Mon professeur nous dit: "Écoutez bien! Pensez en français! Parlez avec vos amis!""
 - `passage[6].en` "At the Sorbonne, I study French. I like my classes. I understand well now. Before, I didn't understand everything, but now, I know many things. My teacher tells me: "Listen well! Think in French! Speak with your friends!"" → "At the Sorbonne, I study French. I like my classes. I understand well now. Before, I didn't understand everything, but now, I know many things. My teacher tells us: "Listen well! Think in French! Speak with your friends!""
 - `passage[7].fr` "Pendant le cours, on apprend des mots nouveaux. On se pose des questions. On s'amuse aussi. Les étudiants s'aident. Nous nous comprenons bien." → "Pendant le cours, on apprend de nouveaux mots. On pose beaucoup de questions. On s'amuse aussi. Les étudiants s'aident. Nous nous comprenons bien."
 - `passage[7].en` "During class, we learn new words. We ask ourselves questions. We have fun too. The students help each other. We understand each other well." → "During class, we learn new words. We ask a lot of questions. We have fun too. The students help each other. We understand each other well."
-- `glossary` "(none)" → "["fr":"comprenais","en":"understood (was understanding)","fr":"Écoutez","en":"listen","fr":"Pensez","en":"think"]"
+- `glossary` "["fr":"on se pose des questions","en":"we ask ourselves questions","fr":"Écoute bien!","en":"Listen well!","fr":"Pense!","en":"Think!","fr":"Parle!","en":"Speak!","fr":"tes amis","en":"your friends"]" → "["fr":"comprenais","en":"understood (was understanding)","fr":"Écoutez","en":"listen","fr":"Pensez","en":"think"]"
 - `glosses` "(none)" → "["fr":"comprenais","en":"understood","note":"imparfait of comprendre"]"
 - `items[4].answer` "écoute pense parle" → "écoutez pensez parlez"
 - `items[4].accept` "["écoute bien pense en français parle avec tes amis","Écoute bien! Pense en français! Parle avec tes amis!"]" → "["écoutez bien pensez en français parlez avec vos amis","Écoutez bien! Pensez en français! Parlez avec vos amis!","écoute pense parle"]"
@@ -4221,6 +4229,8 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 
 - `title` "Reading 10 - Mes Rêves et Mes Espoirs" → "Reading - Mes Rêves et Mes Espoirs"
 - `description` "A story about dreams and ambitions using Unit 10's advanced expressions: wishes (je veux que...), emotions (je suis content que...), hypotheticals (si j'étais...), and more" → "A story about dreams and ambitions using this unit's advanced expressions: wishes (je veux que...), emotions (je suis content que...), hypotheticals (si j'étais...), and more"
+- `vocabulary/m-aies-dit-fr` ""word_id":"m-aies-dit-fr","fr":"m'aies dit","gloss":"told me (subjunctive)"" → "(removed)"
+- `vocabulary/j-aie-perdu-fr` ""word_id":"j-aie-perdu-fr","fr":"j'aie perdu","gloss":"I lost (subjunctive)"" → "(removed)"
 - `passage[6].fr` "Mon ami Marc est arrivé au café. Il savait que j'aime ce café parce que c'est près de Notre-Dame. Je suis contente qu'il soit venu! On se parle toujours de nos rêves." → "Mon ami Marc est arrivé au café. Il savait que j'aime ce café parce que c'est près de Notre-Dame. J'étais contente qu'il soit là! On se parle toujours de nos rêves."
 - `passage[6].en` "My friend Marc arrived at the café. He knew I like this café because it's near Notre-Dame. I'm glad he came! We always talk to each other about our dreams." → "My friend Marc arrived at the café. He knew I like this café because it's near Notre-Dame. I was glad he was there! We always talk to each other about our dreams."
 - `passage[7].fr` ""Salut Sophie! Je savais que tu serais ici," il a dit." → "Il a dit: "Salut Sophie! Je savais que tu serais ici.""
@@ -4259,7 +4269,7 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 - `passage[29].fr` "En rentrant chez moi, j'ai pensé à notre conversation. Je regrette que j'aie perdu espoir avant. Mais maintenant, je suis contente que Marc soit mon ami." → "En rentrant chez moi, j'ai pensé à notre conversation. Avant, j'avais perdu espoir, et je le regrette. Mais maintenant, je suis contente que Marc soit mon ami."
 - `passage[29].en` "Walking home, I thought about our conversation. I regret that I lost hope before. But now, I'm glad Marc is my friend." → "Walking home, I thought about our conversation. Before, I had lost hope, and I regret it. But now, I'm glad Marc is my friend."
 - `passage[34].fr` "Comme Marc a dit: il faut essayer! Si on ne fait rien, on ne saura jamais. Et moi, je veux savoir si mes rêves peuvent devenir réalité." → "Comme Marc l'a dit: il faut essayer! Si on ne fait rien, on ne saura jamais. Et moi, je veux savoir si mes rêves peuvent devenir réalité."
-- `glossary` "(none)" → "["fr":"assise","en":"sitting (feminine)","fr":"savait","en":"knew","fr":"saura","en":"will know","fr":"achèterait","en":"would buy"]"
+- `glossary` "["fr":"m'aies dit","en":"told me (subjunctive)","fr":"j'aie perdu","en":"I lost (subjunctive)"]" → "["fr":"assise","en":"sitting (feminine)","fr":"savait","en":"knew","fr":"saura","en":"will know"]"
 - `glosses` "(none)" → "["fr":"assise","en":"sitting","note":"past participle of asseoir","fr":"savait","en":"knew","note":"imparfait of savoir","fr":"saura","en":"will know","note":"future of savoir"]"
 - `items[2].accept` "["soit différente","soit differente","différente","que ma vie soit différente"]" → "["soit différente","différente","que ma vie soit différente"]"
 - `items[3].question` "Si Sophie était riche, qu'est-ce qu'elle achèterait?" → "Si tu étais Sophie, qu'est-ce que tu achèterais ?"
@@ -4414,6 +4424,10 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 - `title` "Reading 11 - La France Moderne" → "Reading - La France Moderne"
 - `passage[1].fr` "Paris, sa capitale, compte plus de deux millions de personnes. Cette ville magnifique attire des millions de visiteurs chaque année. Ils viennent admirer ses monuments célèbres comme la Tour Eiffel, Notre-Dame, le Louvre, et l'Arc de Triomphe sur les Champs-Élysées. Beaucoup visitent aussi le château de Versailles. Les touristes cherchent souvent des directions pour trouver ces lieux historiques." → "Paris, sa capitale, a plus de deux millions d'habitants. Cette ville magnifique attire des millions de visiteurs chaque année. Ils viennent admirer ses monuments célèbres comme la Tour Eiffel, Notre-Dame, le Louvre, et l'Arc de Triomphe sur les Champs-Élysées. Beaucoup visitent aussi le château de Versailles. Les touristes cherchent souvent un plan pour trouver ces lieux historiques."
 - `passage[1].en` "Paris, its capital, has more than two million people. This magnificent city attracts millions of visitors each year. They come to admire its famous monuments like the Eiffel Tower, Notre-Dame, the Louvre, and the Arc de Triomphe on the Champs-Élysées. Many also visit the Palace of Versailles. Tourists often look for directions to find these historic places." → "Paris, its capital, has more than two million inhabitants. This magnificent city attracts millions of visitors each year. They come to admire its famous monuments like the Eiffel Tower, Notre-Dame, the Louvre, and the Arc de Triomphe on the Champs-Élysées. Many also visit the Palace of Versailles. Tourists often look for a map to find these historic places."
+- `passage[3].fr` "Le système éducatif français est reconnu internationalement. Les étudiants français travaillent dur dans leurs écoles et universités. Ils étudient beaucoup de matières différentes : les sciences, l'histoire, les langues étrangères, et la littérature. L'apprentissage commence très jeune - les enfants ont généralement six ans quand ils arrivent à l'école primaire." → "Le système éducatif français est reconnu internationalement. Les étudiants français travaillent dur dans leurs écoles et universités. Ils étudient beaucoup de matières différentes : les sciences, l'histoire, les langues étrangères, et la littérature. L'apprentissage commence très jeune : à trois ans, les enfants vont déjà à l'école."
+- `passage[3].en` "The French educational system is internationally recognized. French students work hard in their schools and universities. They study many different subjects: sciences, history, foreign languages, and literature. Learning begins very young - children are generally six years old when they arrive at elementary school." → "The French educational system is internationally recognized. French students work hard in their schools and universities. They study many different subjects: sciences, history, foreign languages, and literature. Learning begins very young: at three, children already go to school."
+- `passage[4].fr` "À six ans, les enfants arrivent à l'école primaire." → "À trois ans, les enfants vont déjà à l'école."
+- `passage[4].en` "At six, children start elementary school." → "At three, children already go to school."
 - `passage[5].fr` "La culture française influence le monde entier. Les artistes français comme Claude Monet, Auguste Renoir, et Vincent van Gogh ont créé des œuvres magnifiques. Ces peintres impressionnistes vivent encore dans la mémoire collective. Aujourd'hui, les nouveaux artistes vivent souvent dans des quartiers comme Montmartre, près du célèbre Moulin Rouge." → "La culture française influence le monde entier. Des artistes comme Claude Monet, Auguste Renoir, et Vincent van Gogh ont créé des œuvres magnifiques en France. Ces peintres vivent encore dans la mémoire collective. Aujourd'hui, les nouveaux artistes vivent souvent dans des quartiers comme Montmartre, près du célèbre Moulin Rouge."
 - `passage[5].en` "French culture influences the entire world. French artists like Claude Monet, Auguste Renoir, and Vincent van Gogh created magnificent works. These Impressionist painters still live in collective memory. Today, new artists often live in neighborhoods like Montmartre, near the famous Moulin Rouge." → "French culture influences the entire world. Artists like Claude Monet, Auguste Renoir, and Vincent van Gogh created magnificent works in France. These painters still live in collective memory. Today, new artists often live in neighborhoods like Montmartre, near the famous Moulin Rouge."
 - `passage[8].fr` "Le transport public fonctionne très bien en France. Les trains rapides connectent les grandes villes comme Lyon, Marseille, Bordeaux, et Nice. Les voyageurs peuvent arriver rapidement à leur destination. Dans Paris, le métro permet aux habitants de se déplacer facilement. Ils attendent quelques minutes seulement entre les trains." → "Les transports publics fonctionnent très bien en France. Les trains rapides connectent les grandes villes comme Lyon, Marseille, Bordeaux, et Nice. Les voyageurs peuvent arriver rapidement à leur destination. Dans Paris, le métro permet aux habitants de se déplacer facilement. Ils attendent quelques minutes seulement entre les trains."
@@ -4431,6 +4445,7 @@ The module file differs from a fresh conversion of an unchanged source here. A r
 - `glossary` "(none)" → "["fr":"attire","en":"attracts","fr":"lieux","en":"places","fr":"étrangères","en":"foreign","fr":"peintres","en":"painters","fr":"mémoire","en":"memory","fr":"également","en":"also, as well","fr":"inoubliables","en":"unforgettable","fr":"plusieurs","en":"several","fr":"françaises","en":"French","fr":"au-delà","en":"beyond","fr":"plan","en":"map","fr":"regardant","en":"looking"]"
 - `glosses` "(none)" → "["fr":"étrangères","en":"foreign","note":"feminine plural of étranger","fr":"françaises","en":"French","note":"feminine plural of français"]"
 - `items[1]` "(none)" → ""id":"reading-11-2-comment","type":"comprehension","question":"Que cherchent les touristes à Paris?","cue":"What do tourists look for in Paris?","answer":"un plan","accept":["plan","un plan de Paris","un plan pour trouver ces lieux"],"hint":"Un...""
+- `items[2]` "(none)" → ""id":"reading-11-3-trois-ans","type":"comprehension","question":"Les enfants vont à l'école à quel âge?","cue":"At what age do children go to school?","answer":"trois ans","accept":["trois","3 ans","à trois ans"],"hint":"À... ans""
 - `items[4].question` "Dans quels secteurs travaillent les Français?" → "Où travaillent les Français?"
 - `items[4].cue` "In which sectors do French people work?" → "Where do French people work?"
 - `items[4].accept` "["agriculture","les services","l'industrie"]" → "["agriculture","les services","l'industrie","dans les services","dans l'industrie","dans l'agriculture"]"
@@ -5789,6 +5804,7 @@ The live app stores answers under these exercise ids and concept indexes, and no
 **2024-02-12-reading-11**
 
 - `2024-02-12-reading-11.2` exercise "What do tourists look for in Paris?" → "directions"
+- `2024-02-12-reading-11.3` exercise "How old are children when they arrive at school?" → "six ans"
 
 ### Reference word lists
 
@@ -6803,6 +6819,7 @@ Today’s objects hold these, and the module schema has no field for them.
 - `concepts[2]` concept "Temporal Narrative Integration": a reading has no concept cards
 - `skipStudyMode` true (Study Mode belongs to lessons only)
 - `readingPassage.title` "Ma Journée" (the story's title comes from stories/)
+- `glossary` 5 story glossary notes (a glossary row holds fr and en)
 
 **2024-05-25-unit-8-practice**
 

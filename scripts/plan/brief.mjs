@@ -130,7 +130,8 @@ function briefText({ plan, unit, module, context, limits, lang, repoRoot, word }
   }
   // Words due for reuse, as the checker computes them (graph:due, context.live) when every module before this one in
   // the course is written, so the brief and the checker agree; otherwise from the plan counted as written.
-  const lastWritten = Math.max(0, ...(context.base?.course ?? []).map((m) => m.position));
+  // A written module of a still-planned unit sits in its plan slot (context.mjs placePlan), so the written run ends at `after`.
+  const lastWritten = context.after ?? Math.max(0, ...(context.base?.course ?? []).map((m) => m.position));
   const checkerKnows = context.live && at === lastWritten + 1;
   const due = (checkerKnows ? dueFor(context.live, module.module_key) : dueFor(projected, module.module_key))?.due ?? [];
   const dueWords = due.filter((d) => lookups.headwords.has(d.nodeId)).map((d) => lookups.headwords.get(d.nodeId).lemma);

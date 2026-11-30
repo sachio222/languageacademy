@@ -114,12 +114,6 @@
       "note": "{s'amuser}"
     },
     {
-      "word_id": "on-se-pose-des-questions-fr",
-      "fr": "on se pose des questions",
-      "gloss": "we ask ourselves questions",
-      "note": "reciprocal"
-    },
-    {
       "word_id": "s-aident-fr",
       "fr": "s'aident",
       "gloss": "help each other",
@@ -142,24 +136,6 @@
       "fr": "on se parle",
       "gloss": "we speak to each other",
       "note": "reciprocal"
-    },
-    {
-      "word_id": "ecoute-bien-fr",
-      "fr": "Écoute bien!",
-      "gloss": "Listen well!",
-      "note": "command"
-    },
-    {
-      "word_id": "pense-fr",
-      "fr": "Pense!",
-      "gloss": "Think!",
-      "note": "command"
-    },
-    {
-      "word_id": "parle-fr",
-      "fr": "Parle!",
-      "gloss": "Speak!",
-      "note": "command"
     },
     {
       "word_id": "la-sorbonne-fr",
@@ -220,12 +196,6 @@
       "fr": "nouveaux",
       "gloss": "new (plural)",
       "note": "adjective"
-    },
-    {
-      "word_id": "tes-amis-fr",
-      "fr": "tes amis",
-      "gloss": "your friends",
-      "note": "possessive"
     },
     {
       "word_id": "les-etudiants-fr",

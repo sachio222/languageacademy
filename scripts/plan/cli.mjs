@@ -78,7 +78,8 @@ export async function loadChecked({ repoRoot = REPO_ROOT, lang, previous = null 
     names: base.graph.names,
     writtenUnits: new Set(base.course.map((m) => m.unitKey)),
     outlineUnits: new Map((base.content?.units ?? []).map((u) => [u.unit_key, u])),
-    writtenAt: new Map(base.course.map((m) => [m.moduleKey, m.position])),
+    // where each written module sits with the plan counted: a written module of a planned unit is at its plan slot
+    writtenAt: new Map(context.projected.course.filter((m) => written.has(m.moduleKey)).map((m) => [m.moduleKey, m.position])),
     families: readFamilies(repoRoot, plan.native, lang, projected.graph)?.members ?? null,
   });
   return { plan, method, readingTypes, limits, context, ...result };

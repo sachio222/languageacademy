@@ -515,11 +515,6 @@
       "gloss": "grateful (fem)"
     },
     {
-      "word_id": "m-aies-dit-fr",
-      "fr": "m'aies dit",
-      "gloss": "told me (subjunctive)"
-    },
-    {
       "word_id": "dois-fr",
       "fr": "dois",
       "gloss": "must"
@@ -533,11 +528,6 @@
       "word_id": "conversation-fr",
       "fr": "conversation",
       "gloss": "conversation"
-    },
-    {
-      "word_id": "j-aie-perdu-fr",
-      "fr": "j'aie perdu",
-      "gloss": "I lost (subjunctive)"
     },
     {
       "word_id": "plus-tot-fr",
@@ -865,10 +855,6 @@
     {
       "fr": "saura",
       "en": "will know"
-    },
-    {
-      "fr": "achèterait",
-      "en": "would buy"
     }
   ],
   "glosses": [

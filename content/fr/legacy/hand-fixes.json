@@ -4386,10 +4386,6 @@
       {
         "fr": "saura",
         "en": "will know"
-      },
-      {
-        "fr": "achèterait",
-        "en": "would buy"
       }
     ],
     "glosses": [
@@ -4595,12 +4591,14 @@
       "en": "He said: \"Sophie, you need to know one thing: your dreams are important. I want you to keep trying.\""
     },
     "title": "Reading - {Mes Rêves et Mes Espoirs}",
+    "vocabulary/j-aie-perdu-fr": null,
     "vocabulary/je-me-sens-mieux-fr": {
       "word_id": "je-me-sens-mieux-fr",
       "fr": "je me sens mieux",
       "gloss": "I feel better",
       "note": "from {se sentir}, to feel"
-    }
+    },
+    "vocabulary/m-aies-dit-fr": null
   },
   "2024-02-02-combining": {
     "concepts": [
@@ -5478,6 +5476,20 @@
       ],
       "hint": "{Un...}"
     },
+    "items/reading-11-3": null,
+    "items/reading-11-3-trois-ans": {
+      "id": "reading-11-3-trois-ans",
+      "type": "comprehension",
+      "question": "{Les enfants vont à l'école à quel âge?}",
+      "cue": "At what age do children go to school?",
+      "answer": "trois ans",
+      "accept": [
+        "trois",
+        "3 ans",
+        "à trois ans"
+      ],
+      "hint": "{À... ans}"
+    },
     "items/reading-11-5": {
       "id": "reading-11-5",
       "type": "comprehension",
@@ -5521,6 +5533,11 @@
       "fr": "La technologie change aussi la vie quotidienne en France. Les jeunes Français écoutent de la musique en ligne, regardent des films sur internet, et communiquent avec leurs amis via leurs téléphones. Cette génération vit différemment de ses parents, mais elle garde les valeurs françaises importantes.",
       "en": "Technology is also changing daily life in France. Young French people listen to music online, watch movies on the internet, and communicate with their friends via their phones. This generation lives differently from its parents, but keeps important French values."
     },
+    "passage/b-le-systeme-educatif-francais": {
+      "id": "b-le-systeme-educatif-francais",
+      "fr": "Le système éducatif français est reconnu internationalement. Les étudiants français travaillent dur dans leurs écoles et universités. Ils étudient beaucoup de matières différentes : les sciences, l'histoire, les langues étrangères, et la littérature. L'apprentissage commence très jeune : à trois ans, les enfants vont déjà à l'école.",
+      "en": "The French educational system is internationally recognized. French students work hard in their schools and universities. They study many different subjects: sciences, history, foreign languages, and literature. Learning begins very young: at three, children already go to school."
+    },
     "passage/b-le-transport-public-fonctionne": {
       "id": "b-le-transport-public-fonctionne",
       "fr": "Les transports publics fonctionnent très bien en France. Les trains rapides connectent les grandes villes comme Lyon, Marseille, Bordeaux, et Nice. Les voyageurs peuvent arriver rapidement à leur destination. Dans Paris, le métro permet aux habitants de se déplacer facilement. Ils attendent quelques minutes seulement entre les trains.",
@@ -5540,6 +5557,17 @@
         "w": 1600,
         "h": 1067,
         "alt": "Art Deco poster of young people cycling on a green bike lane past Haussmann buildings with solar panels, a tram, recycling bins, a Gothic spire, a glass tower and wind turbines."
+      }
+    },
+    "passage/img-ecole": {
+      "id": "img-ecole",
+      "fr": "À trois ans, les enfants vont déjà à l'école.",
+      "en": "At three, children already go to school.",
+      "img": {
+        "src": "img/reading11/ecole",
+        "w": 1600,
+        "h": 1067,
+        "alt": "Art Deco poster of a classroom: young children raise their hands while a teacher points at shapes on the blackboard, beside a globe and stacked books."
       }
     },
     "passage/img-mer": {
@@ -14933,6 +14961,10 @@
         "en": "to ask questions"
       },
       {
+        "fr": "essentielles",
+        "en": "essential"
+      },
+      {
         "fr": "demande du temps",
         "en": "takes time"
       }
@@ -16249,17 +16281,22 @@
       "en": "During class, we learn new words. We ask a lot of questions. We have fun too. The students help each other. We understand each other well."
     },
     "title": "Reading - {Ma Journée}",
+    "vocabulary/ecoute-bien-fr": null,
+    "vocabulary/on-se-pose-des-questions-fr": null,
     "vocabulary/parce-que-fr": {
       "word_id": "parce-que-fr",
       "fr": "parce que",
       "gloss": "because"
     },
+    "vocabulary/parle-fr": null,
+    "vocabulary/pense-fr": null,
     "vocabulary/professeur-fr": {
       "word_id": "professeur-fr",
       "fr": "professeur",
       "gloss": "teacher / professor",
       "note": "a job"
-    }
+    },
+    "vocabulary/tes-amis-fr": null
   },
   "2024-05-21-reflexive-pronouns": {
     "concepts": [

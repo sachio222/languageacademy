@@ -909,13 +909,13 @@
     },
     {
       "id": "b-le-systeme-educatif-francais",
-      "fr": "Le système éducatif français est reconnu internationalement. Les étudiants français travaillent dur dans leurs écoles et universités. Ils étudient beaucoup de matières différentes : les sciences, l'histoire, les langues étrangères, et la littérature. L'apprentissage commence très jeune - les enfants ont généralement six ans quand ils arrivent à l'école primaire.",
-      "en": "The French educational system is internationally recognized. French students work hard in their schools and universities. They study many different subjects: sciences, history, foreign languages, and literature. Learning begins very young - children are generally six years old when they arrive at elementary school."
+      "fr": "Le système éducatif français est reconnu internationalement. Les étudiants français travaillent dur dans leurs écoles et universités. Ils étudient beaucoup de matières différentes : les sciences, l'histoire, les langues étrangères, et la littérature. L'apprentissage commence très jeune : à trois ans, les enfants vont déjà à l'école.",
+      "en": "The French educational system is internationally recognized. French students work hard in their schools and universities. They study many different subjects: sciences, history, foreign languages, and literature. Learning begins very young: at three, children already go to school."
     },
     {
       "id": "img-ecole",
-      "fr": "À six ans, les enfants arrivent à l'école primaire.",
-      "en": "At six, children start elementary school.",
+      "fr": "À trois ans, les enfants vont déjà à l'école.",
+      "en": "At three, children already go to school.",
       "img": {
         "src": "img/reading11/ecole",
         "w": 1600,
@@ -1097,16 +1097,17 @@
       "hint": "{Un...}"
     },
     {
-      "id": "reading-11-3",
+      "id": "reading-11-3-trois-ans",
       "type": "comprehension",
-      "question": "{Quel âge ont les enfants quand ils arrivent à l'école?}",
-      "cue": "How old are children when they arrive at school?",
-      "answer": "six ans",
+      "question": "{Les enfants vont à l'école à quel âge?}",
+      "cue": "At what age do children go to school?",
+      "answer": "trois ans",
       "accept": [
-        "six",
-        "6 ans"
+        "trois",
+        "3 ans",
+        "à trois ans"
       ],
-      "hint": "{Ils ont généralement... ans}"
+      "hint": "{À... ans}"
     },
     {
       "id": "reading-11-4",

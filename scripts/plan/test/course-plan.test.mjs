@@ -25,9 +25,11 @@ for (const lang of languages) {
   });
 
   test(`${lang}: the plan follows the written course without a gap, and every level it names is reached in time`, () => {
-    const last = Math.max(...context.base.course.map((m) => m.position));
+    // the written course up to the first planned unit; a written module of a planned unit sits in its plan slot
+    const last = Math.max(...context.base.course.filter((m) => !context.moved.has(m.moduleKey)).map((m) => m.position));
+    assert.equal(context.after, last);
     assert.equal(report.first_position, last + 1);
-    assert.equal(report.last_position, last + report.modules);
+    assert.equal(report.last_position, last + report.modules + context.moved.size);
     const order = new Map(plan.units.map((u, i) => [u.unit_key, i]));
     for (const [level, by] of Object.entries(plan.levels ?? {})) {
       const got = report.levels[level];

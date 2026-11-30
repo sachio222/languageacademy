@@ -68,8 +68,8 @@
     },
     {
       "id": "b-train-3",
-      "fr": "Heureusement, à Rennes, le train de Saint-Malo nous a attendus. S'il n'avait pas attendu, nous serions arrivés très tard, et nous aurions manqué le dîner ! Bien que le voyage ait été très long, Noé n'a pas arrêté de bouger. J'aurais dû prendre un livre pour lui. C'est difficile d'écrire quand il bouge ! Maintenant, il dort à côté de moi.",
-      "en": "Luckily, at Rennes, the Saint-Malo train waited for us. If it hadn't waited, we would have arrived very late, and we would have missed dinner! Even though the journey was very long, Noé didn't stop moving. I should have brought a book for him. It's hard to write when he moves! Now he's asleep next to me."
+      "fr": "Heureusement, à Rennes, le train de Saint-Malo nous a attendus. S'il n'avait pas attendu, nous serions arrivés très tard, et nous aurions manqué le dîner ! Bien que le voyage ait été très long, Noé n'était pas fatigué : il n'a pas arrêté de bouger. J'aurais dû prendre un livre pour lui. C'est difficile d'écrire quand il bouge ! Maintenant, il dort à côté de moi.",
+      "en": "Luckily, at Rennes, the Saint-Malo train waited for us. If it hadn't waited, we would have arrived very late, and we would have missed dinner! Even though the journey was very long, Noé wasn't tired: he didn't stop moving. I should have brought a book for him. It's hard to write when he moves! Now he's asleep next to me."
     },
     {
       "id": "b-vendredi-hotel",
@@ -100,8 +100,8 @@
     },
     {
       "id": "b-samedi-1",
-      "fr": "Ce matin, Camille a épousé Julien devant le maire, à onze heures. Camille portait une robe magnifique. Le maire a demandé : « Camille, voulez-vous épouser Julien ? » Elle a répondu : « Oui ! » Et Julien aussi. Maman pleurait, Yann pleurait, tout le monde pleurait ! Moi aussi, mais c'étaient des larmes de joie.",
-      "en": "This morning, Camille married Julien in front of the mayor, at eleven. Camille was wearing a beautiful dress. The mayor asked: \"Camille, do you want to marry Julien?\" She answered: \"Yes!\" And so did Julien. Mum was crying, Yann was crying, everyone was crying! Me too, but they were tears of joy."
+      "fr": "Ce matin, Camille a épousé Julien devant le maire, à onze heures. Camille portait une robe magnifique. Le maire a demandé : « Camille, voulez-vous épouser Julien ? » Elle a répondu : « Oui ! » Et Julien aussi. Maman pleurait, Yann pleurait, tout le monde pleurait ! Moi aussi : c'étaient des larmes de joie.",
+      "en": "This morning, Camille married Julien in front of the mayor, at eleven. Camille was wearing a beautiful dress. The mayor asked: \"Camille, do you want to marry Julien?\" She answered: \"Yes!\" And so did Julien. Mum was crying, Yann was crying, everyone was crying! Me too: they were tears of joy."
     },
     {
       "id": "b-samedi-2",
@@ -147,8 +147,8 @@
     },
     {
       "id": "b-lundi-1",
-      "fr": "Nous avons quitté Saint-Malo ce matin. Yann nous a emmenés à la gare dans une très vieille bagnole. Il conduit plus lentement que maman, pour qu'elle ne s'inquiète pas. « Ne t'inquiète pas, on ne va pas manquer le train ! »",
-      "en": "We left Saint-Malo this morning. Yann took us to the station in a very old banger. He drives more slowly than Mum, so that she won't worry. \"Don't worry, we're not going to miss the train!\""
+      "fr": "Nous avons quitté Saint-Malo ce matin. Yann nous a emmenés à la gare dans une très vieille bagnole. Il conduisait plus lentement que maman, pour qu'elle ne s'inquiète pas. Il a dit à maman : « Ne t'inquiète pas, on ne va pas manquer le train ! »",
+      "en": "We left Saint-Malo this morning. Yann took us to the station in a very old banger. He drove more slowly than Mum, so that she wouldn't worry. He said to Mum: \"Don't worry, we're not going to miss the train!\""
     },
     {
       "id": "b-lundi-2",
@@ -517,8 +517,8 @@
       "en": "car, banger (slang)"
     },
     {
-      "fr": "conduit",
-      "en": "drives"
+      "fr": "conduisait",
+      "en": "was driving"
     },
     {
       "fr": "inquiète",
