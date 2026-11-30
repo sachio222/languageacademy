@@ -1,0 +1,1975 @@
+{
+ "lessons": [
+  {
+   "unit": 1,
+   "lesson": 1,
+   "title": "Famous Words & Greetings",
+   "extra": false,
+   "spellings": "bonjour, bonsoir, merci, oui, non, s'il vous plaît, pardon, au revoir, voilà, café, bon, bien, salut",
+   "patterns": [
+    "fr:cx:chunk.au-revoir",
+    "fr:cx:chunk.sil-vous-plait"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 2,
+   "title": "Core Pronouns",
+   "extra": false,
+   "spellings": "je, tu, il, elle, nous, vous, ils, elles, on",
+   "patterns": [
+    "fr:cx:pronoun.subject",
+    "fr:cx:pronoun.tu-vous",
+    "fr:cx:pronoun.on"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 3,
+   "title": "*être*",
+   "extra": false,
+   "spellings": "être, suis, es, est, sommes, êtes, sont, c'est, ici, heureux, sympa, calme",
+   "patterns": [
+    "fr:cx:elision",
+    "fr:cx:cest"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 4,
+   "title": "Numbers 1 to 10",
+   "extra": false,
+   "spellings": "un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 5,
+   "title": "Articles, with first nouns",
+   "extra": false,
+   "spellings": "une, le, la, l', les, livre, chat, maison, ami, amie, homme, femme",
+   "patterns": [
+    "fr:cx:article.indefinite",
+    "fr:cx:article.definite",
+    "fr:cx:noun.gender"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 6,
+   "title": "Guide: Cognates",
+   "extra": false,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": null,
+   "gathers": [],
+   "rule": "Many French words are English words with the same or nearly the same spelling, said the French way and kept with their article: *un restaurant*, *un hôtel*, *une banque*, *une idée*."
+  },
+  {
+   "unit": 1,
+   "lesson": 7,
+   "title": "*avoir*",
+   "extra": false,
+   "spellings": "avoir, j'ai, as, a, avons, avez, ont, chien, voiture, enfant, jour",
+   "patterns": [
+    "fr:cx:age.avoir-ans"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 8,
+   "title": "Plurals",
+   "extra": false,
+   "spellings": "des, livres, chats, maisons, chiens, voitures, enfants, amis",
+   "patterns": [
+    "fr:cx:noun.plural"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 9,
+   "title": "Guide: Liaison",
+   "extra": false,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": null,
+   "gathers": [
+    "fr:cx:elision"
+   ],
+   "rule": "A final consonant that is silent on its own is said when the next word starts with a vowel sound (*les amis*, *vous avez*, and *ils ont* against *ils sont*), and *le*, *la* and *je* drop their vowel there (*l'ami*, *j'ai*)."
+  },
+  {
+   "unit": 1,
+   "lesson": 10,
+   "title": "Basic Connectors",
+   "extra": false,
+   "spellings": "et, mais, ou, aussi, très, content, contente, grand, grande",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 11,
+   "title": "Reading 1",
+   "extra": true,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": "2024-01-09-reading1"
+  },
+  {
+   "unit": 1,
+   "lesson": 12,
+   "title": "Unit 1 Practice",
+   "extra": true,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 13,
+   "title": "Unit 1 Exam",
+   "extra": true,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 1,
+   "title": "Numbers 11 to 20",
+   "extra": false,
+   "spellings": "onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt, zéro, ans",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 2,
+   "title": "Guide: Negation",
+   "extra": false,
+   "spellings": [],
+   "patterns": [
+    "fr:cx:neg.ne-pas",
+    "fr:cx:neg.de",
+    "fr:cx:neg.ne-plus",
+    "fr:cx:neg.ne-rien",
+    "fr:cx:neg.ne-jamais"
+   ],
+   "readingOf": null,
+   "gathers": [],
+   "rule": "*ne … pas* goes round the verb (*je ne suis pas*), *un*, *une* and *des* become *de* after it (*je n'ai pas de chat*), and *plus*, *rien* or *jamais* takes the place of *pas*."
+  },
+  {
+   "unit": 2,
+   "lesson": 3,
+   "title": "This and that",
+   "extra": false,
+   "spellings": "ça, ce, cet, cette, ces, va (*ça va*), porte, table, sac, photo",
+   "patterns": [
+    "fr:cx:demonstrative.adjective",
+    "fr:cx:chunk.cest-ca",
+    "fr:cx:chunk.ca-va"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 4,
+   "title": "*vouloir*",
+   "extra": false,
+   "spellings": "vouloir, veux, veut, voulons, voulez, veulent, voudrais, te (*s'il te plaît*), quelque, chose, encore, maintenant",
+   "patterns": [
+    "fr:cx:frame.modal-infinitive",
+    "fr:cx:chunk.je-voudrais",
+    "fr:cx:chunk.sil-te-plait",
+    "fr:cx:chunk.quelque-chose"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 5,
+   "title": "At the café and the hotel",
+   "extra": false,
+   "spellings": "thé, verre, eau, carte, addition, billet, chambre, clé",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 6,
+   "title": "*pouvoir*",
+   "extra": false,
+   "spellings": "pouvoir, peux, peut, pouvons, pouvez, peuvent, peut-être, sûr (*bien sûr*), accord (*d'accord*)",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 7,
+   "title": "*voir*",
+   "extra": false,
+   "spellings": "voir, vois, voit, voyons, voyez, voient, là-bas, mer, ville, plage",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 8,
+   "title": "Question Words",
+   "extra": false,
+   "spellings": "que, quoi, qui, où, quand, comment, pourquoi, combien, quel, quelle, qu'",
+   "patterns": [
+    "fr:cx:q.est-ce-que",
+    "fr:cx:q.intonation",
+    "fr:cx:q.inversion",
+    "fr:cx:q.words",
+    "fr:cx:q.quest-ce-que",
+    "fr:cx:chunk.quest-ce-que-cest",
+    "fr:cx:chunk.comment-ca-va"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 9,
+   "title": "Guide: Questions",
+   "extra": false,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": null,
+   "gathers": [
+    "fr:cx:q.est-ce-que",
+    "fr:cx:q.intonation",
+    "fr:cx:q.inversion"
+   ],
+   "rule": "Any statement becomes a question in three ways: *est-ce que* in front (*Est-ce que tu as un chat ?*), a rising voice (*Tu as un chat ?*), or the verb and its pronoun swapped (*As-tu un chat ?*)."
+  },
+  {
+   "unit": 2,
+   "lesson": 10,
+   "title": "Prepositions",
+   "extra": false,
+   "spellings": "avec, dans, sur, sous, devant, derrière, entre, à, de, pour, chez",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 11,
+   "title": "Stressed Pronouns",
+   "extra": false,
+   "spellings": "moi, toi, lui, eux, plus (*moi non plus*), ensemble, seul, seule",
+   "patterns": [
+    "fr:cx:pronoun.stressed"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 12,
+   "title": "Describing people",
+   "extra": false,
+   "spellings": "petit, petite, jeune, beau, belle, bel, bonne, joli, jolie, autre",
+   "patterns": [
+    "fr:cx:adj.agreement",
+    "fr:cx:adj.placement",
+    "fr:cx:adj.regular",
+    "fr:cx:adj.e"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 13,
+   "title": "Old and new",
+   "extra": false,
+   "spellings": "nouveau, nouvelle, nouvel, vieux, vieille, vieil, belles, vieilles",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 14,
+   "title": "Reading 2: Rendez-vous en Normandie",
+   "extra": true,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": "2024-01-22-reading2"
+  },
+  {
+   "unit": 2,
+   "lesson": 15,
+   "title": "Unit 2 Practice",
+   "extra": true,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 16,
+   "title": "Unit 2 Exam",
+   "extra": true,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 3,
+   "lesson": 1,
+   "title": "Contractions: *au*, *du* and places",
+   "extra": false,
+   "spellings": "du, au, aux, travail, école, gare, bureau, magasin, marché, boulangerie, toilettes, pain, gauche (*à gauche*), droite (*à droite*)",
+   "patterns": [
+    "fr:cx:contraction.de",
+    "fr:cx:contraction.a",
+    "fr:cx:article.partitive"
+   ]
+  },
+  {
+   "unit": 3,
+   "lesson": 2,
+   "title": "*aller*, and what you are going to do",
+   "extra": false,
+   "spellings": "aller, vais, vas, allons, allez, vont, y (*on y va*, *vas-y*, *allons-y*), près (*près de*), loin, pied (*à pied*)",
+   "patterns": [
+    "fr:cx:frame.aller-infinitive",
+    "fr:cx:chunk.on-y-va",
+    "fr:cx:chunk.vas-y",
+    "fr:cx:chunk.allons-y"
+   ]
+  },
+  {
+   "unit": 3,
+   "lesson": 3,
+   "title": "*venir*",
+   "extra": false,
+   "spellings": "venir, viens, vient, venons, venez, viennent, d' (*d'où*), pays, fête, plaisir (*avec plaisir*)",
+   "patterns": []
+  },
+  {
+   "unit": 3,
+   "lesson": 4,
+   "title": "*parler*, and every verb in -er",
+   "extra": false,
+   "spellings": "parle, parles, parlons, parlez, parlent, français, anglais, langue, mot, peu (*un peu*), lentement, vite",
+   "patterns": [
+    "fr:cx:verb.er.present"
+   ]
+  },
+  {
+   "unit": 3,
+   "lesson": 5,
+   "title": "Guide: Silent -ent",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [
+    "fr:cx:verb.er.present"
+   ],
+   "rule": "With *ils* and *elles* the verb ends in -ent, which is written and never said: *ils veulent*, *ils peuvent*, *ils voient*, *ils viennent*, *ils parlent*."
+  },
+  {
+   "unit": 3,
+   "lesson": 6,
+   "title": "*partir*, and when you leave",
+   "extra": false,
+   "spellings": "partir, pars, part, partons, partez, partent, demain, aujourd'hui, ce soir, bientôt, tard",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 3,
+   "lesson": 7,
+   "title": "In a little while, before and after",
+   "extra": false,
+   "spellings": "moment, tout, heure, suite, après, avant, en, vacances, m', suffit",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 3,
+   "lesson": 8,
+   "title": "Verbs like *parler*: what you like to do",
+   "extra": false,
+   "spellings": "aimer, regarder, chercher, trouver, travailler, manger, jouer, écouter, donner, rester, habiter, danser",
+   "patterns": [
+    "fr:cx:frame.aimer-infinitive"
+   ]
+  },
+  {
+   "unit": 3,
+   "lesson": 9,
+   "title": "Guide: Verb patterns",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [
+    "fr:cx:verb.er.present"
+   ],
+   "rule": "In the present, the *je*, *tu*, *il* and *ils* forms of a verb sound alike, *nous* takes -ons and *vous* takes -ez; *être*, *avoir* and *aller* keep their own forms (*sont*, *ont*, *vont*)."
+  },
+  {
+   "unit": 3,
+   "lesson": 10,
+   "title": "Object pronouns",
+   "extra": false,
+   "spellings": "me, voici, là, déjà, souvent, toujours, parfois, tous, jours (*tous les jours*)",
+   "patterns": [
+    "fr:cx:pronoun.direct-object",
+    "fr:cx:adverb.placement"
+   ]
+  },
+  {
+   "unit": 3,
+   "lesson": 11,
+   "title": "My, your, his and her",
+   "extra": false,
+   "spellings": "mes, ton, ta, tes, son, ses, père, mère, frère, sœur, fils, fille",
+   "patterns": [
+    "fr:cx:possessive.adjective"
+   ]
+  },
+  {
+   "unit": 3,
+   "lesson": 12,
+   "title": "Our, your, their",
+   "extra": false,
+   "spellings": "notre, nos, votre, vos, leur, leurs, famille, parents, mari, grand-père, grand-mère",
+   "patterns": []
+  },
+  {
+   "unit": 3,
+   "lesson": 13,
+   "title": "Mine and yours",
+   "extra": false,
+   "spellings": "mien, mienne, tien, tienne, sien, sienne, nôtre, vôtre, clés, valise, place, manteau",
+   "patterns": [
+    "fr:cx:possessive.pronoun"
+   ]
+  },
+  {
+   "unit": 3,
+   "lesson": 14,
+   "title": "Reading 3: La Première Page",
+   "extra": true,
+   "spellings": "",
+   "patterns": [],
+   "readingOf": "2024-02-03-reading3"
+  },
+  {
+   "unit": 3,
+   "lesson": 15,
+   "title": "Unit 3 Practice",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 3,
+   "lesson": 16,
+   "title": "Unit 3 Exam",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 4,
+   "lesson": 1,
+   "title": "At the café and the shop",
+   "extra": false,
+   "spellings": "excusez-moi, monsieur, madame, journée (*bonne journée*), soirée (*bonne soirée*), nuit (*bonne nuit*), beaucoup (*merci beaucoup*), gentil (*c'est gentil*), voudrions (*nous voudrions*), carafe (*une carafe d'eau*), juste (*juste un café*), délicieux",
+   "patterns": [
+    "fr:cx:chunk.excusez-moi"
+   ]
+  },
+  {
+   "unit": 4,
+   "lesson": 2,
+   "title": "Numbers 30 to 100, and prices",
+   "extra": false,
+   "spellings": "trente, quarante, cinquante, soixante, soixante-dix, quatre-vingts, quatre-vingt-dix, cent, euro, euros, coûter (*ça coûte combien ?*), cher",
+   "patterns": []
+  },
+  {
+   "unit": 4,
+   "lesson": 3,
+   "title": "*devoir*",
+   "extra": false,
+   "spellings": "devoir, dois, doit, devons, devez, doivent, argent, crédit (*carte de crédit*), heures (*à six heures*), midi, tôt, rendez-vous",
+   "patterns": []
+  },
+  {
+   "unit": 4,
+   "lesson": 4,
+   "title": "*faire*",
+   "extra": false,
+   "spellings": "faire, fais, fait, faisons, faites, font, courses (*faire les courses*), cuisine, sport, temps (*quel temps fait-il ?*, *de temps en temps*), matin, week-end",
+   "patterns": [
+    "fr:cx:chunk.de-temps-en-temps"
+   ]
+  },
+  {
+   "unit": 4,
+   "lesson": 5,
+   "title": "Guide: Masculine or feminine from the ending",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [
+    "fr:cx:noun.gender"
+   ],
+   "rule": "The ending of a noun often gives its gender: -tion, -té and -ure are feminine (*une question*, *une université*, *une voiture*), and -ment, -age and -eau are masculine (*un moment*, *un garage*, *un château*)."
+  },
+  {
+   "unit": 4,
+   "lesson": 6,
+   "title": "What you did: the past with *avoir*",
+   "extra": false,
+   "spellings": "hier, dernier, dernière, rien, jamais, personne, vu, eu, été, pu, voulu, dû (*j'ai dû partir*)",
+   "patterns": [
+    "fr:cx:ptcp.er",
+    "fr:cx:ptcp.ir",
+    "fr:cx:ptcp.re",
+    "fr:cx:passe-compose.avoir",
+    "fr:cx:neg.ne-personne"
+   ]
+  },
+  {
+   "unit": 4,
+   "lesson": 7,
+   "title": "More verbs like *parler*",
+   "extra": false,
+   "spellings": "penser, passer, demander, rentrer, entrer, marcher, montrer, oublier, rencontrer, préparer, inviter, porter",
+   "patterns": []
+  },
+  {
+   "unit": 4,
+   "lesson": 8,
+   "title": "*revenir*, and where you have been",
+   "extra": false,
+   "spellings": "revenir, reviens, revient, revenons, revenez, reviennent, semaine, prochain, prochaine, retour (*de retour*), partout (*quelque part*), nulle (*nulle part*)",
+   "patterns": [
+    "fr:cx:chunk.quelque-part",
+    "fr:cx:chunk.nulle-part"
+   ]
+  },
+  {
+   "unit": 4,
+   "lesson": 9,
+   "title": "Reading 4: La nouvelle époque de Marie",
+   "extra": true,
+   "spellings": "",
+   "patterns": [],
+   "readingOf": "2024-03-30-reading-4"
+  },
+  {
+   "unit": 4,
+   "lesson": 10,
+   "title": "Unit 4 Practice",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 4,
+   "lesson": 11,
+   "title": "Unit 4 Exam",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 5,
+   "lesson": 1,
+   "title": "Breakfast: *il y a* and *du*, *de la*",
+   "extra": false,
+   "spellings": "croissant, croissants, baguette, beurre, lait, jus (*un jus d'orange*), orange, sucre, œufs, fruits, pomme, petit-déjeuner",
+   "patterns": [
+    "fr:cx:il-y-a"
+   ]
+  },
+  {
+   "unit": 5,
+   "lesson": 2,
+   "title": "*boire*",
+   "extra": false,
+   "spellings": "boire, bois, boit, buvons, buvez, boivent, vin, bière, bouteille, tasse, santé (*Santé !*), soif",
+   "patterns": []
+  },
+  {
+   "unit": 5,
+   "lesson": 3,
+   "title": "Lunch and dinner",
+   "extra": false,
+   "spellings": "déjeuner, dîner, viande, poulet, poisson, légumes, frites, riz, pâtes, pizza, sel, poivre",
+   "patterns": []
+  },
+  {
+   "unit": 5,
+   "lesson": 4,
+   "title": "How it was: *c'était*, *il y avait*",
+   "extra": false,
+   "spellings": "étais, était (*c'était*), étions, étiez, étaient, avais, avait (*il y avait*), avions, aviez, avaient",
+   "patterns": [
+    "fr:cx:verb.er.impf",
+    "fr:cx:verb.ir.impf",
+    "fr:cx:verb.re.impf",
+    "fr:cx:imparfait"
+   ]
+  },
+  {
+   "unit": 5,
+   "lesson": 5,
+   "title": "What you need: *avoir faim*, *avoir besoin de*",
+   "extra": false,
+   "spellings": "faim, raison, tort, envie (*avoir envie de*), chaud, froid, peur, sommeil, besoin (*j'ai besoin de partir*), mois, quelqu'un, faisait (*il faisait chaud*)",
+   "patterns": [
+    "fr:cx:frame.avoir-besoin-de"
+   ]
+  },
+  {
+   "unit": 5,
+   "lesson": 6,
+   "title": "Verbs for an evening out",
+   "extra": false,
+   "spellings": "appeler, apporter, retrouver, raconter, chanter, dessiner, étudier, gagner, garder, fermer, monter, laisser, génial, toute (*toute la nuit*)",
+   "patterns": []
+  },
+  {
+   "unit": 5,
+   "lesson": 7,
+   "title": "Guide: Which past?",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [
+    "fr:cx:imparfait",
+    "fr:cx:passe-compose.avoir"
+   ],
+   "rule": "The imperfect sets the scene and the passé composé says what happened: *J'avais faim et j'ai mangé une pomme.*"
+  },
+  {
+   "unit": 5,
+   "lesson": 8,
+   "title": "More and less",
+   "extra": false,
+   "spellings": "moins, trop, tableau, tableaux, couleurs, peintre, peintures, étoiles, soleil, lumière, art, gens",
+   "patterns": [
+    "fr:cx:comparative"
+   ]
+  },
+  {
+   "unit": 5,
+   "lesson": 9,
+   "title": "Better and best",
+   "extra": false,
+   "spellings": "meilleure, meilleures, mieux, préféré, préférée, fromage, gâteau, glace, dessert, plat, tarte (*une tarte aux pommes*), pommes",
+   "patterns": [
+    "fr:cx:comparative.irregular",
+    "fr:cx:superlative"
+   ]
+  },
+  {
+   "unit": 5,
+   "lesson": 10,
+   "title": "Could and would like",
+   "extra": false,
+   "spellings": "pourrais, pourrait, pourrions, pourriez, pourraient, voudrait, voudriez, voudraient, aimerais, serveur, volontiers, terrasse (*en terrasse*)",
+   "patterns": [
+    "fr:cx:verb.conditional",
+    "fr:cx:conditionnel-present"
+   ]
+  },
+  {
+   "unit": 5,
+   "lesson": 11,
+   "title": "Reading 5: La fée verte",
+   "extra": true,
+   "spellings": "",
+   "patterns": [],
+   "readingOf": "2024-04-13-reading-5"
+  },
+  {
+   "unit": 5,
+   "lesson": 12,
+   "title": "Unit 5 Practice",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 5,
+   "lesson": 13,
+   "title": "Unit 5 Exam",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "title": "What you will do: the future",
+   "extra": false,
+   "spellings": "irai, ira, ferai, fera, verra (*on verra*), pourrons, viendrons, train (*en train*), fois (*la prochaine fois*), premier, première (*la première fois*), tour (*la tour Eiffel*)",
+   "patterns": [
+    "fr:cx:futur-simple",
+    "fr:cx:verb.future"
+   ]
+  },
+  {
+   "unit": 6,
+   "lesson": 2,
+   "title": "Will be, will have: *ce sera parfait*, *il y aura de la neige*",
+   "extra": false,
+   "spellings": "serai, seras, sera (*ce sera parfait*), serons, serez, seront, aurai, auras, aura (*il y aura*), aurons, aurez, auront",
+   "patterns": []
+  },
+  {
+   "unit": 6,
+   "lesson": 3,
+   "title": "Verbs like *parler*, and *être en train de*",
+   "extra": false,
+   "spellings": "inventer, signer, contacter, calmer, prêter, allumer, ranger, avancer, déposer, durer, former, accrocher",
+   "patterns": [
+    "fr:cx:frame.etre-en-train-de"
+   ]
+  },
+  {
+   "unit": 6,
+   "lesson": 4,
+   "title": "*prendre*",
+   "extra": false,
+   "spellings": "prendre, prends, prend, prenons, prenez, prennent, pris, bus, ligne (*la ligne 4*), ceci, cela, rarement",
+   "patterns": []
+  },
+  {
+   "unit": 6,
+   "lesson": 5,
+   "title": "*dire*, and saying *que*",
+   "extra": false,
+   "spellings": "dire, dis, disons, dites, disent, vrai (*c'est vrai*), vérité, comme (*comme on dit*), histoire, long, longue (*une longue histoire*), pire (*il y a pire*)",
+   "patterns": [
+    "fr:cx:frame.verb-que-clause",
+    "fr:cx:chunk.cest-a-dire"
+   ]
+  },
+  {
+   "unit": 6,
+   "lesson": 6,
+   "title": "*apprendre*, and *apprendre à*",
+   "extra": false,
+   "spellings": "apprendre, apprends, apprend, apprenons, apprenez, apprennent, appris, par, cœur (*par cœur*), début (*au début*), correct, fort",
+   "patterns": [
+    "fr:cx:frame.apprendre-a-infinitive"
+   ]
+  },
+  {
+   "unit": 6,
+   "lesson": 7,
+   "title": "*comprendre*, and asking for help",
+   "extra": false,
+   "spellings": "comprendre, comprends, comprend, comprenons, comprenez, comprennent, compris, aide (*demander de l'aide*), permission, demande",
+   "patterns": [
+    "fr:cx:frame.demander-de-infinitive"
+   ]
+  },
+  {
+   "unit": 6,
+   "lesson": 8,
+   "title": "*mettre*",
+   "extra": false,
+   "spellings": "mettre, mets, met, mettons, mettez, mettent, mis, pantalon, chemise, chaussures",
+   "patterns": []
+  },
+  {
+   "unit": 6,
+   "lesson": 9,
+   "title": "More verbs like *parler*",
+   "extra": false,
+   "spellings": "engager, attacher, allonger, dépasser, cesser, interroger, identifier, serrer (*serrer la main*), main, téléphoner, imaginer",
+   "patterns": []
+  },
+  {
+   "unit": 6,
+   "lesson": 10,
+   "title": "*vivre*",
+   "extra": false,
+   "spellings": "vivre, vis, vit, vivons, vivez, vivent, vécu, adresse, espace, partie (*ça fait partie de la vie*)",
+   "patterns": []
+  },
+  {
+   "unit": 6,
+   "lesson": 11,
+   "title": "*dormir*",
+   "extra": false,
+   "spellings": "dormir, dors, dort, dormons, dormez, dorment, dormi (*tu as bien dormi ?*), lit",
+   "patterns": []
+  },
+  {
+   "unit": 6,
+   "lesson": 12,
+   "title": "Describing someone: eyes, hair, voice",
+   "extra": false,
+   "spellings": "œil, yeux, cheveux, visage, voix, tête, corps",
+   "patterns": []
+  },
+  {
+   "unit": 6,
+   "lesson": 13,
+   "title": "Ordering a meal: *commander*",
+   "extra": false,
+   "spellings": "commander, mangeons, bu, bœuf, porc, tomate, haricots (*des haricots verts*), terre (*pommes de terre*), express (*un express*), prix, espèces (*en espèces*)",
+   "patterns": []
+  },
+  {
+   "unit": 6,
+   "lesson": 14,
+   "title": "Reading 6: Un voyage en famille",
+   "extra": true,
+   "spellings": "",
+   "patterns": [],
+   "readingOf": "2024-04-24-reading-6"
+  },
+  {
+   "unit": 6,
+   "lesson": 15,
+   "title": "Unit 6 Practice",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 6,
+   "lesson": 16,
+   "title": "Unit 6 Exam",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 7,
+   "lesson": 1,
+   "title": "*savoir*: what you know, and *si*",
+   "extra": false,
+   "spellings": "savoir, sais, sait, savons, savez, savent, su (*je l'ai su hier*), vraiment (*je ne sais pas vraiment*)",
+   "patterns": [
+    "fr:cx:frame.savoir-infinitive",
+    "fr:cx:chunk.je-ne-sais-pas",
+    "fr:cx:q.embedded",
+    "fr:cx:si.present"
+   ]
+  },
+  {
+   "unit": 7,
+   "lesson": 2,
+   "title": "Verbs for class, and *commencer à*, *décider de*",
+   "extra": false,
+   "spellings": "réviser, enseigner, poser (*poser une question*), décider, exprimer, emprunter, enregistrer, rapporter, rechercher, plaisanter, parier, accorder",
+   "patterns": [
+    "fr:cx:frame.verb-a-infinitive",
+    "fr:cx:frame.verb-de-infinitive"
+   ]
+  },
+  {
+   "unit": 7,
+   "lesson": 3,
+   "title": "*connaître*: people and places",
+   "extra": false,
+   "spellings": "connaître, connais, connaît, connaissons, connaissez, connaissent, connu (*j'ai connu Paul à Lille*), connaissance (*faire connaissance*), peuple, population",
+   "patterns": []
+  },
+  {
+   "unit": 7,
+   "lesson": 4,
+   "title": "*croire*, and how sure you are",
+   "extra": false,
+   "spellings": "croire, crois, croit, croyons, croyez, croient, cru (*je ne l'ai pas cru*), soi (*croire en soi*), preuve, probablement, sûrement, certainement",
+   "patterns": []
+  },
+  {
+   "unit": 7,
+   "lesson": 5,
+   "title": "What you think: *penser que*, *donc*, *en fait*",
+   "extra": false,
+   "spellings": "sembler (*il me semble que*), pensée, pensées, donc (*je pense, donc je suis*), en fait, bah, presque, seulement, ainsi (*et ainsi de suite*), certain, certains",
+   "patterns": [
+    "fr:cx:chunk.en-fait",
+    "fr:cx:chunk.bien-sur"
+   ]
+  },
+  {
+   "unit": 7,
+   "lesson": 6,
+   "title": "Guide: *que* + a whole sentence",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [
+    "fr:cx:frame.verb-que-clause",
+    "fr:cx:elision"
+   ],
+   "rule": "After *dire*, *savoir*, *croire*, *penser* and *parier*, French keeps *que* before a whole sentence, where English can drop \"that\", and *que* becomes *qu'* before a vowel: *Je pense qu'il vient.*"
+  },
+  {
+   "unit": 7,
+   "lesson": 7,
+   "title": "At school: the class, the lesson, the students",
+   "extra": false,
+   "spellings": "cours, leçon, classe, étudiant, étudiante, étudiants, étude, apprentissage, questions, réponses, idées, choses",
+   "patterns": []
+  },
+  {
+   "unit": 7,
+   "lesson": 8,
+   "title": "Step by step: *d'abord*, *ensuite*; the same and badly",
+   "extra": false,
+   "spellings": "abord (*d'abord*), ensuite, pendant (*pendant des heures*), même (*la même chose*), mal (*pas mal*), mots, phrases, bons, bonnes (*de bonnes idées*; *les questions sont très bonnes*)",
+   "patterns": []
+  },
+  {
+   "unit": 7,
+   "lesson": 9,
+   "title": "More verbs like *parler*",
+   "extra": false,
+   "spellings": "louer, retirer, augmenter, verser, résister, envier, abandonner, autoriser",
+   "patterns": []
+  },
+  {
+   "unit": 7,
+   "lesson": 10,
+   "title": "Reading 7: L'Art d'Apprendre",
+   "extra": true,
+   "spellings": "",
+   "patterns": [],
+   "readingOf": "2024-05-07-reading-7"
+  },
+  {
+   "unit": 7,
+   "lesson": 11,
+   "title": "Unit 7 Practice",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 7,
+   "lesson": 12,
+   "title": "Unit 7 Exam",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 8,
+   "lesson": 1,
+   "title": "Commands: *écoute*, *sois gentil*, *allons-y*",
+   "extra": false,
+   "spellings": "sois, soyez, soyons, aie, ayez, ayons, confiance (*aie confiance*)",
+   "patterns": [
+    "fr:cx:imperative.tu",
+    "fr:cx:imperative.vous",
+    "fr:cx:imperative.nous",
+    "fr:cx:imperative.irregular"
+   ]
+  },
+  {
+   "unit": 8,
+   "lesson": 2,
+   "title": "Verbs with *se*: *je m'appelle*, *je me réveille*",
+   "extra": false,
+   "spellings": "appelles, appellent, réveiller, laver, habiller, dépêcher, amuser, coucher, intéresser, habituer, presser, renseigner",
+   "patterns": [
+    "fr:cx:pronoun.reflexive"
+   ]
+  },
+  {
+   "unit": 8,
+   "lesson": 3,
+   "title": "What you did this morning: *je suis allée*, *je me suis réveillée*",
+   "extra": false,
+   "spellings": "venu (*je suis venu*), devenir, devenu, naître, né (*je suis né à Lille*), née, mourir, mort (*il est mort en 1885*)",
+   "patterns": [
+    "fr:cx:passe-compose.etre",
+    "fr:cx:passe-compose.reflexive",
+    "fr:cx:ptcp.agreement"
+   ]
+  },
+  {
+   "unit": 8,
+   "lesson": 4,
+   "title": "Commands with pronouns: *dépêche-toi*, *vas-y*, *prends-en*",
+   "extra": false,
+   "spellings": "avis (*dis-moi ton avis*)",
+   "patterns": [
+    "fr:cx:imperative.pronouns",
+    "fr:cx:pronoun.y",
+    "fr:cx:pronoun.en"
+   ]
+  },
+  {
+   "unit": 8,
+   "lesson": 5,
+   "title": "Guide: *y* and *en*",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [
+    "fr:cx:pronoun.y",
+    "fr:cx:pronoun.en",
+    "fr:cx:imperative.pronouns"
+   ],
+   "rule": "*y* stands for a place already named (*j'y vais*) and *en* for something named with *de* or a number (*j'en veux*, *j'en ai deux*); both go before the verb, inside *ne … pas* (*je n'y vais pas*), and after a command (*vas-y*, *prends-en*)."
+  },
+  {
+   "unit": 8,
+   "lesson": 6,
+   "title": "What you should do: *tu devrais*, *je ferais*",
+   "extra": false,
+   "spellings": "devrais, devrait, devrions, devriez, devraient, ferais, ferait, ferions, feriez, feraient, conseil",
+   "patterns": []
+  },
+  {
+   "unit": 8,
+   "lesson": 7,
+   "title": "Each other: *on se voit*, *on se fait la bise*",
+   "extra": false,
+   "spellings": "embrasser, confier, échanger, saluer, croiser, bise (*faire la bise*)",
+   "patterns": [
+    "fr:cx:reciprocal"
+   ]
+  },
+  {
+   "unit": 8,
+   "lesson": 8,
+   "title": "Guide: *se*, yourself and each other",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [
+    "fr:cx:pronoun.reflexive",
+    "fr:cx:passe-compose.reflexive",
+    "fr:cx:reciprocal"
+   ],
+   "rule": "The pronoun matches the person (*je me*, *tu te*, *il se*, *nous nous*, *vous vous*, *ils se*); *m'*, *t'* and *s'* come before a vowel; *ne* goes before the pronoun (*je ne me réveille pas*); the pronoun stays with an infinitive (*je dois me dépêcher*); the past takes *être*; and with a plural subject *se* can mean each other (*on se voit*)."
+  },
+  {
+   "unit": 8,
+   "lesson": 9,
+   "title": "More verbs like *parler*: on the phone and in town",
+   "extra": false,
+   "spellings": "raccrocher, déranger, recommander, emporter, assurer, modifier, supprimer, améliorer",
+   "patterns": []
+  },
+  {
+   "unit": 8,
+   "lesson": 10,
+   "title": "More verbs like *parler*: a day out",
+   "extra": false,
+   "spellings": "assister, baisser, ramasser, plonger, avaler, concerner, réaliser",
+   "patterns": []
+  },
+  {
+   "unit": 8,
+   "lesson": 11,
+   "title": "*se lever* and *se promener*: *è* before a silent ending",
+   "extra": false,
+   "spellings": "lever, lève, lèves, lèvent, promener, promène, promènes, promènent",
+   "patterns": []
+  },
+  {
+   "unit": 8,
+   "lesson": 12,
+   "title": "*se souvenir*",
+   "extra": false,
+   "spellings": "se souvenir, souviens, souvient, souvenons, souvenez, souviennent, souvenu",
+   "patterns": []
+  },
+  {
+   "unit": 8,
+   "lesson": 13,
+   "title": "Since when, and then: *depuis*, *puis*, *enfin*",
+   "extra": false,
+   "spellings": "depuis, puis, enfin, retard (*en retard*), vol, semaines, minutes",
+   "patterns": []
+  },
+  {
+   "unit": 8,
+   "lesson": 14,
+   "title": "Reading 8: Ma Journée",
+   "extra": true,
+   "spellings": "",
+   "patterns": [],
+   "readingOf": "2024-05-20-reading-8"
+  },
+  {
+   "unit": 8,
+   "lesson": 15,
+   "title": "Unit 8 Practice",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 8,
+   "lesson": 16,
+   "title": "Unit 8 Exam",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 9,
+   "lesson": 1,
+   "title": "Verbs like *parler*, and what had happened: *j'avais déjà…*",
+   "extra": false,
+   "spellings": "organiser, annuler, souhaiter, féliciter, épouser, apprécier, terminer, signifier, comparer, concentrer, exiger, raser",
+   "patterns": [
+    "fr:cx:plus-que-parfait.avoir"
+   ]
+  },
+  {
+   "unit": 9,
+   "lesson": 2,
+   "title": "*il faut*, and why: *car*, *puisque*, *à cause de*",
+   "extra": false,
+   "spellings": "falloir, faut (*il faut partir*), fallait (*il fallait partir*), faudra (*il faudra partir*), car, puisque, grâce (*grâce à toi*), cause (*à cause de*), motif (*c'est pour quel motif ?*), exemple (*par exemple*)",
+   "patterns": [
+    "fr:cx:frame.il-faut-infinitive",
+    "fr:cx:chunk.parce-que",
+    "fr:cx:chunk.grace-a",
+    "fr:cx:chunk.a-cause-de"
+   ]
+  },
+  {
+   "unit": 9,
+   "lesson": 3,
+   "title": "*sortir*: *je sors ce soir*",
+   "extra": false,
+   "spellings": "sortir, sors (*je sors ce soir*), sort (*elle sort du travail*), sortons, sortez, sortent, sortie (*la sortie*)",
+   "patterns": []
+  },
+  {
+   "unit": 9,
+   "lesson": 4,
+   "title": "Going out and going back: *je suis sortie*, *elle est venue*",
+   "extra": false,
+   "spellings": "tomber, retourner, venue (*elle est venue*), venus, venues, après-midi, bagage (*mes bagages*)",
+   "patterns": []
+  },
+  {
+   "unit": 9,
+   "lesson": 5,
+   "title": "Guide: The past with *être*: which verbs, which endings",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [
+    "fr:cx:passe-compose.etre",
+    "fr:cx:passe-compose.reflexive",
+    "fr:cx:ptcp.agreement",
+    "fr:cx:plus-que-parfait.etre"
+   ],
+   "rule": "Verbs of coming, going and change (*aller*, *venir*, *partir*, *arriver*, *naître*, *mourir* and their like) and every verb with *se* build the past with *être*; the participle then agrees with the subject as an adjective does (*elle est partie*, *ils sont partis*), a group of men and women takes the masculine (*Pierre et Marie sont partis*), and the same verbs keep *être* in the pluperfect (*elle était déjà partie*)."
+  },
+  {
+   "unit": 9,
+   "lesson": 6,
+   "title": "Where things are: *au-dessus*, *en dessous*, *parmi*",
+   "extra": false,
+   "spellings": "parmi, dessus (*au-dessus de*), dessous (*en dessous de*), fenêtre, assis (*il est assis*), asseoir (*s'asseoir*), assieds (*assieds-toi*, *je m'assieds*), asseyez (*asseyez-vous*), endroit, banc, fond (*au fond de*), travers (*à travers*)",
+   "patterns": [
+    "fr:cx:chunk.tout-le-monde"
+   ]
+  },
+  {
+   "unit": 9,
+   "lesson": 7,
+   "title": "Finding the place: *en face de*, *au bout de*, *au bord du lac*",
+   "extra": false,
+   "spellings": "face (*en face de*), milieu (*au milieu de*), bout (*au bout de*), coin (*au coin de*), distance, proche, lointain, lac, bord (*au bord de*), vers",
+   "patterns": []
+  },
+  {
+   "unit": 9,
+   "lesson": 8,
+   "title": "*il faisait beau*: the imperfect of the verbs you use most",
+   "extra": false,
+   "spellings": "prenais, voulais, vouliez, voulait, mangeais, comprenais, savais, chaque, habitude (*d'habitude*), repos (*un jour de repos*), chaleur, dehors",
+   "patterns": []
+  },
+  {
+   "unit": 9,
+   "lesson": 9,
+   "title": "Scene and event: *soudain*, *tout à coup*, *le lendemain*",
+   "extra": false,
+   "spellings": "soudain, coup (*tout à coup*), remarquer, lendemain (*le lendemain*), chance (*quelle chance !*), surprise (*quelle surprise !*), rencontre, célèbre",
+   "patterns": [
+    "fr:cx:chunk.pendant-que",
+    "fr:cx:chunk.tout-a-coup"
+   ]
+  },
+  {
+   "unit": 9,
+   "lesson": 10,
+   "title": "Reading 9: Une Histoire du Passé",
+   "extra": true,
+   "spellings": "",
+   "patterns": [],
+   "readingOf": "2024-06-05-reading-9"
+  },
+  {
+   "unit": 9,
+   "lesson": 11,
+   "title": "Unit 9 Practice",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 9,
+   "lesson": 12,
+   "title": "Unit 9 Exam",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 10,
+   "lesson": 1,
+   "title": "Verbs like *parler*, and *il faut que tu manges*",
+   "extra": false,
+   "spellings": "rêver, briller, respecter, emménager, débrouiller, insister, consoler, transformer, fabriquer, représenter, situer, vider",
+   "patterns": [
+    "fr:cx:subj.il-faut-que"
+   ]
+  },
+  {
+   "unit": 10,
+   "lesson": 2,
+   "title": "*il faut que* with *être*, *avoir*, *aller* and *faire*",
+   "extra": false,
+   "spellings": "soit, soient, aies, ait, aille (*il faut que j'y aille*), ailles, fasse, fasses, ménage (*faire le ménage*), lessive (*faire la lessive*), poubelle, sage",
+   "patterns": []
+  },
+  {
+   "unit": 10,
+   "lesson": 3,
+   "title": "*je veux que*: a wish for someone else",
+   "extra": false,
+   "spellings": "vienne, viennes, parte, partes, dise (*il faut que je te dise quelque chose*), dises, deviennent, rêve, ange (*tu es un ange*)",
+   "patterns": [
+    "fr:cx:subj.vouloir-que"
+   ]
+  },
+  {
+   "unit": 10,
+   "lesson": 4,
+   "title": "A feeling + *que*: *je suis contente que tu sois là*",
+   "extra": false,
+   "spellings": "puisse, puisses, puissions, aient (*je suis contente qu'ils aient leur billet*), heureuse, triste, désolé, regretter, reconnaissant, dommage (*c'est dommage que*)",
+   "patterns": [
+    "fr:cx:subj.emotion-que",
+    "fr:cx:frame.il-est-adjective-de-infinitive"
+   ]
+  },
+  {
+   "unit": 10,
+   "lesson": 5,
+   "title": "Not so sure: *je ne pense pas que*, *je doute que*",
+   "extra": false,
+   "spellings": "sache, saches, douter, viendra, sauras, impossible (*c'est impossible !*), hasard (*par hasard*), expert",
+   "patterns": [
+    "fr:cx:subj.ne-pas-penser-que",
+    "fr:cx:subj.douter-que",
+    "fr:cx:subj.possible-que"
+   ]
+  },
+  {
+   "unit": 10,
+   "lesson": 6,
+   "title": "Before, so that, although: *avant que*, *pour que*, *bien que*",
+   "extra": false,
+   "spellings": "comprenne, comprennes, prenne (*il faut que je prenne le bus*), prennes, pont, quartier, couverture",
+   "patterns": [
+    "fr:cx:subj.avant-que",
+    "fr:cx:subj.pour-que",
+    "fr:cx:subj.bien-que"
+   ]
+  },
+  {
+   "unit": 10,
+   "lesson": 7,
+   "title": "Guide: Which *que* changes the verb",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [
+    "fr:cx:subj.il-faut-que",
+    "fr:cx:subj.vouloir-que",
+    "fr:cx:subj.emotion-que",
+    "fr:cx:subj.ne-pas-penser-que",
+    "fr:cx:subj.douter-que",
+    "fr:cx:subj.possible-que",
+    "fr:cx:subj.avant-que",
+    "fr:cx:subj.pour-que",
+    "fr:cx:subj.bien-que"
+   ],
+   "rule": "After *que*, a need, a wish, a feeling, a doubt, and *avant que*, *pour que* and *bien que* change the verb (*il faut que tu partes*); *je pense que*, *je sais que* and *parce que* keep it (*je pense qu'il vient*). For -er verbs the changed forms are forms the learner owns."
+  },
+  {
+   "unit": 10,
+   "lesson": 8,
+   "title": "Having it done: *je fais réparer*, *je me fais couper les cheveux*",
+   "extra": false,
+   "spellings": "couper, réparer, maquiller, nettoyer, examiner, construire, panne (*en panne*), propriétaire, serrure, fuite (*une fuite d'eau*)",
+   "patterns": [
+    "fr:cx:causative.faire"
+   ]
+  },
+  {
+   "unit": 10,
+   "lesson": 9,
+   "title": "More verbs like *parler*: *ça glisse !*, *il ne faut pas gaspiller*",
+   "extra": false,
+   "spellings": "glisser, gaspiller, polluer, pollution, bloquer, marquer, juger, citer",
+   "patterns": []
+  },
+  {
+   "unit": 10,
+   "lesson": 10,
+   "title": "Where you would go: *j'irais*",
+   "extra": false,
+   "spellings": "irais, irait, irions, iriez, iraient, campagne, sud, nord",
+   "patterns": []
+  },
+  {
+   "unit": 10,
+   "lesson": 11,
+   "title": "If I were rich: *si j'étais*, *je serais*",
+   "extra": false,
+   "spellings": "serais, serait (*ce serait génial*), serions, seriez, seraient, aurais, aurait (*il y aurait*), aurions, auriez, auraient, trésor, retraite (*à la retraite*)",
+   "patterns": [
+    "fr:cx:si.imparfait-conditionnel"
+   ]
+  },
+  {
+   "unit": 10,
+   "lesson": 12,
+   "title": "Guide: Will and Would, One Stem",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [
+    "fr:cx:futur-simple",
+    "fr:cx:verb.future",
+    "fr:cx:conditionnel-present"
+   ],
+   "rule": "The future and the conditional share one stem and differ in the ending: *je serai* and *je serais*, *j'aurai* and *j'aurais*, *j'irai* and *j'irais*, *je ferai* and *je ferais*, *nous pourrons* and *nous pourrions*."
+  },
+  {
+   "unit": 10,
+   "lesson": 13,
+   "title": "If I had known: *si j'avais su*",
+   "extra": false,
+   "spellings": "réussir, perdre, concours, espoir",
+   "patterns": [
+    "fr:cx:si.plus-que-parfait-conditionnel-passe"
+   ]
+  },
+  {
+   "unit": 10,
+   "lesson": 14,
+   "title": "While doing: *en mangeant*, *en marchant*",
+   "extra": false,
+   "spellings": "mangeant, faisant (*en faisant les courses*), prenant, rapidement, facilement, complètement, sérieusement, courant (*au courant*)",
+   "patterns": [
+    "fr:cx:prsptcp.er",
+    "fr:cx:gerondif"
+   ]
+  },
+  {
+   "unit": 10,
+   "lesson": 15,
+   "title": "*acheter* and *essayer*: the stem changes before a silent ending",
+   "extra": false,
+   "spellings": "acheter, achète, achètes, achètent, achèterais, essayer, essaie, essaies, essaient, cadeau, parfum",
+   "patterns": []
+  },
+  {
+   "unit": 10,
+   "lesson": 16,
+   "title": "Reading 10: Mes Rêves et Mes Espoirs",
+   "extra": true,
+   "spellings": "",
+   "patterns": [],
+   "readingOf": "2024-02-01-reading-10"
+  },
+  {
+   "unit": 10,
+   "lesson": 17,
+   "title": "Unit 10 Practice",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 10,
+   "lesson": 18,
+   "title": "Unit 10 Exam",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 11,
+   "lesson": 1,
+   "title": "Verbs like *parler*, and *je lui parle*",
+   "extra": false,
+   "spellings": "profiter, attirer, inspirer, partager, accompagner, corriger, traverser, tourner, renverser, évoquer",
+   "patterns": [
+    "fr:cx:pronoun.indirect-object"
+   ]
+  },
+  {
+   "unit": 11,
+   "lesson": 2,
+   "title": "*attendre*, and every verb in -re",
+   "extra": false,
+   "spellings": "attendre, attends, attend, attendons, attendez, attendent, patience (*un peu de patience*)",
+   "patterns": [
+    "fr:cx:verb.re.present"
+   ]
+  },
+  {
+   "unit": 11,
+   "lesson": 3,
+   "title": "Verbs like *attendre*: *je t'entends*, *ça dépend*",
+   "extra": false,
+   "spellings": "entendre, répondre, vendre, défendre, détendre, correspondre, étendre, prétendre, dépend (*ça dépend*), boulanger",
+   "patterns": []
+  },
+  {
+   "unit": 11,
+   "lesson": 4,
+   "title": "*offrir*: *je lui offre*",
+   "extra": false,
+   "spellings": "offrir, offre (*je lui offre*), offres, offrons, offrez, offrent, offert (*il m'a offert*)",
+   "patterns": []
+  },
+  {
+   "unit": 11,
+   "lesson": 5,
+   "title": "*envoyer*: *je t'envoie*",
+   "extra": false,
+   "spellings": "envoyer, envoie, envoies, envoient, courrier, paquet",
+   "patterns": []
+  },
+  {
+   "unit": 11,
+   "lesson": 6,
+   "title": "*recevoir*: what you get",
+   "extra": false,
+   "spellings": "recevoir, reçois, reçoit, recevons, recevez, reçoivent, reçu (*j'ai reçu*), message",
+   "patterns": []
+  },
+  {
+   "unit": 11,
+   "lesson": 7,
+   "title": "Two pronouns, *je te le donne*, and the people you celebrate",
+   "extra": false,
+   "spellings": "âge (*quel âge as-tu ?*), date (*date de naissance*), naissance, invité, tante, bébé, amour, amitié, couple, camarade, enfance",
+   "patterns": [
+    "fr:cx:pronoun.double"
+   ]
+  },
+  {
+   "unit": 11,
+   "lesson": 8,
+   "title": "Guide: Two pronouns before the verb",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [
+    "fr:cx:pronoun.double",
+    "fr:cx:pronoun.indirect-object",
+    "fr:cx:pronoun.direct-object",
+    "fr:cx:imperative.pronouns"
+   ],
+   "rule": "Before the verb, two pronouns keep one order: *me*, *te*, *nous*, *vous*, then *le*, *la*, *les*, then *lui*, *leur*, then *y* and *en* (*je te le donne*, *je le lui dis*, *je leur en parle*); after a command the order is *Donne-le-moi !*"
+  },
+  {
+   "unit": 11,
+   "lesson": 9,
+   "title": "Work and free time: *je travaille dur*, *je regarde la télé*",
+   "extra": false,
+   "spellings": "dur, boulot, patron, équipe, foot, télé, forme (*en forme*)",
+   "patterns": []
+  },
+  {
+   "unit": 11,
+   "lesson": 10,
+   "title": "Asking the way: *tout droit jusqu'au feu*",
+   "extra": false,
+   "spellings": "ouest, droit (*tout droit*), jusqu' (*jusqu'à*), feu (*au feu rouge*), plan, lieu, mademoiselle",
+   "patterns": []
+  },
+  {
+   "unit": 11,
+   "lesson": 11,
+   "title": "France today: its people, places and history",
+   "extra": false,
+   "spellings": "habitant, siècle, plusieurs, étranger, patrimoine, œuvre, mémoire, entier (*le monde entier*), inoubliable, découvrir, également, avenir",
+   "patterns": []
+  },
+  {
+   "unit": 11,
+   "lesson": 12,
+   "title": "Everyday life: food, school and the planet",
+   "extra": false,
+   "spellings": "quotidien, quotidienne (*la vie quotidienne*), goût, nourriture, sorte (*une sorte de*), ferme, matière, valeur, citoyen, déchet, mondial",
+   "patterns": []
+  },
+  {
+   "unit": 11,
+   "lesson": 13,
+   "title": "Reading 11: La France moderne",
+   "extra": true,
+   "spellings": "",
+   "patterns": [],
+   "readingOf": "2024-02-12-reading-11"
+  },
+  {
+   "unit": 11,
+   "lesson": 14,
+   "title": "Unit 11 Practice",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 11,
+   "lesson": 15,
+   "title": "Unit 11 Exam",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 12,
+   "lesson": 1,
+   "title": "Who? *qui est-ce qui*, *qui est-ce que*, and the people at a party",
+   "extra": false,
+   "spellings": "fêter, chanson, parole (*les paroles*), champagne, chaise, avocat, policier, secrétaire, journaliste",
+   "patterns": [
+    "fr:cx:q.qui-est-ce-que",
+    "fr:cx:q.qui-est-ce-qui"
+   ]
+  },
+  {
+   "unit": 12,
+   "lesson": 2,
+   "title": "What? *qu'est-ce qui se passe ?*",
+   "extra": false,
+   "spellings": "bruit, conseiller, choix, façon (*de toute façon*), propos (*à propos*), effet (*en effet*)",
+   "patterns": [
+    "fr:cx:q.quest-ce-qui"
+   ]
+  },
+  {
+   "unit": 12,
+   "lesson": 3,
+   "title": "Guide: Who and what questions",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [
+    "fr:cx:q.qui-est-ce-qui",
+    "fr:cx:q.qui-est-ce-que",
+    "fr:cx:q.quest-ce-qui",
+    "fr:cx:q.quest-ce-que"
+   ],
+   "rule": "The first word asks about a person (*qui*) or a thing (*que*), and the last word says whether it does the action (*qui*) or receives it (*que*): *qui est-ce qui parle ?*, *qui est-ce que tu vois ?*, *qu'est-ce qui tombe ?*, *qu'est-ce que tu veux ?* A verb straight after means *qui*; a subject means *que*."
+  },
+  {
+   "unit": 12,
+   "lesson": 4,
+   "title": "Questions that expect a yes: *n'est-ce pas ?*, *pourquoi ne pas essayer ?*",
+   "extra": false,
+   "spellings": "miracle, paradis, philosophie, signe (*c'est bon signe*)",
+   "patterns": [
+    "fr:cx:q.negative-inversion",
+    "fr:cx:neg.ne-pas-infinitive",
+    "fr:cx:chunk.nest-ce-pas"
+   ]
+  },
+  {
+   "unit": 12,
+   "lesson": 5,
+   "title": "Verbs like *parler*: swim, jump, fly, climb",
+   "extra": false,
+   "spellings": "nager, nageons, nageais, sauter, voler, grimper, respirer, observer, rater, rattraper",
+   "patterns": []
+  },
+  {
+   "unit": 12,
+   "lesson": 6,
+   "title": "*rendre*: *le soleil me rend heureuse*, and *le ciel devient rouge*",
+   "extra": false,
+   "spellings": "rendre, air (*on prend l'air ?*), glacé, humide, lourd, léger, légère, haut, devient (*le ciel devient rouge*), deviens",
+   "patterns": [
+    "fr:cx:rendre-adjective"
+   ]
+  },
+  {
+   "unit": 12,
+   "lesson": 7,
+   "title": "What nature does: *les plantes poussent*, *le vent souffle*",
+   "extra": false,
+   "spellings": "pousser, souffler, fleurir, fleurissent (*les arbres fleurissent*), geler, gèle (*il gèle*), plante, nature, vent",
+   "patterns": []
+  },
+  {
+   "unit": 12,
+   "lesson": 8,
+   "title": "Weather: *il pleut*, *il neige*",
+   "extra": false,
+   "spellings": "pleuvoir, pleut, plu (*il a plu*), pleuvait, pleuve (*avant qu'il pleuve*), neiger, pluie, météo, goutte, rayon (*un rayon de soleil*), abri (*à l'abri*)",
+   "patterns": []
+  },
+  {
+   "unit": 12,
+   "lesson": 9,
+   "title": "Animals",
+   "extra": false,
+   "spellings": "oiseau, tortue, écureuil, lapin, papillon, abeille, cheval, animal, animaux, aile, lent",
+   "patterns": []
+  },
+  {
+   "unit": 12,
+   "lesson": 10,
+   "title": "*courir*",
+   "extra": false,
+   "spellings": "courir, cours (*je cours*), court (*il court*), courons, courez, courent, couru, courait, vitesse (*à toute vitesse*), seconde (*une seconde !*), avance (*en avance*), chauffeur",
+   "patterns": []
+  },
+  {
+   "unit": 12,
+   "lesson": 11,
+   "title": "Reading 12: Les Questions d'Amélie",
+   "extra": true,
+   "spellings": "",
+   "patterns": [],
+   "readingOf": "unit12-reading"
+  },
+  {
+   "unit": 12,
+   "lesson": 12,
+   "title": "Unit 12 Practice",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 12,
+   "lesson": 13,
+   "title": "Unit 12 Exam",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 13,
+   "lesson": 1,
+   "title": "*qui* and *que* after a noun: the people in the building",
+   "extra": false,
+   "spellings": "voisin, voisine, copain, copine, mec, truc, immeuble, étage, escalier, ascenseur, gentille, connaissais (*je ne connaissais personne*)",
+   "patterns": [
+    "fr:cx:relative.que",
+    "fr:cx:relative.qui"
+   ]
+  },
+  {
+   "unit": 13,
+   "lesson": 2,
+   "title": "*où* after a place or a time: the neighbourhood",
+   "extra": false,
+   "spellings": "bibliothèque, piscine, vélo (*faire du vélo*), cour, toit, pièce, serviette, champion, euh, ben, hein",
+   "patterns": [
+    "fr:cx:relative.ou"
+   ]
+  },
+  {
+   "unit": 13,
+   "lesson": 3,
+   "title": "*ce que* and *ce qui*: what you like here",
+   "extra": false,
+   "spellings": "facile, surtout, drôle, genre, série, loyer, danse, préfère (*je préfère*), préfères, y'a, chais (*chais pas*), franchement",
+   "patterns": [
+    "fr:cx:relative.ce-que",
+    "fr:cx:mise-en-relief.ce-qui-cest"
+   ]
+  },
+  {
+   "unit": 13,
+   "lesson": 4,
+   "title": "Verbs like *parler*: an invitation and a party",
+   "extra": false,
+   "spellings": "accepter, refuser, remercier, présenter, détester, filmer, déménager, rembourser, rassurer, du coup, bof, portable",
+   "patterns": []
+  },
+  {
+   "unit": 13,
+   "lesson": 5,
+   "title": "*ouvrir*: when places open, and *bref*",
+   "extra": false,
+   "spellings": "ouvrir, ouvre, ouvres, ouvrons, ouvrez, ouvrent, ouvert, ouverte, bref, ouais, odeur",
+   "patterns": [
+    "fr:cx:connector.summary"
+   ]
+  },
+  {
+   "unit": 13,
+   "lesson": 6,
+   "title": "Guide: How people really talk",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [
+    "fr:cx:connector.summary",
+    "fr:cx:chunk.en-fait"
+   ],
+   "rule": "Speakers fill their speech with small words, to hesitate (*euh*, *ben*, *bah*), to start or close (*bon*, *voilà*, *enfin*, *bref*), to check the listener follows (*hein*, *quoi*), to explain (*en fait*, *du coup*) and to react (*ouais*, *bof*, *franchement*, *genre*), and they shorten what they say fast (*je sais pas*, *t'as*, *y'a*, *chais pas*); in writing, *ne* and the full forms stay."
+  },
+  {
+   "unit": 13,
+   "lesson": 7,
+   "title": "*lire*",
+   "extra": false,
+   "spellings": "lire, lis, lit (*il lit*), lisons, lisez, lisent, lu, journal, roman, page, ordinateur",
+   "patterns": []
+  },
+  {
+   "unit": 13,
+   "lesson": 8,
+   "title": "*dont*: the one you talk about",
+   "extra": false,
+   "spellings": "dont, fier, fière, pote, passé, contact (*rester en contact*)",
+   "patterns": [
+    "fr:cx:relative.dont"
+   ]
+  },
+  {
+   "unit": 13,
+   "lesson": 9,
+   "title": "Guide: Which relative?",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [
+    "fr:cx:relative.qui",
+    "fr:cx:relative.que",
+    "fr:cx:relative.ou",
+    "fr:cx:relative.ce-que",
+    "fr:cx:relative.dont"
+   ],
+   "rule": "What follows the noun picks the word: a verb takes *qui*, a new subject takes *que*, a place or a time takes *où*, a word used with *de* takes *dont*; with no noun before them, *ce qui* and *ce que* do the same."
+  },
+  {
+   "unit": 13,
+   "lesson": 10,
+   "title": "Reading 13: Mon nouveau quartier",
+   "extra": true,
+   "spellings": "",
+   "patterns": [],
+   "readingOf": "unit13-reading"
+  },
+  {
+   "unit": 13,
+   "lesson": 11,
+   "title": "Unit 13 Practice",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 13,
+   "lesson": 12,
+   "title": "Unit 13 Exam",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 14,
+   "lesson": 1,
+   "title": "*finir*, and every verb in -ir",
+   "extra": false,
+   "spellings": "finir, finis, finit, finissons, finissez, finissent, finisse (*il faut que je finisse*), prêt (*tu es prête ?*), libre",
+   "patterns": [
+    "fr:cx:verb.ir.present",
+    "fr:cx:verb.ir.subjunctive"
+   ]
+  },
+  {
+   "unit": 14,
+   "lesson": 2,
+   "title": "Verbs like *finir*: the first morning at the bakery",
+   "extra": false,
+   "spellings": "choisir, réfléchir, remplir, grandir, réunir, nourrir, fournir, obéir, réagir, applaudir, vieillir, vide",
+   "patterns": []
+  },
+  {
+   "unit": 14,
+   "lesson": 3,
+   "title": "*espérer*, and *je souhaite* + infinitive",
+   "extra": false,
+   "spellings": "espérer, espère (*j'espère*), espères, espèrent, cousin, cousine, mariage",
+   "patterns": [
+    "fr:cx:frame.verb-infinitive"
+   ]
+  },
+  {
+   "unit": 14,
+   "lesson": 4,
+   "title": "*laisser* + infinitive: in charge for an hour",
+   "extra": false,
+   "spellings": "erreur, mauvais, propre, plein",
+   "patterns": [
+    "fr:cx:causative.laisser"
+   ]
+  },
+  {
+   "unit": 14,
+   "lesson": 5,
+   "title": "Orders by phone: *allô*, *je vous rappelle*",
+   "extra": false,
+   "spellings": "allô, réserver, confirmer, prénom, rappeler, rappelle (*je vous rappelle*), rappelles, rappellent, répéter, répète, répètes, répètent",
+   "patterns": []
+  },
+  {
+   "unit": 14,
+   "lesson": 6,
+   "title": "Before work: *je me douche*, *j'emmène Noé*",
+   "extra": false,
+   "spellings": "doucher (*se doucher*), douche, emmener, emmène (*j'emmène*), emmènes, emmènent",
+   "patterns": []
+  },
+  {
+   "unit": 14,
+   "lesson": 7,
+   "title": "Guide: Spelling changes in -er verbs",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [],
+   "rule": "In -er verbs the stem changes where the ending is silent: *è* (*j'achète*, *je préfère*, *j'espère*, *je répète*, *j'emmène*, *je me lève*), a double consonant (*j'appelle*, *je rappelle*), and an *e* kept before -ons (*nous mangeons*, *nous nageons*)."
+  },
+  {
+   "unit": 14,
+   "lesson": 8,
+   "title": "*servir*: at the counter",
+   "extra": false,
+   "spellings": "servir, sers (*je vous sers ?*), sert, servons, servez, servent, servi, désirer (*vous désirez ?*), vendeur, vendeuse, caisse, monnaie",
+   "patterns": []
+  },
+  {
+   "unit": 14,
+   "lesson": 9,
+   "title": "*tenir*: *tenez*, *tiens*",
+   "extra": false,
+   "spellings": "tenir, tiens (*tiens !*), tient, tenons, tenez (*tenez, madame*), tiennent, tenu, prier (*je vous en prie*), garçon",
+   "patterns": []
+  },
+  {
+   "unit": 14,
+   "lesson": 10,
+   "title": "*écrire*: a birthday cake",
+   "extra": false,
+   "spellings": "écrire, écris, écrit, écrivons, écrivez, écrivent, bougie, fraise, félicitations",
+   "patterns": []
+  },
+  {
+   "unit": 14,
+   "lesson": 11,
+   "title": "Guide: Verb patterns, part 2",
+   "extra": false,
+   "spellings": "",
+   "patterns": [
+    "fr:cx:prsptcp.ir",
+    "fr:cx:verb.re.subjunctive",
+    "fr:cx:prsptcp.re"
+   ],
+   "gathers": [
+    "fr:cx:verb.er.present",
+    "fr:cx:verb.ir.present",
+    "fr:cx:verb.re.present",
+    "fr:cx:ptcp.er",
+    "fr:cx:ptcp.ir",
+    "fr:cx:ptcp.re",
+    "fr:cx:verb.ir.subjunctive",
+    "fr:cx:prsptcp.er"
+   ],
+   "rule": "-er, -ir and -re verbs set side by side in four places: the present (*je parle*, *je finis*, *je vends*), the participle (*parlé*, *fini*, *vendu*), the form after *que* (*que je parle*, *que je finisse*, *que je vende*) and *en* + -ant (*en parlant*, *en finissant*, *en vendant*); then the verbs that keep one group's endings: *partir*, *sortir*, *dormir* and *servir* (no *-iss-*), *ouvrir* and *offrir* (-er endings), *prendre* and *mettre*."
+  },
+  {
+   "unit": 14,
+   "lesson": 12,
+   "title": "Reading 14: Une semaine à la boulangerie",
+   "extra": true,
+   "spellings": "",
+   "patterns": [],
+   "readingOf": "unit14-reading"
+  },
+  {
+   "unit": 14,
+   "lesson": 13,
+   "title": "Unit 14 Practice",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 14,
+   "lesson": 14,
+   "title": "Unit 14 Exam",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  }
+ ],
+ "guidesAfter": {
+  "2024-01-07-plurals": "1.8",
+  "2024-01-08-connectors": "1.10",
+  "2024-04-01-time-adverbs": "4.6"
+ },
+ "defer": {
+  "ouf": "verlan-guide",
+  "chelou": "verlan-guide",
+  "fou": "slang-guide",
+  "cool": "slang-guide",
+  "dingue": "slang-guide",
+  "grave": "slang-guide",
+  "vachement": "slang-guide",
+  "hyper": "slang-guide",
+  "malade": "slang-guide",
+  "capot": "slang-guide",
+  "écœurant": "slang-guide",
+  "fun": "slang-guide",
+  "poche": "slang-guide",
+  "gnama": "slang-guide",
+  "top": "slang-guide",
+  "mortel": "slang-guide",
+  "chatte": "slang-guide",
+  "chienne": "slang-guide"
+ }
+}

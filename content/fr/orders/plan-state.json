@@ -1,0 +1,6 @@
+{
+  "schema": "la-plan-state@1",
+  "language": "fr",
+  "about": "State of the French re-plan that the acceptance tools read. locked_units: units Jake has locked (units-1-12.md, Units 1 and 2, 2026-11-28). A size check reports a lesson of a locked unit and never fails on it, because the lesson cannot change.",
+  "locked_units": [1, 2]
+}

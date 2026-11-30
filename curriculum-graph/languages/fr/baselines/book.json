@@ -1,0 +1,204 @@
+{
+  "schema": "la-baseline@1",
+  "language": "fr",
+  "kind": "book",
+  "label": "book",
+  "about": "The textbook order of the French acceptance run. Each move puts a pattern at unit `unit` of `units` in its level: the pattern goes to that share of the level's words in the level-by-level order, its needs first. Every other pattern keeps its level-by-level place. The order of moves is the order the run reads them.",
+  "source": {
+    "title": "Édito A1, Guide pédagogique",
+    "publisher": "Didier",
+    "year": 2016,
+    "url": "https://www.klett-sprachen.de/downloads/14159/guide-pedagogique-a1/pdf",
+    "retrieved": "2026-11-24",
+    "claim": "Édito A1 couvre 80 à 100 heures d'enseignement-apprentissage."
+  },
+  "levels": {
+    "A1": {
+      "units": 13,
+      "note": "Unit 0 Bienvenue ! and Units 1 to 12; Unit i sits at share i/13 of A1"
+    }
+  },
+  "quote_source": "2026-11-24-other-systems-research.md (Language Academy vault, projects/product/curriculum/research), section 9, \"Grammar by unit\": an English summary of the guide's unit tables. The guide's own French wording is not quoted here (not verified).",
+  "moves": [
+    {
+      "pattern": "fr:cx:neg.ne-pas",
+      "level": "A1",
+      "unit": 1,
+      "quote": "negation"
+    },
+    {
+      "pattern": "fr:cx:article.definite",
+      "level": "A1",
+      "unit": 1,
+      "quote": "definite articles"
+    },
+    {
+      "pattern": "fr:cx:article.indefinite",
+      "level": "A1",
+      "unit": 2,
+      "quote": "articles"
+    },
+    {
+      "pattern": "fr:cx:verb.er.present",
+      "level": "A1",
+      "unit": 2,
+      "quote": "-er verbs"
+    },
+    {
+      "pattern": "fr:cx:q.words",
+      "level": "A1",
+      "unit": 2,
+      "quote": "*quel*"
+    },
+    {
+      "pattern": "fr:cx:article.partitive",
+      "level": "A1",
+      "unit": 3,
+      "quote": "partitives and quantities"
+    },
+    {
+      "pattern": "fr:cx:pronoun.en",
+      "level": "A1",
+      "unit": 3,
+      "quote": "pronoun *en*"
+    },
+    {
+      "pattern": "fr:cx:adj.agreement",
+      "level": "A1",
+      "unit": 4,
+      "quote": "adjective agreement and placement"
+    },
+    {
+      "pattern": "fr:cx:adj.placement",
+      "level": "A1",
+      "unit": 4,
+      "quote": "adjective agreement and placement"
+    },
+    {
+      "pattern": "fr:cx:frame.aller-infinitive",
+      "level": "A1",
+      "unit": 4,
+      "quote": "futur proche"
+    },
+    {
+      "pattern": "fr:cx:demonstrative.adjective",
+      "level": "A1",
+      "unit": 4,
+      "quote": "demonstratives"
+    },
+    {
+      "pattern": "fr:cx:pronoun.reflexive",
+      "level": "A1",
+      "unit": 5,
+      "quote": "pronominal verbs"
+    },
+    {
+      "pattern": "fr:cx:imperative.tu",
+      "level": "A1",
+      "unit": 5,
+      "quote": "imperative"
+    },
+    {
+      "pattern": "fr:cx:imperative.vous",
+      "level": "A1",
+      "unit": 5,
+      "quote": "imperative"
+    },
+    {
+      "pattern": "fr:cx:frame.modal-infinitive",
+      "level": "A1",
+      "unit": 5,
+      "quote": "verbs pouvoir and vouloir"
+    },
+    {
+      "pattern": "fr:cx:possessive.adjective",
+      "level": "A1",
+      "unit": 6,
+      "quote": "possessives"
+    },
+    {
+      "pattern": "fr:cx:passe-compose.avoir",
+      "level": "A1",
+      "unit": 6,
+      "quote": "passé composé with avoir"
+    },
+    {
+      "pattern": "fr:cx:cest",
+      "level": "A1",
+      "unit": 6,
+      "quote": "*c'est* vs *il/elle est*"
+    },
+    {
+      "pattern": "fr:cx:pronoun.direct-object",
+      "level": "A1",
+      "unit": 7,
+      "quote": "direct object pronouns"
+    },
+    {
+      "pattern": "fr:cx:frame.il-faut-infinitive",
+      "level": "A1",
+      "unit": 7,
+      "quote": "obligation with infinitive and imperative"
+    },
+    {
+      "pattern": "fr:cx:pronoun.y",
+      "level": "A1",
+      "unit": 7,
+      "quote": "pronoun *y*"
+    },
+    {
+      "pattern": "fr:cx:comparative",
+      "level": "A1",
+      "unit": 8,
+      "quote": "comparison"
+    },
+    {
+      "pattern": "fr:cx:verb.ir.present",
+      "level": "A1",
+      "unit": 8,
+      "quote": "-ir verbs"
+    },
+    {
+      "pattern": "fr:cx:passe-compose.etre",
+      "level": "A1",
+      "unit": 8,
+      "quote": "passé composé with être"
+    },
+    {
+      "pattern": "fr:cx:imparfait",
+      "level": "A1",
+      "unit": 8,
+      "quote": "imparfait of *c'était, il y avait, il faisait*"
+    },
+    {
+      "pattern": "fr:cx:passe-compose.reflexive",
+      "level": "A1",
+      "unit": 9,
+      "quote": "passé composé of pronominal verbs"
+    },
+    {
+      "pattern": "fr:cx:pronoun.indirect-object",
+      "level": "A1",
+      "unit": 9,
+      "quote": "indirect object pronouns"
+    },
+    {
+      "pattern": "fr:cx:si.present",
+      "level": "A1",
+      "unit": 10,
+      "quote": "*si* + present"
+    },
+    {
+      "pattern": "fr:cx:relative.qui",
+      "level": "A1",
+      "unit": 10,
+      "quote": "relative pronouns"
+    },
+    {
+      "pattern": "fr:cx:relative.que",
+      "level": "A1",
+      "unit": 10,
+      "quote": "relative pronouns"
+    }
+  ]
+}

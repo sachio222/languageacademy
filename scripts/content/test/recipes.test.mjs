@@ -32,7 +32,9 @@ test('the five recipes and time.json load', () => {
 test('the working numbers are the ones the controller set', () => {
   const r = loadRecipes();
   const lesson = r.byKind.get('lesson');
-  assert.equal(lesson.size.new_words.max, 12);
+  assert.equal(lesson.size.new_words, undefined, 'a lesson has no word cap: it is held to the first-pass limit');
+  assert.equal(lesson.size.first_pass_minutes.max, 'five_day_minutes');
+  assert.equal(lesson.basis['size.new_words'], undefined);
   assert.deepEqual(lesson.size.items, { min: 12, max: 20 });
   const exam = r.byKind.get('unit_exam');
   assert.equal(exam.blueprint.items_per_goal, 3);

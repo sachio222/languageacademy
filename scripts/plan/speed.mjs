@@ -32,7 +32,7 @@
 // No frequency value leaves this file: z is used for ordering and never written to a result.
 import { roles } from './method-score.mjs';
 
-const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const levelIndex = (l) => { const i = LEVELS.indexOf(l); return i < 0 ? 3 : i; };
 
 /** A word's weight from its frequency rank (1 = most common): about 7 for the most common, 1 for unknown. */

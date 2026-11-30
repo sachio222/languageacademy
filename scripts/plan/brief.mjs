@@ -19,6 +19,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { dueFor } from '../graph/rules/reuse.mjs';
+import { lessonFirstPass } from './limits.mjs';
 import { READING_KIND } from './md.mjs';
 import { readReadingTypes } from './plan.mjs';
 import { PlanError, plain, planPaths } from './plan.mjs';
@@ -35,11 +36,11 @@ export function templatesFor(module) {
   return [module.kind];
 }
 
-function sizeLines(module, limits) {
+function sizeLines(module, limits, lookups) {
   const recipe = limits.recipes.byKind.get(module.kind);
   const lines = [`- First pass: about ${module.minutes} minutes planned; at most ${module.kind === 'unit_exam' ? limits.exam_minutes : limits.minutes}${module.reading?.parts.length > 1 ? ' for each part' : ''}.`];
   const range = (v) => (v?.min !== undefined ? `${v.min} to ${v.max}` : v?.max !== undefined ? `at most ${v.max}` : null);
-  if (module.kind === 'lesson') lines.push(`- New words: ${module.teaches.words.length} planned; at most ${limits.lesson_words}.`);
+  if (module.kind === 'lesson') lines.push(`- New words: ${module.teaches.words.length} planned, ${Math.round(lessonFirstPass(module, limits, lookups))} first-pass minutes by the time model; at most ${limits.minutes} minutes, with no cap on the number of words.`);
   if (module.kind === 'reading') lines.push(`- Table words: ${module.teaches.words.length} planned; at most ${limits.table_words}.`);
   if (range(recipe.size.items)) lines.push(`- Items: ${range(recipe.size.items)}.`);
   if (module.kind === 'unit_exam') lines.push(`- Items: ${module.exam.items} planned; at most ${limits.exam_items}.`);
@@ -109,7 +110,7 @@ function briefText({ plan, unit, module, context, limits, lang, repoRoot, word }
     ...(unit.open?.length ? ['- **To settle when the unit is written.**', ...unit.open.map((x) => `  - ${x}`)] : []),
   ]);
 
-  section('Sizes', sizeLines(module, limits));
+  section('Sizes', sizeLines(module, limits, lookups));
   const recipe = limits.recipes.byKind.get(module.kind);
   section(`Rules for a ${KIND[module.kind].toLowerCase()} (recipe)`, [
     ...recipe.skeleton.map((s) => `- **${s.part}.** ${s.rule}`),

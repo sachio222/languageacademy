@@ -1,0 +1,240 @@
+{
+  "schema": "la-spelling-fallbacks@1",
+  "language": "fr",
+  "about": "How the acceptance tools read the French spellings the form index reads differently from the ending table the tools used before stage (a) of the any-language design (scripts/plan/accept/resolve.mjs). kept: read this way before the form index, so the runs recorded in content/fr/orders/EXPECTED.txt reproduce; most are misreadings of the old table, kept until a decision to fix them and record the runs again. unreadable: read this way only because the form index cannot read the spelling (forms the graph lacks). An entry with no ids keeps a spelling unread. scripts/plan/test/fr-accept-parity.test.mjs lists every difference between the two readers.",
+  "kept": {
+    "aides": {
+      "ids": [
+        "fr:lex:aide"
+      ],
+      "form": true,
+      "why": "two headwords have this form: the ending table took aide, the form index also reads aider"
+    },
+    "c'est": {
+      "ids": [
+        "fr:lex:c",
+        "fr:lex:est"
+      ],
+      "form": false,
+      "phrase": true,
+      "why": "a phrase: the ending table read c + est; the form index reads ce.pronoun + est"
+    },
+    "coûte": {
+      "ids": [
+        "fr:lex:cout"
+      ],
+      "form": true,
+      "why": "a misreading: the ending table read it as cout; the form index reads couter"
+    },
+    "culturelles": {
+      "ids": [],
+      "form": false,
+      "why": "the ending table could not read culturelles; the form index reads it as culturel. Kept as not read"
+    },
+    "demandes": {
+      "ids": [
+        "fr:lex:demande"
+      ],
+      "form": true,
+      "why": "two headwords have this form: the ending table took demande, the form index also reads demander"
+    },
+    "devoirs": {
+      "ids": [
+        "fr:lex:devoir",
+        "fr:lex:devoir.noun"
+      ],
+      "form": true,
+      "why": "a misreading: the ending table read it as devoir, devoir.noun; the form index reads devoir.noun"
+    },
+    "donne": {
+      "ids": [
+        "fr:lex:don"
+      ],
+      "form": true,
+      "why": "a misreading: the ending table read it as don; the form index reads donner"
+    },
+    "donnes": {
+      "ids": [
+        "fr:lex:don"
+      ],
+      "form": true,
+      "why": "a misreading: the ending table read it as don; the form index reads donner"
+    },
+    "fonctionne": {
+      "ids": [
+        "fr:lex:fonction"
+      ],
+      "form": true,
+      "why": "a misreading: the ending table read it as fonction; the form index reads fonctionner"
+    },
+    "invités": {
+      "ids": [
+        "fr:lex:invite"
+      ],
+      "form": true,
+      "why": "two headwords have this form: the ending table took invite, the form index also reads inviter"
+    },
+    "j'ai": {
+      "ids": [
+        "fr:lex:j",
+        "fr:lex:avoir"
+      ],
+      "form": false,
+      "phrase": true,
+      "why": "a phrase: the ending table read j + avoir; the form index reads je + avoir"
+    },
+    "mangeras": {
+      "ids": [],
+      "form": false,
+      "why": "the ending table could not read mangeras; the form index reads it as manger. Kept as not read"
+    },
+    "marcherions": {
+      "ids": [],
+      "form": false,
+      "why": "the ending table could not read marcherions; the form index reads it as marcher. Kept as not read"
+    },
+    "parties": {
+      "ids": [
+        "fr:lex:partie"
+      ],
+      "form": true,
+      "why": "two headwords have this form: the ending table took partie, the form index also reads partir"
+    },
+    "partis": {
+      "ids": [
+        "fr:lex:partir"
+      ],
+      "form": true,
+      "why": "two headwords have this form: the ending table took partir, the form index also reads parti"
+    },
+    "pensées": {
+      "ids": [
+        "fr:lex:pensee"
+      ],
+      "form": true,
+      "why": "two headwords have this form: the ending table took pensee, the form index also reads penser"
+    },
+    "préférée": {
+      "ids": [
+        "fr:lex:prefere"
+      ],
+      "form": true,
+      "why": "two headwords have this form: the ending table took prefere, the form index also reads preferer"
+    },
+    "regarde": {
+      "ids": [
+        "fr:lex:regard"
+      ],
+      "form": true,
+      "why": "a misreading: the ending table read it as regard; the form index reads regarder"
+    },
+    "regardes": {
+      "ids": [
+        "fr:lex:regard"
+      ],
+      "form": true,
+      "why": "a misreading: the ending table read it as regard; the form index reads regarder"
+    },
+    "réveille": {
+      "ids": [
+        "fr:lex:reveil"
+      ],
+      "form": true,
+      "why": "a misreading: the ending table read it as reveil; the form index reads reveiller"
+    },
+    "rêves": {
+      "ids": [
+        "fr:lex:reve"
+      ],
+      "form": true,
+      "why": "two headwords have this form: the ending table took reve, the form index also reads rever"
+    },
+    "s'il vous plaît": {
+      "ids": [
+        "fr:lex:vous",
+        "fr:lex:vous.pronoun",
+        "fr:lex:plaire"
+      ],
+      "form": false,
+      "phrase": true,
+      "why": "a phrase: the ending table read vous + vous.pronoun + plaire and dropped s'il; the form index reads se + il + vous + vous.pronoun + plaire"
+    },
+    "sûrement; en fait is taught whole and adds no spelling": {
+      "ids": [
+        "fr:lex:en",
+        "fr:lex:fait",
+        "fr:lex:i"
+      ],
+      "form": false,
+      "phrase": true,
+      "unread": [
+        "is",
+        "taught",
+        "whole",
+        "and",
+        "adds",
+        "no",
+        "spelling"
+      ],
+      "why": "a part the graph cannot read (is, taught, whole, and, adds, no, spelling): the run lists the spelling under \"not in the graph\" and counts only what the ending table read (en + fait + i), so the recorded runs reproduce; the form index would also read surement. The spelling is in withdrawn.json alone, the withdrawn plan, whose run fails already"
+    },
+    "tourne": {
+      "ids": [
+        "fr:lex:tour"
+      ],
+      "form": true,
+      "why": "a misreading: the ending table read it as tour; the form index reads tourner"
+    },
+    "travaille": {
+      "ids": [
+        "fr:lex:travail"
+      ],
+      "form": true,
+      "why": "a misreading: the ending table read it as travail; the form index reads travailler"
+    },
+    "vole": {
+      "ids": [
+        "fr:lex:vol"
+      ],
+      "form": true,
+      "why": "a misreading: the ending table read it as vol; the form index reads voler"
+    },
+    "voles": {
+      "ids": [
+        "fr:lex:vol"
+      ],
+      "form": true,
+      "why": "a misreading: the ending table read it as vol; the form index reads voler"
+    }
+  },
+  "unreadable": {
+    "france": {
+      "ids": [
+        "fr:lex:franc"
+      ],
+      "form": true,
+      "why": "the name France, lowercased; read as the noun franc"
+    },
+    "marie": {
+      "ids": [
+        "fr:lex:mari"
+      ],
+      "form": true,
+      "why": "the name Marie, lowercased; read as the noun mari"
+    },
+    "unes": {
+      "ids": [
+        "fr:lex:un"
+      ],
+      "form": true,
+      "why": "the end of jeunes once the row prefix je is stripped (the prefix strip needs no word boundary); read as a form of un"
+    },
+    "ze": {
+      "ids": [
+        "fr:lex:z"
+      ],
+      "form": true,
+      "why": "the end of onze once the row prefix on is stripped (the prefix strip needs no word boundary); read as the letter z"
+    }
+  }
+}

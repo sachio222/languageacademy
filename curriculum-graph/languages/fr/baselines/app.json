@@ -1,0 +1,126 @@
+{
+  "schema": "la-baseline@1",
+  "language": "fr",
+  "kind": "app",
+  "label": "duolingo",
+  "about": "The app order of the French acceptance run: the grammar the course's unit titles name, independent of the book. Moves as in book.json. The order of moves is the order the run reads them.",
+  "source": {
+    "title": "Duolingo French from English, unit titles",
+    "publisher": "Duolingo (titles recorded by the fan-maintained Duolingo Data tracker)",
+    "year": 2025,
+    "url": "https://duolingodata.com/dat/frfen964.html",
+    "retrieved": "2026-11-24"
+  },
+  "levels": {
+    "A1": {
+      "units": 53
+    },
+    "A2": {
+      "units": 46
+    },
+    "B1": {
+      "units": 500
+    }
+  },
+  "quote_source": "Duolingo Data, French from English, 964-unit version dated 2025-12-01 (https://duolingodata.com/dat/frfen964.html), as recorded in 2026-11-24-other-systems-research.md section 1. A1 is Intro (10 units) and Sections 2 and 3 (22 and 21), 53 units; A2 is Section 4, 46 units; B1 is Sections 5 and 6 (255 and 245), 500 units.",
+  "moves": [
+    {
+      "pattern": "fr:cx:frame.modal-infinitive",
+      "level": "A1",
+      "unit": 19,
+      "quote": "Use the infinitive",
+      "at": "Section 2, Unit 9"
+    },
+    {
+      "pattern": "fr:cx:q.est-ce-que",
+      "level": "A1",
+      "unit": 21,
+      "quote": "Ask questions",
+      "at": "Section 2, Unit 11"
+    },
+    {
+      "pattern": "fr:cx:q.intonation",
+      "level": "A1",
+      "unit": 21,
+      "quote": "Ask questions",
+      "at": "Section 2, Unit 11"
+    },
+    {
+      "pattern": "fr:cx:q.inversion",
+      "level": "A1",
+      "unit": 21,
+      "quote": "Ask questions",
+      "at": "Section 2, Unit 11"
+    },
+    {
+      "pattern": "fr:cx:q.words",
+      "level": "A1",
+      "unit": 21,
+      "quote": "Ask questions",
+      "at": "Section 2, Unit 11"
+    },
+    {
+      "pattern": "fr:cx:q.quest-ce-que",
+      "level": "A1",
+      "unit": 21,
+      "quote": "Ask questions",
+      "at": "Section 2, Unit 11"
+    },
+    {
+      "pattern": "fr:cx:imparfait",
+      "level": "A1",
+      "unit": 50,
+      "quote": "Use the imperfect",
+      "at": "Section 3, Unit 18"
+    },
+    {
+      "pattern": "fr:cx:passe-compose.avoir",
+      "level": "A2",
+      "unit": 2,
+      "quote": "Describe your weekend, use the past tense",
+      "at": "Section 4, Unit 2"
+    },
+    {
+      "pattern": "fr:cx:passe-compose.etre",
+      "level": "A2",
+      "unit": 24,
+      "quote": "Use the past with être",
+      "at": "Section 4, Unit 24"
+    },
+    {
+      "pattern": "fr:cx:futur-simple",
+      "level": "A2",
+      "unit": 28,
+      "quote": "Use the future tense",
+      "at": "Section 4, Unit 28"
+    },
+    {
+      "pattern": "fr:cx:subj.il-faut-que",
+      "level": "B1",
+      "unit": 256,
+      "quote": null,
+      "at": "Section 6, Unit 1 (the research note gives the place, not the title: not verified)"
+    },
+    {
+      "pattern": "fr:cx:verb.er.present",
+      "level": "A1",
+      "unit": 4,
+      "quote": "Use the present tense",
+      "at": "Intro, Unit 4"
+    },
+    {
+      "pattern": "fr:cx:verb.ir.present",
+      "level": "A1",
+      "unit": 4,
+      "quote": "Use the present tense",
+      "at": "Intro, Unit 4"
+    },
+    {
+      "pattern": "fr:cx:verb.re.present",
+      "level": "A1",
+      "unit": 4,
+      "quote": "Use the present tense",
+      "at": "Intro, Unit 4"
+    }
+  ]
+}

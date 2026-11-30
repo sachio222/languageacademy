@@ -41,7 +41,7 @@ test('stems match on their first letters once accents are folded, or within one 
   assert.ok(!stemsMatch('mang', 'eat'));
 });
 
-const LIMITS = { lesson_words: 12, table_words: 10, minutes: 35, exam_items: 35, exam_minutes: 25, guides: 2 };
+const LIMITS = { first_pass: () => 0, table_words: 10, minutes: 35, exam_items: 35, exam_minutes: 25, guides: 2 };
 const LOOKUPS = {
   headwords: new Map(['xx:lex:a', 'xx:lex:b', 'xx:lex:nation'].map((id) => [id, { id, lemma: id.split(':').at(-1) }])),
   forms: new Map(),

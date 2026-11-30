@@ -39,5 +39,57 @@
         }
       }
     ]
-  }
+  },
+  "rowPrefixes": [
+    "je",
+    "j'",
+    "tu",
+    "il",
+    "elle",
+    "on",
+    "nous",
+    "vous",
+    "ils",
+    "elles"
+  ],
+  "sentenceForms": {
+    "cells": [
+      "prs."
+    ],
+    "paradigms": [
+      "fr:cx:verb.er.present",
+      "fr:cx:verb.ir.present",
+      "fr:cx:verb.re.present"
+    ]
+  },
+  "formPatterns": {
+    "impf": "fr:cx:imparfait",
+    "cond": "fr:cx:conditionnel-present",
+    "fut": "fr:cx:futur-simple",
+    "ptcp": "fr:cx:passe-compose.avoir",
+    "sbjv": "fr:cx:subj.il-faut-que",
+    "prsptcp": "fr:cx:gerondif"
+  },
+  "regularForms": {
+    "cells": [
+      "pl",
+      "f",
+      "fpl"
+    ],
+    "suffixes": [
+      "s",
+      "x",
+      "e",
+      "es"
+    ],
+    "elision": {
+      "cell": "elided",
+      "pattern": "fr:cx:elision"
+    }
+  },
+  "whyPatterns": [
+    "fr:cx:q.inversion",
+    "fr:cx:pronoun.subject"
+  ],
+  "acceptanceNote": "Read by the acceptance tools (scripts/plan/accept/pack.mjs). rowPrefixes: the subject pronouns a vocabulary row may start with, tried in this order with no word boundary, as the run read them before stage (a) (il is tried before ils, so ils parle is read as s parle; on matches the start of onze). sentenceForms: a verb heads a sentence once a present form (cell prs.*) or a present paradigm is taught. formPatterns: in an outside order a form of that cell waits for that pattern. regularForms: the plural and feminine endings and the elision pattern the audit counts as known from the headword. whyPatterns: the patterns --why places."
 }

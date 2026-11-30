@@ -34,8 +34,11 @@ output elsewhere.
 - Every word and pattern is in the graph, or the word is listed in `words_to_add` under the module that teaches it.
 - A pattern is taught, practised or required by a reading only when what it needs is known by then.
 - A practice set and a unit exam teach nothing; a reading teaches the words of its table.
-- Sizes: new words in a lesson, words in a reading's table, first-pass minutes of a module, items and minutes of a unit
-  exam, guides in a unit.
+- Sizes: a lesson's first pass by the time model, words in a reading's table, first-pass minutes of a module, items and
+  minutes of a unit exam, guides in a unit. A lesson has no cap on its number of words. Its first pass is computed from
+  what it teaches (one vocabulary row a word or form, one concept card a pattern, the recipe's items, and the Verb forms
+  step when it lists two or more forms of one verb) by `scripts/content/prep/time.mjs`, and `lesson_first_pass_over`
+  reports a lesson over the five-day limit (35 minutes for French).
 - Each level the plan names (`levels`) is reached by the end of the unit it names. A level is reached as
   `pnpm graph:check` counts it: 90% of the core words through that level are available and every core pattern is taught.
 
@@ -56,7 +59,10 @@ The plan's modules are counted as if written, in plan order, after the last writ
 | Notes for writers of this language | `content/<lang>/writing-notes.md` | no |
 | Words, forms, patterns, level lists | `curriculum-graph/languages/<lang>/`, `curriculum-graph/core/levels/` | no |
 | Meanings of words the graph has no gloss for | `curriculum-graph/pairs/<native>-<lang>/glosses.json` | no |
-| How common each word is | `~/.languageacademy/frequency/<lang>.tsv` on this machine, never in the repository | no |
+| How common each word is | `~/.languageacademy/frequency/<lang>.tsv` on this machine, never in the repository; its sha256 in `curriculum-graph/languages/<lang>/frequency.json` | no |
+| Acceptance tools: the run that accepts or rejects a planned unit | `scripts/plan/accept/` | yes |
+| What the acceptance tools read about the language | `curriculum-graph/languages/<lang>/settings.json`, `spelling-fallbacks.json`, `baselines/` | no |
+| Order files, guide data, locked units, the run list and its record | `content/<lang>/orders/` | no |
 
 ## What a new language supplies
 
@@ -67,7 +73,56 @@ The plan's modules are counted as if written, in plan order, after the last writ
    `~/.languageacademy/frequency/<lang>.tsv` (or under `$LA_FREQUENCY_DIR`). Its values are never committed or printed;
    the tools print bands only. Without the file the frequency check is skipped.
 
-No tool changes.
+No tool changes for `plan:check`, `plan:md`, `plan:page`, `plan:stubs` and `plan:brief`. The acceptance run needs more;
+see the next section.
+
+## The acceptance run
+
+`scripts/plan/accept/` holds the run that accepts or rejects a planned unit, for any language. Its method is
+`PLANNING-METHOD.md` in the planning notes: a plan is scored by S, the number of sentences a learner can say after
+each lesson, and J, the average of S over the first study hours, against today's course and two outside orders of the
+same items, a textbook's and an app's. The tools hold no language's words, ids or sources;
+`scripts/plan/test/accept-sweep.test.mjs` fails if one appears.
+
+| Command (from the repository) | What it does | Exit |
+|---|---|---|
+| `node scripts/plan/accept/accept.mjs <lang> <order.json> <N> [--series h] [--why] [--lessons]` | Scores Units 1 to N of an order file and prints `ACCEPTANCE Unit N: PASS` or `FAIL`, one line per check | 0 PASS, 1 FAIL, 2 bad input |
+| `node scripts/plan/accept/audit.mjs <lang> <order.json> <N> [--next]` | Unit N's reading against what the order has taught, and forms no lesson spells | 0, 2 bad input |
+| `node scripts/plan/accept/guide-sweep.mjs <lang> [--writeups a.md,b.md] [--generators dir]` | No guide is credited with nothing | 0, 1 on a finding |
+| `node scripts/plan/accept/reuse.mjs <lang> [N] [--list]` | Whether each word comes back in the next three units | 0 |
+| `node scripts/plan/accept/verify.mjs <lang> [--record]` | Reruns every recorded run and compares it with `content/<lang>/orders/EXPECTED.txt` | 0 REPRODUCED, 1 different, 2 bad input |
+
+Each takes `--repo <root>` to read another checkout. An order file lists every lesson of Units 1 to N:
+`{ lessons: [{ unit, lesson, title, kind?, extra, spellings, patterns, readingOf? }], guidesAfter?, defer? }`.
+`resolve.mjs` reads a spelling back to headwords: the whole spelling as a lemma or a listed form, then through the
+language's form index, then token by token. A spelling with a part the graph cannot read fails the check "every
+listed word in the graph", and the run names the spelling and that part.
+
+For the acceptance run a language also supplies:
+
+1. In `curriculum-graph/languages/<lang>/settings.json`:
+   - `rowPrefixes`: words a vocabulary row may start with that are not the word (French: the subject pronouns);
+   - `sentenceForms`: `{ cells, paradigms }`, the forms that let a verb head a sentence (French: the present);
+   - `formPatterns`: `{ cell prefix: pattern id }`, the pattern a verb form waits for in an outside order;
+   - `regularForms`: `{ cells, suffixes, elision? }`, the forms the audit counts as known from their headword;
+   - optionally `whyPatterns`, the patterns `--why` places.
+2. `curriculum-graph/languages/<lang>/baselines/book.json` and `app.json` (`la-baseline@1`): the source with its URL
+   and retrieval date, each level's number of units, and each move as `{ pattern, level, unit, quote }`, with the
+   source's words for that grammar item in `quote`.
+3. Optionally `curriculum-graph/languages/<lang>/spelling-fallbacks.json`: `unreadable` readings for spellings the form
+   index cannot read, and `kept` readings that keep a recorded run as it was; each entry says why.
+4. Optionally `curriculum-graph/languages/<lang>/frequency.json`, the frequency file's pin: `{ file, sha256, source }`.
+   With a pin, a run stops when the file is missing or its sha256 differs.
+5. In `content/<lang>/orders/`: the order files, `guides.json` (what each guide teaches), `plan-state.json`
+   (`locked_units`), `runs.json` (the runs `verify` repeats) and `EXPECTED.txt` (their record).
+
+French has all of these. A reviewer outside the team gets the French frequency file from the team (it is never
+committed) and puts it at `~/.languageacademy/frequency/fr.tsv`, or in the folder `LA_FREQUENCY_DIR` names; its sha256
+is in `curriculum-graph/languages/fr/frequency.json`. Then `node scripts/plan/accept/verify.mjs fr` prints
+`REPRODUCED: all 15 runs match EXPECTED.txt`.
+
+The contracts of these tools (boundaries, data, state, failure and the proof of each claim) are in the design
+`notes/plans/2026-11-29-any-language-pipeline.md` of the planning notes, section 6.
 
 ## A reading in parts
 

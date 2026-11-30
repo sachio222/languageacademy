@@ -1,0 +1,9 @@
+{
+  "schema": "la-frequency-pin@1",
+  "language": "fr",
+  "file": "fr.tsv",
+  "sha256": "790a8feaa06780f5402b41d910851d9aa68d06c1ec5e81dbf70b9807fcc0e7ad",
+  "lines": 46947,
+  "source": "made on the team's machine on 2026-11-27 as lemma<TAB>value lines from a French frequency list; the list it was made from is not recorded in the repository. Its values are never committed. A reviewer gets the file from the team and puts it in ~/.languageacademy/frequency/ or in the folder LA_FREQUENCY_DIR names",
+  "about": "The acceptance runs recorded in content/fr/orders/EXPECTED.txt were made with this file. scripts/plan/accept/pack.mjs checkFrequency stops a run when the file is missing or its sha256 differs."
+}

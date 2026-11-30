@@ -1,0 +1,22 @@
+{
+  "schema": "la-runs@1",
+  "language": "fr",
+  "about": "The acceptance runs EXPECTED.txt records, in order: [order file in this folder, unit N]. withdrawn.json 2 is the locked Units 1 and 2 (must PASS); withdrawn.json 10 is the Units 3 to 10 withdrawn on 2026-11-28 (must FAIL). verify reruns each with scripts/plan/accept/accept.mjs.",
+  "runs": [
+    ["withdrawn.json", 2],
+    ["withdrawn.json", 10],
+    ["unit3.json", 3],
+    ["unit4.json", 4],
+    ["unit5.json", 5],
+    ["unit6.json", 6],
+    ["unit7.json", 7],
+    ["unit8.json", 8],
+    ["unit9.json", 9],
+    ["unit10.json", 10],
+    ["unit11.json", 11],
+    ["unit12.json", 12],
+    ["unit13.json", 13],
+    ["unit14.json", 14],
+    ["unit15.json", 15]
+  ]
+}

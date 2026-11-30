@@ -1,0 +1,226 @@
+{
+  "schema": "la-plan-guides@1",
+  "language": "fr",
+  "about": "What each guide of the planned French Units 1 to 15 teaches. The generators (gen-unitN.mjs) read this file through guides.mjs, so every guide entry of an order file carries its rule, the patterns it teaches first (patterns), the patterns it gathers from earlier lessons (gathers) and any word no lesson teaches (spellings). The write-ups show rule and credit, joined by a space, in the guide's row; guide-sweep.mjs holds the two together. Keys are unit.lesson of the plan. module is today's guide module in content/fr/modules, or null when the plan adds the guide. examples_ahead lists words the written module uses before the plan's lesson teaches them; the writer swaps or glosses them. The six cognate-family guides are not here: they stay in content/fr/course-plan.json (cognate_guides), cost 10 minutes each in every order, and their words are recognised, not counted as sentences.",
+  "guides": {
+    "1.6": {
+      "title": "Guide: Cognates",
+      "module": "2024-10-21-cognates-help",
+      "rule": "Many French words are English words with the same or nearly the same spelling, said the French way and kept with their article: *un restaurant*, *un hôtel*, *une banque*, *une idée*.",
+      "credit": "It teaches 212 cognates a learner reads on sight, among them *restaurant*, *hôtel*, *cinéma*, *musée*, *banque*, *chocolat*, *croissant*, *moment*, *idée*, *question*, *difficile*, *différent*, *adorer*, *arriver*, *changer*, *continuer*. They need no card, and the run counts them as known from the first lesson in every order, so the guide adds no pattern and no charged word.",
+      "patterns": [],
+      "gathers": [],
+      "spellings": "",
+      "free_words": 212,
+      "examples_ahead": ["table (Unit 2 Lesson 3)", "photo (Unit 2 Lesson 3)", "carte (Unit 2 Lesson 5)", "moment (Unit 3 Lesson 7)", "j'ai (Unit 1 Lesson 7)"]
+    },
+    "1.9": {
+      "title": "Guide: Liaison",
+      "module": "2024-10-20-liaison-help",
+      "rule": "A final consonant that is silent on its own is said when the next word starts with a vowel sound (*les amis*, *vous avez*, and *ils ont* against *ils sont*), and *le*, *la* and *je* drop their vowel there (*l'ami*, *j'ai*).",
+      "credit": "It teaches a sound rule and no new word; it gathers elision, which Lesson 3 lists.",
+      "patterns": [],
+      "gathers": ["fr:cx:elision"],
+      "spellings": ""
+    },
+    "2.2": {
+      "title": "Guide: Negation",
+      "module": "2026-11-24-negation-guide",
+      "rule": "*ne … pas* goes round the verb (*je ne suis pas*), *un*, *une* and *des* become *de* after it (*je n'ai pas de chat*), and *plus*, *rien* or *jamais* takes the place of *pas*.",
+      "credit": "It teaches five patterns first, and the run counts them from here: *ne … pas*, *pas de*, *ne … plus*, *ne … rien* and *ne … jamais*. *ne*, *n'*, *pas* and *plus* are Reference words, counted as known in every order; *rien* and *jamais* are listed, and paid for, in Unit 4 Lesson 6.",
+      "patterns": ["fr:cx:neg.ne-pas", "fr:cx:neg.de", "fr:cx:neg.ne-plus", "fr:cx:neg.ne-rien", "fr:cx:neg.ne-jamais"],
+      "gathers": [],
+      "spellings": "",
+      "examples_ahead": ["de (Unit 2 Lesson 10)", "d' (Unit 3 Lesson 3)", "plus (Unit 2 Lesson 11)", "rien (Unit 4 Lesson 6)", "jamais (Unit 4 Lesson 6)"]
+    },
+    "2.9": {
+      "title": "Guide: Questions",
+      "module": "2024-01-19-questions-help",
+      "rule": "Any statement becomes a question in three ways: *est-ce que* in front (*Est-ce que tu as un chat ?*), a rising voice (*Tu as un chat ?*), or the verb and its pronoun swapped (*As-tu un chat ?*).",
+      "credit": "It gathers the three question patterns Lesson 8 lists and adds when to use each; no new word.",
+      "patterns": [],
+      "gathers": ["fr:cx:q.est-ce-que", "fr:cx:q.intonation", "fr:cx:q.inversion"],
+      "spellings": "",
+      "examples_ahead": ["de (Unit 2 Lesson 10)"]
+    },
+    "3.5": {
+      "title": "Guide: Silent -ent",
+      "module": "silent-ent-guide",
+      "rule": "With *ils* and *elles* the verb ends in -ent, which is written and never said: *ils veulent*, *ils peuvent*, *ils voient*, *ils viennent*, *ils parlent*.",
+      "credit": "It teaches a sound rule and no new word; it gathers the -er present, which Lesson 4 lists.",
+      "patterns": [],
+      "gathers": ["fr:cx:verb.er.present"],
+      "spellings": ""
+    },
+    "3.9": {
+      "title": "Guide: Verb patterns",
+      "module": "2024-01-28-verb-pattern-help",
+      "rule": "In the present, the *je*, *tu*, *il* and *ils* forms of a verb sound alike, *nous* takes -ons and *vous* takes -ez; *être*, *avoir* and *aller* keep their own forms (*sont*, *ont*, *vont*).",
+      "credit": "It gathers the -er present (Lesson 4) across the verbs of Lessons 2 to 8; no new word.",
+      "patterns": [],
+      "gathers": ["fr:cx:verb.er.present"],
+      "spellings": ""
+    },
+    "4.5": {
+      "title": "Guide: Masculine or feminine from the ending",
+      "module": "gender-endings-guide",
+      "rule": "The ending of a noun often gives its gender: -tion, -té and -ure are feminine (*une question*, *une université*, *une voiture*), and -ment, -age and -eau are masculine (*un moment*, *un garage*, *un château*).",
+      "credit": "It teaches a rule on top of noun gender (Unit 1 Lesson 5) and no new word.",
+      "patterns": [],
+      "gathers": ["fr:cx:noun.gender"],
+      "spellings": "",
+      "examples_ahead": ["tableau (Unit 5 Lesson 8)"]
+    },
+    "5.7": {
+      "title": "Guide: Which past?",
+      "module": "which-past-guide",
+      "rule": "The imperfect sets the scene and the passé composé says what happened: *J'avais faim et j'ai mangé une pomme.*",
+      "credit": "It gathers the imperfect (Lesson 4) and the past with *avoir* (Unit 4 Lesson 6); no new word.",
+      "patterns": [],
+      "gathers": ["fr:cx:imparfait", "fr:cx:passe-compose.avoir"],
+      "spellings": ""
+    },
+    "7.6": {
+      "title": "Guide: *que* + a whole sentence",
+      "module": null,
+      "rule": "After *dire*, *savoir*, *croire*, *penser* and *parier*, French keeps *que* before a whole sentence, where English can drop \"that\", and *que* becomes *qu'* before a vowel: *Je pense qu'il vient.*",
+      "credit": "It gathers the pattern verb + *que* + sentence (Unit 6 Lesson 5); no new word. The plan adds this guide; today's course has none.",
+      "patterns": [],
+      "gathers": ["fr:cx:frame.verb-que-clause", "fr:cx:elision"],
+      "spellings": ""
+    },
+    "8.5": {
+      "title": "Guide: *y* and *en*",
+      "module": "y-en-guide",
+      "rule": "*y* stands for a place already named (*j'y vais*) and *en* for something named with *de* or a number (*j'en veux*, *j'en ai deux*); both go before the verb, inside *ne … pas* (*je n'y vais pas*), and after a command (*vas-y*, *prends-en*).",
+      "credit": "It gathers *y*, *en* and commands with a pronoun, which Lesson 4 lists; no new word.",
+      "patterns": [],
+      "gathers": ["fr:cx:pronoun.y", "fr:cx:pronoun.en", "fr:cx:imperative.pronouns"],
+      "spellings": ""
+    },
+    "8.8": {
+      "title": "Guide: *se*, yourself and each other",
+      "module": null,
+      "rule": "The pronoun matches the person (*je me*, *tu te*, *il se*, *nous nous*, *vous vous*, *ils se*); *m'*, *t'* and *s'* come before a vowel; *ne* goes before the pronoun (*je ne me réveille pas*); the pronoun stays with an infinitive (*je dois me dépêcher*); the past takes *être*; and with a plural subject *se* can mean each other (*on se voit*).",
+      "credit": "It gathers verbs with *se* (Lesson 2), their past (Lesson 3) and each other (Lesson 7); no new word. The plan adds this guide; today's course has none.",
+      "patterns": [],
+      "gathers": ["fr:cx:pronoun.reflexive", "fr:cx:passe-compose.reflexive", "fr:cx:reciprocal"],
+      "spellings": ""
+    },
+    "9.5": {
+      "title": "Guide: The past with *être*: which verbs, which endings",
+      "module": "past-with-etre-guide",
+      "rule": "Verbs of coming, going and change (*aller*, *venir*, *partir*, *arriver*, *naître*, *mourir* and their like) and every verb with *se* build the past with *être*; the participle then agrees with the subject as an adjective does (*elle est partie*, *ils sont partis*), a group of men and women takes the masculine (*Pierre et Marie sont partis*), and the same verbs keep *être* in the pluperfect (*elle était déjà partie*).",
+      "credit": "It gathers the past with *être*, the past of verbs with *se* and participle agreement (Unit 8 Lesson 3). It teaches the pluperfect with *être* first: the run counts that pattern from here, and Unit 15 Lesson 5 gives it its lesson. No new word.",
+      "patterns": [],
+      "gathers": ["fr:cx:passe-compose.etre", "fr:cx:passe-compose.reflexive", "fr:cx:ptcp.agreement", "fr:cx:plus-que-parfait.etre"],
+      "spellings": "",
+      "note": "Today's written module does not show the pluperfect with être; the plan's guide does (units-1-12.md, Unit 9, Lesson 5 note)."
+    },
+    "10.7": {
+      "title": "Guide: Which *que* changes the verb",
+      "module": "subjunctive-que-guide",
+      "rule": "After *que*, a need, a wish, a feeling, a doubt, and *avant que*, *pour que* and *bien que* change the verb (*il faut que tu partes*); *je pense que*, *je sais que* and *parce que* keep it (*je pense qu'il vient*). For -er verbs the changed forms are forms the learner owns.",
+      "credit": "It gathers the nine subjunctive patterns of Lessons 1 to 6; no new word.",
+      "patterns": [],
+      "gathers": ["fr:cx:subj.il-faut-que", "fr:cx:subj.vouloir-que", "fr:cx:subj.emotion-que", "fr:cx:subj.ne-pas-penser-que", "fr:cx:subj.douter-que", "fr:cx:subj.possible-que", "fr:cx:subj.avant-que", "fr:cx:subj.pour-que", "fr:cx:subj.bien-que"],
+      "spellings": ""
+    },
+    "10.12": {
+      "title": "Guide: Will and Would, One Stem",
+      "module": "future-conditional-guide",
+      "rule": "The future and the conditional share one stem and differ in the ending: *je serai* and *je serais*, *j'aurai* and *j'aurais*, *j'irai* and *j'irais*, *je ferai* and *je ferais*, *nous pourrons* and *nous pourrions*.",
+      "credit": "It gathers the future (Unit 6 Lesson 1) and the conditional (Unit 5 Lesson 10); no new word.",
+      "patterns": [],
+      "gathers": ["fr:cx:futur-simple", "fr:cx:verb.future", "fr:cx:conditionnel-present"],
+      "spellings": ""
+    },
+    "11.8": {
+      "title": "Guide: Two pronouns before the verb",
+      "module": "pronoun-order-guide",
+      "rule": "Before the verb, two pronouns keep one order: *me*, *te*, *nous*, *vous*, then *le*, *la*, *les*, then *lui*, *leur*, then *y* and *en* (*je te le donne*, *je le lui dis*, *je leur en parle*); after a command the order is *Donne-le-moi !*",
+      "credit": "It gathers two pronouns together (Lesson 7), *lui* and *leur* (Lesson 1) and commands with a pronoun (Unit 8 Lesson 4); no new word.",
+      "patterns": [],
+      "gathers": ["fr:cx:pronoun.double", "fr:cx:pronoun.indirect-object", "fr:cx:pronoun.direct-object", "fr:cx:imperative.pronouns"],
+      "spellings": ""
+    },
+    "12.3": {
+      "title": "Guide: Who and what questions",
+      "module": "who-what-questions-guide",
+      "rule": "The first word asks about a person (*qui*) or a thing (*que*), and the last word says whether it does the action (*qui*) or receives it (*que*): *qui est-ce qui parle ?*, *qui est-ce que tu vois ?*, *qu'est-ce qui tombe ?*, *qu'est-ce que tu veux ?* A verb straight after means *qui*; a subject means *que*.",
+      "credit": "It gathers the four long question forms (Lessons 1 and 2, and Unit 2 Lesson 8); no new word.",
+      "patterns": [],
+      "gathers": ["fr:cx:q.qui-est-ce-qui", "fr:cx:q.qui-est-ce-que", "fr:cx:q.quest-ce-qui", "fr:cx:q.quest-ce-que"],
+      "spellings": "",
+      "examples_ahead": ["rend (Unit 12 Lesson 6)"]
+    },
+    "13.6": {
+      "title": "Guide: How people really talk",
+      "module": "spoken-fillers-guide",
+      "rule": "Speakers fill their speech with small words, to hesitate (*euh*, *ben*, *bah*), to start or close (*bon*, *voilà*, *enfin*, *bref*), to check the listener follows (*hein*, *quoi*), to explain (*en fait*, *du coup*) and to react (*ouais*, *bof*, *franchement*, *genre*), and they shorten what they say fast (*je sais pas*, *t'as*, *y'a*, *chais pas*); in writing, *ne* and the full forms stay.",
+      "credit": "Every small word here is taught by a lesson before it (Lessons 2 to 5, and Unit 7); the guide sorts them by use and gathers the summing-up connectors of Lesson 5. The short forms are for recognition, and no exercise asks for one.",
+      "patterns": [],
+      "gathers": ["fr:cx:connector.summary", "fr:cx:chunk.en-fait"],
+      "spellings": "",
+      "examples_ahead": ["pote (Unit 13 Lesson 8)", "dont (Unit 13 Lesson 8)"]
+    },
+    "13.9": {
+      "title": "Guide: Which relative?",
+      "module": "which-relative-guide",
+      "rule": "What follows the noun picks the word: a verb takes *qui*, a new subject takes *que*, a place or a time takes *où*, a word used with *de* takes *dont*; with no noun before them, *ce qui* and *ce que* do the same.",
+      "credit": "It gathers the relatives of Lessons 1, 2, 3 and 8; no new word.",
+      "patterns": [],
+      "gathers": ["fr:cx:relative.qui", "fr:cx:relative.que", "fr:cx:relative.ou", "fr:cx:relative.ce-que", "fr:cx:relative.dont"],
+      "spellings": ""
+    },
+    "14.7": {
+      "title": "Guide: Spelling changes in -er verbs",
+      "module": "spelling-changes-guide",
+      "rule": "In -er verbs the stem changes where the ending is silent: *è* (*j'achète*, *je préfère*, *j'espère*, *je répète*, *j'emmène*, *je me lève*), a double consonant (*j'appelle*, *je rappelle*), and an *e* kept before -ons (*nous mangeons*, *nous nageons*).",
+      "credit": "It gives one sound rule for forms the learner has met in Units 6 to 14, and adds no new word or pattern.",
+      "patterns": [],
+      "gathers": [],
+      "spellings": ""
+    },
+    "14.11": {
+      "title": "Guide: Verb patterns, part 2",
+      "module": "three-verb-groups-guide",
+      "rule": "-er, -ir and -re verbs set side by side in four places: the present (*je parle*, *je finis*, *je vends*), the participle (*parlé*, *fini*, *vendu*), the form after *que* (*que je parle*, *que je finisse*, *que je vende*) and *en* + -ant (*en parlant*, *en finissant*, *en vendant*); then the verbs that keep one group's endings: *partir*, *sortir*, *dormir* and *servir* (no *-iss-*), *ouvrir* and *offrir* (-er endings), *prendre* and *mettre*.",
+      "credit": "It teaches three sets of forms first, as rules, and the run counts them from here: the -ir present participle (*finissant*), the -re subjunctive (*vende*) and the -re present participle (*vendant*). The run cannot read these as spellings, so no lesson lists one. It gathers the -er, -ir and -re present, their participles, the -ir subjunctive and the -er present participle from earlier lessons.",
+      "patterns": ["fr:cx:prsptcp.ir", "fr:cx:verb.re.subjunctive", "fr:cx:prsptcp.re"],
+      "gathers": ["fr:cx:verb.er.present", "fr:cx:verb.ir.present", "fr:cx:verb.re.present", "fr:cx:ptcp.er", "fr:cx:ptcp.ir", "fr:cx:ptcp.re", "fr:cx:verb.ir.subjunctive", "fr:cx:prsptcp.er"],
+      "spellings": ""
+    },
+    "15.4": {
+      "title": "Guide: Three kinds of if",
+      "module": "three-kinds-of-if-guide",
+      "rule": "Three *si* sentences, by how real they are: a real plan takes the present (*si tu veux, on y va*), a daydream takes the imperfect and the conditional (*si j'étais riche, je voyagerais*), and a past that did not happen takes the pluperfect and the past conditional (*si j'avais su, je serais venue*).",
+      "credit": "It gathers *si* + present (Unit 7 Lesson 1), *si* + imperfect (Unit 10 Lesson 11), *si* + pluperfect (Unit 10 Lesson 13) and the past conditional (Lessons 2 and 3); no new word.",
+      "patterns": [],
+      "gathers": ["fr:cx:si.present", "fr:cx:si.imparfait-conditionnel", "fr:cx:si.plus-que-parfait-conditionnel-passe", "fr:cx:conditionnel-passe.avoir", "fr:cx:conditionnel-passe.etre"],
+      "spellings": ""
+    },
+    "15.11": {
+      "title": "Guide: Every compound tense is a helper + participle",
+      "module": "compound-tenses-guide",
+      "rule": "*avoir* or *être* in the present, the imperfect, the conditional or the future, plus the participle, gives every compound tense (*j'ai fait*, *j'avais fait*, *j'aurais fait*, *j'aurai fait*), and *être* plus the participle of an *avoir* verb gives the passive (*je suis aimé*); the participle agrees by one rule in every row.",
+      "credit": "It gathers the past with *avoir* and with *être*, the two pluperfects, the two past conditionals, the future perfect and the passive, each from its lesson; no new word.",
+      "patterns": [],
+      "gathers": ["fr:cx:passe-compose.avoir", "fr:cx:passe-compose.etre", "fr:cx:plus-que-parfait.avoir", "fr:cx:plus-que-parfait.etre", "fr:cx:conditionnel-passe.avoir", "fr:cx:conditionnel-passe.etre", "fr:cx:futur-anterieur", "fr:cx:passive", "fr:cx:ptcp.agreement"],
+      "spellings": ""
+    }
+  },
+  "withdrawn": {
+    "about": "Guide rows of the withdrawn proposals for Units 3 to 10 in units-1-12.md. They are not in any order file; each row states the rule the proposal gave the guide.",
+    "3.3": "The -ent of the *ils* and *elles* form is written and never said: *ils veulent*, *ils peuvent*, *ils voient*, *ils viennent*.",
+    "3.5": "In the present, the *je*, *tu*, *il* and *ils* forms of a verb sound alike, *nous* takes -ons and *vous* takes -ez; *être*, *avoir* and *aller* keep their own forms.",
+    "4.5": "The ending of a noun often gives its gender: -tion, -té and -ure are feminine, and -ment, -age and -eau are masculine.",
+    "4.10": "One rule for *parler*, *aimer*, *chercher* and *trouver*: drop -er and add -e, -es, -e, -ons, -ez, -ent. Most French verbs follow it.",
+    "5.7": "The imperfect sets the scene and the passé composé says what happened.",
+    "7.11": "After *dire*, *savoir*, *penser* and *croire*, French keeps *que* before a whole sentence, where English can drop \"that\"; *que* becomes *qu'* before a vowel.",
+    "8.11": "The pronoun matches the person; *m'*, *t'* and *s'* come before a vowel; with a plural subject *se* can mean each other (*On se voit souvent. Nous nous comprenons bien.*).",
+    "8.15": "*y* stands for a place and *en* for some or of them (*Vas-y !*, *Prends-en !*, *j'en ai deux*).",
+    "9.13": "The movement verbs and the verbs with *se* build the past with *être*, and their endings agree with the subject; a group of men and women takes the masculine.",
+    "10.19": "Some phrases change the verb after *que* and others keep it: *je pense qu'il vient*, *je ne pense pas qu'il vienne*."
+  }
+}

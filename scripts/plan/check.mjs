@@ -26,7 +26,8 @@
 //   word_to_add_unplaced               a words_to_add entry its module does not teach
 //   word_to_add_exists                 a words_to_add entry that is a headword now and should leave the list
 //   construction_order                 a pattern taught, practised or required before what it needs is known
-//   lesson_words_over, table_words_over, minutes_over, exam_items_over, exam_minutes_over, guides_over   sizes
+//   lesson_first_pass_over             a lesson whose first pass by the time model is over the five-day limit (limits.mjs)
+//   table_words_over, minutes_over, exam_items_over, exam_minutes_over, guides_over   other sizes
 //   level_late                         a level reached after the unit the plan names, or never
 //   word_dropped                       a word the previous plan taught that no module teaches now
 //   reading_type_unknown               a reading part names a type the shared catalog does not have
@@ -42,6 +43,7 @@
 //   marker_without_pattern             a word that announces a pattern, taught before any of its patterns
 //   carrier_unknown, reuses_unknown    a carrier or a reused word the module does not teach and the learner does not own
 //   met_through_unknown, met_through_missing   a word met through something not owned yet, or with no entry at all
+import { lessonFirstPass } from './limits.mjs';
 import { planModules, schemaProblems, TEACHES } from './plan.mjs';
 
 const problem = (code, where, message) => ({ code, where, message });
@@ -136,8 +138,9 @@ export function checkPlan({ plan, readingTypes = new Set(), limits, lookups, tau
     }
     // sizes
     const words = module.teaches.words.length;
-    if (module.kind === 'lesson' && words > limits.lesson_words) {
-      problems.push(problem('lesson_words_over', key, `${words} new words; a lesson holds at most ${limits.lesson_words}`));
+    if (module.kind === 'lesson') {
+      const firstPass = Math.round(lessonFirstPass(module, limits, lookups));
+      if (firstPass > limits.minutes) problems.push(problem('lesson_first_pass_over', key, `${words} new words and ${module.teaches.constructions.length} patterns take ${firstPass} first-pass minutes by the time model; the limit is ${limits.minutes}`));
     }
     if (module.kind === 'reading' && words > limits.table_words) {
       problems.push(problem('table_words_over', key, `${words} table words; a reading's table holds at most ${limits.table_words}`));

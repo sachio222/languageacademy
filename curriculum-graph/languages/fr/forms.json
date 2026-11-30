@@ -3072,6 +3072,18 @@
     "surface": "avère"
   },
   {
+    "cell": "f",
+    "id": "fr:form:avocat.f",
+    "of": "fr:lex:avocat",
+    "surface": "avocate"
+  },
+  {
+    "cell": "fpl",
+    "id": "fr:form:avocat.fpl",
+    "of": "fr:lex:avocat",
+    "surface": "avocates"
+  },
+  {
     "cell": "cond.1pl",
     "id": "fr:form:avoir.cond.1pl",
     "of": "fr:lex:avoir",
@@ -8424,6 +8436,18 @@
     "surface": "démente"
   },
   {
+    "cell": "f",
+    "id": "fr:form:demi.f",
+    "of": "fr:lex:demi",
+    "surface": "demie"
+  },
+  {
+    "cell": "fpl",
+    "id": "fr:form:demi.fpl",
+    "of": "fr:lex:demi",
+    "surface": "demies"
+  },
+  {
     "cell": "impf.1sg",
     "id": "fr:form:denoncer.impf.1sg",
     "of": "fr:lex:denoncer",
@@ -13254,6 +13278,18 @@
     "surface": "soit"
   },
   {
+    "cell": "f",
+    "id": "fr:form:etudiant.f",
+    "of": "fr:lex:etudiant",
+    "surface": "étudiante"
+  },
+  {
+    "cell": "fpl",
+    "id": "fr:form:etudiant.fpl",
+    "of": "fr:lex:etudiant",
+    "surface": "étudiantes"
+  },
+  {
     "cell": "prs.1sg",
     "id": "fr:form:exagerer.prs.1sg",
     "of": "fr:lex:exagerer",
@@ -14872,6 +14908,18 @@
     "id": "fr:form:inclure.sbjv.3sg",
     "of": "fr:lex:inclure",
     "surface": "inclue"
+  },
+  {
+    "cell": "f",
+    "id": "fr:form:infirmier.f",
+    "of": "fr:lex:infirmier",
+    "surface": "infirmière"
+  },
+  {
+    "cell": "fpl",
+    "id": "fr:form:infirmier.fpl",
+    "of": "fr:lex:infirmier",
+    "surface": "infirmières"
   },
   {
     "cell": "impf.1sg",
@@ -16864,6 +16912,18 @@
     "id": "fr:form:manger.prsptcp",
     "of": "fr:lex:manger",
     "surface": "mangeant"
+  },
+  {
+    "cell": "ptcp.f",
+    "id": "fr:form:marier.ptcp.f",
+    "of": "fr:lex:marier",
+    "surface": "mariée"
+  },
+  {
+    "cell": "ptcp.pl",
+    "id": "fr:form:marier.ptcp.pl",
+    "of": "fr:lex:marier",
+    "surface": "mariés"
   },
   {
     "cell": "elided",
@@ -19228,6 +19288,18 @@
     "id": "fr:form:parvenir.sbjv.3sg",
     "of": "fr:lex:parvenir",
     "surface": "parvienne"
+  },
+  {
+    "cell": "f",
+    "id": "fr:form:patient.f",
+    "of": "fr:lex:patient",
+    "surface": "patiente"
+  },
+  {
+    "cell": "fpl",
+    "id": "fr:form:patient.fpl",
+    "of": "fr:lex:patient",
+    "surface": "patientes"
   },
   {
     "cell": "cond.1pl",

@@ -1,0 +1,491 @@
+{
+ "lessons": [
+  {
+   "unit": 1,
+   "lesson": 1,
+   "title": "Famous Words & Greetings",
+   "extra": false,
+   "spellings": "bonjour, bonsoir, merci, oui, non, s'il vous plaît, pardon, au revoir, voilà, café, bon, bien, salut",
+   "patterns": [
+    "fr:cx:chunk.au-revoir",
+    "fr:cx:chunk.sil-vous-plait"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 2,
+   "title": "Core Pronouns",
+   "extra": false,
+   "spellings": "je, tu, il, elle, nous, vous, ils, elles, on",
+   "patterns": [
+    "fr:cx:pronoun.subject",
+    "fr:cx:pronoun.tu-vous",
+    "fr:cx:pronoun.on"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 3,
+   "title": "*être*",
+   "extra": false,
+   "spellings": "être, suis, es, est, sommes, êtes, sont, c'est, ici, heureux, sympa, calme",
+   "patterns": [
+    "fr:cx:elision",
+    "fr:cx:cest"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 4,
+   "title": "Numbers 1 to 10",
+   "extra": false,
+   "spellings": "un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 5,
+   "title": "Articles, with first nouns",
+   "extra": false,
+   "spellings": "une, le, la, l', les, livre, chat, maison, ami, amie, homme, femme",
+   "patterns": [
+    "fr:cx:article.indefinite",
+    "fr:cx:article.definite",
+    "fr:cx:noun.gender"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 6,
+   "title": "Guide: Cognates",
+   "extra": false,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": null,
+   "gathers": [],
+   "rule": "Many French words are English words with the same or nearly the same spelling, said the French way and kept with their article: *un restaurant*, *un hôtel*, *une banque*, *une idée*."
+  },
+  {
+   "unit": 1,
+   "lesson": 7,
+   "title": "*avoir*",
+   "extra": false,
+   "spellings": "avoir, j'ai, as, a, avons, avez, ont, chien, voiture, enfant, jour",
+   "patterns": [
+    "fr:cx:age.avoir-ans"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 8,
+   "title": "Plurals",
+   "extra": false,
+   "spellings": "des, livres, chats, maisons, chiens, voitures, enfants, amis",
+   "patterns": [
+    "fr:cx:noun.plural"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 9,
+   "title": "Guide: Liaison",
+   "extra": false,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": null,
+   "gathers": [
+    "fr:cx:elision"
+   ],
+   "rule": "A final consonant that is silent on its own is said when the next word starts with a vowel sound (*les amis*, *vous avez*, and *ils ont* against *ils sont*), and *le*, *la* and *je* drop their vowel there (*l'ami*, *j'ai*)."
+  },
+  {
+   "unit": 1,
+   "lesson": 10,
+   "title": "Basic Connectors",
+   "extra": false,
+   "spellings": "et, mais, ou, aussi, très, content, contente, grand, grande",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 11,
+   "title": "Reading 1",
+   "extra": true,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": "2024-01-09-reading1"
+  },
+  {
+   "unit": 1,
+   "lesson": 12,
+   "title": "Unit 1 Practice",
+   "extra": true,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 1,
+   "lesson": 13,
+   "title": "Unit 1 Exam",
+   "extra": true,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 1,
+   "title": "Numbers 11 to 20",
+   "extra": false,
+   "spellings": "onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt, zéro, ans",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 2,
+   "title": "Guide: Negation",
+   "extra": false,
+   "spellings": [],
+   "patterns": [
+    "fr:cx:neg.ne-pas",
+    "fr:cx:neg.de",
+    "fr:cx:neg.ne-plus",
+    "fr:cx:neg.ne-rien",
+    "fr:cx:neg.ne-jamais"
+   ],
+   "readingOf": null,
+   "gathers": [],
+   "rule": "*ne … pas* goes round the verb (*je ne suis pas*), *un*, *une* and *des* become *de* after it (*je n'ai pas de chat*), and *plus*, *rien* or *jamais* takes the place of *pas*."
+  },
+  {
+   "unit": 2,
+   "lesson": 3,
+   "title": "This and that",
+   "extra": false,
+   "spellings": "ça, ce, cet, cette, ces, va (*ça va*), porte, table, sac, photo",
+   "patterns": [
+    "fr:cx:demonstrative.adjective",
+    "fr:cx:chunk.cest-ca",
+    "fr:cx:chunk.ca-va"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 4,
+   "title": "*vouloir*",
+   "extra": false,
+   "spellings": "vouloir, veux, veut, voulons, voulez, veulent, voudrais, te (*s'il te plaît*), quelque, chose, encore, maintenant",
+   "patterns": [
+    "fr:cx:frame.modal-infinitive",
+    "fr:cx:chunk.je-voudrais",
+    "fr:cx:chunk.sil-te-plait",
+    "fr:cx:chunk.quelque-chose"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 5,
+   "title": "At the café and the hotel",
+   "extra": false,
+   "spellings": "thé, verre, eau, carte, addition, billet, chambre, clé",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 6,
+   "title": "*pouvoir*",
+   "extra": false,
+   "spellings": "pouvoir, peux, peut, pouvons, pouvez, peuvent, peut-être, sûr (*bien sûr*), accord (*d'accord*)",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 7,
+   "title": "*voir*",
+   "extra": false,
+   "spellings": "voir, vois, voit, voyons, voyez, voient, là-bas, mer, ville, plage",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 8,
+   "title": "Question Words",
+   "extra": false,
+   "spellings": "que, quoi, qui, où, quand, comment, pourquoi, combien, quel, quelle, qu'",
+   "patterns": [
+    "fr:cx:q.est-ce-que",
+    "fr:cx:q.intonation",
+    "fr:cx:q.inversion",
+    "fr:cx:q.words",
+    "fr:cx:q.quest-ce-que",
+    "fr:cx:chunk.quest-ce-que-cest",
+    "fr:cx:chunk.comment-ca-va"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 9,
+   "title": "Guide: Questions",
+   "extra": false,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": null,
+   "gathers": [
+    "fr:cx:q.est-ce-que",
+    "fr:cx:q.intonation",
+    "fr:cx:q.inversion"
+   ],
+   "rule": "Any statement becomes a question in three ways: *est-ce que* in front (*Est-ce que tu as un chat ?*), a rising voice (*Tu as un chat ?*), or the verb and its pronoun swapped (*As-tu un chat ?*)."
+  },
+  {
+   "unit": 2,
+   "lesson": 10,
+   "title": "Prepositions",
+   "extra": false,
+   "spellings": "avec, dans, sur, sous, devant, derrière, entre, à, de, pour, chez",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 11,
+   "title": "Stressed Pronouns",
+   "extra": false,
+   "spellings": "moi, toi, lui, eux, plus (*moi non plus*), ensemble, seul, seule",
+   "patterns": [
+    "fr:cx:pronoun.stressed"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 12,
+   "title": "Describing people",
+   "extra": false,
+   "spellings": "petit, petite, jeune, beau, belle, bel, bonne, joli, jolie, autre",
+   "patterns": [
+    "fr:cx:adj.agreement",
+    "fr:cx:adj.placement",
+    "fr:cx:adj.regular",
+    "fr:cx:adj.e"
+   ],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 13,
+   "title": "Old and new",
+   "extra": false,
+   "spellings": "nouveau, nouvelle, nouvel, vieux, vieille, vieil, belles, vieilles",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 14,
+   "title": "Reading 2: Rendez-vous en Normandie",
+   "extra": true,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": "2024-01-22-reading2"
+  },
+  {
+   "unit": 2,
+   "lesson": 15,
+   "title": "Unit 2 Practice",
+   "extra": true,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 2,
+   "lesson": 16,
+   "title": "Unit 2 Exam",
+   "extra": true,
+   "spellings": [],
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 3,
+   "lesson": 1,
+   "title": "Contractions: *au*, *du* and places",
+   "extra": false,
+   "spellings": "du, au, aux, travail, école, gare, bureau, magasin, marché, boulangerie, toilettes, pain, gauche (*à gauche*), droite (*à droite*)",
+   "patterns": [
+    "fr:cx:contraction.de",
+    "fr:cx:contraction.a",
+    "fr:cx:article.partitive"
+   ]
+  },
+  {
+   "unit": 3,
+   "lesson": 2,
+   "title": "*aller*, and what you are going to do",
+   "extra": false,
+   "spellings": "aller, vais, vas, allons, allez, vont, y (*on y va*, *vas-y*, *allons-y*), près (*près de*), loin, pied (*à pied*)",
+   "patterns": [
+    "fr:cx:frame.aller-infinitive",
+    "fr:cx:chunk.on-y-va",
+    "fr:cx:chunk.vas-y",
+    "fr:cx:chunk.allons-y"
+   ]
+  },
+  {
+   "unit": 3,
+   "lesson": 3,
+   "title": "*venir*",
+   "extra": false,
+   "spellings": "venir, viens, vient, venons, venez, viennent, d' (*d'où*), pays, fête, plaisir (*avec plaisir*)",
+   "patterns": []
+  },
+  {
+   "unit": 3,
+   "lesson": 4,
+   "title": "*parler*, and every verb in -er",
+   "extra": false,
+   "spellings": "parle, parles, parlons, parlez, parlent, français, anglais, langue, mot, peu (*un peu*), lentement, vite",
+   "patterns": [
+    "fr:cx:verb.er.present"
+   ]
+  },
+  {
+   "unit": 3,
+   "lesson": 5,
+   "title": "Guide: Silent -ent",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [
+    "fr:cx:verb.er.present"
+   ],
+   "rule": "With *ils* and *elles* the verb ends in -ent, which is written and never said: *ils veulent*, *ils peuvent*, *ils voient*, *ils viennent*, *ils parlent*."
+  },
+  {
+   "unit": 3,
+   "lesson": 6,
+   "title": "*partir*, and when you leave",
+   "extra": false,
+   "spellings": "partir, pars, part, partons, partez, partent, demain, aujourd'hui, ce soir, bientôt, tard",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 3,
+   "lesson": 7,
+   "title": "In a little while, before and after",
+   "extra": false,
+   "spellings": "moment, tout, heure, suite, après, avant, en, vacances, m', suffit",
+   "patterns": [],
+   "readingOf": null
+  },
+  {
+   "unit": 3,
+   "lesson": 8,
+   "title": "Verbs like *parler*: what you like to do",
+   "extra": false,
+   "spellings": "aimer, regarder, chercher, trouver, travailler, manger, jouer, écouter, donner, rester, habiter, danser",
+   "patterns": [
+    "fr:cx:frame.aimer-infinitive"
+   ]
+  },
+  {
+   "unit": 3,
+   "lesson": 9,
+   "title": "Guide: Verb patterns",
+   "extra": false,
+   "spellings": "",
+   "patterns": [],
+   "gathers": [
+    "fr:cx:verb.er.present"
+   ],
+   "rule": "In the present, the *je*, *tu*, *il* and *ils* forms of a verb sound alike, *nous* takes -ons and *vous* takes -ez; *être*, *avoir* and *aller* keep their own forms (*sont*, *ont*, *vont*)."
+  },
+  {
+   "unit": 3,
+   "lesson": 10,
+   "title": "Object pronouns",
+   "extra": false,
+   "spellings": "me, voici, là, déjà, souvent, toujours, parfois, tous, jours (*tous les jours*)",
+   "patterns": [
+    "fr:cx:pronoun.direct-object",
+    "fr:cx:adverb.placement"
+   ]
+  },
+  {
+   "unit": 3,
+   "lesson": 11,
+   "title": "My, your, his and her",
+   "extra": false,
+   "spellings": "mes, ton, ta, tes, son, ses, père, mère, frère, sœur, fils, fille",
+   "patterns": [
+    "fr:cx:possessive.adjective"
+   ]
+  },
+  {
+   "unit": 3,
+   "lesson": 12,
+   "title": "Our, your, their",
+   "extra": false,
+   "spellings": "notre, nos, votre, vos, leur, leurs, famille, parents, mari, grand-père, grand-mère",
+   "patterns": []
+  },
+  {
+   "unit": 3,
+   "lesson": 13,
+   "title": "Mine and yours",
+   "extra": false,
+   "spellings": "mien, mienne, tien, tienne, sien, sienne, nôtre, vôtre, clés, valise, place, manteau",
+   "patterns": [
+    "fr:cx:possessive.pronoun"
+   ]
+  },
+  {
+   "unit": 3,
+   "lesson": 14,
+   "title": "Reading 3: La Première Page",
+   "extra": true,
+   "spellings": "",
+   "patterns": [],
+   "readingOf": "2024-02-03-reading3"
+  },
+  {
+   "unit": 3,
+   "lesson": 15,
+   "title": "Unit 3 Practice",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  },
+  {
+   "unit": 3,
+   "lesson": 16,
+   "title": "Unit 3 Exam",
+   "extra": true,
+   "spellings": "",
+   "patterns": []
+  }
+ ],
+ "guidesAfter": {
+  "2024-01-07-plurals": "1.8",
+  "2024-01-08-connectors": "1.10",
+  "2024-04-01-time-adverbs": "4.6"
+ }
+}

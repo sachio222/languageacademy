@@ -4,7 +4,8 @@ import assert from 'node:assert/strict';
 import { checkPlan } from '../check.mjs';
 import { schemaProblems } from '../plan.mjs';
 
-const LIMITS = { lesson_words: 3, table_words: 2, minutes: 35, exam_items: 35, exam_minutes: 25, guides: 1 };
+// first_pass(rows, patterns, verb): a lesson's first-pass minutes by the time model; here 7 a word, 4 a pattern, 4 for a verb's forms
+const LIMITS = { first_pass: (rows, patterns, verb) => rows * 7 + patterns * 4 + (verb ? 4 : 0), table_words: 2, minutes: 35, exam_items: 35, exam_minutes: 25, guides: 1 };
 const lesson = (key, words = [], constructions = [], more = {}) => ({ module_key: key, kind: 'lesson', title: key, teaches: { words, constructions }, minutes: 20, ...more });
 const exam = (key, items = 20, minutes = 20) => ({ module_key: key, kind: 'unit_exam', title: 'Unit exam', teaches: { words: [], constructions: [] }, minutes, exam: { items, minutes } });
 const reading = (key, words = [], must_use = []) => ({
@@ -95,13 +96,37 @@ test('a practice set and an exam teach nothing, and a reading teaches words only
   assert.ok(codes(run(planOf([unit('u1', [r])]))).includes('teaches_in_test'));
 });
 
-test('sizes: lesson words, table words, minutes, exam items and minutes, guides in a unit', () => {
+test('sizes: first-pass minutes of a lesson, table words, minutes, exam items and minutes, guides in a unit', () => {
   const guide = (key) => ({ ...lesson(key), kind: 'guide' });
   const big = planOf([unit('u1', [
-    lesson('l1', ['xx:lex:a', 'xx:lex:b', 'xx:lex:c', 'xx:lex:d']), reading('r1', ['xx:lex:e', 'xx:lex:old', 'xx:lex:z']),
+    lesson('l1', ['xx:lex:a', 'xx:lex:b', 'xx:lex:c', 'xx:lex:d'], ['xx:cx:one', 'xx:cx:two']), reading('r1', ['xx:lex:e', 'xx:lex:old', 'xx:lex:z']),
     lesson('l2', [], [], { minutes: 36 }), exam('e1', 36, 26), guide('g1'), guide('g2'),
   ])], { words_to_add: [{ id: 'xx:lex:z', lemma: 'z', pos: 'noun', level: 'A1', gloss: 'z', module_key: 'r1' }] });
-  assert.deepEqual(codes(run(big)).sort(), ['exam_items_over', 'exam_minutes_over', 'guides_over', 'lesson_words_over', 'minutes_over', 'table_words_over']);
+  assert.deepEqual(codes(run(big)).sort(), ['exam_items_over', 'exam_minutes_over', 'guides_over', 'lesson_first_pass_over', 'minutes_over', 'table_words_over']);
+});
+
+test('a lesson is held to the first-pass limit by the time model, not to a number of words', () => {
+  const words = ['xx:lex:a', 'xx:lex:b', 'xx:lex:c', 'xx:lex:d', 'xx:lex:e'];
+  assert.deepEqual(codes(run(planOf([unit('u1', [lesson('l1', words)])]))), [], 'five words take 35 minutes, the limit');
+  const over = run(planOf([unit('u1', [lesson('l1', words, ['xx:cx:one'])])]));
+  assert.deepEqual(codes(over), ['lesson_first_pass_over'], 'a pattern more takes 39');
+  assert.match(over.problems[0].message, /39 first-pass minutes by the time model; the limit is 35/);
+  const many = { ...LIMITS, first_pass: (rows) => rows };
+  const plan = planOf([unit('u1', [lesson('l1', [...words, 'xx:lex:old'])])]);
+  assert.deepEqual(codes(checkPlan({ plan, readingTypes: READING_TYPES, limits: many, lookups: LOOKUPS, taughtAt: new Map(), isAvailable: () => true, position: new Map([['l1', 101]]) })), [], 'six words that fit the time are no problem');
+});
+
+test('a lesson that teaches two or more forms of one verb runs the Verb forms step', () => {
+  const headwords = new Map([...LOOKUPS.headwords, ['xx:lex:a', { id: 'xx:lex:a', lemma: 'a', pos: 'verb' }], ['xx:lex:c', { id: 'xx:lex:c', lemma: 'c', pos: 'adjective' }]]);
+  const form = (id, of) => [id, { id, of }];
+  const lookups = { ...LOOKUPS, headwords, forms: new Map([form('xx:form:a.1', 'xx:lex:a'), form('xx:form:a.2', 'xx:lex:a'), form('xx:form:b.1', 'xx:lex:b'), form('xx:form:c.1', 'xx:lex:c'), form('xx:form:c.2', 'xx:lex:c')]) };
+  const seen = [];
+  const limits = { ...LIMITS, first_pass: (rows, patterns, verb) => { seen.push([rows, patterns, verb]); return 20; } };
+  const at = (key, words) => checkPlan({ plan: planOf([unit('u1', [lesson(key, words)])]), readingTypes: READING_TYPES, limits, lookups, taughtAt: new Map(), isAvailable: () => true, position: new Map([[key, 101]]) });
+  at('l1', ['xx:lex:a', 'xx:form:a.1', 'xx:form:a.2']);
+  at('l2', ['xx:lex:a', 'xx:form:a.1', 'xx:form:b.1']);
+  at('l3', ['xx:lex:c', 'xx:form:c.1', 'xx:form:c.2']);
+  assert.deepEqual(seen, [[3, 0, true], [3, 0, false], [3, 0, false]], 'two forms of an adjective are no verb forms');
 });
 
 test('a level must be reached by the unit the plan names', () => {
@@ -193,7 +218,7 @@ function runMethod(plan, { taught = new Map() } = {}) {
     position.set(m.module_key, ++p);
     for (const id of [...(m.kind === 'reading' ? [] : m.teaches.constructions), ...m.teaches.words]) if (!at.has(id)) at.set(id, p);
   }
-  return checkPlan({ plan, readingTypes: READING_TYPES, limits: { ...LIMITS, lesson_words: 12 }, lookups: METHOD_LOOKUPS, taughtAt: taught, isAvailable: (id, pos) => at.has(id) && at.get(id) <= pos, position, method: METHOD });
+  return checkPlan({ plan, readingTypes: READING_TYPES, limits: { ...LIMITS, first_pass: () => 0 }, lookups: METHOD_LOOKUPS, taughtAt: taught, isAvailable: (id, pos) => at.has(id) && at.get(id) <= pos, position, method: METHOD });
 }
 
 test('structure never stops: a unit whose lessons teach no pattern fails while a ready pattern remains', () => {
