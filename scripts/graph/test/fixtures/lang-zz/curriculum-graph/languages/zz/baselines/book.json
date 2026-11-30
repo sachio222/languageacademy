@@ -1,0 +1,69 @@
+{
+  "schema": "la-baseline@1",
+  "language": "zz",
+  "kind": "book",
+  "label": "book",
+  "about": "A made-up outside order for the zz test pack. Moves as in the French baselines.",
+  "source": {
+    "title": "Zz for Beginners, contents",
+    "publisher": "test fixture",
+    "year": 2026,
+    "url": "https://example.org/zz-book",
+    "retrieved": "2026-11-29"
+  },
+  "levels": {
+    "A1": {
+      "units": 10
+    }
+  },
+  "moves": [
+    {
+      "pattern": "zz:cx:article.definite",
+      "level": "A1",
+      "unit": 1,
+      "quote": "the article la"
+    },
+    {
+      "pattern": "zz:cx:pronoun.subject",
+      "level": "A1",
+      "unit": 2,
+      "quote": "I, you, he and she"
+    },
+    {
+      "pattern": "zz:cx:verb.present",
+      "level": "A1",
+      "unit": 2,
+      "quote": "the present tense"
+    },
+    {
+      "pattern": "zz:cx:copula.esti",
+      "level": "A1",
+      "unit": 3,
+      "quote": "to be"
+    },
+    {
+      "pattern": "zz:cx:adj.after-noun",
+      "level": "A1",
+      "unit": 4,
+      "quote": "describing things"
+    },
+    {
+      "pattern": "zz:cx:verb.object",
+      "level": "A1",
+      "unit": 6,
+      "quote": "verbs and objects"
+    },
+    {
+      "pattern": "zz:cx:neg.ne",
+      "level": "A1",
+      "unit": 7,
+      "quote": "saying no"
+    },
+    {
+      "pattern": "zz:cx:frame.voli-infinitive",
+      "level": "A1",
+      "unit": 8,
+      "quote": "wanting to do"
+    }
+  ]
+}

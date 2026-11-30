@@ -17,22 +17,21 @@
 // Orders are scored by S, the sentences a learner can say (see sentences()), and compared with today's course.
 // Everything about the language comes from its pack (pack.mjs): the spelling reader (resolve.mjs), the row prefixes,
 // which forms let a verb head a sentence, which tense pattern a form waits for, and the two outside baselines.
+// A pack whose settings.json says acceptance.reference "book" has no written course: the run is book.mjs, against the
+// textbook order, with costs from the recipe time constants and two negative controls that must fail.
 import { readFileSync } from 'node:fs';
 import { dirname, join, resolve as resolvePath } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { violations, valueAt, textbookOrder, LEVELS } from '../speed.mjs';
-import { roles, readRoles } from '../method-score.mjs';
+import { violations, valueAt } from '../speed.mjs';
+import { readRoles } from '../method-score.mjs';
 import { build } from './base.mjs';
 import { isGuide } from './guides.mjs';
-import { PackError } from './pack.mjs';
+import { PackError, readPack } from './pack.mjs';
+import { runAcceptBook } from './book.mjs';
 import { makeResolver } from './resolve.mjs';
+import { baselineLessons, GUIDE_MINUTES, J, makeSentences, movesOf, PACK_SPELLINGS, placedOrder, timed } from './score.mjs';
 
 export const REPO_ROOT = resolvePath(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
-// Method constants: the lesson size the run packs carried words and outside orders into (spellings, forms counted,
-// and patterns), and the reading minutes of a guide.
-const PACK_SPELLINGS = 12;
-const PACK_PATTERNS = 2;
-const GUIDE_MINUTES = 10;
 
 /**
  * One acceptance run. order: the parsed order file; orderFile: its name as the header prints it; N: the unit; args:
@@ -40,6 +39,8 @@ const GUIDE_MINUTES = 10;
  */
 export async function runAccept({ repoRoot = REPO_ROOT, lang, order, orderFile, N, args = [] }) {
   const flag = (n, d) => { const i = args.indexOf(n); return i < 0 ? d : args[i + 1]; };
+  // A language with no written course to compare with is scored against its textbook order (book.mjs).
+  if (readPack(repoRoot, lang).reference === 'book') return runAcceptBook({ repoRoot, lang, order, orderFile, N, args });
   const noHold = args.includes('--no-hold');
   const { U, ours, cost: base, graph, plan, taughtAt, fitRows, firstPass, fiveDay, locked, pack, frequency } = await build({ repoRoot, lang });
   const R = makeResolver({ graph, pack });
@@ -190,118 +191,25 @@ export async function runAccept({ repoRoot = REPO_ROOT, lang, order, orderFile, 
   }
   const withGuides = (list, today = false) => list.flatMap((l) => [l, ...((today ? GA.get(`T:${l.key}`) : GA.get(l.key)) ?? [])]);
 
-  // ---- cost and simulation (forms charged), overhead every e teaching lessons
-  function timed(list, c) {
-    const out = []; let teaching = 0;
-    for (const l of list) {
-      if (l.guide) { out.push({ ...l, minutes: l.minutes + c.cw * l.words.length + c.cf * (l.forms ?? 0) }); continue; } // reading time, plus its words and forms
-      if (!l.order.length && !l.fk?.length) continue;
-      let minutes = (l.extra ? 0 : c.c0) + c.cw * l.words.length + c.cf * (l.forms ?? 0) + c.cp * l.patterns.length;
-      if (!l.extra) { teaching += 1; if (c.unit && teaching % c.every === 0) minutes += c.unit; }
-      out.push({ ...l, minutes });
-    }
-    return out;
-  }
-  // ---- sentences a learner can say (PLANNING-METHOD.md): S = VP x (1 + K) + F
-  //   VP  verb phrases: for each known pattern with a verb slot, the verbs it takes that the learner can conjugate (a
-  //       taught form in one of the pack's sentenceForms cells, or a taught sentenceForms paradigm that covers the
-  //       verb); a frame whose own verb can be conjugated takes every known verb, as an infinitive
-  //   K   complements: for each known pattern with a noun, adjective, adverb or pronoun slot, the known words it takes
-  //   F   frames that are sentences with their own verb (a pronoun and a copula + noun), once that verb can be conjugated
-  // A noun on its own is no sentence: with no verb the learner can conjugate, S counts only F.
-  const RT = roles(graph, readRoles(repoRoot, lang));
-  const clsOf = (w) => RT.cls(hwById.get(w));
-  const isVerb = (w) => hwById.get(w)?.pos === 'verb';
-  const sentenceParadigm = new Set(pack.sentenceForms.paradigms);
-  const sentenceCell = (c) => pack.sentenceForms.cells.some((p) => c.startsWith(p));
-  const presentForms = new Map(); for (const [k, c] of formCell) if (sentenceCell(c)) { const w = k.split('|')[0]; if (!presentForms.has(w)) presentForms.set(w, new Set()); presentForms.get(w).add(k); }
-  const PT = new Map();
-  for (const [id, p] of U.patterns) {
-    if (!p.counted) continue;
-    const rp = RT.patterns.get(id);
-    const slots = rp.slots ?? new Set();
-    const carriers = [...new Set([...p.requires, ...p.anyOf, ...(rp.carriers ?? [])])].filter(isVerb);
-    const acc = [...U.accepts.get(id)];
-    PT.set(id, { verbSlot: slots.has('V'), carriers, vAcc: acc.filter((w) => clsOf(w) === 'V'), oAcc: acc.filter((w) => clsOf(w) !== 'V') });
-  }
-  function sentences(list) {
-    const kw = new Set(U.free); const kp = new Set(); const kf = new Set();
-    const usable = (v) => kw.has(v) && ([...(presentForms.get(v) ?? [])].some((k) => kf.has(k)) || (hwById.get(v)?.paradigms ?? []).some((q) => sentenceParadigm.has(q) && kp.has(q)));
-    const out = [];
-    for (const l of list) {
-      for (const id of l.order ?? []) { if (U.words.has(id)) kw.add(id); else if (U.patterns.has(id)) kp.add(id); }
-      for (const k of l.fk ?? []) kf.add(k);
-      const use = new Map(); const u = (v) => { if (!use.has(v)) use.set(v, usable(v)); return use.get(v); };
-      let VP = 0; let K = 0; let F = 0;
-      for (const id of kp) {
-        const t = PT.get(id); if (!t) continue;
-        const carried = t.carriers.length ? t.carriers.some(u) : null;
-        if (t.verbSlot) VP += carried === null ? t.vAcc.filter(u).length : (carried ? t.vAcc.filter((v) => kw.has(v)).length : 0);
-        const o = t.oAcc.filter((w) => kw.has(w)).length;
-        if (carried === null) K += o; else if (carried) F += o;
-      }
-      out.push({ minutes: l.minutes, reach: VP * (1 + K) + F, VP, K, F, words: kw.size - U.free.size, patterns: [...kp].filter((x) => PT.has(x)).length });
-    }
-    let t = 0; return out.map((x, i) => ({ ...x, minutes: (t += list[i].minutes ?? 0) }));
-  }
-  const J = (s, H) => { H *= 60; let a = 0; let pt = 0; let pr = 0; for (const x of s) { if (x.minutes >= H) break; a += pr * (x.minutes - pt); pt = x.minutes; pr = x.reach; } return (a + pr * (H - pt)) / H; };
-  // ---- outside baselines, same items, same costs, same lesson caps (PACK_SPELLINGS spellings, PACK_PATTERNS patterns)
-  //   Both start from speed.mjs textbookOrder: level by level (A1, A2, B1), words by frequency inside a level, the
-  //   level's patterns spread among them. A pattern moves only when the source names that grammar item at a unit; it
-  //   goes to that unit's share of its level's words, its needs first. Every other pattern keeps its textbook place.
-  //   The pack's baselines/book.json and app.json give each move: pattern, level, unit of the level's units, and the
-  //   source's words for it.
+  // ---- cost and simulation (forms charged), overhead every e teaching lessons: timed() in score.mjs
+  // ---- sentences a learner can say, S = VP x (1 + K) + F: makeSentences() in score.mjs
+  const sentences = makeSentences({ U, graph, table: readRoles(repoRoot, lang), pack, formCell });
+  // ---- outside baselines, same items, same costs, same lesson caps: placedOrder() and baselineLessons() in score.mjs.
   // A verb's sentence forms come with the verb; its other forms come with their tense's pattern (the pack's
   // formPatterns). Forms of Reference and cognate words, and regular forms today's tables list, come at the same share
   // of the order as in today's course. Neither baseline gets guide time (the plan and today do), which favours them.
   const formPattern = (cell) => { const p = cell.split('.')[0]; return Object.hasOwn(pack.formPatterns, p) ? pack.formPatterns[p] : undefined; };
-  const movesOf = (b) => b.moves.map((m) => [m.pattern, LEVELS.indexOf(m.level), m.unit / b.levels[m.level].units]);
   const BOOK = movesOf(pack.baselines.book);
   const APP = movesOf(pack.baselines.app);
   const missingIds = [...new Set([...BOOK, ...APP].map(([p]) => p))].filter((p) => !U.patterns.has(p));
   if (missingIds.length) throw new PackError(`baseline pattern ids not in the graph: ${missingIds.join(', ')}`);
-  function placedOrder(moves) {
-    const tb = textbookOrder(U); const movedP = new Map(moves.filter(([p]) => U.patterns.has(p)).map(([p, lv, f]) => [p, [lv, f]]));
-    const lvWords = (lv) => tb.filter((id) => U.words.get(id)?.level === lv);
-    const slot = new Map(); for (const [p, [lv, f]] of movedP) { const ws = lvWords(lv); const anchor = ws[Math.min(ws.length - 1, Math.round(f * ws.length))]; if (!slot.has(anchor)) slot.set(anchor, []); slot.get(anchor).push(p); }
-    const seq = []; const done = new Set();
-    const put = (id) => { if (done.has(id)) return; const p = U.patterns.get(id); if (p) for (const n of p.needs) if (U.patterns.has(n)) put(n); done.add(id); seq.push(id); };
-    for (const id of tb) { for (const p of slot.get(id) ?? []) put(p); if (movedP.has(id) && !done.has(id)) continue; put(id); }
-    for (const p of movedP.keys()) put(p);
-    return seq;
-  }
   const maxPos = Math.max(...ours.map((m) => m.position));
-  function baseline(seq) {
-    const later = new Map(); // tense pattern -> form keys waiting for it
-    const known = new Set();
-    const attach = new Map(); // item -> form keys taught with it
-    const add = (id, k) => { if (!attach.has(id)) attach.set(id, []); attach.get(id).push(k); };
-    const regByWord = new Map(); for (const ks of todayRegular.values()) for (const k of ks) { const w = k.split('|')[0]; if (!regByWord.has(w)) regByWord.set(w, []); regByWord.get(w).push(k); }
-    const loose = []; // [share, key]
-    for (const f of formList) if (U.free.has(f.w)) loose.push([f.pos / maxPos, f.key]);
-    for (const [pos, ks] of todayRegular) for (const k of ks) if (!U.words.has(k.split('|')[0])) loose.push([pos / maxPos, k]);
-    for (const id of seq) {
-      known.add(id);
-      if (U.words.has(id)) {
-        for (const [sfc] of formsOf.get(id) ?? []) { const k = `${id}|${sfc}`; const t = formPattern(formCell.get(k) ?? ''); if (t && U.patterns.has(t) && !known.has(t)) { if (!later.has(t)) later.set(t, []); later.get(t).push(k); } else add(id, k); }
-        for (const k of regByWord.get(id) ?? []) add(id, k);
-      } else for (const k of later.get(id) ?? []) add(id, k);
-    }
-    loose.sort((a, b) => a[0] - b[0]);
-    const out = []; let cur = null; let li = 0;
-    const open = () => { cur = { words: [], patterns: [], order: [], fk: [], extra: false }; out.push(cur); };
-    const room = () => PACK_SPELLINGS - cur.words.length - cur.fk.length;
-    const pushForms = (ks) => { for (const k of ks) { if (!cur || room() < 1) open(); cur.fk.push(k); } };
-    seq.forEach((id, i) => {
-      while (li < loose.length && loose[li][0] <= i / seq.length) pushForms([loose[li++][1]]);
-      const ks = attach.get(id) ?? [];
-      if (U.words.has(id)) { if (!cur || room() < Math.min(PACK_SPELLINGS, 1 + ks.length)) open(); cur.words.push(id); cur.order.push(id); pushForms(ks); }
-      else if (U.patterns.has(id)) { if (!cur || cur.patterns.length >= PACK_PATTERNS) open(); cur.patterns.push(id); cur.order.push(id); pushForms(ks); }
-    });
-    pushForms(loose.slice(li).map((x) => x[1]));
-    return out.map((l) => ({ ...l, forms: l.fk.length, unit: 'base', key: 'base' }));
-  }
-  const BASE = { book: baseline(placedOrder(BOOK)), app: baseline(placedOrder(APP)) };
+  const regByWord = new Map(); for (const ks of todayRegular.values()) for (const k of ks) { const w = k.split('|')[0]; if (!regByWord.has(w)) regByWord.set(w, []); regByWord.get(w).push(k); }
+  const loose = []; // [share, key]
+  for (const f of formList) if (U.free.has(f.w)) loose.push([f.pos / maxPos, f.key]);
+  for (const [pos, ks] of todayRegular) for (const k of ks) if (!U.words.has(k.split('|')[0])) loose.push([pos / maxPos, k]);
+  const baseline = (seq) => baselineLessons(seq, { U, formsOf, formCell, formPattern, regByWord, loose });
+  const BASE = { book: baseline(placedOrder(U, BOOK)), app: baseline(placedOrder(U, APP)) };
   // The app order is printed under the name the record has always used for it.
   const NAMES = { plan: 'plan', today: 'today', book: 'book', app: pack.baselines.app.label ?? 'app' };
   function measure(c) {

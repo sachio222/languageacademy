@@ -12,5 +12,33 @@
     ],
     "cefr": "A1",
     "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:cx:verb.present",
+    "label": "Present: -i becomes -as for every person (esti, estas)",
+    "needs": [],
+    "rules": [
+      {
+        "cell": "prs",
+        "strip": "i",
+        "add": "as"
+      }
+    ],
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:cx:verb.past",
+    "label": "Past: -i becomes -is for every person (esti, estis)",
+    "needs": [],
+    "rules": [
+      {
+        "cell": "pst",
+        "strip": "i",
+        "add": "is"
+      }
+    ],
+    "cefr": "A2",
+    "cefrSource": "agent: judgment"
   }
 ]

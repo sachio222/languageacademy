@@ -1,0 +1,205 @@
+{
+  "schema": "la-pack@1",
+  "lang": "fr",
+  "native": "en",
+  "about": "The French pack record (la-pack@1): the status of each file, and the imports of the French code that leave scripts/graph. Every file is checked (pack-check passed with it on 2026-11-29); none is reviewed, since no review record exists yet.",
+  "outsideImports": [
+    {
+      "from": "scripts/graph/fr/language.mjs",
+      "imports": "scripts/content/migrate/sources.mjs",
+      "why": "dictionaryForms reads the spellings the live app dictionary has a pop-up for"
+    },
+    {
+      "from": "scripts/graph/fr/answers.mjs",
+      "imports": "src/lessons/testRunner.js",
+      "why": "checkAnswer is the live app answer checker, so content:validate passes an answer exactly when the app does"
+    },
+    {
+      "from": "scripts/graph/fr/answers.mjs",
+      "imports": "scripts/content/legacy/to-legacy-exercise.mjs",
+      "why": "turns a content item into the exercise shape the live app answer checker reads"
+    }
+  ],
+  "files": {
+    "curriculum-graph/languages/fr/word-list.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/languages/fr/headwords.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/languages/fr/forms.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/languages/fr/paradigms.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/languages/fr/constructions.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/languages/fr/method-roles.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/languages/fr/settings.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/languages/fr/names.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/languages/fr/course-map.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/languages/fr/warm-up.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/languages/fr/baselines/book.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/languages/fr/baselines/app.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/languages/fr/exponents.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/languages/fr/reading-limits.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/languages/fr/spelling-fallbacks.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/core/levels/fr-A1.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/core/levels/fr-A2.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/core/levels/fr-B1.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/pairs/en-fr/cognates.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "scripts/graph/fr/language.mjs": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "scripts/graph/fr/inflect.mjs": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "content/fr/course.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "content/fr/recipes/lesson.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "content/fr/recipes/guide.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "content/fr/recipes/reading.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "content/fr/recipes/practice.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "content/fr/recipes/unit_exam.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "content/fr/recipes/time.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "content/fr/writing-notes.md": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    },
+    "curriculum-graph/languages/fr/frequency.json": {
+      "status": "checked",
+      "by": "pack-check, 2026-11-29 (stage b of the any-language design)",
+      "date": "2026-11-29",
+      "source": "the French data as it stood on 2026-11-29; no file has a review record under this contract yet"
+    }
+  }
+}

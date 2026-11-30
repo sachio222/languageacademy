@@ -1,0 +1,21 @@
+{
+  "lang": "zz",
+  "level": "A2",
+  "status": "draft",
+  "frozen": null,
+  "words": [
+    "zz:lex:ankau",
+    "zz:lex:arbo",
+    "zz:lex:auto",
+    "zz:lex:filmo",
+    "zz:lex:kuri",
+    "zz:lex:rapida",
+    "zz:lex:skribi",
+    "zz:lex:tablo"
+  ],
+  "constructions": [
+    "zz:cx:verb.past",
+    "zz:cx:adverb.tre",
+    "zz:cx:past"
+  ]
+}

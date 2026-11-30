@@ -53,12 +53,12 @@ test('the checker reads the test language with its own module: an untaught zz wo
   const dir = mkdtempSync(join(tmpdir(), 'la-zz-'));
   try {
     cpSync(ZZ, dir, { recursive: true });
-    const file = join(dir, 'content', 'modules', 'zz-hello.json');
+    const file = join(dir, 'content', 'zz', 'modules', 'zz-hello.json');
     const mod = JSON.parse(readFileSync(file, 'utf8'));
     mod.items.push({ id: 'i-good', type: 'translate', prompt: 'hello, good cat', answer: 'ka sela kota' });
     writeFileSync(file, JSON.stringify(mod, null, 2));
     const languageModule = join(ZZ, 'language.mjs');
-    const content = loadCourse({ root: join(dir, 'content'), graphDir: join(dir, 'curriculum-graph', 'languages', 'zz'), languageModule });
+    const content = loadCourse({ root: join(dir, 'content', 'zz'), graphDir: join(dir, 'curriculum-graph', 'languages', 'zz'), languageModule });
     const { issues } = await runCheck({ repoRoot: dir, lang: 'zz', content, languageModule });
     const untaught = issues.filter((i) => i.rule === 'untaught-word').map((i) => i.nodeId);
     assert.deepEqual(untaught, ['zz:lex:sela']);

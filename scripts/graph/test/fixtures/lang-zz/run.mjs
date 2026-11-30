@@ -22,7 +22,7 @@ const { ContentError } = await import('../../../../content/problems.mjs');
 const { runCheck } = await import('../../../check.mjs');
 const { summarize } = await import('../../../report.mjs');
 
-const root = join(here, 'content');
+const root = join(here, 'content', 'zz');
 let content;
 let validate;
 try {

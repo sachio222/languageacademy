@@ -1,0 +1,26 @@
+[
+  {
+    "lemma": "ka",
+    "gloss": "hello",
+    "evidence": {
+      "source": "zz is a made-up test language; these stand for the words a learner has already heard",
+      "url": "https://example.org/zz-warm-up"
+    }
+  },
+  {
+    "lemma": "dankon",
+    "gloss": "thanks",
+    "evidence": {
+      "source": "zz is a made-up test language; these stand for the words a learner has already heard",
+      "url": "https://example.org/zz-warm-up"
+    }
+  },
+  {
+    "lemma": "jes",
+    "gloss": "yes",
+    "evidence": {
+      "source": "zz is a made-up test language; these stand for the words a learner has already heard",
+      "url": "https://example.org/zz-warm-up"
+    }
+  }
+]

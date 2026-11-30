@@ -1,0 +1,63 @@
+{
+  "schema": "la-baseline@1",
+  "language": "zz",
+  "kind": "app",
+  "label": "app",
+  "about": "A made-up outside order for the zz test pack. Moves as in the French baselines.",
+  "source": {
+    "title": "Zz app course, unit titles",
+    "publisher": "test fixture",
+    "year": 2026,
+    "url": "https://example.org/zz-app",
+    "retrieved": "2026-11-29"
+  },
+  "levels": {
+    "A1": {
+      "units": 8
+    }
+  },
+  "moves": [
+    {
+      "pattern": "zz:cx:pronoun.subject",
+      "level": "A1",
+      "unit": 1,
+      "quote": "Me and you"
+    },
+    {
+      "pattern": "zz:cx:verb.present",
+      "level": "A1",
+      "unit": 1,
+      "quote": "Present tense"
+    },
+    {
+      "pattern": "zz:cx:article.definite",
+      "level": "A1",
+      "unit": 2,
+      "quote": "Things"
+    },
+    {
+      "pattern": "zz:cx:copula.esti",
+      "level": "A1",
+      "unit": 2,
+      "quote": "Describe"
+    },
+    {
+      "pattern": "zz:cx:verb.object",
+      "level": "A1",
+      "unit": 3,
+      "quote": "Food"
+    },
+    {
+      "pattern": "zz:cx:neg.ne",
+      "level": "A1",
+      "unit": 5,
+      "quote": "Not today"
+    },
+    {
+      "pattern": "zz:cx:frame.voli-infinitive",
+      "level": "A1",
+      "unit": 6,
+      "quote": "Wishes"
+    }
+  ]
+}

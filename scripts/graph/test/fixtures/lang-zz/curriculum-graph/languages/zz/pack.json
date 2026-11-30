@@ -1,0 +1,158 @@
+{
+  "schema": "la-pack@1",
+  "lang": "zz",
+  "native": "en",
+  "code": ".",
+  "files": {
+    "curriculum-graph/languages/zz/word-list.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "curriculum-graph/languages/zz/headwords.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "curriculum-graph/languages/zz/forms.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "curriculum-graph/languages/zz/paradigms.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "curriculum-graph/languages/zz/constructions.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "curriculum-graph/languages/zz/method-roles.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "curriculum-graph/languages/zz/settings.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "curriculum-graph/languages/zz/names.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "curriculum-graph/languages/zz/course-map.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "curriculum-graph/languages/zz/warm-up.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "curriculum-graph/languages/zz/baselines/book.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "curriculum-graph/languages/zz/baselines/app.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "curriculum-graph/core/levels/zz-A1.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "curriculum-graph/core/levels/zz-A2.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "language.mjs": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "inflect.mjs": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "content/zz/course.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "content/zz/recipes/lesson.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "content/zz/recipes/guide.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "content/zz/recipes/reading.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "content/zz/recipes/practice.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "content/zz/recipes/unit_exam.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "content/zz/recipes/time.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "content/zz/writing-notes.md": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    },
+    "curriculum-graph/languages/zz/frequency.json": {
+      "status": "checked",
+      "by": "test fixture",
+      "date": "2026-11-29",
+      "source": "made-up test language zz"
+    }
+  }
+}

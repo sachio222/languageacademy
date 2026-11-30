@@ -1,0 +1,34 @@
+{
+  "levelOrder": "off",
+  "rowPrefixes": [
+    "mi",
+    "vi",
+    "li",
+    "ni"
+  ],
+  "sentenceForms": {
+    "cells": [
+      "prs"
+    ],
+    "paradigms": [
+      "zz:cx:verb.present"
+    ]
+  },
+  "formPatterns": {
+    "pst": "zz:cx:past"
+  },
+  "regularForms": {
+    "cells": [
+      "pl"
+    ],
+    "suffixes": [
+      "i"
+    ]
+  },
+  "whyPatterns": [
+    "zz:cx:pronoun.subject"
+  ],
+  "acceptance": {
+    "reference": "book"
+  }
+}

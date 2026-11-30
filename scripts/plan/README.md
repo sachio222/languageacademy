@@ -74,7 +74,7 @@ The plan's modules are counted as if written, in plan order, after the last writ
    the tools print bands only. Without the file the frequency check is skipped.
 
 No tool changes for `plan:check`, `plan:md`, `plan:page`, `plan:stubs` and `plan:brief`. The acceptance run needs more;
-see the next section.
+see the next section. The whole pack, file by file, and the commands to start one are under "Starting a new language".
 
 ## The acceptance run
 
@@ -91,6 +91,8 @@ same items, a textbook's and an app's. The tools hold no language's words, ids o
 | `node scripts/plan/accept/guide-sweep.mjs <lang> [--writeups a.md,b.md] [--generators dir]` | No guide is credited with nothing | 0, 1 on a finding |
 | `node scripts/plan/accept/reuse.mjs <lang> [N] [--list]` | Whether each word comes back in the next three units | 0 |
 | `node scripts/plan/accept/verify.mjs <lang> [--record]` | Reruns every recorded run and compares it with `content/<lang>/orders/EXPECTED.txt` | 0 REPRODUCED, 1 different, 2 bad input |
+| `node scripts/plan/accept/pack-check.mjs <lang> [--native <code>]` (`pnpm pack:check <lang>`) | Checks the language's pack against its contract: one line per problem, naming the file, then `ok` | 0 ok, 1 problems, 2 no such pack |
+| `node scripts/plan/accept/new-language.mjs <lang> --native <code>` (`pnpm pack:new <lang> --native <code>`) | Writes a starter pack and its `PACK-BRIEF.md`; refuses a language that has a pack | 0 written, 1 refused |
 
 Each takes `--repo <root>` to read another checkout. An order file lists every lesson of Units 1 to N:
 `{ lessons: [{ unit, lesson, title, kind?, extra, spellings, patterns, readingOf? }], guidesAfter?, defer? }`.
@@ -123,6 +125,53 @@ is in `curriculum-graph/languages/fr/frequency.json`. Then `node scripts/plan/ac
 
 The contracts of these tools (boundaries, data, state, failure and the proof of each claim) are in the design
 `notes/plans/2026-11-29-any-language-pipeline.md` of the planning notes, section 6.
+
+## Starting a new language
+
+A new language has no written course to compare a plan with. Its acceptance run compares the plan with the pack's
+textbook order instead (design section 4.8), so the steps are: write the pack, check it, plan a unit, run the
+acceptance run, record it. Every command runs from the repository root, reads only files, and needs no network.
+
+1. **Write the starter pack.** `pnpm pack:new <lang> --native en` writes every file of the pack contract
+   (`scripts/plan/accept/pack-contract.mjs`) in an empty or skeleton shape, a `pack.json` that marks each file a
+   draft, and `curriculum-graph/languages/<lang>/PACK-BRIEF.md`. A language code is two or three lowercase letters.
+2. **Fill the pack in the brief's order.** For each file the brief says what goes in it, where its content may come
+   from (open corpora, openly licensed lists or published sources, each with its URL and the date read), how
+   `pack-check` judges it and what a native speaker signs off. After each file, run `pnpm pack:check <lang>`. It
+   names every file still to fill; when the pack is whole it prints `ok`.
+3. **Pin the frequency file.** Put the file at `~/.languageacademy/frequency/<lang>.tsv` (or under
+   `$LA_FREQUENCY_DIR`) and its sha256 in `curriculum-graph/languages/<lang>/frequency.json`. Its values never enter
+   the repository. Set each file's status in `pack.json` to `checked` once `pack-check` prints `ok`.
+4. **Plan a unit** with the `plan-language-course` skill: the warm-up first, then each lesson by the largest gain in
+   sentences, the prediction written before any run. Write Units 1 to N as one order file,
+   `content/<lang>/orders/unitN.json`: `{ schema: "la-order@1", lang, native, targetLevel, lessons: [{ unit, lesson,
+   kind, title, spellings: [...], patterns: [...] }] }`. `targetLevel` (default A1) says which core lists join the
+   items every compared order teaches.
+5. **Run the acceptance run.** `node scripts/plan/accept/accept.mjs <lang> content/<lang>/orders/unitN.json N`.
+   With `acceptance.reference` set to `"book"` in the pack's `settings.json`, as the starter sets it, the run
+   (`scripts/plan/accept/book.mjs`):
+   - runs `pack-check` first and stops with exit 2 on any problem;
+   - scores the plan by S and J against the book order, over the hours to the end of Unit N and over 50 and 100
+     hours once reached, under the four cost variants, with the app order and the level-by-level order beside it;
+   - takes costs from the recipe time constants on a fixed grid of lesson sizes, not from written lessons;
+   - runs two negative controls, the book order fed in as the plan and a seeded random order, each cut at the plan's
+     hours to the end of Unit N; both must fail, or the unit fails, since the run could not reject an order;
+   - judges a unit where every order still has S = 0 (a script unit) by its other checks, so J and the controls
+     count from the first unit where S is above zero;
+   - checks that the first lesson teaches only the words of `warm-up.json`;
+   - prints the repository commit, a sha256 over the pack's files and the frequency file's sha256.
+6. **Record and verify.** List each run in `content/<lang>/orders/runs.json` (`{ schema: "la-runs@1", runs: [[file,
+   N], ...] }`), then `node scripts/plan/accept/verify.mjs <lang> --record`. A reviewer reruns
+   `node scripts/plan/accept/verify.mjs <lang>` and must see `REPRODUCED`.
+
+The test pack `scripts/graph/test/fixtures/lang-zz` is a whole pack for a made-up language, laid out as a repository,
+with its own frequency file. To see every step on it:
+
+```
+LA_FREQUENCY_DIR=scripts/graph/test/fixtures/lang-zz/frequency node scripts/plan/accept/pack-check.mjs zz --repo scripts/graph/test/fixtures/lang-zz
+LA_FREQUENCY_DIR=scripts/graph/test/fixtures/lang-zz/frequency node scripts/plan/accept/accept.mjs zz scripts/graph/test/fixtures/lang-zz/content/zz/orders/unit2.json 2 --repo scripts/graph/test/fixtures/lang-zz
+LA_FREQUENCY_DIR=scripts/graph/test/fixtures/lang-zz/frequency node scripts/plan/accept/verify.mjs zz --repo scripts/graph/test/fixtures/lang-zz
+```
 
 ## A reading in parts
 

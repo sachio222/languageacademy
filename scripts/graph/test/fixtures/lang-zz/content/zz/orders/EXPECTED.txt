@@ -1,0 +1,22 @@
+## unit2.json 1
+ACCEPTANCE Unit 1: PASS   (json; reference: book order, no written course; cf = 1.25; c0 19.8, cw 1.25, cp 2.63, 25.0 min every 10)
+  pass  J over the first 2.9 h (to the end of Unit 1) beats the book order: 129 vs 47
+  pass  J over the first 50 h (judged once the plan reaches 50 h): not yet: plan ends at 2.9 h
+  pass  J over the first 100 h (judged once the plan reaches 100 h): not yet: plan ends at 2.9 h
+  pass  no lesson over 35 first-pass minutes: none (longest 1.2, 31 min)
+  pass  negative controls fail: book order as the plan FAIL (J 28 vs 28); random order, seed 1 FAIL (J 8 vs 27)
+  plan     129 / 2056 / 2127   plan ÷ this: 1.00 / 1.00 / 1.00
+  book     47 / 2045 / 2121   plan ÷ this: 2.77 / 1.01 / 1.00
+  app      39 / 2042 / 2120   plan ÷ this: 3.31 / 1.01 / 1.00
+  level    11 / 2040 / 2119   plan ÷ this: 12.14 / 1.01 / 1.00
+## unit2.json 2
+ACCEPTANCE Unit 2: PASS   (json; reference: book order, no written course; cf = 1.25; c0 19.8, cw 1.25, cp 2.63, 25.0 min every 10)
+  pass  J over the first 3.9 h (to the end of Unit 2) beats the book order: 427 vs 254
+  pass  J over the first 50 h (judged once the plan reaches 50 h): not yet: plan ends at 3.9 h
+  pass  J over the first 100 h (judged once the plan reaches 100 h): not yet: plan ends at 3.9 h
+  pass  no lesson over 35 first-pass minutes: none (longest 1.2, 31 min)
+  pass  negative controls fail: book order as the plan FAIL (J 92 vs 92); random order, seed 1 FAIL (J 75 vs 197)
+  plan     427 / 2059 / 2129   plan ÷ this: 1.00 / 1.00 / 1.00
+  book     254 / 2045 / 2121   plan ÷ this: 1.68 / 1.01 / 1.00
+  app      220 / 2042 / 2120   plan ÷ this: 1.94 / 1.01 / 1.00
+  level    190 / 2040 / 2119   plan ÷ this: 2.25 / 1.01 / 1.00

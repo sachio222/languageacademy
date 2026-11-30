@@ -1,0 +1,8 @@
+{
+  "schema": "la-frequency-pin@1",
+  "language": "zz",
+  "file": "zz.tsv",
+  "sha256": "1c3b4b33407d3aae98a544acf31ba45fa8a93537a1a5fe15ac04f79aed215e75",
+  "lines": 47,
+  "source": "made-up values for the zz test pack, kept in the fixture at scripts/graph/test/fixtures/lang-zz/frequency/zz.tsv"
+}

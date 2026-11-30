@@ -1,5 +1,300 @@
 [
   {
+    "id": "zz:lex:akva",
+    "lemma": "akva",
+    "pos": "noun",
+    "paradigms": [
+      "zz:cx:plural"
+    ],
+    "senses": [
+      {
+        "gloss": "water"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:amiko",
+    "lemma": "amiko",
+    "pos": "noun",
+    "paradigms": [
+      "zz:cx:plural"
+    ],
+    "senses": [
+      {
+        "gloss": "friend"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:ankau",
+    "lemma": "ankau",
+    "pos": "adverb",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "also"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A2",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:arbo",
+    "lemma": "arbo",
+    "pos": "noun",
+    "paradigms": [
+      "zz:cx:plural"
+    ],
+    "senses": [
+      {
+        "gloss": "tree"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A2",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:auto",
+    "lemma": "auto",
+    "pos": "noun",
+    "paradigms": [
+      "zz:cx:plural"
+    ],
+    "senses": [
+      {
+        "gloss": "car"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A2",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:bela",
+    "lemma": "bela",
+    "pos": "adjective",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "beautiful"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:dankon",
+    "lemma": "dankon",
+    "pos": "interjection",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "thanks"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:domo",
+    "lemma": "domo",
+    "pos": "noun",
+    "paradigms": [
+      "zz:cx:plural"
+    ],
+    "senses": [
+      {
+        "gloss": "house"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:dormi",
+    "lemma": "dormi",
+    "pos": "verb",
+    "paradigms": [
+      "zz:cx:verb.present",
+      "zz:cx:verb.past"
+    ],
+    "senses": [
+      {
+        "gloss": "to sleep"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:drinki",
+    "lemma": "drinki",
+    "pos": "verb",
+    "paradigms": [
+      "zz:cx:verb.present",
+      "zz:cx:verb.past"
+    ],
+    "senses": [
+      {
+        "gloss": "to drink"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:esti",
+    "lemma": "esti",
+    "pos": "verb",
+    "paradigms": [
+      "zz:cx:verb.present",
+      "zz:cx:verb.past"
+    ],
+    "senses": [
+      {
+        "gloss": "to be"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:eta",
+    "lemma": "eta",
+    "pos": "adjective",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "small"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:filmo",
+    "lemma": "filmo",
+    "pos": "noun",
+    "paradigms": [
+      "zz:cx:plural"
+    ],
+    "senses": [
+      {
+        "gloss": "film"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A2",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:granda",
+    "lemma": "granda",
+    "pos": "adjective",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "big"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:havi",
+    "lemma": "havi",
+    "pos": "verb",
+    "paradigms": [
+      "zz:cx:verb.present",
+      "zz:cx:verb.past"
+    ],
+    "senses": [
+      {
+        "gloss": "to have"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:hundo",
+    "lemma": "hundo",
+    "pos": "noun",
+    "paradigms": [
+      "zz:cx:plural"
+    ],
+    "senses": [
+      {
+        "gloss": "dog"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:iri",
+    "lemma": "iri",
+    "pos": "verb",
+    "paradigms": [
+      "zz:cx:verb.present",
+      "zz:cx:verb.past"
+    ],
+    "senses": [
+      {
+        "gloss": "to go"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:jen",
+    "lemma": "jen",
+    "pos": "particle",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "here is"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:jes",
+    "lemma": "jes",
+    "pos": "interjection",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "yes"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
     "id": "zz:lex:ka",
     "lemma": "ka",
     "pos": "interjection",
@@ -30,6 +325,266 @@
     "cefrSource": "agent: judgment"
   },
   {
+    "id": "zz:lex:kuri",
+    "lemma": "kuri",
+    "pos": "verb",
+    "paradigms": [
+      "zz:cx:verb.present",
+      "zz:cx:verb.past"
+    ],
+    "senses": [
+      {
+        "gloss": "to run"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A2",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:la",
+    "lemma": "la",
+    "pos": "article",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "the"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:lakto",
+    "lemma": "lakto",
+    "pos": "noun",
+    "paradigms": [
+      "zz:cx:plural"
+    ],
+    "senses": [
+      {
+        "gloss": "milk"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:legi",
+    "lemma": "legi",
+    "pos": "verb",
+    "paradigms": [
+      "zz:cx:verb.present",
+      "zz:cx:verb.past"
+    ],
+    "senses": [
+      {
+        "gloss": "to read"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:li",
+    "lemma": "li",
+    "pos": "pronoun",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "he, she"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:libro",
+    "lemma": "libro",
+    "pos": "noun",
+    "paradigms": [
+      "zz:cx:plural"
+    ],
+    "senses": [
+      {
+        "gloss": "book"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:mangi",
+    "lemma": "mangi",
+    "pos": "verb",
+    "paradigms": [
+      "zz:cx:verb.present",
+      "zz:cx:verb.past"
+    ],
+    "senses": [
+      {
+        "gloss": "to eat"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:mi",
+    "lemma": "mi",
+    "pos": "pronoun",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "I"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:ne",
+    "lemma": "ne",
+    "pos": "particle",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "not"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:ni",
+    "lemma": "ni",
+    "pos": "pronoun",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "we"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:nova",
+    "lemma": "nova",
+    "pos": "adjective",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "new"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:nun",
+    "lemma": "nun",
+    "pos": "adverb",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "now"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:pano",
+    "lemma": "pano",
+    "pos": "noun",
+    "paradigms": [
+      "zz:cx:plural"
+    ],
+    "senses": [
+      {
+        "gloss": "bread"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:parko",
+    "lemma": "parko",
+    "pos": "noun",
+    "paradigms": [
+      "zz:cx:plural"
+    ],
+    "senses": [
+      {
+        "gloss": "park"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:paroli",
+    "lemma": "paroli",
+    "pos": "verb",
+    "paradigms": [
+      "zz:cx:verb.present",
+      "zz:cx:verb.past"
+    ],
+    "senses": [
+      {
+        "gloss": "to speak"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:pomo",
+    "lemma": "pomo",
+    "pos": "noun",
+    "paradigms": [
+      "zz:cx:plural"
+    ],
+    "senses": [
+      {
+        "gloss": "apple"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:rapida",
+    "lemma": "rapida",
+    "pos": "adjective",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "fast"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A2",
+    "cefrSource": "agent: judgment"
+  },
+  {
     "id": "zz:lex:sela",
     "lemma": "sela",
     "pos": "adjective",
@@ -37,6 +592,133 @@
     "senses": [
       {
         "gloss": "good"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:skolo",
+    "lemma": "skolo",
+    "pos": "noun",
+    "paradigms": [
+      "zz:cx:plural"
+    ],
+    "senses": [
+      {
+        "gloss": "school"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:skribi",
+    "lemma": "skribi",
+    "pos": "verb",
+    "paradigms": [
+      "zz:cx:verb.present",
+      "zz:cx:verb.past"
+    ],
+    "senses": [
+      {
+        "gloss": "to write"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A2",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:tablo",
+    "lemma": "tablo",
+    "pos": "noun",
+    "paradigms": [
+      "zz:cx:plural"
+    ],
+    "senses": [
+      {
+        "gloss": "table"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A2",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:tre",
+    "lemma": "tre",
+    "pos": "adverb",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "very"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:urbo",
+    "lemma": "urbo",
+    "pos": "noun",
+    "paradigms": [
+      "zz:cx:plural"
+    ],
+    "senses": [
+      {
+        "gloss": "city"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:vi",
+    "lemma": "vi",
+    "pos": "pronoun",
+    "paradigms": [],
+    "senses": [
+      {
+        "gloss": "you"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:vidi",
+    "lemma": "vidi",
+    "pos": "verb",
+    "paradigms": [
+      "zz:cx:verb.present",
+      "zz:cx:verb.past"
+    ],
+    "senses": [
+      {
+        "gloss": "to see"
+      }
+    ],
+    "dictionaryId": null,
+    "cefr": "A1",
+    "cefrSource": "agent: judgment"
+  },
+  {
+    "id": "zz:lex:voli",
+    "lemma": "voli",
+    "pos": "verb",
+    "paradigms": [
+      "zz:cx:verb.present",
+      "zz:cx:verb.past"
+    ],
+    "senses": [
+      {
+        "gloss": "to want"
       }
     ],
     "dictionaryId": null,

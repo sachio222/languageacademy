@@ -1,0 +1,284 @@
+[
+  {
+    "lemma": "ka",
+    "pos": "interjection",
+    "level": "A1",
+    "gloss": "hello"
+  },
+  {
+    "lemma": "dankon",
+    "pos": "interjection",
+    "level": "A1",
+    "gloss": "thanks"
+  },
+  {
+    "lemma": "jes",
+    "pos": "interjection",
+    "level": "A1",
+    "gloss": "yes"
+  },
+  {
+    "lemma": "mi",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "I"
+  },
+  {
+    "lemma": "vi",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "you"
+  },
+  {
+    "lemma": "li",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "he, she"
+  },
+  {
+    "lemma": "ni",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "we"
+  },
+  {
+    "lemma": "la",
+    "pos": "article",
+    "level": "A1",
+    "gloss": "the"
+  },
+  {
+    "lemma": "ne",
+    "pos": "particle",
+    "level": "A1",
+    "gloss": "not"
+  },
+  {
+    "lemma": "jen",
+    "pos": "particle",
+    "level": "A1",
+    "gloss": "here is"
+  },
+  {
+    "lemma": "esti",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to be"
+  },
+  {
+    "lemma": "voli",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to want"
+  },
+  {
+    "lemma": "havi",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to have"
+  },
+  {
+    "lemma": "mangi",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to eat"
+  },
+  {
+    "lemma": "drinki",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to drink"
+  },
+  {
+    "lemma": "vidi",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to see"
+  },
+  {
+    "lemma": "legi",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to read"
+  },
+  {
+    "lemma": "iri",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to go"
+  },
+  {
+    "lemma": "dormi",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to sleep"
+  },
+  {
+    "lemma": "paroli",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to speak"
+  },
+  {
+    "lemma": "kuri",
+    "pos": "verb",
+    "level": "A2",
+    "gloss": "to run"
+  },
+  {
+    "lemma": "skribi",
+    "pos": "verb",
+    "level": "A2",
+    "gloss": "to write"
+  },
+  {
+    "lemma": "kota",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "cat"
+  },
+  {
+    "lemma": "domo",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "house"
+  },
+  {
+    "lemma": "libro",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "book"
+  },
+  {
+    "lemma": "akva",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "water"
+  },
+  {
+    "lemma": "pano",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "bread"
+  },
+  {
+    "lemma": "pomo",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "apple"
+  },
+  {
+    "lemma": "lakto",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "milk"
+  },
+  {
+    "lemma": "amiko",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "friend"
+  },
+  {
+    "lemma": "hundo",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "dog"
+  },
+  {
+    "lemma": "urbo",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "city"
+  },
+  {
+    "lemma": "skolo",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "school"
+  },
+  {
+    "lemma": "parko",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "park"
+  },
+  {
+    "lemma": "tablo",
+    "pos": "noun",
+    "level": "A2",
+    "gloss": "table"
+  },
+  {
+    "lemma": "arbo",
+    "pos": "noun",
+    "level": "A2",
+    "gloss": "tree"
+  },
+  {
+    "lemma": "filmo",
+    "pos": "noun",
+    "level": "A2",
+    "gloss": "film"
+  },
+  {
+    "lemma": "auto",
+    "pos": "noun",
+    "level": "A2",
+    "gloss": "car"
+  },
+  {
+    "lemma": "sela",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "good"
+  },
+  {
+    "lemma": "granda",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "big"
+  },
+  {
+    "lemma": "bela",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "beautiful"
+  },
+  {
+    "lemma": "nova",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "new"
+  },
+  {
+    "lemma": "eta",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "small"
+  },
+  {
+    "lemma": "rapida",
+    "pos": "adjective",
+    "level": "A2",
+    "gloss": "fast"
+  },
+  {
+    "lemma": "tre",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "very"
+  },
+  {
+    "lemma": "nun",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "now"
+  },
+  {
+    "lemma": "ankau",
+    "pos": "adverb",
+    "level": "A2",
+    "gloss": "also"
+  }
+]

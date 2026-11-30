@@ -32,6 +32,8 @@
     "plan:method": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/plan/cli.mjs method fr",
     "plan:speed": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/plan/cli.mjs speed fr",
     "plan:test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"scripts/plan/test/**/*.test.mjs\"",
+    "pack:check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/plan/accept/pack-check.mjs",
+    "pack:new": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/plan/accept/new-language.mjs",
     "pipeline": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/pipeline/cli.mjs",
     "pipeline:test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"scripts/pipeline/test/**/*.test.mjs\""
   },

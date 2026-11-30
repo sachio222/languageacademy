@@ -1,1 +1,280 @@
-[]
+[
+  {
+    "id": "zz:cx:pronoun.subject",
+    "label": "Subject pronoun before the verb (mi estas)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": [],
+    "detect": [
+      {
+        "pos": "pronoun"
+      },
+      {
+        "pos": "verb"
+      }
+    ],
+    "examples": {
+      "match": [
+        "Mi estas.",
+        "Li dormas."
+      ],
+      "noMatch": [
+        "La kota."
+      ]
+    }
+  },
+  {
+    "id": "zz:cx:article.definite",
+    "label": "The article la before a noun (la kota)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": [],
+    "detect": [
+      {
+        "headword": "zz:lex:la"
+      },
+      {
+        "pos": "noun"
+      }
+    ],
+    "examples": {
+      "match": [
+        "La kota dormas."
+      ],
+      "noMatch": [
+        "Mi estas."
+      ]
+    }
+  },
+  {
+    "id": "zz:cx:copula.esti",
+    "label": "esti with a noun or an adjective (li estas sela)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": [
+      "zz:cx:pronoun.subject",
+      "zz:lex:esti"
+    ],
+    "detect": [
+      {
+        "headword": "zz:lex:esti"
+      },
+      {
+        "any": [
+          {
+            "pos": "adjective"
+          },
+          {
+            "pos": "noun"
+          }
+        ],
+        "skip": 1
+      }
+    ],
+    "examples": {
+      "match": [
+        "Li estas sela.",
+        "Mi estas amiko."
+      ],
+      "noMatch": [
+        "Mi dormas."
+      ]
+    }
+  },
+  {
+    "id": "zz:cx:frame.voli-infinitive",
+    "label": "voli with another verb in its plain form (mi volas dormi)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": [
+      "zz:cx:pronoun.subject"
+    ],
+    "detect": [
+      {
+        "headword": "zz:lex:voli"
+      },
+      {
+        "pos": "verb",
+        "via": "lemma"
+      }
+    ],
+    "examples": {
+      "match": [
+        "Mi volas dormi."
+      ],
+      "noMatch": [
+        "Mi volas pano."
+      ]
+    }
+  },
+  {
+    "id": "zz:cx:verb.object",
+    "label": "A verb with its object noun (mi mangas pano)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": [
+      "zz:cx:pronoun.subject"
+    ],
+    "detect": [
+      {
+        "pos": "verb"
+      },
+      {
+        "pos": "noun",
+        "skip": 1
+      }
+    ],
+    "examples": {
+      "match": [
+        "Mi mangas pano.",
+        "Li vidas la kota."
+      ],
+      "noMatch": [
+        "Mi dormas."
+      ]
+    }
+  },
+  {
+    "id": "zz:cx:adj.after-noun",
+    "label": "An adjective after its noun (kota sela)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": [
+      "zz:cx:article.definite"
+    ],
+    "detect": [
+      {
+        "pos": "noun"
+      },
+      {
+        "pos": "adjective"
+      }
+    ],
+    "examples": {
+      "match": [
+        "La kota sela dormas."
+      ],
+      "noMatch": [
+        "La kota dormas."
+      ]
+    }
+  },
+  {
+    "id": "zz:cx:neg.ne",
+    "label": "ne before the verb (mi ne dormas)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": [
+      "zz:cx:pronoun.subject"
+    ],
+    "detect": [
+      {
+        "headword": "zz:lex:ne"
+      },
+      {
+        "pos": "verb"
+      }
+    ],
+    "examples": {
+      "match": [
+        "Mi ne dormas."
+      ],
+      "noMatch": [
+        "Mi dormas."
+      ]
+    }
+  },
+  {
+    "id": "zz:cx:nominal.jen",
+    "label": "jen with a noun: a whole clause with no verb (jen kota, here is a cat)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": [],
+    "detect": [
+      {
+        "headword": "zz:lex:jen"
+      },
+      {
+        "pos": "noun"
+      }
+    ],
+    "examples": {
+      "match": [
+        "Jen kota.",
+        "Jen amiko."
+      ],
+      "noMatch": [
+        "Kota."
+      ]
+    }
+  },
+  {
+    "id": "zz:cx:chunk.dankon",
+    "label": "dankon, a fixed thanks",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": [],
+    "detect": [
+      {
+        "headword": "zz:lex:dankon"
+      }
+    ],
+    "examples": {
+      "match": [
+        "Dankon!"
+      ],
+      "noMatch": [
+        "Ka!"
+      ]
+    }
+  },
+  {
+    "id": "zz:cx:adverb.tre",
+    "label": "tre before an adjective (tre bela)",
+    "cefr": "A2",
+    "cefrSource": "agent: judgment",
+    "needs": [
+      "zz:cx:copula.esti"
+    ],
+    "detect": [
+      {
+        "headword": "zz:lex:tre"
+      },
+      {
+        "pos": "adjective"
+      }
+    ],
+    "examples": {
+      "match": [
+        "Li estas tre bela."
+      ],
+      "noMatch": [
+        "Li estas bela."
+      ]
+    }
+  },
+  {
+    "id": "zz:cx:past",
+    "label": "The past tense in -is (mi mangis)",
+    "cefr": "A2",
+    "cefrSource": "agent: judgment",
+    "needs": [
+      "zz:cx:pronoun.subject",
+      "zz:cx:verb.past"
+    ],
+    "detect": [
+      {
+        "pos": "verb",
+        "cell": "pst"
+      }
+    ],
+    "examples": {
+      "match": [
+        "Mi mangis pano."
+      ],
+      "noMatch": [
+        "Mi mangas pano."
+      ]
+    }
+  }
+]

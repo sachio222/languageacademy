@@ -1,0 +1,15 @@
+{
+  "schema": "la-runs@1",
+  "language": "zz",
+  "about": "The acceptance runs EXPECTED.txt records for the zz test pack: the deliberately good order, Units 1 and 2. verify reruns each with scripts/plan/accept/accept.mjs.",
+  "runs": [
+    [
+      "unit2.json",
+      1
+    ],
+    [
+      "unit2.json",
+      2
+    ]
+  ]
+}

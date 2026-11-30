@@ -10,6 +10,8 @@
 //     regularForms    { cells, suffixes, elision: { cell, pattern } }: the forms the audit counts as known from their
 //                     headword alone (a regular plural or feminine) or from an elision pattern
 //     whyPatterns     optional: the patterns whose lesson accept --why prints
+//     acceptance      optional: { reference: "course" | "book" }; "book" runs the no-course mode (book.mjs), against
+//                     the textbook order with costs from the recipe time constants. Default "course".
 //   curriculum-graph/languages/<lang>/spelling-fallbacks.json   optional
 //     kept            { spelling: { ids, form, why } }: read this way before the form index, so the recorded runs
 //                     reproduce; each says why the form index reads it otherwise
@@ -64,6 +66,8 @@ export function readPack(repoRoot, lang) {
     formPatterns: need('formPatterns', isObj),
     regularForms: need('regularForms', (x) => isObj(x) && Array.isArray(x.cells) && Array.isArray(x.suffixes)),
     whyPatterns: s.whyPatterns ?? [],
+    // acceptance.reference: "course" (today's written course, the default) or "book" (no written course: book.mjs)
+    reference: s.acceptance?.reference ?? 'course',
     fallbacks: { kept: fb.kept ?? {}, unreadable: fb.unreadable ?? {} },
     baselines: { book: baselineOf(join(paths.baselines, 'book.json')), app: baselineOf(join(paths.baselines, 'app.json')) },
     locked: existsSync(stateFile) ? readJson(stateFile).locked_units ?? [] : [],

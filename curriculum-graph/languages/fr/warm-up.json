@@ -1,0 +1,106 @@
+[
+  {
+    "lemma": "bonjour",
+    "gloss": "hello / good day",
+    "evidence": {
+      "source": "the written French warm-up lesson (Famous Words & Greetings), kept as written: the warm-up lesson is never re-planned. No outside source is recorded for each word yet.",
+      "url": "repo:content/fr/modules/2024-01-01-famous-words.json"
+    }
+  },
+  {
+    "lemma": "bonsoir",
+    "gloss": "good evening",
+    "evidence": {
+      "source": "the written French warm-up lesson (Famous Words & Greetings), kept as written: the warm-up lesson is never re-planned. No outside source is recorded for each word yet.",
+      "url": "repo:content/fr/modules/2024-01-01-famous-words.json"
+    }
+  },
+  {
+    "lemma": "merci",
+    "gloss": "thank you",
+    "evidence": {
+      "source": "the written French warm-up lesson (Famous Words & Greetings), kept as written: the warm-up lesson is never re-planned. No outside source is recorded for each word yet.",
+      "url": "repo:content/fr/modules/2024-01-01-famous-words.json"
+    }
+  },
+  {
+    "lemma": "oui",
+    "gloss": "yes",
+    "evidence": {
+      "source": "the written French warm-up lesson (Famous Words & Greetings), kept as written: the warm-up lesson is never re-planned. No outside source is recorded for each word yet.",
+      "url": "repo:content/fr/modules/2024-01-01-famous-words.json"
+    }
+  },
+  {
+    "lemma": "non",
+    "gloss": "no",
+    "evidence": {
+      "source": "the written French warm-up lesson (Famous Words & Greetings), kept as written: the warm-up lesson is never re-planned. No outside source is recorded for each word yet.",
+      "url": "repo:content/fr/modules/2024-01-01-famous-words.json"
+    }
+  },
+  {
+    "lemma": "s'il vous plaît",
+    "gloss": "please",
+    "evidence": {
+      "source": "the written French warm-up lesson (Famous Words & Greetings), kept as written: the warm-up lesson is never re-planned. No outside source is recorded for each word yet.",
+      "url": "repo:content/fr/modules/2024-01-01-famous-words.json"
+    }
+  },
+  {
+    "lemma": "pardon",
+    "gloss": "excuse me / sorry",
+    "evidence": {
+      "source": "the written French warm-up lesson (Famous Words & Greetings), kept as written: the warm-up lesson is never re-planned. No outside source is recorded for each word yet.",
+      "url": "repo:content/fr/modules/2024-01-01-famous-words.json"
+    }
+  },
+  {
+    "lemma": "au revoir",
+    "gloss": "goodbye",
+    "evidence": {
+      "source": "the written French warm-up lesson (Famous Words & Greetings), kept as written: the warm-up lesson is never re-planned. No outside source is recorded for each word yet.",
+      "url": "repo:content/fr/modules/2024-01-01-famous-words.json"
+    }
+  },
+  {
+    "lemma": "voilà",
+    "gloss": "there it is / here you go",
+    "evidence": {
+      "source": "the written French warm-up lesson (Famous Words & Greetings), kept as written: the warm-up lesson is never re-planned. No outside source is recorded for each word yet.",
+      "url": "repo:content/fr/modules/2024-01-01-famous-words.json"
+    }
+  },
+  {
+    "lemma": "café",
+    "gloss": "coffee",
+    "evidence": {
+      "source": "the written French warm-up lesson (Famous Words & Greetings), kept as written: the warm-up lesson is never re-planned. No outside source is recorded for each word yet.",
+      "url": "repo:content/fr/modules/2024-01-01-famous-words.json"
+    }
+  },
+  {
+    "lemma": "bon",
+    "gloss": "good",
+    "evidence": {
+      "source": "the written French warm-up lesson (Famous Words & Greetings), kept as written: the warm-up lesson is never re-planned. No outside source is recorded for each word yet.",
+      "url": "repo:content/fr/modules/2024-01-01-famous-words.json"
+    }
+  },
+  {
+    "lemma": "bien",
+    "gloss": "well",
+    "evidence": {
+      "source": "the written French warm-up lesson (Famous Words & Greetings), kept as written: the warm-up lesson is never re-planned. No outside source is recorded for each word yet.",
+      "url": "repo:content/fr/modules/2024-01-01-famous-words.json"
+    }
+  },
+  {
+    "lemma": "salut",
+    "gloss": "hi / bye",
+    "evidence": {
+      "source": "the written French warm-up lesson (Famous Words & Greetings), kept as written: the warm-up lesson is never re-planned. No outside source is recorded for each word yet.",
+      "url": "repo:content/fr/modules/2024-01-01-famous-words.json"
+    }
+  }
+]

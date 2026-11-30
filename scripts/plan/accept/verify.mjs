@@ -3,7 +3,8 @@
 //   node scripts/plan/accept/verify.mjs <lang> --record       write the record from this machine's runs
 //   options: --orders <dir> (default content/<lang>/orders), --expected <file> (default EXPECTED.txt there), --repo <root>
 // The runs are the pack's runs.json in the orders folder: [order file, unit N] each. Recorded for each run: the verdict
-// line, the J checks, the size check and the J of the four orders. Each run is the command
+// line, the J checks, the size check, the negative controls (a language with no written course) and the J of the
+// four orders. Each run is the command
 // `node scripts/plan/accept/accept.mjs <lang> <file> <N>` from the orders folder, so a rerun repeats exactly what a
 // reviewer would type. The frequency file is checked against the pack's pin first (pack.mjs checkFrequency).
 import { execFileSync } from 'node:child_process';
@@ -14,7 +15,7 @@ import { checkFrequency, PackError, packPaths } from './pack.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = resolvePath(HERE, '..', '..', '..');
-export const keep = (out) => out.split('\n').filter((l) => /^ACCEPTANCE|^  (pass|FAIL)  (J over|no lesson over)|^  [a-z]+ +\d/.test(l)).map((l) => l.replace(/\(.*?json;/, '(json;')).join('\n');
+export const keep = (out) => out.split('\n').filter((l) => /^ACCEPTANCE|^  (pass|FAIL)  (J over|no lesson over|negative controls)|^  [a-z]+ +\d/.test(l)).map((l) => l.replace(/\(.*?json;/, '(json;')).join('\n');
 
 export function main(argv) {
   const take = (n) => { const i = argv.indexOf(n); if (i < 0) return null; const v = argv[i + 1]; argv.splice(i, 2); return v; };
@@ -31,9 +32,11 @@ export function main(argv) {
   const { runs } = JSON.parse(readFileSync(runsFile, 'utf8'));
   const file = expectedArg ? resolvePath(expectedArg) : join(orders, 'EXPECTED.txt');
   const lines = [];
+  // Each run starts in the orders folder, so a frequency folder given as a relative path is passed on resolved.
+  const env = process.env.LA_FREQUENCY_DIR ? { ...process.env, LA_FREQUENCY_DIR: resolvePath(process.env.LA_FREQUENCY_DIR) } : process.env;
   for (const [f, n] of runs) {
     let out;
-    try { out = execFileSync(process.execPath, ['--disable-warning=MODULE_TYPELESS_PACKAGE_JSON', join(HERE, 'accept.mjs'), lang, f, String(n), '--repo', repoRoot], { cwd: orders, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 1 << 28 }); }
+    try { out = execFileSync(process.execPath, ['--disable-warning=MODULE_TYPELESS_PACKAGE_JSON', join(HERE, 'accept.mjs'), lang, f, String(n), '--repo', repoRoot], { cwd: orders, env, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 1 << 28 }); }
     catch (e) { if (e.status !== 1) { process.stderr.write(`${f} ${n}: the run stopped (exit ${e.status}): ${String(e.stderr ?? '').trim()}\n`); return 2; } out = e.stdout ?? ''; } // a FAIL run exits 1
     lines.push(`## ${f} ${n}\n${keep(out)}`);
   }

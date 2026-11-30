@@ -1,0 +1,63 @@
+{
+  "note": "How the zz patterns map to the roles of the teaching method (scripts/plan/method-score.mjs), as the French table does.",
+  "kernelNeededBy": 3,
+  "kernelVerbNeeds": 2,
+  "chunkFamilies": [
+    "chunk"
+  ],
+  "guideCovered": {
+    "prefixes": [],
+    "levels": [],
+    "ids": []
+  },
+  "wrapperFamilies": [],
+  "wrapperIds": [],
+  "operatorFamilies": [
+    "neg",
+    "past"
+  ],
+  "slotExact": {
+    "copula.esti": [
+      "N",
+      "A"
+    ],
+    "verb.object": [
+      "N"
+    ],
+    "adverb.tre": [
+      "A"
+    ],
+    "nominal.jen": [
+      "N"
+    ]
+  },
+  "slotFamily": {
+    "chunk": [],
+    "article": [
+      "N"
+    ],
+    "adj": [
+      "A"
+    ]
+  },
+  "slotDefault": [
+    "V"
+  ],
+  "wordClass": {
+    "noun": "N",
+    "verb": "V",
+    "adjective": "A",
+    "adverb": "D",
+    "interjection": "I"
+  },
+  "roleExact": {},
+  "frameVerbs": {
+    "frame.voli-infinitive": [
+      "zz:lex:voli"
+    ]
+  },
+  "markers": {},
+  "selfPredicating": [
+    "zz:cx:nominal.jen"
+  ]
+}

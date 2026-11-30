@@ -1,0 +1,18 @@
+{
+  "schema": "la-order@1",
+  "lang": "zz",
+  "native": "en",
+  "about": "A deliberately good order for the made-up test language zz, built by the method's rule: the warm-up, then the subject pronouns with eight verbs and the present (the learner can say a sentence), then the article and the verb-object pattern with twelve nouns (every verb takes every noun), then the copula and voli with the adjectives. Lessons are full, since each costs a fixed time. The acceptance tests run it against the textbook order and the two negative controls.",
+  "targetLevel": "A1",
+  "lessons": [
+    { "unit": 1, "lesson": 1, "kind": "lesson", "title": "Warm-up", "spellings": ["ka", "dankon", "jes"], "patterns": ["zz:cx:chunk.dankon"] },
+    { "unit": 1, "lesson": 2, "kind": "lesson", "title": "I am, I eat", "spellings": ["mi", "vi", "li", "esti", "estas", "mangi", "drinki", "vidi", "havi", "voli", "iri", "dormi"], "patterns": ["zz:cx:pronoun.subject", "zz:cx:verb.present"] },
+    { "unit": 1, "lesson": 3, "kind": "lesson", "title": "The bread, the cat", "spellings": ["la", "pano", "akva", "pomo", "lakto", "kota", "domo", "libro", "amiko", "hundo", "urbo", "skolo"], "patterns": ["zz:cx:verb.object", "zz:cx:article.definite"] },
+    { "unit": 1, "lesson": 4, "kind": "lesson", "title": "Good and new", "spellings": ["sela", "granda", "bela", "nova", "eta", "ni", "paroli", "legi", "parko", "ne", "nun", "jen"], "patterns": ["zz:cx:copula.esti", "zz:cx:frame.voli-infinitive"] },
+    { "unit": 1, "lesson": 5, "kind": "lesson", "title": "Not here, very good", "spellings": ["tre"], "patterns": ["zz:cx:neg.ne", "zz:cx:adj.after-noun", "zz:cx:nominal.jen"] },
+    { "unit": 1, "lesson": 6, "kind": "reading", "extra": true, "title": "Reading: Ana and Tomo", "spellings": [], "patterns": [] },
+    { "unit": 2, "lesson": 1, "kind": "lesson", "title": "I ate", "spellings": ["mangis", "estis", "kuri", "skribi", "tablo", "arbo", "filmo", "auto", "rapida", "ankau"], "patterns": ["zz:cx:verb.past", "zz:cx:past"] },
+    { "unit": 2, "lesson": 2, "kind": "lesson", "title": "Very fast", "spellings": [], "patterns": ["zz:cx:adverb.tre"] },
+    { "unit": 2, "lesson": 3, "kind": "reading", "extra": true, "title": "Reading: the fast car", "spellings": [], "patterns": [] }
+  ]
+}
