@@ -50,9 +50,9 @@ export async function runAudit({ repoRoot = REPO_ROOT, lang, order, orderFile, N
   const L = Rd.language;
   const index = Rd.index;
   const isWord = Rd.isWord;
-  // spelled forms: every token of every spelling in Units 1..N, with its lesson
+  // spelled forms: every token of every spelling in Units 1..N, with its lesson (a named headword is no token)
   const spelled = new Map();
-  mine.forEach((l, i) => { for (const s of spellings(l.spellings)) for (const t of L.tokenize(s, { isWord })) if (!spelled.has(t.norm)) spelled.set(t.norm, i); });
+  mine.forEach((l, i) => { for (const s of spellings(l.spellings)) for (const t of L.tokenize(Rd.bare(s), { isWord })) if (!spelled.has(t.norm)) spelled.set(t.norm, i); });
   const listedPat = new Map(); mine.forEach((l, i) => { for (const p of l.patterns ?? []) if (!listedPat.has(p)) listedPat.set(p, i); });
   const hwKnown = (h) => U.free.has(h) || placed.has(h);
   const lemma = (h) => hwById.get(h)?.lemma ?? h;

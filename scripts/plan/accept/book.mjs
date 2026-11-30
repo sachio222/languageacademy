@@ -93,10 +93,12 @@ async function setup({ repoRoot, lang, order }) {
   const hwById = new Map(graph.headwords.map((h) => [h.id, h]));
   const cxIds = new Set([...graph.paradigms, ...graph.constructions].map((c) => c.id));
 
-  // A listed spelling's forms: "headword|spelling" keys, read whole and then with a row prefix taken off.
+  // A listed spelling's forms: "headword|spelling" keys, read whole and then with a row prefix taken off. A spelling
+  // that names its headword (`suis [suivre]`) is read as that headword and keyed by its bare text.
   const formKeysOf = (s) => {
-    for (const k of [R.norm(s), R.strip(s)]) {
-      const r = k && R.word(k);
+    for (const t of [R.norm(s), R.strip(s)]) {
+      const r = t && R.word(t);
+      const k = R.key(t);
       if (r?.isForm) return r.ids.filter((w) => hwById.has(w) && R.norm(hwById.get(w).lemma) !== k).map((w) => `${w}|${k}`);
     }
     return [];

@@ -1,0 +1,1578 @@
+[
+  {
+    "lemma": "hei",
+    "pos": "interjection",
+    "level": "A1",
+    "gloss": "hi, hello",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "ja",
+    "pos": "interjection",
+    "level": "A1",
+    "gloss": "yes",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "nei",
+    "pos": "interjection",
+    "level": "A1",
+    "gloss": "no",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "takk",
+    "pos": "interjection",
+    "level": "A1",
+    "gloss": "thanks; also does the work of \"please\" when ordering",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "skål",
+    "pos": "interjection",
+    "level": "A1",
+    "gloss": "cheers (a toast)",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "ski",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "ski",
+    "gender": "m",
+    "forms": {
+      "pl": "ski"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "fjord",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "fjord",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "troll",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "troll",
+    "gender": "n",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "viking",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "Viking",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "være",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to be",
+    "class": "irregular",
+    "forms": {
+      "prs": "er",
+      "pst": "var"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "jeg",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "I",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "du",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "you (one person)",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "han",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "he",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "hun",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "she",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "vi",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "we",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "dere",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "you (more than one)",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "de",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "they",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "det",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "it, that; there (in det er)",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "den",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "it (for an en or ei noun)",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "dette",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "this",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "her",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "here",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "der",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "there",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "nå",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "now",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "ikke",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "not",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "gjerne",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "gladly; with vil: would like",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "sammen",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "together",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "også",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "also, too",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "litt",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "a little",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "snart",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "soon",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "først",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "first",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "så",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "then; so",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "hjem",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "home (towards home)",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "veldig",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "very",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "fra",
+    "pos": "preposition",
+    "level": "A1",
+    "gloss": "from",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "i",
+    "pos": "preposition",
+    "level": "A1",
+    "gloss": "in; i dag today, i morgen tomorrow, i kveld this evening",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "på",
+    "pos": "preposition",
+    "level": "A1",
+    "gloss": "on, at (på hytta, at the cabin; gå på tur, go for a walk)",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "ved",
+    "pos": "preposition",
+    "level": "A1",
+    "gloss": "by, next to",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "til",
+    "pos": "preposition",
+    "level": "A1",
+    "gloss": "to",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "en",
+    "pos": "article",
+    "level": "A1",
+    "gloss": "a, an (with a masculine noun); also one",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "ei",
+    "pos": "article",
+    "level": "A1",
+    "gloss": "a, an (with a feminine noun); also one",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "et",
+    "pos": "article",
+    "level": "A1",
+    "gloss": "a, an (with a neuter noun); also one",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "og",
+    "pos": "conjunction",
+    "level": "A1",
+    "gloss": "and",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "men",
+    "pos": "conjunction",
+    "level": "A1",
+    "gloss": "but",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "hytte",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "cabin, holiday cottage",
+    "gender": "f",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "by",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "town, city",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "bil",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "car",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "venn",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "friend",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "jente",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "girl",
+    "gender": "f",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "gutt",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "boy",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "barn",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "child; children",
+    "gender": "n",
+    "forms": {
+      "def.pl": "barna"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "hus",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "house",
+    "gender": "n",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "film",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "film",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "buss",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "bus",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "taxi",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "taxi",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "pizza",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "pizza",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "banan",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "banana",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "sjokolade",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "chocolate",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "kafé",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "café",
+    "gender": "m",
+    "forms": {
+      "def.sg": "kafeen",
+      "pl": "kafeer",
+      "def.pl": "kafeene"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "restaurant",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "restaurant",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "park",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "park",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "bank",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "bank",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "student",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "student",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "telefon",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "telephone",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "kaffe",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "coffee",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "te",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "tea",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "vin",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "wine",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "salat",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "salad",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "fisk",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "fish",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "katt",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "cat",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "hund",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "dog",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "sko",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "shoe",
+    "gender": "m",
+    "forms": {
+      "pl": "sko"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "hatt",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "hat",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "båt",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "boat",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "sommer",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "summer",
+    "gender": "m",
+    "forms": {
+      "pl": "somrer",
+      "def.pl": "somrene"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "vinter",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "winter",
+    "gender": "m",
+    "forms": {
+      "pl": "vintrer",
+      "def.pl": "vintrene"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "dag",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "day",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "morgen",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "morning; i morgen, tomorrow",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "arm",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "arm",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "sofa",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "sofa",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "kopp",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "cup",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "mann",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "man",
+    "gender": "m",
+    "forms": {
+      "pl": "menn",
+      "def.pl": "mennene"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "melk",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "milk",
+    "gender": "f",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "suppe",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "soup",
+    "gender": "f",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "natt",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "night",
+    "gender": "f",
+    "forms": {
+      "pl": "netter",
+      "def.pl": "nettene"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "hånd",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "hand",
+    "gender": "f",
+    "forms": {
+      "pl": "hender",
+      "def.pl": "hendene"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "kake",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "cake",
+    "gender": "f",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "lampe",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "lamp",
+    "gender": "f",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "bok",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "book",
+    "gender": "f",
+    "forms": {
+      "pl": "bøker",
+      "def.pl": "bøkene"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "mus",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "mouse",
+    "gender": "f",
+    "forms": {
+      "pl": "mus"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "ku",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "cow",
+    "gender": "f",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "hotell",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "hotel",
+    "gender": "n",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "problem",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "problem",
+    "gender": "n",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "teater",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "theatre",
+    "gender": "n",
+    "forms": {
+      "def.sg": "teatret",
+      "pl": "teatre",
+      "def.pl": "teatrene"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "museum",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "museum",
+    "gender": "n",
+    "forms": {
+      "def.sg": "museet",
+      "pl": "museer",
+      "def.pl": "museene"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "land",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "country, land",
+    "gender": "n",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "navn",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "name",
+    "gender": "n",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "glass",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "glass",
+    "gender": "n",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "program",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "programme",
+    "gender": "n",
+    "forms": {
+      "def.sg": "programmet",
+      "pl": "programmer",
+      "def.pl": "programmene"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "brød",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "bread",
+    "gender": "n",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "eple",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "apple",
+    "gender": "n",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "egg",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "egg",
+    "gender": "n",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "skip",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "ship",
+    "gender": "n",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "kjøkken",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "kitchen",
+    "gender": "n",
+    "forms": {
+      "pl": "kjøkken"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "god",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "good",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "ny",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "new",
+    "forms": {
+      "n.sg": "nytt",
+      "pl": "nye"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "varm",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "warm",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "kald",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "cold",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "lang",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "long",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "ung",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "young",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "rik",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "rich",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "fri",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "free",
+    "forms": {
+      "n.sg": "fritt",
+      "pl": "frie"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "full",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "full",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "perfekt",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "perfect",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "populær",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "popular",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "moderne",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "modern",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "normal",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "normal",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "interessant",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "interesting",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "fantastisk",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "fantastic",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "glad",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "glad, happy",
+    "forms": {
+      "n.sg": "glad"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "grønn",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "green",
+    "forms": {
+      "n.sg": "grønt"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "brun",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "brown",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "blå",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "blue",
+    "forms": {
+      "n.sg": "blått",
+      "pl": "blå"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "rød",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "red",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "komme",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to come",
+    "class": "strong",
+    "forms": {
+      "pst": "kom"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "drikke",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to drink",
+    "class": "strong",
+    "forms": {
+      "pst": "drakk"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "finne",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to find",
+    "class": "strong",
+    "forms": {
+      "pst": "fant"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "hjelpe",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to help",
+    "class": "strong",
+    "forms": {
+      "pst": "hjalp"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "svømme",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to swim",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "synge",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to sing",
+    "class": "strong",
+    "forms": {
+      "pst": "sang"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "danse",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to dance",
+    "class": "et",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "vinne",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to win",
+    "class": "strong",
+    "forms": {
+      "pst": "vant"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "sende",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to send",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "starte",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to start",
+    "class": "et",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "stoppe",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to stop",
+    "class": "et",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "åpne",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to open",
+    "class": "et",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "se",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to see; to watch",
+    "class": "strong",
+    "forms": {
+      "pst": "så"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "høre",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to hear",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "like",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to like",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "smile",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to smile",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "bake",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to bake",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "vaske",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to wash",
+    "class": "et",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "drømme",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to dream",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "studere",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to study",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "parkere",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to park",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "trene",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to train, to work out",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "sjekke",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to check",
+    "class": "et",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "ringe",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to ring, to call",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "lande",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to land",
+    "class": "et",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "koste",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to cost",
+    "class": "et",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "takke",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to thank",
+    "class": "et",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "sitte",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to sit",
+    "class": "strong",
+    "forms": {
+      "pst": "satt"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "gå",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to go, to walk",
+    "class": "strong",
+    "forms": {
+      "pst": "gikk"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "ha",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to have",
+    "class": "irregular",
+    "forms": {
+      "pst": "hadde"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "bra",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "good, fine, well",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "tid",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "time",
+    "gender": "f",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "hva",
+    "pos": "interrogative",
+    "level": "A1",
+    "gloss": "what",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "hvor",
+    "pos": "interrogative",
+    "level": "A1",
+    "gloss": "where",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "hvem",
+    "pos": "interrogative",
+    "level": "A1",
+    "gloss": "who",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "når",
+    "pos": "interrogative",
+    "level": "A1",
+    "gloss": "when",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "hvordan",
+    "pos": "interrogative",
+    "level": "A1",
+    "gloss": "how",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "mange",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "many, lots of",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "noen",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "some, any; someone",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "kunne",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "can, to be able to",
+    "class": "irregular",
+    "forms": {
+      "prs": "kan",
+      "pst": "kunne"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "ville",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to want to, will",
+    "class": "irregular",
+    "forms": {
+      "prs": "vil",
+      "pst": "ville"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "tur",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "trip, walk, hike (gå på tur)",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "kveld",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "evening",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "snakke",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to speak, to talk",
+    "class": "et",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "spise",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to eat",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "lese",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to read",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "bo",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to live (somewhere)",
+    "class": "dde",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "jobbe",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to work",
+    "class": "et",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "å",
+    "pos": "particle",
+    "level": "A1",
+    "gloss": "to (before an infinitive: liker å lese)",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "norsk",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "Norwegian (the language)",
+    "gender": "m",
+    "paradigms": [],
+    "forms": {
+      "def.sg": "norsken"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "engelsk",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "English (the language)",
+    "gender": "m",
+    "paradigms": [],
+    "forms": {
+      "def.sg": "engelsken"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "måtte",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "must, to have to",
+    "class": "irregular",
+    "forms": {
+      "prs": "må",
+      "pst": "måtte"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "middag",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "dinner, the main hot meal",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "fin",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "nice, fine, lovely",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "stor",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "big",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "vær",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "weather",
+    "gender": "n",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "to",
+    "pos": "numeral",
+    "level": "A1",
+    "gloss": "two",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "tre",
+    "pos": "numeral",
+    "level": "A1",
+    "gloss": "three",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "fire",
+    "pos": "numeral",
+    "level": "A1",
+    "gloss": "four",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "fem",
+    "pos": "numeral",
+    "level": "A1",
+    "gloss": "five",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "seks",
+    "pos": "numeral",
+    "level": "A1",
+    "gloss": "six",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "sju",
+    "pos": "numeral",
+    "level": "A1",
+    "gloss": "seven (syv is also correct)",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "åtte",
+    "pos": "numeral",
+    "level": "A1",
+    "gloss": "eight",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "ni",
+    "pos": "numeral",
+    "level": "A1",
+    "gloss": "nine",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "ti",
+    "pos": "numeral",
+    "level": "A1",
+    "gloss": "ten",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "år",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "year; with a number, years old",
+    "gender": "n",
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "velkommen",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "welcome",
+    "paradigms": [],
+    "forms": {
+      "pl": "velkomne"
+    },
+    "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  }
+]

@@ -12,7 +12,7 @@ import { ruleLevels } from '../rules/levels.mjs';
 import { ruleUnread } from '../rules/unread.mjs';
 import { ruleShapes } from '../rules/shapes.mjs';
 import { ruleBlanks } from '../rules/blanks.mjs';
-import { ruleCourseMapItems } from '../rules/course-map.mjs';
+import { ruleCourseMapItems, ruleCourseMapKeys } from '../rules/course-map.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const base = loadGraph(join(here, 'fixtures', 'graph-mini'), 'fr');
@@ -282,4 +282,10 @@ test('itemKinds and overrides keys that match no item give course-map-unknown-it
   ]);
   assert.match(issues[0].message, /itemKinds/);
   assert.match(issues[1].message, /overrides/);
+});
+
+test('a course-map entry for a Reference page is known: its excludeWords correct what the Reference lists', () => {
+  const course = [makeModule({ position: 1 })];
+  const ctx = { ...ctxOf(course, { m1: {}, shelfpage: { excludeWords: ['fr:lex:x'] }, gone: {} }), referenceKeys: ['shelfpage'] };
+  assert.deepEqual(ruleCourseMapKeys(ctx).map((i) => i.moduleKey), ['gone']);
 });

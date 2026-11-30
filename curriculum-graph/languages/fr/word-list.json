@@ -101,6 +101,7 @@
   {"lemma": "logement", "pos": "noun", "gender": "m", "level": "A2", "gloss": "housing, accommodation"},
   {"lemma": "loisir", "pos": "noun", "gender": "m", "level": "A2", "gloss": "leisure; leisure activity"},
   {"lemma": "loyer", "pos": "noun", "gender": "m", "level": "A2", "gloss": "rent"},
+  {"lemma": "maths", "pos": "noun", "gender": "f", "level": "A1", "gloss": "maths, math (the school subject; plural only, the everyday short form of mathématiques)"},
   {"lemma": "mec", "pos": "noun", "gender": "m", "level": "A2", "gloss": "guy, bloke; boyfriend", "register": "spoken"},
   {"lemma": "médecine", "pos": "noun", "gender": "f", "level": "B1", "gloss": "medicine (the science)"},
   {"lemma": "mélange", "pos": "noun", "gender": "m", "level": "B1", "gloss": "mixture, mix"},

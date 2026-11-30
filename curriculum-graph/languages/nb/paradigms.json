@@ -1,0 +1,134 @@
+[
+  {
+    "id": "nb:cx:verb.present",
+    "label": "Present tense: the infinitive + -r, the same form for every person (komme, kommer; ha, har)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 2, \"Verbs: present tense\")",
+    "needs": [],
+    "rules": [{ "cell": "prs", "strip": "", "add": "r" }]
+  },
+  {
+    "id": "nb:cx:verb.past.et",
+    "label": "Past tense, weak class 1: -e becomes -et (snakke, snakket)",
+    "cefr": "A2",
+    "cefrSource": "agent: judgment (the past tense is not taught in Unit 1)",
+    "needs": [],
+    "rules": [{ "cell": "pst", "strip": "e", "add": "et" }]
+  },
+  {
+    "id": "nb:cx:verb.past.te",
+    "label": "Past tense, weak class 2: -e becomes -te (spise, spiste)",
+    "cefr": "A2",
+    "cefrSource": "agent: judgment (the past tense is not taught in Unit 1)",
+    "needs": [],
+    "rules": [{ "cell": "pst", "strip": "e", "add": "te" }]
+  },
+  {
+    "id": "nb:cx:verb.past.dde",
+    "label": "Past tense, weak class 4: a one-syllable verb adds -dde (bo, bodde)",
+    "cefr": "A2",
+    "cefrSource": "agent: judgment (the past tense is not taught in Unit 1)",
+    "needs": [],
+    "rules": [{ "cell": "pst", "strip": "", "add": "dde" }]
+  },
+  {
+    "id": "nb:cx:noun.m",
+    "label": "Masculine (en) noun: definite -en, plural -er, definite plural -ene (en bil, bilen, biler, bilene)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Nouns: inflection\")",
+    "needs": [],
+    "rules": [
+      { "cell": "def.sg", "strip": "", "add": "en" },
+      { "cell": "pl", "strip": "", "add": "er" },
+      { "cell": "def.pl", "strip": "", "add": "ene" }
+    ]
+  },
+  {
+    "id": "nb:cx:noun.m-e",
+    "label": "Masculine (en) noun ending in -e: the -e gives way to the ending (en kaffe, kaffen)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Nouns: inflection\")",
+    "needs": [],
+    "rules": [
+      { "cell": "def.sg", "strip": "e", "add": "en" },
+      { "cell": "pl", "strip": "e", "add": "er" },
+      { "cell": "def.pl", "strip": "e", "add": "ene" }
+    ]
+  },
+  {
+    "id": "nb:cx:noun.f",
+    "label": "Feminine (ei) noun: definite -a, plural -er, definite plural -ene (ei tid, tida, tider, tidene)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Nouns: inflection\")",
+    "needs": [],
+    "rules": [
+      { "cell": "def.sg", "strip": "", "add": "a" },
+      { "cell": "pl", "strip": "", "add": "er" },
+      { "cell": "def.pl", "strip": "", "add": "ene" }
+    ]
+  },
+  {
+    "id": "nb:cx:noun.f-e",
+    "label": "Feminine (ei) noun ending in -e: the -e gives way to the ending (ei hytte, hytta, hytter, hyttene)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Nouns: inflection\")",
+    "needs": [],
+    "rules": [
+      { "cell": "def.sg", "strip": "e", "add": "a" },
+      { "cell": "pl", "strip": "e", "add": "er" },
+      { "cell": "def.pl", "strip": "e", "add": "ene" }
+    ]
+  },
+  {
+    "id": "nb:cx:noun.n",
+    "label": "Neuter (et) noun of two or more syllables: definite -et, plural -er, definite plural -ene (et hotell, hotellet, hoteller)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Nouns: inflection\")",
+    "needs": [],
+    "rules": [
+      { "cell": "def.sg", "strip": "", "add": "et" },
+      { "cell": "pl", "strip": "", "add": "er" },
+      { "cell": "def.pl", "strip": "", "add": "ene" }
+    ]
+  },
+  {
+    "id": "nb:cx:noun.n-short",
+    "label": "Neuter (et) noun of one syllable: definite -et, no plural ending, definite plural -ene (et hus, huset, hus, husene)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Nouns: inflection\")",
+    "needs": [],
+    "rules": [
+      { "cell": "def.sg", "strip": "", "add": "et" },
+      { "cell": "pl", "strip": "", "add": "" },
+      { "cell": "def.pl", "strip": "", "add": "ene" }
+    ]
+  },
+  {
+    "id": "nb:cx:noun.n-e",
+    "label": "Neuter (et) noun ending in -e: the -e gives way to the ending (et eple, eplet, epler, eplene)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Nouns: inflection\")",
+    "needs": [],
+    "rules": [
+      { "cell": "def.sg", "strip": "e", "add": "et" },
+      { "cell": "pl", "strip": "e", "add": "er" },
+      { "cell": "def.pl", "strip": "e", "add": "ene" }
+    ]
+  },
+  {
+    "id": "nb:cx:adj.neuter-t",
+    "label": "An adjective adds -t with an et noun and after det (et stort hus, det er varmt)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 5, \"Adjectives\")",
+    "needs": [],
+    "rules": [{ "cell": "n.sg", "strip": "", "add": "t" }]
+  },
+  {
+    "id": "nb:cx:adj.plural-e",
+    "label": "An adjective adds -e in the plural and after a definite noun (store hus, den store hytta); not taught in Unit 1",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 5, \"Adjectives\")",
+    "needs": [],
+    "rules": [{ "cell": "pl", "strip": "", "add": "e" }]
+  }
+]

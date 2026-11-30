@@ -1322,9 +1322,12 @@
     "id": "fr:lex:adresser",
     "lemma": "adresser",
     "paradigms": [
+      "fr:cx:verb.er.present",
+      "fr:cx:ptcp.er",
       "fr:cx:verb.er.impf",
       "fr:cx:verb.future",
       "fr:cx:verb.conditional",
+      "fr:cx:verb.er.subjunctive",
       "fr:cx:prsptcp.er"
     ],
     "pos": "verb",
@@ -7800,9 +7803,12 @@
     "id": "fr:lex:causer",
     "lemma": "causer",
     "paradigms": [
+      "fr:cx:verb.er.present",
+      "fr:cx:ptcp.er",
       "fr:cx:verb.er.impf",
       "fr:cx:verb.future",
       "fr:cx:verb.conditional",
+      "fr:cx:verb.er.subjunctive",
       "fr:cx:prsptcp.er"
     ],
     "pos": "verb",
@@ -10648,9 +10654,12 @@
     "id": "fr:lex:compter",
     "lemma": "compter",
     "paradigms": [
+      "fr:cx:verb.er.present",
+      "fr:cx:ptcp.er",
       "fr:cx:verb.er.impf",
       "fr:cx:verb.future",
       "fr:cx:verb.conditional",
+      "fr:cx:verb.er.subjunctive",
       "fr:cx:prsptcp.er"
     ],
     "pos": "verb",
@@ -17913,9 +17922,12 @@
     "id": "fr:lex:durer",
     "lemma": "durer",
     "paradigms": [
+      "fr:cx:verb.er.present",
+      "fr:cx:ptcp.er",
       "fr:cx:verb.er.impf",
       "fr:cx:verb.future",
       "fr:cx:verb.conditional",
+      "fr:cx:verb.er.subjunctive",
       "fr:cx:prsptcp.er"
     ],
     "pos": "verb",
@@ -23426,9 +23438,12 @@
     "id": "fr:lex:feter",
     "lemma": "fêter",
     "paradigms": [
+      "fr:cx:verb.er.present",
+      "fr:cx:ptcp.er",
       "fr:cx:verb.er.impf",
       "fr:cx:verb.future",
       "fr:cx:verb.conditional",
+      "fr:cx:verb.er.subjunctive",
       "fr:cx:prsptcp.er"
     ],
     "pos": "verb",
@@ -25079,9 +25094,12 @@
     "id": "fr:lex:garder",
     "lemma": "garder",
     "paradigms": [
+      "fr:cx:verb.er.present",
+      "fr:cx:ptcp.er",
       "fr:cx:verb.er.impf",
       "fr:cx:verb.future",
       "fr:cx:verb.conditional",
+      "fr:cx:verb.er.subjunctive",
       "fr:cx:prsptcp.er"
     ],
     "pos": "verb",
@@ -25118,9 +25136,12 @@
     "id": "fr:lex:garer",
     "lemma": "garer",
     "paradigms": [
+      "fr:cx:verb.er.present",
+      "fr:cx:ptcp.er",
       "fr:cx:verb.er.impf",
       "fr:cx:verb.future",
       "fr:cx:verb.conditional",
+      "fr:cx:verb.er.subjunctive",
       "fr:cx:prsptcp.er"
     ],
     "pos": "verb",
@@ -32797,9 +32818,12 @@
     "id": "fr:lex:marier",
     "lemma": "marier",
     "paradigms": [
+      "fr:cx:verb.er.present",
+      "fr:cx:ptcp.er",
       "fr:cx:verb.er.impf",
       "fr:cx:verb.future",
       "fr:cx:verb.conditional",
+      "fr:cx:verb.er.subjunctive",
       "fr:cx:prsptcp.er"
     ],
     "pos": "verb",
@@ -32924,6 +32948,21 @@
     "paradigms": [],
     "pos": "noun",
     "senses": []
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "dictionaryId": null,
+    "gender": "f",
+    "id": "fr:lex:maths",
+    "lemma": "maths",
+    "paradigms": [],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "maths, math (the school subject; plural only, the everyday short form of mathématiques)"
+      }
+    ]
   },
   {
     "cefr": "A2",
@@ -36246,9 +36285,12 @@
     "id": "fr:lex:occuper",
     "lemma": "occuper",
     "paradigms": [
+      "fr:cx:verb.er.present",
+      "fr:cx:ptcp.er",
       "fr:cx:verb.er.impf",
       "fr:cx:verb.future",
       "fr:cx:verb.conditional",
+      "fr:cx:verb.er.subjunctive",
       "fr:cx:prsptcp.er"
     ],
     "pos": "verb",
@@ -39292,9 +39334,12 @@
     "id": "fr:lex:placer",
     "lemma": "placer",
     "paradigms": [
+      "fr:cx:verb.er.present",
+      "fr:cx:ptcp.er",
       "fr:cx:verb.er.impf",
       "fr:cx:verb.future",
       "fr:cx:verb.conditional",
+      "fr:cx:verb.er.subjunctive",
       "fr:cx:prsptcp.er"
     ],
     "pos": "verb",
@@ -39484,9 +39529,12 @@
     "id": "fr:lex:planter",
     "lemma": "planter",
     "paradigms": [
+      "fr:cx:verb.er.present",
+      "fr:cx:ptcp.er",
       "fr:cx:verb.er.impf",
       "fr:cx:verb.future",
       "fr:cx:verb.conditional",
+      "fr:cx:verb.er.subjunctive",
       "fr:cx:prsptcp.er"
     ],
     "pos": "verb",
@@ -40155,9 +40203,12 @@
     "id": "fr:lex:porter",
     "lemma": "porter",
     "paradigms": [
+      "fr:cx:verb.er.present",
+      "fr:cx:ptcp.er",
       "fr:cx:verb.er.impf",
       "fr:cx:verb.future",
       "fr:cx:verb.conditional",
+      "fr:cx:verb.er.subjunctive",
       "fr:cx:prsptcp.er"
     ],
     "pos": "verb",
@@ -41228,9 +41279,12 @@
     "id": "fr:lex:preter",
     "lemma": "prêter",
     "paradigms": [
+      "fr:cx:verb.er.present",
+      "fr:cx:ptcp.er",
       "fr:cx:verb.er.impf",
       "fr:cx:verb.future",
       "fr:cx:verb.conditional",
+      "fr:cx:verb.er.subjunctive",
       "fr:cx:prsptcp.er"
     ],
     "pos": "verb",
@@ -51676,9 +51730,12 @@
     "id": "fr:lex:telephoner",
     "lemma": "téléphoner",
     "paradigms": [
+      "fr:cx:verb.er.present",
+      "fr:cx:ptcp.er",
       "fr:cx:verb.er.impf",
       "fr:cx:verb.future",
       "fr:cx:verb.conditional",
+      "fr:cx:verb.er.subjunctive",
       "fr:cx:prsptcp.er"
     ],
     "pos": "verb",

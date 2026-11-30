@@ -68,8 +68,9 @@ export async function runAccept({ repoRoot = REPO_ROOT, lang, order, orderFile, 
   }
 
   // ---- regular forms are words too: charged where a vocabulary table lists them, in every order. A row's leading
-  // prefix (the pack's rowPrefixes) is taken off first.
-  const regularKey = (s0) => { const s = R.strip(s0); const k = s; const r = resolve(s); if (!r || !r.isForm) return []; return r.ids.filter((w) => (U.words.has(w) || U.free.has(w)) && !formsOf.get(w)?.has(k) && k !== norm(hwById.get(w).lemma)).map((w) => `${w}|${k}`); };
+  // prefix (the pack's rowPrefixes) is taken off first. A spelling that names its headword (`suis [suivre]`) is read as
+  // that headword and keyed by its bare text.
+  const regularKey = (s0) => { const s = R.strip(s0); const k = R.key(s); const r = resolve(s); if (!r || !r.isForm) return []; return r.ids.filter((w) => (U.words.has(w) || U.free.has(w)) && !formsOf.get(w)?.has(k) && k !== norm(hwById.get(w).lemma)).map((w) => `${w}|${k}`); };
   const todayRegular = new Map(); // position -> keys, each charged once, where first listed
   const seenRegular = new Set();
   for (const m of ours) {
@@ -94,7 +95,7 @@ export async function runAccept({ repoRoot = REPO_ROOT, lang, order, orderFile, 
       if (r.unread.length) outOfGraph.push(`${l.unit}.${l.lesson} ${s} (${r.unread.join(', ')})`);
       if (r.isForm) for (const w of r.ids) if (hwById.get(w)?.pos === 'verb') { verbForms.set(w, (verbForms.get(w) ?? 0) + 1); if (verbForms.get(w) > 1) verbLesson[i] = true; }
       for (const w of r.ids) {
-        const k = norm(s);
+        const k = R.key(s);
         if (U.free.has(w)) {
           if (formsOf.get(w)?.has(k) && !formAt.has(`${w}|${k}`)) formAt.set(`${w}|${k}`, i);
           continue;

@@ -178,6 +178,19 @@ test('importConjugations reads imperfect and participle tables', () => {
   assert.equal(nodes[1].surface, 'parlé');
 });
 
+test('extractTeaches credits no word for a capitalized name, even one that is also a word form', () => {
+  // In the real graph Marie is a name and, since marier has its present, also je marie; here the names list makes
+  // parle a name. Written lowercase it is still the verb form.
+  const g = { ...graph, names: new Set([...(graph.names ?? []), 'parle']) };
+  const run = (vocab) => extractTeaches(g, [makeModule({ position: 1, moduleKey: 'a', vocab })], index);
+  const { courseMap, unknown } = run(['Parle', 'Parle vit ici']);
+  const words = courseMap.a?.teachesWords ?? [];
+  assert.ok(!words.includes('fr:lex:parler'));
+  assert.ok(!words.some((id) => id.startsWith('fr:form:parler')));
+  assert.ok(!unknown.some((u) => u.surface === 'Parle'), 'a name is not reported as unknown');
+  assert.ok(run(['je parle']).courseMap.a.teachesWords.includes('fr:lex:parler'));
+});
+
 test('extractTeaches drops excludeWords and keeps the field', () => {
   const course = [makeModule({ position: 1, moduleKey: 'a', vocab: ['il est'] })];
   const before = extractTeaches(graph, course, index).courseMap.a.teachesWords;

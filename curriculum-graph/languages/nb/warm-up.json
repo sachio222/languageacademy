@@ -1,0 +1,56 @@
+[
+  {
+    "lemma": "hei",
+    "gloss": "hi, hello",
+    "why": "Norway's everyday hello; it sounds like English \"hey\".",
+    "evidence": { "source": "Wiktionary, hei (Norwegian Bokmål): interjection hi, hello; related to English hey. Not fetched in this session (unverified).", "url": "https://en.wiktionary.org/wiki/hei#Norwegian_Bokm%C3%A5l", "verified": false }
+  },
+  {
+    "lemma": "ja",
+    "gloss": "yes",
+    "why": "Known to English speakers from German and from Scandinavian film and television.",
+    "evidence": { "source": "Wiktionary, ja (Norwegian Bokmål): yes; the same word as German ja. Not fetched in this session (unverified).", "url": "https://en.wiktionary.org/wiki/ja#Norwegian_Bokm%C3%A5l", "verified": false }
+  },
+  {
+    "lemma": "nei",
+    "gloss": "no",
+    "why": "Sounds like English \"nay\"; the weakest of the nine, kept because it pairs with ja (pilot plan, Lesson 1).",
+    "evidence": { "source": "Merriam-Webster, nay: from Old Norse nei. Not fetched in this session (unverified).", "url": "https://www.merriam-webster.com/dictionary/nay", "verified": false }
+  },
+  {
+    "lemma": "takk",
+    "gloss": "thanks",
+    "why": "Shares its root with English \"thank\" and is the first word most visitors learn.",
+    "evidence": { "source": "Wiktionary, takk (Norwegian Bokmål): from Old Norse þǫkk; cognate with English thank. Not fetched in this session (unverified).", "url": "https://en.wiktionary.org/wiki/takk#Norwegian_Bokm%C3%A5l", "verified": false }
+  },
+  {
+    "lemma": "skål",
+    "gloss": "cheers (a toast)",
+    "why": "The Scandinavian toast, which English writes \"skol\" or \"skoal\".",
+    "evidence": { "source": "Merriam-Webster, skoal: from Danish skaal and Norwegian skål. Not fetched in this session (unverified).", "url": "https://www.merriam-webster.com/dictionary/skoal", "verified": false }
+  },
+  {
+    "lemma": "ski",
+    "gloss": "ski",
+    "why": "English took ski from Norwegian.",
+    "evidence": { "source": "Merriam-Webster, ski: from Norwegian, from Old Norse skīth. The pilot plan cites Merriam-Webster etymologies; not fetched in this session (unverified).", "url": "https://www.merriam-webster.com/dictionary/ski", "verified": false }
+  },
+  {
+    "lemma": "fjord",
+    "gloss": "fjord",
+    "why": "English took fjord from Norwegian.",
+    "evidence": { "source": "Merriam-Webster, fjord: from Norwegian. The pilot plan cites Merriam-Webster etymologies; not fetched in this session (unverified).", "url": "https://www.merriam-webster.com/dictionary/fjord", "verified": false }
+  },
+  {
+    "lemma": "troll",
+    "gloss": "troll",
+    "why": "The creature of Norwegian folk tales, spelled as English spells it.",
+    "evidence": { "source": "Merriam-Webster, troll (noun): from Norwegian troll and Swedish troll, from Old Norse. Not fetched in this session (unverified).", "url": "https://www.merriam-webster.com/dictionary/troll", "verified": false }
+  },
+  {
+    "lemma": "viking",
+    "gloss": "Viking",
+    "why": "Norwegian spells it as English does, without the capital.",
+    "evidence": { "source": "Merriam-Webster, Viking: from Old Norse víkingr. Not fetched in this session (unverified).", "url": "https://www.merriam-webster.com/dictionary/Viking", "verified": false }
+  }
+]

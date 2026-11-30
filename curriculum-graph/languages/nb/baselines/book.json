@@ -1,0 +1,40 @@
+{
+  "schema": "la-baseline@1",
+  "language": "nb",
+  "kind": "book",
+  "label": "book",
+  "about": "The textbook order of the Norwegian acceptance run: Learn Norwegian on the Web (LearnNoW), the free course of the Norwegian University of Science and Technology. Each move puts a pattern at unit `unit` of the level's units: the pattern goes to that share of the level's words in the level-by-level order, its needs first. Every other pattern keeps its level-by-level place. A pattern moves only where a chapter's grammar list names it.",
+  "source": {
+    "title": "Learn Norwegian on the Web (LearnNoW), \"What to learn\": grammar by chapter",
+    "publisher": "Norwegian University of Science and Technology (NTNU)",
+    "year": 2026,
+    "yearNote": "The page shows no publication year; 2026 is the year it was read.",
+    "url": "https://www.ntnu.edu/learnnow/info/toc/what-to-learn",
+    "retrieved": "2026-11-30",
+    "firstChoice": "På vei (Cappelen Damm), the most used classroom book, was the first choice; its chapter contents could not be fetched (pilot plan, 2026-11-29)."
+  },
+  "levels": {
+    "A1": {
+      "units": 12,
+      "note": "The course has 12 chapters and the page states no CEFR level. All 12 are counted as A1 by judgment (unverified); chapter i sits at share i/12 of A1."
+    }
+  },
+  "quote_source": "The chapter grammar lists of the page above, read on 2026-11-30 and quoted word for word (the page sets the Norwegian words in italics).",
+  "moves": [
+    { "pattern": "nb:cx:v2.fronted", "level": "A1", "unit": 1, "quote": "Word order", "at": "Chapter 1" },
+    { "pattern": "nb:cx:q.verb-first", "level": "A1", "unit": 1, "quote": "Questions", "at": "Chapter 1" },
+    { "pattern": "nb:cx:q.question-word", "level": "A1", "unit": 1, "quote": "Questions", "at": "Chapter 1" },
+    { "pattern": "nb:cx:pronoun.subject", "level": "A1", "unit": 2, "quote": "Personal pronouns", "at": "Chapter 2" },
+    { "pattern": "nb:cx:verb.present", "level": "A1", "unit": 2, "quote": "Verbs: present tense", "at": "Chapter 2" },
+    { "pattern": "nb:cx:article.indefinite", "level": "A1", "unit": 2, "quote": "Nouns: singular indefinite", "at": "Chapter 2" },
+    { "pattern": "nb:cx:neg.ikke", "level": "A1", "unit": 2, "quote": "Negation: ikke", "at": "Chapter 2" },
+    { "pattern": "nb:cx:frame.kan-infinitive", "level": "A1", "unit": 3, "quote": "Auxiliary verbs", "at": "Chapter 3" },
+    { "pattern": "nb:cx:frame.vil-infinitive", "level": "A1", "unit": 3, "quote": "Auxiliary verbs", "at": "Chapter 3" },
+    { "pattern": "nb:cx:frame.ma-infinitive", "level": "A1", "unit": 3, "quote": "Auxiliary verbs", "at": "Chapter 3" },
+    { "pattern": "nb:cx:noun.definite", "level": "A1", "unit": 3, "quote": "Nouns: inflection", "at": "Chapter 3" },
+    { "pattern": "nb:cx:noun.plural", "level": "A1", "unit": 3, "quote": "Nouns: inflection", "at": "Chapter 3" },
+    { "pattern": "nb:cx:frame.det-er", "level": "A1", "unit": 3, "quote": "Det as subject", "at": "Chapter 3" },
+    { "pattern": "nb:cx:adj.attributive", "level": "A1", "unit": 5, "quote": "Adjectives", "at": "Chapter 5" },
+    { "pattern": "nb:cx:adj.neuter-t", "level": "A1", "unit": 5, "quote": "Adjectives", "at": "Chapter 5" }
+  ]
+}

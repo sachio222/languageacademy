@@ -2,7 +2,8 @@ import { issue } from '../issues.mjs';
 
 // course-map.json entries for modules that are not in the course.
 export function ruleCourseMapKeys(ctx) {
-  const known = new Set(ctx.course.map((m) => m.moduleKey));
+  // A Reference page is no course module, but its excludeWords correct what the Reference lists (check.mjs referenceNodes).
+  const known = new Set([...ctx.course.map((m) => m.moduleKey), ...(ctx.referenceKeys ?? [])]);
   return Object.keys(ctx.graph.courseMap ?? {})
     .filter((key) => !known.has(key))
     .map((key) => issue({

@@ -1,0 +1,18 @@
+{
+  "levelOrder": "off",
+  "rowPrefixes": [],
+  "sentenceForms": {
+    "cells": ["prs"],
+    "paradigms": ["nb:cx:verb.present"]
+  },
+  "formPatterns": {},
+  "regularForms": {
+    "cells": ["def.sg", "pl", "def.pl", "n.sg"],
+    "suffixes": ["en", "a", "et", "er", "ene", "t", "e"]
+  },
+  "whyPatterns": ["nb:cx:pronoun.subject", "nb:cx:v2.fronted"],
+  "acceptance": {
+    "reference": "book"
+  },
+  "acceptanceNote": "Read by the acceptance tools (scripts/plan/accept/pack.mjs). rowPrefixes is empty: a Norwegian vocabulary row names the word itself, and a verb's present has one form for every person, so no row starts with a subject pronoun. sentenceForms: a verb heads a sentence once a present form (cell prs) or the present paradigm (infinitive + -r) is taught. formPatterns is empty: Unit 1 lists no past form, and no past construction is in the pack yet. regularForms: the definite, plural and adjective endings the audit counts as known from the headword."
+}

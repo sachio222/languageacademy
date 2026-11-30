@@ -1,0 +1,350 @@
+[
+  {
+    "cell": "def.pl",
+    "id": "nb:form:barn.def.pl",
+    "of": "nb:lex:barn",
+    "surface": "barna"
+  },
+  {
+    "cell": "n.sg",
+    "id": "nb:form:bla.n.sg",
+    "of": "nb:lex:bla",
+    "surface": "blått"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:bla.pl",
+    "of": "nb:lex:bla",
+    "surface": "blå"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:bok.def.pl",
+    "of": "nb:lex:bok",
+    "surface": "bøkene"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:bok.pl",
+    "of": "nb:lex:bok",
+    "surface": "bøker"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:drikke.pst",
+    "of": "nb:lex:drikke",
+    "surface": "drakk"
+  },
+  {
+    "cell": "def.sg",
+    "id": "nb:form:engelsk.def.sg",
+    "of": "nb:lex:engelsk",
+    "surface": "engelsken"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:finne.pst",
+    "of": "nb:lex:finne",
+    "surface": "fant"
+  },
+  {
+    "cell": "n.sg",
+    "id": "nb:form:fri.n.sg",
+    "of": "nb:lex:fri",
+    "surface": "fritt"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:fri.pl",
+    "of": "nb:lex:fri",
+    "surface": "frie"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:ga.pst",
+    "of": "nb:lex:ga",
+    "surface": "gikk"
+  },
+  {
+    "cell": "n.sg",
+    "id": "nb:form:glad.n.sg",
+    "of": "nb:lex:glad",
+    "surface": "glad"
+  },
+  {
+    "cell": "n.sg",
+    "id": "nb:form:grønn.n.sg",
+    "of": "nb:lex:grønn",
+    "surface": "grønt"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:ha.pst",
+    "of": "nb:lex:ha",
+    "surface": "hadde"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:hand.def.pl",
+    "of": "nb:lex:hand",
+    "surface": "hendene"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:hand.pl",
+    "of": "nb:lex:hand",
+    "surface": "hender"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:hjelpe.pst",
+    "of": "nb:lex:hjelpe",
+    "surface": "hjalp"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:kafe.def.pl",
+    "of": "nb:lex:kafe",
+    "surface": "kafeene"
+  },
+  {
+    "cell": "def.sg",
+    "id": "nb:form:kafe.def.sg",
+    "of": "nb:lex:kafe",
+    "surface": "kafeen"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:kafe.pl",
+    "of": "nb:lex:kafe",
+    "surface": "kafeer"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:kjøkken.pl",
+    "of": "nb:lex:kjøkken",
+    "surface": "kjøkken"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:komme.pst",
+    "of": "nb:lex:komme",
+    "surface": "kom"
+  },
+  {
+    "cell": "prs",
+    "id": "nb:form:kunne.prs",
+    "of": "nb:lex:kunne",
+    "surface": "kan"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:kunne.pst",
+    "of": "nb:lex:kunne",
+    "surface": "kunne"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:mann.def.pl",
+    "of": "nb:lex:mann",
+    "surface": "mennene"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:mann.pl",
+    "of": "nb:lex:mann",
+    "surface": "menn"
+  },
+  {
+    "cell": "prs",
+    "id": "nb:form:matte.prs",
+    "of": "nb:lex:matte",
+    "surface": "må"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:matte.pst",
+    "of": "nb:lex:matte",
+    "surface": "måtte"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:mus.pl",
+    "of": "nb:lex:mus",
+    "surface": "mus"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:museum.def.pl",
+    "of": "nb:lex:museum",
+    "surface": "museene"
+  },
+  {
+    "cell": "def.sg",
+    "id": "nb:form:museum.def.sg",
+    "of": "nb:lex:museum",
+    "surface": "museet"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:museum.pl",
+    "of": "nb:lex:museum",
+    "surface": "museer"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:natt.def.pl",
+    "of": "nb:lex:natt",
+    "surface": "nettene"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:natt.pl",
+    "of": "nb:lex:natt",
+    "surface": "netter"
+  },
+  {
+    "cell": "def.sg",
+    "id": "nb:form:norsk.def.sg",
+    "of": "nb:lex:norsk",
+    "surface": "norsken"
+  },
+  {
+    "cell": "n.sg",
+    "id": "nb:form:ny.n.sg",
+    "of": "nb:lex:ny",
+    "surface": "nytt"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:ny.pl",
+    "of": "nb:lex:ny",
+    "surface": "nye"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:program.def.pl",
+    "of": "nb:lex:program",
+    "surface": "programmene"
+  },
+  {
+    "cell": "def.sg",
+    "id": "nb:form:program.def.sg",
+    "of": "nb:lex:program",
+    "surface": "programmet"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:program.pl",
+    "of": "nb:lex:program",
+    "surface": "programmer"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:se.pst",
+    "of": "nb:lex:se",
+    "surface": "så"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:sitte.pst",
+    "of": "nb:lex:sitte",
+    "surface": "satt"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:ski.pl",
+    "of": "nb:lex:ski",
+    "surface": "ski"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:sko.pl",
+    "of": "nb:lex:sko",
+    "surface": "sko"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:sommer.def.pl",
+    "of": "nb:lex:sommer",
+    "surface": "somrene"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:sommer.pl",
+    "of": "nb:lex:sommer",
+    "surface": "somrer"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:synge.pst",
+    "of": "nb:lex:synge",
+    "surface": "sang"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:teater.def.pl",
+    "of": "nb:lex:teater",
+    "surface": "teatrene"
+  },
+  {
+    "cell": "def.sg",
+    "id": "nb:form:teater.def.sg",
+    "of": "nb:lex:teater",
+    "surface": "teatret"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:teater.pl",
+    "of": "nb:lex:teater",
+    "surface": "teatre"
+  },
+  {
+    "cell": "prs",
+    "id": "nb:form:vaere.prs",
+    "of": "nb:lex:vaere",
+    "surface": "er"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:vaere.pst",
+    "of": "nb:lex:vaere",
+    "surface": "var"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:velkommen.pl",
+    "of": "nb:lex:velkommen",
+    "surface": "velkomne"
+  },
+  {
+    "cell": "prs",
+    "id": "nb:form:ville.prs",
+    "of": "nb:lex:ville",
+    "surface": "vil"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:ville.pst",
+    "of": "nb:lex:ville",
+    "surface": "ville"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:vinne.pst",
+    "of": "nb:lex:vinne",
+    "surface": "vant"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:vinter.def.pl",
+    "of": "nb:lex:vinter",
+    "surface": "vintrene"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:vinter.pl",
+    "of": "nb:lex:vinter",
+    "surface": "vintrer"
+  }
+]

@@ -11,7 +11,8 @@
 //    means "any value", so the token only needs at least one reading. cell is a glob (* = any run).
 //    pos is the headword's part of speech; via is 'lemma' | 'irregular' | 'generated'
 //    ({pos:'verb', via:'lemma'} is an infinitive).
-//  - name: true: the token's folded surface is in the names list (graph.names) passed to the matcher
+//  - name: true: the token's folded surface is in the names list (graph.names) passed to the matcher; name: false:
+//    it is not (a name that is also a word form, such as Marie and je marie, is then never read as that form)
 //  - start: true: the token must be the first token of its sentence (tokenize numbers sentences; text with no
 //    sentence numbers is one sentence); start: 'text': the first token of the whole text
 //  - end: the token must be the last token of its sentence
@@ -56,6 +57,7 @@ function stepMatchesToken(step, tokens, readings, index, names) {
   if (step.start === true && index > 0 && sentenceOf(tokens[index - 1]) === sentenceOf(token)) return false;
   if (step.end && index < tokens.length - 1 && sentenceOf(tokens[index + 1]) === sentenceOf(token)) return false;
   if (step.name && !names.has(token.fold)) return false;
+  if (step.name === false && names.has(token.fold)) return false;
   if (step.surface != null && !surfaceRegExp(step.surface).test(token.fold)) return false;
   if (step.accented != null && !surfaceRegExp(step.accented).test(token.norm ?? token.fold)) return false;
   if (step.clitic !== undefined && Boolean(token.clitic) !== step.clitic) return false;

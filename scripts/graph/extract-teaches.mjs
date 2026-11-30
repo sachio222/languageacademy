@@ -67,6 +67,8 @@ export function extractTeaches(graph, course, index) {
     const exclude = new Set(courseMap[mod.moduleKey]?.excludeWords ?? []);
     (mod.vocab ?? []).forEach((text, i) => {
       for (const { token, readings } of entryReadings(text, index, isWord, exclude, mod.vocabPos?.[i] ?? null)) {
+        // A name written as a name (capitalized) teaches no word, even where it is also a word form (Marie, je marie).
+        if (graph.names?.has(token.fold) && /^\p{Lu}/u.test(token.surface)) continue;
         if (!readings.length) {
           // a token whose only readings are excluded is known, so it is not reported
           if (!graph.names?.has(token.fold) && !lookupToken(index, token).length) missing.add(token.surface);

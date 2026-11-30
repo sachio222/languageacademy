@@ -63,6 +63,11 @@
       "fr:form:le.pronoun.elided"
     ]
   },
+  "2024-01-20-although-phrases": {
+    "excludeWords": [
+      "fr:lex:occuper"
+    ]
+  },
   "2024-01-20-prepositions": {
     "excludeWords": [
       "fr:lex:devoir",
@@ -212,6 +217,11 @@
       "fr:form:le.pronoun.f",
       "fr:form:le.pronoun.pl",
       "fr:form:le.pronoun.elided"
+    ]
+  },
+  "2024-02-12-reading-11": {
+    "excludeWords": [
+      "fr:lex:telephoner"
     ]
   },
   "2024-02-14-social-situations": {
@@ -416,6 +426,11 @@
       }
     }
   },
+  "2024-04-04-holidays": {
+    "excludeWords": [
+      "fr:lex:feter"
+    ]
+  },
   "2024-04-07-comparisons-slang": {
     "excludeWords": [
       "fr:lex:le.pronoun",
@@ -453,6 +468,11 @@
   "2024-04-17-besoin": {
     "excludeWords": [
       "fr:lex:aider"
+    ]
+  },
+  "2024-04-18-commander": {
+    "excludeWords": [
+      "fr:lex:telephoner"
     ]
   },
   "2024-04-19-demander": {
@@ -642,7 +662,8 @@
       "fr:lex:le.pronoun",
       "fr:form:le.pronoun.f",
       "fr:form:le.pronoun.pl",
-      "fr:form:le.pronoun.elided"
+      "fr:form:le.pronoun.elided",
+      "fr:lex:causer"
     ]
   },
   "2024-05-27-imparfait-all-verbs": {

@@ -1,0 +1,158 @@
+{
+  "schema": "la-pack@1",
+  "lang": "nb",
+  "native": "en",
+  "about": "The Norwegian Bokmål pack record (la-pack@1), made for the Unit 1 pilot: it covers what Unit 1 teaches and uses, and no more. A file is checked when pack-check nb printed ok with it and its content is what pack-check can judge; a file stays draft when it holds claims no tool can check and nobody has checked yet. No file is reviewed: no native speaker and no second model has read the pack.",
+  "files": {
+    "curriculum-graph/languages/nb/word-list.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "every word the approved Unit 1 plan, pilots/norwegian-unit-1.md in the planning notes (Jake approved Lessons 1 to 5 and asked for the unit, 2026-11-29) teaches or uses, 190 entries, with gender (m en, f ei, n et), verb class and the forms the rules miss; glosses, genders and forms by the model, not checked by a native speaker"
+    },
+    "curriculum-graph/languages/nb/headwords.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "built from word-list.json by scripts/graph/nb/build-words.mjs (the shared add-words builder, with neuter nouns passed through; add-words itself refuses gender n)"
+    },
+    "curriculum-graph/languages/nb/forms.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "built from word-list.json by scripts/graph/nb/build-words.mjs: the irregular forms (er, kan, vil, må, menn, bøker, nytt, past tenses of strong verbs)"
+    },
+    "curriculum-graph/languages/nb/paradigms.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "written by the model from Bokmål grammar: present -r, three weak past classes, seven noun declensions by gender and ending, adjective -t and -e; levels by judgment, grammar points named as LearnNoW names them"
+    },
+    "curriculum-graph/languages/nb/constructions.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "the 18 patterns the approved Unit 1 plan, pilots/norwegian-unit-1.md in the planning notes (Jake approved Lessons 1 to 5 and asked for the unit, 2026-11-29) teaches, each with a detector and examples taken from the plan; pack-check runs every example through its detector"
+    },
+    "curriculum-graph/languages/nb/method-roles.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "written from the plan's sentence-count rules (\"Sentence count after each lesson\") and the constructions file"
+    },
+    "curriculum-graph/languages/nb/settings.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "acceptance.reference book; sentenceForms the present; no row prefixes"
+    },
+    "curriculum-graph/languages/nb/names.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "the cast and places of the plan (Ingrid Haugen of Bergen, Magnus, Sofie, Henrik, Bamse, and five places); first names not looked up in the SSB name statistics in this session"
+    },
+    "curriculum-graph/languages/nb/course-map.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "empty: no course is written"
+    },
+    "curriculum-graph/languages/nb/warm-up.json": {
+      "status": "draft",
+      "by": "model (Claude), stage (c) of the any-language design",
+      "date": "2026-11-30",
+      "source": "the nine warm-up words of the plan, each with why an English speaker knows it; every evidence URL is named but none was fetched in this session (verified: false)"
+    },
+    "curriculum-graph/languages/nb/baselines/book.json": {
+      "status": "draft",
+      "by": "model (Claude), stage (c) of the any-language design",
+      "date": "2026-11-30",
+      "source": "LearnNoW (NTNU), \"What to learn\", read and quoted on 2026-11-30; the 12 chapters are counted as A1 by judgment, since the page states no CEFR level"
+    },
+    "curriculum-graph/languages/nb/baselines/app.json": {
+      "status": "draft",
+      "by": "model (Claude), stage (c) of the any-language design",
+      "date": "2026-11-30",
+      "source": "Duolingo Norwegian from English through duome.eu, a third-party mirror with no date: skill order read 2026-11-30, skill words from the pilot's 2026-11-29 reading; unverified, and the A1 share (62 of 246 skills) is a judgment"
+    },
+    "curriculum-graph/core/levels/nb-A1.json": {
+      "status": "draft",
+      "by": "model (Claude), stage (c) of the any-language design",
+      "date": "2026-11-30",
+      "source": "the pack's 190 headwords and the 20 constructions and paradigms Unit 1 teaches, graded A1 by judgment; no openly licensed Norwegian A1 inventory was found; status draft until the team approves a list"
+    },
+    "curriculum-graph/pairs/en-nb/cognates.json": {
+      "status": "draft",
+      "by": "model (Claude), stage (c) of the any-language design",
+      "date": "2026-11-30",
+      "source": "the 101 words of the Lesson 4 guide, chosen by sound and meaning (Jake, 2026-11-29); recorded as kind close because the shared check has no kind sound; no English speaker has listened to the list"
+    },
+    "scripts/graph/nb/language.mjs": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "written by the model from the starter: letter runs, a fold that keeps æ, ø and å, the shared form index"
+    },
+    "scripts/graph/nb/inflect.mjs": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "written by the model from paradigms.json"
+    },
+    "content/nb/course.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "empty course (no unit written)"
+    },
+    "content/nb/recipes/lesson.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "copied unchanged from content/fr/recipes by new-language; the French time constants are working numbers here too"
+    },
+    "content/nb/recipes/guide.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "copied unchanged from content/fr/recipes by new-language; the French time constants are working numbers here too"
+    },
+    "content/nb/recipes/reading.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "copied unchanged from content/fr/recipes by new-language; the French time constants are working numbers here too"
+    },
+    "content/nb/recipes/practice.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "copied unchanged from content/fr/recipes by new-language; the French time constants are working numbers here too"
+    },
+    "content/nb/recipes/unit_exam.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "copied unchanged from content/fr/recipes by new-language; the French time constants are working numbers here too"
+    },
+    "content/nb/recipes/time.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "copied unchanged from content/fr/recipes by new-language; the French time constants are working numbers here too"
+    },
+    "content/nb/writing-notes.md": {
+      "status": "draft",
+      "by": "model (Claude), stage (c) of the any-language design",
+      "date": "2026-11-30",
+      "source": "variety, cast and culture notes from the plan, each with its source; no native speaker has read them"
+    },
+    "curriculum-graph/languages/nb/frequency.json": {
+      "status": "checked",
+      "by": "model (Claude), stage (c) of the any-language design; pack-check nb printed ok",
+      "date": "2026-11-30",
+      "source": "pin of FrequencyWords no_50k.txt (OpenSubtitles 2018, Norwegian), CC BY-SA 4.0, commit 525f9b5, read 2026-11-30"
+    }
+  }
+}

@@ -29,12 +29,14 @@ const RULES = [
 ];
 
 // Headwords and forms the Reference unit's vocabulary tables list, read the way lesson vocabulary is. The report
-// names them where a function needs one that no lesson teaches (functionReport referenceOnly).
-export function referenceNodes(index, vocab) {
+// names them where a function needs one that no lesson teaches (functionReport referenceOnly). exclude: the headword
+// and form IDs the Reference modules' course-map corrections exclude (excludeWords), read as lesson extraction reads
+// them: Bonnes fêtes lists the noun fête, not tu fêtes.
+export function referenceNodes(index, vocab, exclude = null) {
   const isWord = (f) => index.has(f);
   const out = new Set();
   for (const text of vocab) {
-    for (const { readings } of entryReadings(text, index, isWord)) {
+    for (const { readings } of entryReadings(text, index, isWord, exclude)) {
       for (const r of readings) {
         out.add(r.headwordId);
         if (r.via !== 'lemma') out.add(r.nodeId);
@@ -94,7 +96,8 @@ export async function runCheck({ repoRoot, lang, native, content, corrections, d
   // What each module teaches and tests comes from its own file; the course map adds the corrections.
   graph.courseMap = courseMapFromContent(course, graph.corrections, { graph, index });
   const referenceModules = referenceModulesFromContent(loaded);
-  const reference = referenceNodes(index, referenceModules.flatMap((m) => m.vocab));
+  const referenceExclude = new Set(referenceModules.flatMap((m) => graph.corrections?.[m.moduleKey]?.excludeWords ?? []));
+  const reference = referenceNodes(index, referenceModules.flatMap((m) => m.vocab), referenceExclude);
   // Only the shelf pages the outline lists in opens_words open their words; the others are read for the report only.
   const openKeys = new Set(loaded.shelf.opens_words ?? []);
   const open = referenceOpenNodes(index, referenceModules.filter((m) => openKeys.has(m.moduleKey)).flatMap((m) => m.vocab));
@@ -102,7 +105,7 @@ export async function runCheck({ repoRoot, lang, native, content, corrections, d
   // referenceOpenTitles: the titles of the Reference pages that open, for the fix list.
   const referenceOpenTitles = referenceModules.filter((m) => openKeys.has(m.moduleKey)).map((m) => m.title);
   const forms = dictionaryForms ?? await reader.dictionaryForms();
-  const ctx = { graph, course, index, timeline, reference, referenceOpen: open, referenceOpenTitles, content: loaded, dictionaryForms: forms };
+  const ctx = { graph, course, index, timeline, reference, referenceOpen: open, referenceOpenTitles, referenceKeys: referenceModules.map((m) => m.moduleKey), content: loaded, dictionaryForms: forms };
   // settings.reference.modules and the outline's shelf.opens_words name the same pages; the checker opens the shelf's.
   const listed = [...(graph.settings?.reference?.modules ?? [])].sort();
   const shelf = [...openKeys].sort();

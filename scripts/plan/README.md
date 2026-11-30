@@ -98,7 +98,10 @@ Each takes `--repo <root>` to read another checkout. An order file lists every l
 `{ lessons: [{ unit, lesson, title, kind?, extra, spellings, patterns, readingOf? }], guidesAfter?, defer? }`.
 `resolve.mjs` reads a spelling back to headwords: the whole spelling as a lemma or a listed form, then through the
 language's form index, then token by token. A spelling with a part the graph cannot read fails the check "every
-listed word in the graph", and the run names the spelling and that part.
+listed word in the graph", and the run names the spelling and that part. A homograph names the headword its lesson
+teaches in square brackets after the spelling, `suis [suivre]` or `fait [faire]`: a lemma, a headword id, or the key of
+one (`qu' [que]` for `fr:lex:que`, beside the conjunction `fr:lex:que.conjunction`). The run then reads the spelling as
+that headword alone, and as not in the graph when the name is no headword; the spelling still counts as `suis`.
 
 For the acceptance run a language also supplies:
 

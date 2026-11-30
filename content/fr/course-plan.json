@@ -553,7 +553,6 @@
           "teaches": {
             "words": [
               "fr:lex:tenir",
-              "fr:lex:garder",
               "fr:lex:soif"
             ],
             "constructions": [
@@ -562,16 +561,13 @@
           },
           "minutes": 31,
           "culture_note": "A customer says bonjour on entering a French shop, before asking for anything, and au revoir on leaving. Bonjour comes first even when the queue is long.",
-          "note": "tenir (tiens, tenons, tiennent, tenu) and servir (sers, servons, servent, servi) get tables; prier is taught in je vous en prie and je t'en prie; garder needs its present and participle forms in the graph.",
+          "note": "tenir (tiens, tenons, tiennent, tenu) and servir (sers, servons, servent, servi) get tables; prier is taught in je vous en prie and je t'en prie; garder is taught earlier, by Reading 11's table (elle garde les valeurs), since its present and participle joined the graph on 2026-11-30.",
           "carrier": "fr:cx:frame.verb-infinitive",
           "met_through": {
             "fr:lex:soif": [
               "fr:lex:desirer"
             ],
             "fr:lex:tenir": [
-              "fr:cx:frame.verb-infinitive"
-            ],
-            "fr:lex:garder": [
               "fr:cx:frame.verb-infinitive"
             ]
           }
@@ -826,7 +822,7 @@
         "Level order: prsptcp.ir and prsptcp.re are B1 in the graph (the gérondif they serve was taught in Unit 10). Options for Jake: (a) accept level-order warnings for the grammar units 13 to 15, recorded as an allowance in the issue budget's new part; (b) move the pattern after A1 (Unit 16 or later); (c) review the graph level.",
         "Order before Unit 13: the present, participle, subjunctive and present participle of -ir and -re verbs are prerequisites in the graph for patterns taught since Unit 5 (passé composé at 65, the imperatives at 106 to 108, the subjunctive triggers at 129 to 144, the gérondif at 139). Units 13 to 15 cannot remove that gap. Opening Unit 13 with the two -ir and -re lessons would shorten it by twelve modules, since neither needs anything Unit 13 teaches. This plan keeps the course plan's order; Jake to decide.",
         "verb.er.subjunctive and verb.conditional are taught nowhere on content-work, although the subjunctive triggers (from 129) and the conditionnel (59) need them. The Unit 10 lesson Forms Used After il faut que and the Unit 5 lesson Should & Could teach those forms; their files should list the two patterns. This is a Units 1 to 12 fix.",
-        "Words to add to the graph: vendeuse as a headword. Missing forms: the present and participle of porter, garder, téléphoner and occuper (their paradigm lists lack the -er present and participle).",
+        "Words to add to the graph: vendeuse as a headword. Missing forms: the present and participle of porter, garder, téléphoner and occuper, which joined the graph on 2026-11-30 (done).",
         "tarte, four, farine and pâtisserie are not in the graph. The bakery lessons and Reading 14 are written without them; add tarte if the writers need it.",
         "monsieur moves to Unit 13 from the Unit 16 lesson whose key is people-monsieur, and allô moves here from Unit 16. The Unit 16 planner should re-key or keep that stub knowingly.",
         "Added guide: Spelling changes in -er verbs, listed in plan-data.mjs with no placement. The other unplaced guide, Irregular verb families (-venir and -tenir, -prendre, -mettre, -duire), would also fit after Units 14 and 15, but both units already hold two guides; left for the sweep.",

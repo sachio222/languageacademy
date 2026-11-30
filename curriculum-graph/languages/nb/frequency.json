@@ -1,0 +1,9 @@
+{
+  "schema": "la-frequency-pin@1",
+  "language": "nb",
+  "file": "nb.tsv",
+  "sha256": "8c8b1ab64cfb117847b35adb5b2f5af57b1565a6c4638e5834d745289093a045",
+  "lines": 50000,
+  "source": "FrequencyWords by Hermit Dave, content/2018/no/no_50k.txt (the 50,000 most frequent word forms of the Norwegian part of OpenSubtitles 2018), https://github.com/hermitdave/FrequencyWords at commit 525f9b560de45753a5ea01069454e72e9aa541c6, read on 2026-11-30. Licence: CC BY-SA 4.0 for the lists (MIT for the code), as the repository README states. The source file (sha256 d5808d8ec04603b765c09c06a03f0273ccf36bb35a3902287e56b7e7d872ca92) has lines word<SPACE>count; nb.tsv is the same lines with a tab in place of the space, made by hand on 2026-11-30.",
+  "about": "The list counts word forms, not lemmas: the run looks a headword up by its lemma spelling, so a lemma is ranked by how often that one spelling occurs (hytte, not hytta). Subtitles are mostly Bokmål but the list does not separate Bokmål from Nynorsk. Its values are never committed; the run reads them from ~/.languageacademy/frequency/nb.tsv (or $LA_FREQUENCY_DIR) and checks this sha256 first. To make the file again: download the source file at the commit above, check its sha256, and replace the one space on each line with a tab."
+}

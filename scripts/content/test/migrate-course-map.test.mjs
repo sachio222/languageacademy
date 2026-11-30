@@ -288,6 +288,14 @@ const ADDED_AFTER_SPLIT = {
   // (a lesson teaches étudier at 85); the agreement table lists "nous sommes partis", the verb, not the noun parti.
   '2024-05-07-reading-7': ['fr:lex:etudier'],
   '2024-05-29-passe-compose-agreement': ['fr:lex:parti'],
+  // Graph correctness pass (2026-11-30): once fourteen -er verbs had their present and participle, these rows read as
+  // the verb; each lists the noun or adjective (bien que tu sois occupé, leurs téléphones, Bonnes fêtes !, par
+  // téléphone, à cause de). The holidays page is a Reference page, whose listed words read its excludeWords too.
+  '2024-01-20-although-phrases': ['fr:lex:occuper'],
+  '2024-02-12-reading-11': ['fr:lex:telephoner'],
+  '2024-04-04-holidays': ['fr:lex:feter'],
+  '2024-04-18-commander': ['fr:lex:telephoner'],
+  '2024-05-26-causal-words': ['fr:lex:causer'],
 };
 // Overrides added after the split: the proper names Readings 3 and 4 use (a café, two book titles, a café and a
 // square) are read as words, so each item that holds one ignores that word.

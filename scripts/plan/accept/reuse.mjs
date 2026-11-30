@@ -16,7 +16,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { languageOf } from '../../graph/language.mjs';
 import { build } from './base.mjs';
 import { isGuide } from './guides.mjs';
-import { spellings } from './resolve.mjs';
+import { bare, spellings } from './resolve.mjs';
 
 const REPO_ROOT = resolvePath(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
 
@@ -84,7 +84,7 @@ export async function runReuse({ repoRoot = REPO_ROOT, lang, last: LAST, list: L
   for (let N = 1; N <= LAST; N += 1) {
     const taught = [];
     const first = new Set();
-    for (const l of order.lessons.filter((x) => x.unit === N && (!x.extra || isGuide(x)))) for (const s of spellings(l.spellings)) { const k = s.toLowerCase(); if (first.has(k)) continue; first.add(k); taught.push({ s, lesson: l.lesson, toks: tokens(s) }); }
+    for (const l of order.lessons.filter((x) => x.unit === N && (!x.extra || isGuide(x)))) for (const s0 of spellings(l.spellings)) { const s = bare(s0); const k = s.toLowerCase(); if (first.has(k)) continue; first.add(k); taught.push({ s, lesson: l.lesson, toks: tokens(s) }); }
     const rows = taught.filter((w) => w.toks.length).map((w) => {
       const win = back(w.toks, (p) => p.unit > N && p.unit <= N + 3);
       const own = back(w.toks, (p) => p.unit === N && p.lesson > w.lesson);

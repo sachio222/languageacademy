@@ -1,0 +1,38 @@
+{
+  "schema": "la-baseline@1",
+  "language": "nb",
+  "kind": "app",
+  "label": "duolingo",
+  "about": "The app order of the Norwegian acceptance run: Duolingo's Norwegian (Bokmål) course from English, by its skill order. Duolingo names no grammar in its skill titles, so a pattern moves to the first skill whose word list holds a word that shows it (en, ikke, hvor, broren, har, godt), the rule the pilot plan used. Every other pattern keeps its level-by-level place. UNVERIFIED: the skill order and words come from duome.eu, a third-party mirror that shows no date and no course version; Duolingo's own unit list could not be fetched.",
+  "source": {
+    "title": "Duolingo Norwegian (Bokmål) from English, skill order and skill words, as mirrored by duome.eu",
+    "publisher": "Duolingo (skill order and words recorded by the third-party site duome.eu)",
+    "year": 2026,
+    "yearNote": "The mirror shows no date or course version; 2026 is the year it was read.",
+    "url": "https://duome.eu/skills/en/nb",
+    "retrieved": "2026-11-30",
+    "wordsUrl": "https://duome.eu/vocabulary/en/nb/skills",
+    "wordsRetrieved": "2026-11-29",
+    "verified": false,
+    "note": "Skill order read again on 2026-11-30: Basics 1, Family 1, Basics 2, Greetings, Food 1, Work 1, Hobbies 1, Places 1, Introductions, Directions 1, Market, Weather 1, Family 2, Hobbies 2, Language 1; the page says 246 skills and 5,248 lexemes. The words of each skill are those the pilot plan recorded from the vocabulary page on 2026-11-29 (pilots/norwegian-scripts/unit1.py, D1 to D9); they were not read again."
+  },
+  "levels": {
+    "A1": {
+      "units": 62,
+      "note": "The course states no CEFR level per skill. The first quarter of its 246 skills (62) is counted as A1 by judgment (unverified); skill i sits at share i/62 of A1."
+    }
+  },
+  "quote_source": "Each quote is the skill name as duome.eu prints it, then the word of that skill that shows the pattern.",
+  "moves": [
+    { "pattern": "nb:cx:chunk.ha-det", "level": "A1", "unit": 1, "quote": "Basics 1: ha det", "at": "skill 1" },
+    { "pattern": "nb:cx:pronoun.subject", "level": "A1", "unit": 2, "quote": "Family 1: du", "at": "skill 2" },
+    { "pattern": "nb:cx:article.indefinite", "level": "A1", "unit": 2, "quote": "Family 1: en", "at": "skill 2" },
+    { "pattern": "nb:cx:q.verb-first", "level": "A1", "unit": 2, "quote": "Family 1: er", "at": "skill 2" },
+    { "pattern": "nb:cx:noun.definite", "level": "A1", "unit": 2, "quote": "Family 1: broren", "at": "skill 2" },
+    { "pattern": "nb:cx:verb.present", "level": "A1", "unit": 3, "quote": "Basics 2: har", "at": "skill 3" },
+    { "pattern": "nb:cx:v2.fronted", "level": "A1", "unit": 3, "quote": "Basics 2: her", "at": "skill 3" },
+    { "pattern": "nb:cx:q.question-word", "level": "A1", "unit": 3, "quote": "Basics 2: hvor", "at": "skill 3" },
+    { "pattern": "nb:cx:adj.neuter-t", "level": "A1", "unit": 5, "quote": "Food 1: godt", "at": "skill 5" },
+    { "pattern": "nb:cx:neg.ikke", "level": "A1", "unit": 9, "quote": "Introductions: ikke", "at": "skill 9" }
+  ]
+}

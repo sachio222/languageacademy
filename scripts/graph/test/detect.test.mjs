@@ -158,6 +158,16 @@ test('a name step matches a token whose folded surface is in the names list', ()
   assert.equal(matchPattern(other.tokens, other.readings, p, new Set(['flore'])), false);
 });
 
+test('a name: false step never matches a token in the names list, so a name that is also a verb form is no verb', () => {
+  // In the real graph Marie is a name and, since marier has its present, also je marie: a sentence opening with the
+  // name is no command. Here the names list makes parle a name.
+  const p = [{ name: false, any: [{ cell: 'prs.1sg', pos: 'verb' }] }];
+  const { tokens, readings } = prep('Parle a dix ans.');
+  assert.equal(matchPattern(tokens, readings, [{ any: [{ cell: 'prs.1sg', pos: 'verb' }] }], new Set(['parle'])), true, 'the token has a verb reading');
+  assert.equal(matchPattern(tokens, readings, p, new Set(['parle'])), false);
+  assert.equal(matchPattern(tokens, readings, p), true, 'with no names list, nothing is a name');
+});
+
 test('detectConstructions passes the names list to the detectors', () => {
   const cx = [{ id: 'fr:cx:x', detect: [{ name: true }, { surface: 'qui' }] }];
   const { tokens, readings } = prep('Marie qui parle');

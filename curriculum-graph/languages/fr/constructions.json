@@ -4955,6 +4955,7 @@
               "pos": "verb"
             }
           ],
+          "name": false,
           "start": "text",
           "surface": "(?!(excusez|excuse|faut|entre|ai|as|avons|avez|suis|es|sommes|etes|veux|peux|dois|voulons|voulez|pouvons|pouvez|devons|devez|sais|savons|savez)$).+"
         },
@@ -5004,7 +5005,8 @@
         "Viens-tu ici ?",
         "Est-ce que tu viens ?",
         "Ne veux-tu pas venir ?",
-        "Entre toi et moi, c'est un secret."
+        "Entre toi et moi, c'est un secret.",
+        "Marie a dix-neuf ans."
       ]
     },
     "id": "fr:cx:imperative.tu",

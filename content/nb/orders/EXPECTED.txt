@@ -1,0 +1,11 @@
+## unit1.json 1
+ACCEPTANCE Unit 1: FAIL   (json; reference: book order, no written course; cf = 1.25; c0 19.8, cw 1.25, cp 2.63, 25.0 min every 10)
+  pass  J over the first 10.1 h (to the end of Unit 1) beats the book order: 22991 vs 4212
+  pass  J over the first 50 h (judged once the plan reaches 50 h): not yet: plan ends at 10.1 h
+  pass  J over the first 100 h (judged once the plan reaches 100 h): not yet: plan ends at 10.1 h
+  FAIL  no lesson over 35 first-pass minutes: 1.4 guide 136 min
+  FAIL  negative controls fail: book order as the plan FAIL (J 3394 vs 3394); random order, seed 1 PASS, so the run cannot reject it (J 5577 vs 3461)
+  plan     22991 / 68030 / 73735   plan ÷ this: 1.00 / 1.00 / 1.00
+  book     4212 / 61677 / 70559   plan ÷ this: 5.46 / 1.10 / 1.05
+  duolingo 3086 / 61393 / 70417   plan ÷ this: 7.45 / 1.11 / 1.05
+  level    2932 / 62376 / 70908   plan ÷ this: 7.84 / 1.09 / 1.04

@@ -454,6 +454,15 @@ test('Section 7 names a Reference form by its spelling, not its ID', () => {
 const realGraph = loadGraph(join(here, '../../../curriculum-graph'), 'fr');
 const realIndex = buildFormIndex(realGraph);
 
+test('referenceNodes leaves out the homographs the Reference modules exclude: Bonnes fêtes lists the noun, not fêter', () => {
+  const listed = referenceNodes(realIndex, ['Bonnes fêtes']);
+  assert.ok(listed.has('fr:lex:feter'), 'fêtes also reads as tu fêtes');
+  const fixed = referenceNodes(realIndex, ['Bonnes fêtes'], new Set(['fr:lex:feter']));
+  assert.ok(!fixed.has('fr:lex:feter'));
+  assert.ok(!fixed.has('fr:form:feter.prs.2sg'));
+  assert.ok(fixed.has('fr:lex:fete') && fixed.has('fr:form:fete.pl'));
+});
+
 test('the Reference opens only nouns, adjectives, numbers and letters with their forms, never a verb or a grammar word', () => {
   const open = referenceOpenNodes(realIndex, ["l'été", 'vif', 'vive', 'le printemps', 'je suis', 'parler français', 'cette semaine', 'Bonnes fêtes',
     'dans', 'et', 'épeler', 'être dans le rouge', 'voir la vie en rose', 'rire', 'aujourd\'hui', 'Comment ça s\'écrit ?', 'b']);

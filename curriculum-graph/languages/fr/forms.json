@@ -20058,6 +20058,12 @@
     "surface": "plaçait"
   },
   {
+    "cell": "prs.1pl",
+    "id": "fr:form:placer.prs.1pl",
+    "of": "fr:lex:placer",
+    "surface": "plaçons"
+  },
+  {
     "cell": "prsptcp",
     "id": "fr:form:placer.prsptcp",
     "of": "fr:lex:placer",
@@ -29638,6 +29644,18 @@
     "id": "fr:form:survivre.ptcp",
     "of": "fr:lex:survivre",
     "surface": "survécu"
+  },
+  {
+    "cell": "fpl",
+    "id": "fr:form:sympa.fpl",
+    "of": "fr:lex:sympa",
+    "surface": "sympas"
+  },
+  {
+    "cell": "pl",
+    "id": "fr:form:sympa.pl",
+    "of": "fr:lex:sympa",
+    "surface": "sympas"
   },
   {
     "cell": "impf.1pl",

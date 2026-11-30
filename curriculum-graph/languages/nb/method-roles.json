@@ -1,0 +1,27 @@
+{
+  "note": "How the Norwegian patterns map to the roles of the teaching method (scripts/plan/method-score.mjs). Families are the text of a construction id before its first dot. Slots say which word classes a pattern accepts: N noun, V verb, A adjective, D adverb, P preposition, I interjection; every other part of speech is F. The verb-slot patterns are the four operators (pronoun.subject, q.verb-first, q.question-word, neg.ikke) and the four frames with a verb of their own (kan, vil, må, liker å). The noun-slot patterns are the article, the plural and the definite; v2.fronted takes the adverbs that can open a clause; adj.attributive takes adjectives; det er and dette er take nouns and adjectives and count as frames once være can head a sentence.",
+  "kernelNeededBy": 6,
+  "kernelVerbNeeds": 3,
+  "chunkFamilies": ["chunk"],
+  "guideCovered": { "prefixes": [], "levels": [], "ids": [] },
+  "wrapperFamilies": [],
+  "wrapperIds": [],
+  "operatorFamilies": ["q", "neg", "v2"],
+  "slotExact": {
+    "frame.det-er": ["N", "A"],
+    "frame.dette-er": ["N", "A"]
+  },
+  "slotFamily": {
+    "chunk": [],
+    "article": ["N"],
+    "noun": ["N"],
+    "adj": ["A"],
+    "v2": ["D"]
+  },
+  "slotDefault": ["V"],
+  "wordClass": { "noun": "N", "verb": "V", "adjective": "A", "adverb": "D", "preposition": "P", "interjection": "I" },
+  "roleExact": {},
+  "frameVerbs": {},
+  "markers": {},
+  "selfPredicating": []
+}

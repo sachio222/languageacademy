@@ -1,0 +1,637 @@
+{
+  "lesson": "nb-unit1-lesson4-guide",
+  "about": "The 101 words of the Unit 1 guide in Lesson 4 (pilots/norwegian-unit-1.md): words an English speaker recognises when they hear them, chosen by sound and meaning, not by spelling (Jake, 2026-11-29: cognates are recognised by ear, through the speaker button). Each is recorded with kind close and by sound, because the shared pair check (scripts/graph/pairs.mjs COGNATE_KINDS) has no kind sound yet; see scripts/graph/nb/shared-changes/. lesson names the guide of the order file content/nb/orders/unit1.json, which no written module has yet. hund is heard as hound, which in English names a hunting dog; its meaning is close enough for recognition, as the pilot judged. No English speaker has yet listened to the list.",
+  "words": [
+    {
+      "id": "nb:lex:film",
+      "native": "film",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:buss",
+      "native": "bus",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:taxi",
+      "native": "taxi",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:pizza",
+      "native": "pizza",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:banan",
+      "native": "banana",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:sjokolade",
+      "native": "chocolate",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:kafe",
+      "native": "café",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:restaurant",
+      "native": "restaurant",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:park",
+      "native": "park",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:bank",
+      "native": "bank",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:student",
+      "native": "student",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:telefon",
+      "native": "telephone",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:kaffe",
+      "native": "coffee",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:te",
+      "native": "tea",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:vin",
+      "native": "wine",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:salat",
+      "native": "salad",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:fisk",
+      "native": "fish",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:katt",
+      "native": "cat",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:hund",
+      "native": "hound",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:sko",
+      "native": "shoe",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:hatt",
+      "native": "hat",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:bat",
+      "native": "boat",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:sommer",
+      "native": "summer",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:vinter",
+      "native": "winter",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:dag",
+      "native": "day",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:morgen",
+      "native": "morning",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:arm",
+      "native": "arm",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:sofa",
+      "native": "sofa",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:kopp",
+      "native": "cup",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:mann",
+      "native": "man",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:melk",
+      "native": "milk",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:suppe",
+      "native": "soup",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:natt",
+      "native": "night",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:hand",
+      "native": "hand",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:kake",
+      "native": "cake",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:lampe",
+      "native": "lamp",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:bok",
+      "native": "book",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:mus",
+      "native": "mouse",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:ku",
+      "native": "cow",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:hotell",
+      "native": "hotel",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:problem",
+      "native": "problem",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:teater",
+      "native": "theatre",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:museum",
+      "native": "museum",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:land",
+      "native": "land",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:navn",
+      "native": "name",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:glass",
+      "native": "glass",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:program",
+      "native": "programme",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:brød",
+      "native": "bread",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:eple",
+      "native": "apple",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:egg",
+      "native": "egg",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:skip",
+      "native": "ship",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:kjøkken",
+      "native": "kitchen",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:god",
+      "native": "good",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:ny",
+      "native": "new",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:varm",
+      "native": "warm",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:kald",
+      "native": "cold",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:lang",
+      "native": "long",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:ung",
+      "native": "young",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:rik",
+      "native": "rich",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:fri",
+      "native": "free",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:full",
+      "native": "full",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:perfekt",
+      "native": "perfect",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:populaer",
+      "native": "popular",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:moderne",
+      "native": "modern",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:normal",
+      "native": "normal",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:interessant",
+      "native": "interesting",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:fantastisk",
+      "native": "fantastic",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:glad",
+      "native": "glad",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:grønn",
+      "native": "green",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:brun",
+      "native": "brown",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:bla",
+      "native": "blue",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:rød",
+      "native": "red",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:komme",
+      "native": "come",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:drikke",
+      "native": "drink",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:finne",
+      "native": "find",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:hjelpe",
+      "native": "help",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:svømme",
+      "native": "swim",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:synge",
+      "native": "sing",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:danse",
+      "native": "dance",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:vinne",
+      "native": "win",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:sende",
+      "native": "send",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:starte",
+      "native": "start",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:stoppe",
+      "native": "stop",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:apne",
+      "native": "open",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:se",
+      "native": "see",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:høre",
+      "native": "hear",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:like",
+      "native": "like",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:smile",
+      "native": "smile",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:bake",
+      "native": "bake",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:vaske",
+      "native": "wash",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:drømme",
+      "native": "dream",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:studere",
+      "native": "study",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:parkere",
+      "native": "park",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:trene",
+      "native": "train",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:sjekke",
+      "native": "check",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:ringe",
+      "native": "ring",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:lande",
+      "native": "land",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:koste",
+      "native": "cost",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:takke",
+      "native": "thank",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:sitte",
+      "native": "sit",
+      "kind": "close",
+      "by": "sound"
+    },
+    {
+      "id": "nb:lex:ga",
+      "native": "go",
+      "kind": "close",
+      "by": "sound"
+    }
+  ],
+  "falseFriends": [
+    {
+      "id": "nb:lex:barn",
+      "native": "barn",
+      "means": "child, children"
+    }
+  ],
+  "falseFriendsNotInGraph": [
+    {
+      "nb": "time",
+      "means": "hour"
+    },
+    {
+      "nb": "gift",
+      "means": "married"
+    },
+    {
+      "nb": "fart",
+      "means": "speed"
+    },
+    {
+      "nb": "rar",
+      "means": "strange"
+    }
+  ]
+}

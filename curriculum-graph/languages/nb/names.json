@@ -1,0 +1,13 @@
+[
+  { "id": "nb:name:ingrid", "surface": "Ingrid" },
+  { "id": "nb:name:magnus", "surface": "Magnus" },
+  { "id": "nb:name:sofie", "surface": "Sofie" },
+  { "id": "nb:name:henrik", "surface": "Henrik" },
+  { "id": "nb:name:haugen", "surface": "Haugen" },
+  { "id": "nb:name:bamse", "surface": "Bamse" },
+  { "id": "nb:name:bergen", "surface": "Bergen" },
+  { "id": "nb:name:oslo", "surface": "Oslo" },
+  { "id": "nb:name:tromso", "surface": "Tromsø" },
+  { "id": "nb:name:london", "surface": "London" },
+  { "id": "nb:name:norge", "surface": "Norge" }
+]

@@ -30,7 +30,7 @@
    "lesson": 3,
    "title": "*être*",
    "extra": false,
-   "spellings": "être, suis, es, est, sommes, êtes, sont, c'est, ici, heureux, sympa, calme",
+   "spellings": "être, suis, es, est [être], sommes, êtes, sont, c'est, ici, heureux, sympa, calme",
    "patterns": [
     "fr:cx:elision",
     "fr:cx:cest"
@@ -75,7 +75,7 @@
    "lesson": 7,
    "title": "*avoir*",
    "extra": false,
-   "spellings": "avoir, j'ai, as, a, avons, avez, ont, chien, voiture, enfant, jour",
+   "spellings": "avoir, j'ai, as, a [avoir], avons, avez, ont, chien, voiture, enfant, jour",
    "patterns": [
     "fr:cx:age.avoir-ans"
    ],
@@ -226,7 +226,7 @@
    "lesson": 8,
    "title": "Question Words",
    "extra": false,
-   "spellings": "que, quoi, qui, où, quand, comment, pourquoi, combien, quel, quelle, qu'",
+   "spellings": "que, quoi, qui, où, quand, comment, pourquoi, combien, quel, quelle, qu' [que]",
    "patterns": [
     "fr:cx:q.est-ce-que",
     "fr:cx:q.intonation",
@@ -383,7 +383,7 @@
    "lesson": 6,
    "title": "*partir*, and when you leave",
    "extra": false,
-   "spellings": "partir, pars, part, partons, partez, partent, demain, aujourd'hui, ce soir, bientôt, tard",
+   "spellings": "partir, pars, part [partir], partons, partez, partent, demain, aujourd'hui, ce soir, bientôt, tard",
    "patterns": [],
    "readingOf": null
   },
@@ -452,7 +452,7 @@
    "lesson": 13,
    "title": "Mine and yours",
    "extra": false,
-   "spellings": "mien, mienne, tien, tienne, sien, sienne, nôtre, vôtre, clés, valise, place, manteau",
+   "spellings": "mien, mienne, tien, tienne [tien], sien, sienne, nôtre, vôtre, clés, valise, place, manteau",
    "patterns": [
     "fr:cx:possessive.pronoun"
    ]
@@ -513,7 +513,7 @@
    "lesson": 4,
    "title": "*faire*",
    "extra": false,
-   "spellings": "faire, fais, fait, faisons, faites, font, courses (*faire les courses*), cuisine, sport, temps (*quel temps fait-il ?*, *de temps en temps*), matin, week-end",
+   "spellings": "faire, fais, fait [faire], faisons, faites, font, courses (*faire les courses*), cuisine, sport, temps (*quel temps fait-il ?*, *de temps en temps*), matin, week-end",
    "patterns": [
     "fr:cx:chunk.de-temps-en-temps"
    ]
@@ -535,7 +535,7 @@
    "lesson": 6,
    "title": "What you did: the past with *avoir*",
    "extra": false,
-   "spellings": "hier, dernier, dernière, rien, jamais, personne, vu, eu, été, pu, voulu, dû (*j'ai dû partir*)",
+   "spellings": "hier, dernier, dernière, rien, jamais, personne, vu, eu, été [être], pu, voulu, dû (*j'ai dû partir*)",
    "patterns": [
     "fr:cx:ptcp.er",
     "fr:cx:ptcp.ir",
@@ -557,7 +557,7 @@
    "lesson": 8,
    "title": "*revenir*, and where you have been",
    "extra": false,
-   "spellings": "revenir, reviens, revient, revenons, revenez, reviennent, semaine, prochain, prochaine, retour (*de retour*), partout (*quelque part*), nulle (*nulle part*)",
+   "spellings": "revenir, reviens, revient, revenons, revenez, reviennent, semaine, prochain, prochaine, retour (*de retour*), partout (*quelque part*), nulle part",
    "patterns": [
     "fr:cx:chunk.quelque-part",
     "fr:cx:chunk.nulle-part"
@@ -603,7 +603,7 @@
    "lesson": 2,
    "title": "*boire*",
    "extra": false,
-   "spellings": "boire, bois, boit, buvons, buvez, boivent, vin, bière, bouteille, tasse, santé (*Santé !*), soif",
+   "spellings": "boire, bois [boire], boit, buvons, buvez, boivent, vin, bière, bouteille, tasse, santé (*Santé !*), soif",
    "patterns": []
   },
   {
@@ -901,7 +901,7 @@
    "lesson": 5,
    "title": "What you think: *penser que*, *donc*, *en fait*",
    "extra": false,
-   "spellings": "sembler (*il me semble que*), pensée, pensées, donc (*je pense, donc je suis*), en fait, bah, presque, seulement, ainsi (*et ainsi de suite*), certain, certains",
+   "spellings": "sembler (*il me semble que*), pensée, pensées, donc (*je pense, donc je suis*), en fait, fait (*c'est un fait*), bah, presque, seulement, ainsi (*et ainsi de suite*), certain, certains",
    "patterns": [
     "fr:cx:chunk.en-fait",
     "fr:cx:chunk.bien-sur"
@@ -997,7 +997,7 @@
    "lesson": 3,
    "title": "What you did this morning: *je suis allée*, *je me suis réveillée*",
    "extra": false,
-   "spellings": "venu (*je suis venu*), devenir, devenu, naître, né (*je suis né à Lille*), née, mourir, mort (*il est mort en 1885*)",
+   "spellings": "venu (*je suis venu*), devenir, devenu, naître, né (*je suis né à Lille*), née, mourir, mort [mourir] (*il est mort en 1885*)",
    "patterns": [
     "fr:cx:passe-compose.etre",
     "fr:cx:passe-compose.reflexive",
@@ -1155,7 +1155,7 @@
    "lesson": 3,
    "title": "*sortir*: *je sors ce soir*",
    "extra": false,
-   "spellings": "sortir, sors (*je sors ce soir*), sort (*elle sort du travail*), sortons, sortez, sortent, sortie (*la sortie*)",
+   "spellings": "sortir, sors (*je sors ce soir*), sort [sortir] (*elle sort du travail*), sortons, sortez, sortent, sortie (*la sortie*)",
    "patterns": []
   },
   {
@@ -1163,7 +1163,7 @@
    "lesson": 4,
    "title": "Going out and going back: *je suis sortie*, *elle est venue*",
    "extra": false,
-   "spellings": "tomber, retourner, venue (*elle est venue*), venus, venues, après-midi, bagage (*mes bagages*)",
+   "spellings": "tomber, retourner, venue [venir] (*elle est venue*), venus, venues, après-midi, bagage (*mes bagages*)",
    "patterns": []
   },
   {
@@ -1463,7 +1463,7 @@
    "lesson": 4,
    "title": "*offrir*: *je lui offre*",
    "extra": false,
-   "spellings": "offrir, offre (*je lui offre*), offres, offrons, offrez, offrent, offert (*il m'a offert*)",
+   "spellings": "offrir, offre [offrir] (*je lui offre*), offres, offrons, offrez, offrent, offert (*il m'a offert*)",
    "patterns": []
   },
   {
@@ -1520,7 +1520,7 @@
    "lesson": 10,
    "title": "Asking the way: *tout droit jusqu'au feu*",
    "extra": false,
-   "spellings": "ouest, droit (*tout droit*), jusqu' (*jusqu'à*), feu (*au feu rouge*), plan, lieu, mademoiselle",
+   "spellings": "ouest, est (*à l'est*), droit (*tout droit*), jusqu' (*jusqu'à*), feu (*au feu rouge*), plan, lieu, mademoiselle",
    "patterns": []
   },
   {
@@ -1643,7 +1643,7 @@
    "lesson": 8,
    "title": "Weather: *il pleut*, *il neige*",
    "extra": false,
-   "spellings": "pleuvoir, pleut, plu (*il a plu*), pleuvait, pleuve (*avant qu'il pleuve*), neiger, pluie, météo, goutte, rayon (*un rayon de soleil*), abri (*à l'abri*)",
+   "spellings": "pleuvoir, pleut, plu [pleuvoir] (*il a plu*), pleuvait, pleuve (*avant qu'il pleuve*), neiger, pluie, météo, goutte, rayon (*un rayon de soleil*), abri (*à l'abri*)",
    "patterns": []
   },
   {
@@ -1659,7 +1659,7 @@
    "lesson": 10,
    "title": "*courir*",
    "extra": false,
-   "spellings": "courir, cours (*je cours*), court (*il court*), courons, courez, courent, couru, courait, vitesse (*à toute vitesse*), seconde (*une seconde !*), avance (*en avance*), chauffeur",
+   "spellings": "courir, cours [courir] (*je cours*), court [courir] (*il court*), courons, courez, courent, couru, courait, vitesse (*à toute vitesse*), seconde (*une seconde !*), avance (*en avance*), chauffeur",
    "patterns": []
   },
   {

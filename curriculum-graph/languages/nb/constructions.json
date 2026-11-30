@@ -1,0 +1,167 @@
+[
+  {
+    "id": "nb:cx:pronoun.subject",
+    "label": "A subject pronoun before the verb (jeg er, vi har)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 2, \"Personal pronouns\")",
+    "needs": [],
+    "detect": [{ "pos": "pronoun" }, { "pos": "verb" }],
+    "examples": { "match": ["Jeg er fra Bergen.", "Vi har et hus og en bil."], "noMatch": ["Takk, Magnus!"] }
+  },
+  {
+    "id": "nb:cx:q.verb-first",
+    "label": "A yes/no question puts the verb first (Er du her? Har du tid?)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 1, \"Questions\")",
+    "needs": ["nb:cx:pronoun.subject"],
+    "detect": [{ "pos": "verb", "start": true }, { "pos": "pronoun" }],
+    "examples": { "match": ["Er du fra Norge?", "Har du tid?", "Kommer dere?"], "noMatch": ["Du er fra Norge.", "Hvor kommer du fra?"] }
+  },
+  {
+    "id": "nb:cx:frame.det-er",
+    "label": "det er with a noun or an adjective: that is, it is (det er ei hytte, det er perfekt)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Det as subject\")",
+    "needs": [],
+    "detect": [{ "headword": "nb:lex:det" }, { "headword": "nb:lex:vaere" }, { "any": [{ "pos": "noun" }, { "pos": "adjective" }], "skip": 2 }],
+    "examples": { "match": ["Det er en fjord.", "Det er ikke et hus, det er ei hytte.", "Det er perfekt!"], "noMatch": ["Jeg er her.", "Dette er hytta."] }
+  },
+  {
+    "id": "nb:cx:article.indefinite",
+    "label": "en, ei or et before a noun, by the noun's gender (en bil, ei hytte, et hus)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 2, \"Nouns: singular indefinite\")",
+    "needs": [],
+    "detect": [{ "any": [{ "headword": "nb:lex:en" }, { "headword": "nb:lex:ei" }, { "headword": "nb:lex:et" }] }, { "pos": "noun", "skip": 1 }],
+    "examples": { "match": ["Det er en bil.", "Det er ei hytte.", "Vi har et hus."], "noMatch": ["Hytta er her."] }
+  },
+  {
+    "id": "nb:cx:neg.ikke",
+    "label": "ikke after the verb: not (det er ikke, jeg kan ikke komme)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 2, \"Negation: ikke\")",
+    "needs": ["nb:cx:pronoun.subject"],
+    "detect": [{ "pos": "verb" }, { "headword": "nb:lex:ikke", "skip": 2 }],
+    "examples": { "match": ["Det er ikke et hus.", "Jeg kan ikke komme i dag."], "noMatch": ["Det er et hus."] }
+  },
+  {
+    "id": "nb:cx:q.question-word",
+    "label": "A question word first, then the verb (Hvor kommer du fra? Hva drikker du?)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 1, \"Questions\")",
+    "needs": ["nb:cx:pronoun.subject"],
+    "detect": [{ "start": true, "any": [{ "headword": "nb:lex:hva" }, { "headword": "nb:lex:hvor" }, { "headword": "nb:lex:hvem" }, { "headword": "nb:lex:nar" }, { "headword": "nb:lex:hvordan" }] }, { "pos": "verb" }],
+    "examples": { "match": ["Hvor kommer du fra?", "Hva drikker du?", "Når kommer du?"], "noMatch": ["Du kommer fra Bergen."] }
+  },
+  {
+    "id": "nb:cx:chunk.ha-det",
+    "label": "Ha det (bra)! Bye! and jeg har det bra, I'm fine (a fixed phrase)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": [],
+    "detect": [{ "headword": "nb:lex:ha" }, { "headword": "nb:lex:det" }, { "headword": "nb:lex:bra", "optional": true }],
+    "examples": { "match": ["Ha det bra!", "Jeg har det bra, takk."], "noMatch": ["Har du tid?"] }
+  },
+  {
+    "id": "nb:cx:noun.plural",
+    "label": "A noun in the plural: -er, and no ending on a short et noun (biler, jenter, hus)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Nouns: inflection\")",
+    "needs": ["nb:cx:article.indefinite"],
+    "detect": [{ "pos": "noun", "cell": "pl" }],
+    "examples": { "match": ["Vi har mange venner.", "Liker du hunder?"], "noMatch": ["Det er en bil."] }
+  },
+  {
+    "id": "nb:cx:frame.kan-infinitive",
+    "label": "kan with another verb in its plain form: can (vi kan gå på tur)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Auxiliary verbs\")",
+    "needs": ["nb:cx:pronoun.subject"],
+    "detect": [{ "headword": "nb:lex:kunne", "cell": "prs" }, { "pos": "verb", "via": "lemma", "skip": 2 }],
+    "examples": { "match": ["Vi kan gå på tur i morgen.", "Jeg kan ikke komme i dag."], "noMatch": ["Ja, jeg kan!"] }
+  },
+  {
+    "id": "nb:cx:frame.vil-infinitive",
+    "label": "vil with another verb in its plain form: want to (vil du ha kaffe?)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Auxiliary verbs\")",
+    "needs": ["nb:cx:pronoun.subject"],
+    "detect": [{ "headword": "nb:lex:ville", "cell": "prs" }, { "pos": "verb", "via": "lemma", "skip": 2 }],
+    "examples": { "match": ["Vil du ha kaffe?", "Jeg vil gjerne se en fjord."], "noMatch": ["Vi kan gå på tur."] }
+  },
+  {
+    "id": "nb:cx:chunk.i-dag",
+    "label": "i dag, i morgen, i kveld: today, tomorrow, this evening (fixed phrases)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": [],
+    "detect": [{ "headword": "nb:lex:i" }, { "any": [{ "headword": "nb:lex:dag" }, { "headword": "nb:lex:morgen" }, { "headword": "nb:lex:kveld" }] }],
+    "examples": { "match": ["Jeg kan ikke komme i dag.", "Kan vi se en film i kveld?"], "noMatch": ["Jeg bor i Bergen."] }
+  },
+  {
+    "id": "nb:cx:noun.definite",
+    "label": "A noun with its definite ending: -en, -a, -et (bilen, hytta, huset)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Nouns: inflection\")",
+    "needs": ["nb:cx:article.indefinite"],
+    "detect": [{ "pos": "noun", "cell": "def.sg" }],
+    "examples": { "match": ["Hytta er ved fjorden.", "Kaffen er god!"], "noMatch": ["Det er ei hytte."] }
+  },
+  {
+    "id": "nb:cx:frame.dette-er",
+    "label": "dette er with a noun or an adjective: this is (dette er hytta)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": [],
+    "detect": [{ "headword": "nb:lex:dette" }, { "headword": "nb:lex:vaere" }, { "any": [{ "pos": "noun" }, { "pos": "adjective" }], "skip": 2 }],
+    "examples": { "match": ["Dette er hytta.", "Dette er et fint hus."], "noMatch": ["Det er hytta."] }
+  },
+  {
+    "id": "nb:cx:frame.like-a-infinitive",
+    "label": "liker å with another verb in its plain form: like doing (jeg liker å lese)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": ["nb:cx:pronoun.subject", "nb:lex:a"],
+    "detect": [{ "headword": "nb:lex:like" }, { "headword": "nb:lex:a", "skip": 1 }, { "pos": "verb", "via": "lemma" }],
+    "examples": { "match": ["Jeg liker å lese.", "Hun liker også å svømme."], "noMatch": ["Jeg liker kaffe."] }
+  },
+  {
+    "id": "nb:cx:frame.ma-infinitive",
+    "label": "må with another verb in its plain form: must, have to (må du jobbe i dag?)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Auxiliary verbs\")",
+    "needs": ["nb:cx:pronoun.subject"],
+    "detect": [{ "headword": "nb:lex:matte", "cell": "prs" }, { "pos": "verb", "via": "lemma", "skip": 2 }],
+    "examples": { "match": ["Må du jobbe i dag?", "Først må vi gå på tur sammen."], "noMatch": ["Nå må jeg hjem."] }
+  },
+  {
+    "id": "nb:cx:v2.fronted",
+    "label": "A time or place word first moves the verb before the subject: the verb comes second (i dag er vi på hytta)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 1, \"Word order\"; chapter 2, \"Main clauses: word order\")",
+    "needs": ["nb:cx:pronoun.subject"],
+    "detect": [
+      [{ "pos": "adverb", "start": true }, { "pos": "verb" }, { "pos": "pronoun" }],
+      [{ "headword": "nb:lex:i", "start": true }, { "pos": "noun" }, { "pos": "verb" }, { "pos": "pronoun" }]
+    ],
+    "examples": { "match": ["I dag er vi på hytta.", "Nå må jeg hjem.", "Først spiser vi middag."], "noMatch": ["Vi er på hytta i dag."] }
+  },
+  {
+    "id": "nb:cx:adj.attributive",
+    "label": "An adjective between the article and the noun, agreeing with its gender (en fin by, ei stor hytte, et stort hus)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 5, \"Adjectives\")",
+    "needs": ["nb:cx:article.indefinite"],
+    "detect": [{ "any": [{ "headword": "nb:lex:en" }, { "headword": "nb:lex:ei" }, { "headword": "nb:lex:et" }] }, { "pos": "adjective" }, { "pos": "noun" }],
+    "examples": { "match": ["Det er ei stor hytte.", "Dette er et fint hus."], "noMatch": ["Hytta er fin."] }
+  },
+  {
+    "id": "nb:cx:chunk.hvor-mange",
+    "label": "hvor mange: how many (a fixed phrase)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": [],
+    "detect": [{ "headword": "nb:lex:hvor" }, { "headword": "nb:lex:mange" }],
+    "examples": { "match": ["Hvor mange er dere?", "Hvor mange barn har du?"], "noMatch": ["Vi har mange venner."] }
+  }
+]

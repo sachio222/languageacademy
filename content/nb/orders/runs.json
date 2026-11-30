@@ -1,0 +1,10 @@
+{
+  "schema": "la-runs@1",
+  "about": "The Norwegian runs verify repeats: [order file, unit N], each run from this folder.",
+  "runs": [
+    [
+      "unit1.json",
+      1
+    ]
+  ]
+}

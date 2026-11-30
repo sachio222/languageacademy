@@ -57,3 +57,30 @@ test('a spellings cell splits on commas outside brackets, and drops notes and as
   assert.deepEqual(R.spellings('blip (*a note, with a comma*), *blop*, ka tu'), ['blip', 'blop', 'ka tu']);
   assert.deepEqual(R.spellings(['blip', 'blop']), ['blip', 'blop']);
 });
+
+// A homograph: blipi is a form of blip and of blop, and reads as blip, the first headword the forms file lists it under.
+// An order file may name the headword its lesson teaches: `blipi [blop]`.
+test('a spelling that names its headword in square brackets reads as that headword alone', () => {
+  assert.deepEqual(R.read('blipi [blop]'), { ids: ['zz:lex:blop'], isForm: true, unread: [] });
+  assert.deepEqual(R.read('blipi [blip]'), { ids: ['zz:lex:blip'], isForm: true, unread: [] });
+  assert.deepEqual(R.word('blipi [blop]'), { ids: ['zz:lex:blop'], isForm: true });
+  assert.deepEqual(R.read('blip [blip]'), { ids: ['zz:lex:blip'], isForm: false, unread: [] }, 'the lemma itself is no form');
+  assert.deepEqual(R.read('kalo [kala]'), { ids: ['zz:lex:kala'], isForm: true, unread: [] }, 'a form the paradigms generate');
+  assert.deepEqual(R.read('blipi [zz:lex:blop]'), { ids: ['zz:lex:blop'], isForm: true, unread: [] }, 'a whole headword id names it too');
+});
+
+test('a named headword is read even where the graph leaves that form out; a name with no headword is not read', () => {
+  // A graph may leave a homograph's form out on purpose (French lists no je suis for suivre, so that every table with
+  // je suis does not credit suivre); the order's name is what says the lesson teaches it.
+  assert.deepEqual(R.read('blipi [kala]'), { ids: ['zz:lex:kala'], isForm: true, unread: [] });
+  assert.equal(R.read('blipi [zork]'), null);
+});
+
+test('naming a headword changes nothing else: the spelling splits, strips and keys as its bare text', () => {
+  assert.equal(R.word('blipi')?.ids[0], 'zz:lex:blip', 'the bare spelling still reads as before');
+  assert.deepEqual(R.spellings('blipi [blop], blop (*a note*)'), ['blipi [blop]', 'blop']);
+  assert.equal(R.bare('blipi [blop]'), 'blipi');
+  assert.equal(R.bare('ka tu'), 'ka tu');
+  assert.equal(R.key('Blipi [blop]'), 'blipi');
+  assert.deepEqual(R.word(R.strip('Mi blipi [blop]')), { ids: ['zz:lex:blop'], isForm: true });
+});
