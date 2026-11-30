@@ -9,5 +9,10 @@
   { "id": "nb:name:oslo", "surface": "Oslo" },
   { "id": "nb:name:tromso", "surface": "Tromsø" },
   { "id": "nb:name:london", "surface": "London" },
-  { "id": "nb:name:norge", "surface": "Norge" }
+  { "id": "nb:name:norge", "surface": "Norge" },
+  { "id": "nb:name:kari", "surface": "Kari" },
+  { "id": "nb:name:tor", "surface": "Tor" },
+  { "id": "nb:name:sigrid", "surface": "Sigrid" },
+  { "id": "nb:name:nora", "surface": "Nora" },
+  { "id": "nb:name:olav", "surface": "Olav" }
 ]

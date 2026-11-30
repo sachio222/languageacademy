@@ -1,6 +1,48 @@
 [
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:aldri",
+    "lemma": "aldri",
+    "paradigms": [],
+    "pos": "adverb",
+    "senses": [
+      {
+        "gloss": "never"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:alle",
+    "lemma": "alle",
+    "paradigms": [],
+    "pos": "determiner",
+    "senses": [
+      {
+        "gloss": "all, everyone"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:alltid",
+    "lemma": "alltid",
+    "paradigms": [],
+    "pos": "adverb",
+    "senses": [
+      {
+        "gloss": "always"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "gender": "m",
@@ -86,6 +128,23 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:besøke",
+    "lemma": "besøke",
+    "paradigms": [
+      "nb:cx:verb.present",
+      "nb:cx:verb.past.te"
+    ],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to visit"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "gender": "m",
@@ -98,6 +157,22 @@
     "senses": [
       {
         "gloss": "car"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:bli",
+    "lemma": "bli",
+    "paradigms": [
+      "nb:cx:verb.present"
+    ],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to become; to stay"
       }
     ]
   },
@@ -165,6 +240,23 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:bror",
+    "lemma": "bror",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "brother"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:brun",
@@ -177,6 +269,23 @@
     "senses": [
       {
         "gloss": "brown"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:brunost",
+    "lemma": "brunost",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "brown cheese (whey cheese)"
       }
     ]
   },
@@ -284,6 +393,23 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "f",
+    "id": "nb:lex:datter",
+    "lemma": "datter",
+    "paradigms": [
+      "nb:cx:noun.f"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "daughter"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:de",
@@ -293,6 +419,50 @@
     "senses": [
       {
         "gloss": "they"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:deg",
+    "lemma": "deg",
+    "paradigms": [],
+    "pos": "pronoun",
+    "senses": [
+      {
+        "gloss": "you (one person, as object)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:deilig",
+    "lemma": "deilig",
+    "paradigms": [
+      "nb:cx:adj.plural-e"
+    ],
+    "pos": "adjective",
+    "senses": [
+      {
+        "gloss": "lovely, delicious"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:dem",
+    "lemma": "dem",
+    "paradigms": [],
+    "pos": "pronoun",
+    "senses": [
+      {
+        "gloss": "them"
       }
     ]
   },
@@ -340,6 +510,20 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:deres",
+    "lemma": "deres",
+    "paradigms": [],
+    "pos": "determiner",
+    "senses": [
+      {
+        "gloss": "their; your (more than one)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:det",
@@ -363,6 +547,62 @@
     "senses": [
       {
         "gloss": "this"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:di",
+    "lemma": "di",
+    "paradigms": [],
+    "pos": "determiner",
+    "senses": [
+      {
+        "gloss": "your (with an ei noun)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:din",
+    "lemma": "din",
+    "paradigms": [],
+    "pos": "determiner",
+    "senses": [
+      {
+        "gloss": "your (with an en noun)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:dine",
+    "lemma": "dine",
+    "paradigms": [],
+    "pos": "determiner",
+    "senses": [
+      {
+        "gloss": "your (with a plural)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:ditt",
+    "lemma": "ditt",
+    "paradigms": [],
+    "pos": "determiner",
+    "senses": [
+      {
+        "gloss": "your (with an et noun)"
       }
     ]
   },
@@ -446,6 +686,20 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:eller",
+    "lemma": "eller",
+    "paradigms": [],
+    "pos": "conjunction",
+    "senses": [
+      {
+        "gloss": "or"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:en",
@@ -506,6 +760,23 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:familie",
+    "lemma": "familie",
+    "paradigms": [
+      "nb:cx:noun.m-e"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "family"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:fantastisk",
@@ -517,6 +788,23 @@
     "senses": [
       {
         "gloss": "fantastic"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:far",
+    "lemma": "far",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "father"
       }
     ]
   },
@@ -634,6 +922,85 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "n",
+    "id": "nb:lex:fly",
+    "lemma": "fly",
+    "paradigms": [
+      "nb:cx:noun.n-short"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "plane"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:flyplass",
+    "lemma": "flyplass",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "airport"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:for",
+    "lemma": "for",
+    "paradigms": [],
+    "pos": "preposition",
+    "senses": [
+      {
+        "gloss": "for (takk for: thanks for)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:fordi",
+    "lemma": "fordi",
+    "paradigms": [],
+    "pos": "conjunction",
+    "senses": [
+      {
+        "gloss": "because"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:forelder",
+    "lemma": "forelder",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "parent (mostly in the plural, foreldre)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:fra",
@@ -648,6 +1015,23 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:fredag",
+    "lemma": "fredag",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "Friday"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:fri",
@@ -657,6 +1041,23 @@
     "senses": [
       {
         "gloss": "free"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:frokost",
+    "lemma": "frokost",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "breakfast"
       }
     ]
   },
@@ -693,6 +1094,23 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:gammel",
+    "lemma": "gammel",
+    "paradigms": [
+      "nb:cx:adj.neuter-t",
+      "nb:cx:adj.plural-e"
+    ],
+    "pos": "adjective",
+    "senses": [
+      {
+        "gloss": "old"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:gjerne",
@@ -702,6 +1120,20 @@
     "senses": [
       {
         "gloss": "gladly; with vil: would like"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:gjøre",
+    "lemma": "gjøre",
+    "paradigms": [],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to do"
       }
     ]
   },
@@ -824,6 +1256,20 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:ham",
+    "lemma": "ham",
+    "paradigms": [],
+    "pos": "pronoun",
+    "senses": [
+      {
+        "gloss": "him"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:han",
@@ -833,6 +1279,20 @@
     "senses": [
       {
         "gloss": "he"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:hans",
+    "lemma": "hans",
+    "paradigms": [],
+    "pos": "determiner",
+    "senses": [
+      {
+        "gloss": "his"
       }
     ]
   },
@@ -869,6 +1329,68 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "f",
+    "id": "nb:lex:helg",
+    "lemma": "helg",
+    "paradigms": [
+      "nb:cx:noun.f"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "weekend"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:henne",
+    "lemma": "henne",
+    "paradigms": [],
+    "pos": "pronoun",
+    "senses": [
+      {
+        "gloss": "her"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:hennes",
+    "lemma": "hennes",
+    "paradigms": [],
+    "pos": "determiner",
+    "senses": [
+      {
+        "gloss": "her (owner)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:hente",
+    "lemma": "hente",
+    "paradigms": [
+      "nb:cx:verb.present",
+      "nb:cx:verb.past.et"
+    ],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to fetch, to pick up"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:her",
@@ -878,6 +1400,39 @@
     "senses": [
       {
         "gloss": "here"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:hete",
+    "lemma": "hete",
+    "paradigms": [
+      "nb:cx:verb.present"
+    ],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to be called"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:himmel",
+    "lemma": "himmel",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "sky"
       }
     ]
   },
@@ -908,6 +1463,34 @@
     "senses": [
       {
         "gloss": "home (towards home)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:hjemme",
+    "lemma": "hjemme",
+    "paradigms": [],
+    "pos": "adverb",
+    "senses": [
+      {
+        "gloss": "at home"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:hos",
+    "lemma": "hos",
+    "paradigms": [],
+    "pos": "preposition",
+    "senses": [
+      {
+        "gloss": "at someone's place (hos Magnus)"
       }
     ]
   },
@@ -1006,6 +1589,20 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:hver",
+    "lemma": "hver",
+    "paradigms": [],
+    "pos": "determiner",
+    "senses": [
+      {
+        "gloss": "every, each"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:hvor",
@@ -1029,6 +1626,36 @@
     "senses": [
       {
         "gloss": "how"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:hvorfor",
+    "lemma": "hvorfor",
+    "paradigms": [],
+    "pos": "interrogative",
+    "senses": [
+      {
+        "gloss": "why"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:hyggelig",
+    "lemma": "hyggelig",
+    "paradigms": [
+      "nb:cx:adj.plural-e"
+    ],
+    "pos": "adjective",
+    "senses": [
+      {
+        "gloss": "nice, pleasant, kind"
       }
     ]
   },
@@ -1099,6 +1726,20 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:igjen",
+    "lemma": "igjen",
+    "paradigms": [],
+    "pos": "adverb",
+    "senses": [
+      {
+        "gloss": "again"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:ikke",
@@ -1108,6 +1749,34 @@
     "senses": [
       {
         "gloss": "not"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:ingenting",
+    "lemma": "ingenting",
+    "paradigms": [],
+    "pos": "pronoun",
+    "senses": [
+      {
+        "gloss": "nothing"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:inne",
+    "lemma": "inne",
+    "paradigms": [],
+    "pos": "adverb",
+    "senses": [
+      {
+        "gloss": "in, inside"
       }
     ]
   },
@@ -1259,6 +1928,20 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:kanskje",
+    "lemma": "kanskje",
+    "paradigms": [],
+    "pos": "adverb",
+    "senses": [
+      {
+        "gloss": "maybe"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "gender": "m",
@@ -1293,6 +1976,23 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:kjøre",
+    "lemma": "kjøre",
+    "paradigms": [
+      "nb:cx:verb.present",
+      "nb:cx:verb.past.te"
+    ],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to drive"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:komme",
@@ -1321,6 +2021,22 @@
     "senses": [
       {
         "gloss": "cup"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:koselig",
+    "lemma": "koselig",
+    "paradigms": [
+      "nb:cx:adj.plural-e"
+    ],
+    "pos": "adjective",
+    "senses": [
+      {
+        "gloss": "cosy, nice"
       }
     ]
   },
@@ -1386,6 +2102,40 @@
     "senses": [
       {
         "gloss": "evening"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:lage",
+    "lemma": "lage",
+    "paradigms": [
+      "nb:cx:verb.present",
+      "nb:cx:verb.past.et"
+    ],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to make; lage mat: to cook"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:laks",
+    "lemma": "laks",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "salmon"
       }
     ]
   },
@@ -1459,6 +2209,20 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:lenge",
+    "lemma": "lenge",
+    "paradigms": [],
+    "pos": "adverb",
+    "senses": [
+      {
+        "gloss": "long, for a long time"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:lese",
@@ -1493,6 +2257,23 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:liten",
+    "lemma": "liten",
+    "paradigms": [
+      "nb:cx:adj.neuter-t",
+      "nb:cx:adj.plural-e"
+    ],
+    "pos": "adjective",
+    "senses": [
+      {
+        "gloss": "small, little"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:litt",
@@ -1502,6 +2283,57 @@
     "senses": [
       {
         "gloss": "a little"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:lyst",
+    "lemma": "lyst",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "wish, desire (ha lyst til: feel like, want to)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:lørdag",
+    "lemma": "lørdag",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "Saturday"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:mandag",
+    "lemma": "mandag",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "Monday"
       }
     ]
   },
@@ -1538,6 +2370,51 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:mat",
+    "lemma": "mat",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "food"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:med",
+    "lemma": "med",
+    "paradigms": [],
+    "pos": "preposition",
+    "senses": [
+      {
+        "gloss": "with; by (med fly, by plane)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:meg",
+    "lemma": "meg",
+    "paradigms": [],
+    "pos": "pronoun",
+    "senses": [
+      {
+        "gloss": "me"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "gender": "f",
@@ -1569,6 +2446,20 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:mi",
+    "lemma": "mi",
+    "paradigms": [],
+    "pos": "determiner",
+    "senses": [
+      {
+        "gloss": "my (with an ei noun)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "gender": "m",
@@ -1586,6 +2477,48 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:min",
+    "lemma": "min",
+    "paradigms": [],
+    "pos": "determiner",
+    "senses": [
+      {
+        "gloss": "my (with an en noun)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:mine",
+    "lemma": "mine",
+    "paradigms": [],
+    "pos": "determiner",
+    "senses": [
+      {
+        "gloss": "my (with a plural)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:mitt",
+    "lemma": "mitt",
+    "paradigms": [],
+    "pos": "determiner",
+    "senses": [
+      {
+        "gloss": "my (with an et noun)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:moderne",
@@ -1595,6 +2528,23 @@
     "senses": [
       {
         "gloss": "modern"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "f",
+    "id": "nb:lex:mor",
+    "lemma": "mor",
+    "paradigms": [
+      "nb:cx:noun.f"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "mother"
       }
     ]
   },
@@ -1651,6 +2601,20 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:mye",
+    "lemma": "mye",
+    "paradigms": [],
+    "pos": "adverb",
+    "senses": [
+      {
+        "gloss": "much, a lot"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:måtte",
@@ -1660,6 +2624,57 @@
     "senses": [
       {
         "gloss": "must, to have to"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:mørk",
+    "lemma": "mørk",
+    "paradigms": [
+      "nb:cx:adj.neuter-t",
+      "nb:cx:adj.plural-e"
+    ],
+    "pos": "adjective",
+    "senses": [
+      {
+        "gloss": "dark"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "f",
+    "id": "nb:lex:mørketid",
+    "lemma": "mørketid",
+    "paradigms": [
+      "nb:cx:noun.f"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "polar night, the dark season"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:møte",
+    "lemma": "møte",
+    "paradigms": [
+      "nb:cx:verb.present",
+      "nb:cx:verb.past.te"
+    ],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to meet"
       }
     ]
   },
@@ -1713,6 +2728,20 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:neste",
+    "lemma": "neste",
+    "paradigms": [],
+    "pos": "adjective",
+    "senses": [
+      {
+        "gloss": "next"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:ni",
@@ -1727,6 +2756,20 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:noe",
+    "lemma": "noe",
+    "paradigms": [],
+    "pos": "pronoun",
+    "senses": [
+      {
+        "gloss": "something, anything"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:noen",
@@ -1736,6 +2779,37 @@
     "senses": [
       {
         "gloss": "some, any; someone"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:nord",
+    "lemma": "nord",
+    "paradigms": [],
+    "pos": "adverb",
+    "senses": [
+      {
+        "gloss": "north, in the north"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "n",
+    "id": "nb:lex:nordlys",
+    "lemma": "nordlys",
+    "paradigms": [
+      "nb:cx:noun.n"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "northern lights"
       }
     ]
   },
@@ -1815,6 +2889,20 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:ofte",
+    "lemma": "ofte",
+    "paradigms": [],
+    "pos": "adverb",
+    "senses": [
+      {
+        "gloss": "often"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:og",
@@ -1838,6 +2926,54 @@
     "senses": [
       {
         "gloss": "also, too"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:onsdag",
+    "lemma": "onsdag",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "Wednesday"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:oss",
+    "lemma": "oss",
+    "paradigms": [],
+    "pos": "pronoun",
+    "senses": [
+      {
+        "gloss": "us"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:ost",
+    "lemma": "ost",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "cheese"
       }
     ]
   },
@@ -1910,6 +3046,22 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:pleie",
+    "lemma": "pleie",
+    "paradigms": [
+      "nb:cx:verb.present"
+    ],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to usually do (pleier å); to look after"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:populær",
@@ -1970,6 +3122,23 @@
     "senses": [
       {
         "gloss": "on, at (på hytta, at the cabin; gå på tur, go for a walk)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:reise",
+    "lemma": "reise",
+    "paradigms": [
+      "nb:cx:verb.present",
+      "nb:cx:verb.past.te"
+    ],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to travel"
       }
     ]
   },
@@ -2236,6 +3405,37 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:skulle",
+    "lemma": "skulle",
+    "paradigms": [],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "shall, will, be going to; with a place: be off to"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:sky",
+    "lemma": "sky",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "cloud"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:skål",
@@ -2298,6 +3498,23 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:snø",
+    "lemma": "snø",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "snow"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "gender": "m",
@@ -2310,6 +3527,23 @@
     "senses": [
       {
         "gloss": "sofa"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "f",
+    "id": "nb:lex:sol",
+    "lemma": "sol",
+    "paradigms": [
+      "nb:cx:noun.f"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "sun"
       }
     ]
   },
@@ -2361,6 +3595,23 @@
     "senses": [
       {
         "gloss": "to start"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:stjerne",
+    "lemma": "stjerne",
+    "paradigms": [
+      "nb:cx:noun.m-e"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "star"
       }
     ]
   },
@@ -2434,6 +3685,23 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:sulten",
+    "lemma": "sulten",
+    "paradigms": [
+      "nb:cx:adj.neuter-t",
+      "nb:cx:adj.plural-e"
+    ],
+    "pos": "adjective",
+    "senses": [
+      {
+        "gloss": "hungry"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "gender": "f",
@@ -2493,6 +3761,73 @@
     "senses": [
       {
         "gloss": "then; so"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:søndag",
+    "lemma": "søndag",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "Sunday"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:sønn",
+    "lemma": "sønn",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "son"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "f",
+    "id": "nb:lex:søster",
+    "lemma": "søster",
+    "paradigms": [
+      "nb:cx:noun.f"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "sister"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:ta",
+    "lemma": "ta",
+    "paradigms": [
+      "nb:cx:verb.present"
+    ],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to take"
       }
     ]
   },
@@ -2642,6 +3977,23 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:tirsdag",
+    "lemma": "tirsdag",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "Tuesday"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:to",
@@ -2651,6 +4003,40 @@
     "senses": [
       {
         "gloss": "two"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "n",
+    "id": "nb:lex:tog",
+    "lemma": "tog",
+    "paradigms": [
+      "nb:cx:noun.n-short"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "train"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:torsdag",
+    "lemma": "torsdag",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "Thursday"
       }
     ]
   },
@@ -2721,6 +4107,23 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "f",
+    "id": "nb:lex:uke",
+    "lemma": "uke",
+    "paradigms": [
+      "nb:cx:noun.f-e"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "week"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:ung",
@@ -2733,6 +4136,54 @@
     "senses": [
       {
         "gloss": "young"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:ute",
+    "lemma": "ute",
+    "paradigms": [],
+    "pos": "adverb",
+    "senses": [
+      {
+        "gloss": "out, outside"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "m",
+    "id": "nb:lex:vaffel",
+    "lemma": "vaffel",
+    "paradigms": [
+      "nb:cx:noun.m"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "waffle"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "gender": "n",
+    "id": "nb:lex:vann",
+    "lemma": "vann",
+    "paradigms": [
+      "nb:cx:noun.n-short"
+    ],
+    "pos": "noun",
+    "senses": [
+      {
+        "gloss": "water"
       }
     ]
   },
@@ -2831,6 +4282,23 @@
   },
   {
     "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:vente",
+    "lemma": "vente",
+    "paradigms": [
+      "nb:cx:verb.present",
+      "nb:cx:verb.past.et"
+    ],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to wait"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
     "cefrSource": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)",
     "dictionaryId": null,
     "id": "nb:lex:vi",
@@ -2921,6 +4389,62 @@
     "senses": [
       {
         "gloss": "winter"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:vite",
+    "lemma": "vite",
+    "paradigms": [],
+    "pos": "verb",
+    "senses": [
+      {
+        "gloss": "to know (a fact)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:vår",
+    "lemma": "vår",
+    "paradigms": [],
+    "pos": "determiner",
+    "senses": [
+      {
+        "gloss": "our (with an en or ei noun)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:våre",
+    "lemma": "våre",
+    "paradigms": [],
+    "pos": "determiner",
+    "senses": [
+      {
+        "gloss": "our (with a plural)"
+      }
+    ]
+  },
+  {
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)",
+    "dictionaryId": null,
+    "id": "nb:lex:vårt",
+    "lemma": "vårt",
+    "paradigms": [],
+    "pos": "determiner",
+    "senses": [
+      {
+        "gloss": "our (with an et noun)"
       }
     ]
   },

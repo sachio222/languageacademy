@@ -5,6 +5,10 @@
     [
       "unit1.json",
       1
+    ],
+    [
+      "unit2.json",
+      2
     ]
   ]
 }

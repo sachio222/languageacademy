@@ -163,5 +163,95 @@
     "needs": [],
     "detect": [{ "headword": "nb:lex:hvor" }, { "headword": "nb:lex:mange" }],
     "examples": { "match": ["Hvor mange er dere?", "Hvor mange barn har du?"], "noMatch": ["Vi har mange venner."] }
+  },
+  {
+    "id": "nb:cx:frame.pleie-a-infinitive",
+    "label": "pleier å with another verb in its plain form: usually do (jeg pleier å gå på tur)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW lists pleie in its chapter 9 vocabulary)",
+    "needs": ["nb:cx:pronoun.subject", "nb:lex:å"],
+    "detect": [{ "headword": "nb:lex:pleie" }, { "headword": "nb:lex:å", "skip": 2 }, { "pos": "verb", "via": "lemma" }],
+    "examples": { "match": ["Vi pleier å gå på tur sammen.", "Hva pleier du å drikke?"], "noMatch": ["Jeg liker å lese.", "Vi går ofte på tur."] }
+  },
+  {
+    "id": "nb:cx:frame.ha-lyst-til",
+    "label": "har lyst til å with another verb in its plain form: feel like, want to (har du lyst til å komme?)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW lists lyst in its chapter 5 vocabulary)",
+    "needs": ["nb:cx:pronoun.subject", "nb:lex:å", "nb:lex:lyst", "nb:lex:til"],
+    "detect": [{ "headword": "nb:lex:ha" }, { "headword": "nb:lex:lyst", "skip": 2 }, { "headword": "nb:lex:til" }, { "headword": "nb:lex:å" }, { "pos": "verb", "via": "lemma" }],
+    "examples": { "match": ["Har du lyst til å komme til Tromsø?", "Barna har lyst til å synge og danse."], "noMatch": ["Jeg har tid i dag.", "Vil du komme?"] }
+  },
+  {
+    "id": "nb:cx:noun.definite-plural",
+    "label": "A noun in the definite plural: -ene, and -a on barn (bilene, hyttene, husene, barna)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Nouns: inflection\")",
+    "needs": ["nb:cx:noun.plural", "nb:cx:noun.definite"],
+    "detect": [{ "pos": "noun", "cell": "def.pl" }],
+    "examples": { "match": ["Alle barna er ute.", "Hvor er bilene?"], "noMatch": ["Vi har mange biler.", "Bilen er her."] }
+  },
+  {
+    "id": "nb:cx:noun.possessive",
+    "label": "A possessive after a definite noun: whose (hytta mi, bilen din, huset vårt, barna deres)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW lists min and din in its chapter 3 vocabulary)",
+    "needs": ["nb:cx:noun.definite"],
+    "detect": [{ "pos": "noun" }, { "any": [{ "headword": "nb:lex:min" }, { "headword": "nb:lex:mi" }, { "headword": "nb:lex:mitt" }, { "headword": "nb:lex:mine" }, { "headword": "nb:lex:din" }, { "headword": "nb:lex:di" }, { "headword": "nb:lex:ditt" }, { "headword": "nb:lex:dine" }, { "headword": "nb:lex:hans" }, { "headword": "nb:lex:hennes" }, { "headword": "nb:lex:vår" }, { "headword": "nb:lex:vårt" }, { "headword": "nb:lex:våre" }, { "headword": "nb:lex:deres" }] }],
+    "examples": { "match": ["Dette er hytta mi.", "Huset vårt er i Bergen.", "Vennene mine kommer i kveld."], "noMatch": ["Nei, den er ikke min.", "Dette er hytta."] }
+  },
+  {
+    "id": "nb:cx:frame.skal-infinitive",
+    "label": "skal with another verb in its plain form: a plan, will (vi skal spise sammen)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW chapter 3, \"Auxiliary verbs\"; skal (å skulle) in its chapter 3 vocabulary)",
+    "needs": ["nb:cx:pronoun.subject"],
+    "detect": [{ "headword": "nb:lex:skulle", "cell": "prs" }, { "pos": "verb", "via": "lemma", "skip": 2 }],
+    "examples": { "match": ["Vi skal spise middag sammen i kveld.", "Skal vi gå på tur i morgen?"], "noMatch": ["Vi kan gå på tur.", "Neste uke skal jeg til Tromsø."] }
+  },
+  {
+    "id": "nb:cx:pronoun.object",
+    "label": "An object pronoun after the verb: meg, deg, ham, henne, oss, dem (ser du meg?)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW lists deg and oss in its chapter 2 vocabulary, meg and dem in chapter 3)",
+    "needs": ["nb:cx:pronoun.subject"],
+    "detect": [{ "pos": "verb" }, { "any": [{ "headword": "nb:lex:meg" }, { "headword": "nb:lex:deg" }, { "headword": "nb:lex:ham" }, { "headword": "nb:lex:henne" }, { "headword": "nb:lex:oss" }, { "headword": "nb:lex:dem" }], "skip": 2 }],
+    "examples": { "match": ["Ser du meg?", "Kan du hjelpe meg?", "Vi liker ham."], "noMatch": ["Jeg ser en film.", "Han er her."] }
+  },
+  {
+    "id": "nb:cx:chunk.takk-for",
+    "label": "takk for: thanks for (takk for maten, takk for meg; fixed phrases)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": [],
+    "detect": [{ "headword": "nb:lex:takk" }, { "headword": "nb:lex:for" }],
+    "examples": { "match": ["Takk for maten!", "Takk for meg!"], "noMatch": ["Ja, takk!"] }
+  },
+  {
+    "id": "nb:cx:chunk.pa-dag",
+    "label": "på with a day of the week: on (på fredag, på søndag)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": [],
+    "detect": [{ "headword": "nb:lex:på" }, { "any": [{ "headword": "nb:lex:mandag" }, { "headword": "nb:lex:tirsdag" }, { "headword": "nb:lex:onsdag" }, { "headword": "nb:lex:torsdag" }, { "headword": "nb:lex:fredag" }, { "headword": "nb:lex:lørdag" }, { "headword": "nb:lex:søndag" }] }],
+    "examples": { "match": ["På fredag reiser jeg til Tromsø.", "Hva skal du på søndag?"], "noMatch": ["I dag er det fredag!"] }
+  },
+  {
+    "id": "nb:cx:chunk.fordi",
+    "label": "fordi: because; in its clause ikke comes before the verb (fordi jeg ikke har tid)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment (LearnNoW lists fordi in its chapter 8 vocabulary)",
+    "needs": [],
+    "detect": [{ "headword": "nb:lex:fordi" }, { "pos": "pronoun" }, { "pos": "verb", "skip": 1 }],
+    "examples": { "match": ["Fordi jeg vil se nordlyset!", "Fordi jeg ikke har tid.", "Fordi det er mørketid."], "noMatch": ["Hvorfor skal du til Tromsø?"] }
+  },
+  {
+    "id": "nb:cx:chunk.bli-med",
+    "label": "bli med: come along (blir du med?)",
+    "cefr": "A1",
+    "cefrSource": "agent: judgment",
+    "needs": [],
+    "detect": [{ "headword": "nb:lex:bli" }, { "headword": "nb:lex:med", "skip": 1 }],
+    "examples": { "match": ["Blir du med på tur?", "Vi blir med!"], "noMatch": ["Vi blir her i helga."] }
   }
 ]

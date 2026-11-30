@@ -6,6 +6,12 @@
     "surface": "barna"
   },
   {
+    "cell": "pst",
+    "id": "nb:form:bli.pst",
+    "of": "nb:lex:bli",
+    "surface": "ble"
+  },
+  {
     "cell": "n.sg",
     "id": "nb:form:blå.n.sg",
     "of": "nb:lex:blå",
@@ -30,6 +36,30 @@
     "surface": "bøker"
   },
   {
+    "cell": "def.pl",
+    "id": "nb:form:bror.def.pl",
+    "of": "nb:lex:bror",
+    "surface": "brødrene"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:bror.pl",
+    "of": "nb:lex:bror",
+    "surface": "brødre"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:datter.def.pl",
+    "of": "nb:lex:datter",
+    "surface": "døtrene"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:datter.pl",
+    "of": "nb:lex:datter",
+    "surface": "døtre"
+  },
+  {
     "cell": "pst",
     "id": "nb:form:drikke.pst",
     "of": "nb:lex:drikke",
@@ -42,10 +72,34 @@
     "surface": "engelsken"
   },
   {
+    "cell": "def.pl",
+    "id": "nb:form:far.def.pl",
+    "of": "nb:lex:far",
+    "surface": "fedrene"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:far.pl",
+    "of": "nb:lex:far",
+    "surface": "fedre"
+  },
+  {
     "cell": "pst",
     "id": "nb:form:finne.pst",
     "of": "nb:lex:finne",
     "surface": "fant"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:forelder.def.pl",
+    "of": "nb:lex:forelder",
+    "surface": "foreldrene"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:forelder.pl",
+    "of": "nb:lex:forelder",
+    "surface": "foreldre"
   },
   {
     "cell": "n.sg",
@@ -58,6 +112,24 @@
     "id": "nb:form:fri.pl",
     "of": "nb:lex:fri",
     "surface": "frie"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:gammel.pl",
+    "of": "nb:lex:gammel",
+    "surface": "gamle"
+  },
+  {
+    "cell": "prs",
+    "id": "nb:form:gjøre.prs",
+    "of": "nb:lex:gjøre",
+    "surface": "gjør"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:gjøre.pst",
+    "of": "nb:lex:gjøre",
+    "surface": "gjorde"
   },
   {
     "cell": "n.sg",
@@ -82,6 +154,24 @@
     "id": "nb:form:ha.pst",
     "of": "nb:lex:ha",
     "surface": "hadde"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:hete.pst",
+    "of": "nb:lex:hete",
+    "surface": "het"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:himmel.def.pl",
+    "of": "nb:lex:himmel",
+    "surface": "himlene"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:himmel.pl",
+    "of": "nb:lex:himmel",
+    "surface": "himler"
   },
   {
     "cell": "pst",
@@ -144,6 +234,24 @@
     "surface": "kunne"
   },
   {
+    "cell": "pl",
+    "id": "nb:form:laks.pl",
+    "of": "nb:lex:laks",
+    "surface": "laks"
+  },
+  {
+    "cell": "n.sg",
+    "id": "nb:form:liten.n.sg",
+    "of": "nb:lex:liten",
+    "surface": "lite"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:liten.pl",
+    "of": "nb:lex:liten",
+    "surface": "små"
+  },
+  {
     "cell": "def.pl",
     "id": "nb:form:mann.def.pl",
     "of": "nb:lex:mann",
@@ -154,6 +262,18 @@
     "id": "nb:form:mann.pl",
     "of": "nb:lex:mann",
     "surface": "menn"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:mor.def.pl",
+    "of": "nb:lex:mor",
+    "surface": "mødrene"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:mor.pl",
+    "of": "nb:lex:mor",
+    "surface": "mødre"
   },
   {
     "cell": "pl",
@@ -204,6 +324,12 @@
     "surface": "netter"
   },
   {
+    "cell": "pl",
+    "id": "nb:form:nordlys.pl",
+    "of": "nb:lex:nordlys",
+    "surface": "nordlys"
+  },
+  {
     "cell": "def.sg",
     "id": "nb:form:norsk.def.sg",
     "of": "nb:lex:norsk",
@@ -220,6 +346,12 @@
     "id": "nb:form:ny.pl",
     "of": "nb:lex:ny",
     "surface": "nye"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:pleie.pst",
+    "of": "nb:lex:pleie",
+    "surface": "pleide"
   },
   {
     "cell": "def.pl",
@@ -264,6 +396,18 @@
     "surface": "sko"
   },
   {
+    "cell": "prs",
+    "id": "nb:form:skulle.prs",
+    "of": "nb:lex:skulle",
+    "surface": "skal"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:skulle.pst",
+    "of": "nb:lex:skulle",
+    "surface": "skulle"
+  },
+  {
     "cell": "def.pl",
     "id": "nb:form:sommer.def.pl",
     "of": "nb:lex:sommer",
@@ -276,10 +420,34 @@
     "surface": "somrer"
   },
   {
+    "cell": "pl",
+    "id": "nb:form:sulten.pl",
+    "of": "nb:lex:sulten",
+    "surface": "sultne"
+  },
+  {
     "cell": "pst",
     "id": "nb:form:synge.pst",
     "of": "nb:lex:synge",
     "surface": "sang"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:søster.def.pl",
+    "of": "nb:lex:søster",
+    "surface": "søstrene"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:søster.pl",
+    "of": "nb:lex:søster",
+    "surface": "søstre"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:ta.pst",
+    "of": "nb:lex:ta",
+    "surface": "tok"
   },
   {
     "cell": "def.pl",
@@ -298,6 +466,18 @@
     "id": "nb:form:teater.pl",
     "of": "nb:lex:teater",
     "surface": "teatre"
+  },
+  {
+    "cell": "def.pl",
+    "id": "nb:form:vaffel.def.pl",
+    "of": "nb:lex:vaffel",
+    "surface": "vaflene"
+  },
+  {
+    "cell": "pl",
+    "id": "nb:form:vaffel.pl",
+    "of": "nb:lex:vaffel",
+    "surface": "vafler"
   },
   {
     "cell": "pl",
@@ -334,6 +514,18 @@
     "id": "nb:form:vinter.pl",
     "of": "nb:lex:vinter",
     "surface": "vintrer"
+  },
+  {
+    "cell": "prs",
+    "id": "nb:form:vite.prs",
+    "of": "nb:lex:vite",
+    "surface": "vet"
+  },
+  {
+    "cell": "pst",
+    "id": "nb:form:vite.pst",
+    "of": "nb:lex:vite",
+    "surface": "visste"
   },
   {
     "cell": "prs",

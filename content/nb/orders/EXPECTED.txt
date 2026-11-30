@@ -9,3 +9,14 @@ ACCEPTANCE Unit 1: PASS   (json; reference: book order, no written course; cf = 
   book     18453 / 69680 / 74560   plan ÷ this: 1.57 / 1.02 / 1.01
   duolingo 24703 / 70675 / 75057   plan ÷ this: 1.18 / 1.01 / 1.00
   level    17228 / 69484 / 74462   plan ÷ this: 1.69 / 1.03 / 1.01
+## unit2.json 2
+ACCEPTANCE Unit 2: PASS   (json; reference: book order, no written course; cf = 1.25; c0 19.8, cw 1.25, cp 2.63, 25.0 min every 10)
+  pass  J over the first 16.6 h (to the end of Unit 2) beats the book order: 138214 vs 108513
+  pass  J over the first 50 h (judged once the plan reaches 50 h): not yet: plan ends at 16.6 h
+  pass  J over the first 100 h (judged once the plan reaches 100 h): not yet: plan ends at 16.6 h
+  pass  no lesson over 35 first-pass minutes: none (longest 1.3, 35 min)
+  pass  negative controls fail: book order as the plan FAIL (J 104092 vs 104092); random order, seed 1 FAIL (J 72064 vs 90419)
+  plan     138214 / 297692 / 337241   plan ÷ this: 1.00 / 1.00 / 1.00
+  book     108513 / 287819 / 332304   plan ÷ this: 1.27 / 1.03 / 1.01
+  duolingo 117859 / 290943 / 333867   plan ÷ this: 1.17 / 1.02 / 1.01
+  level    122136 / 292361 / 334576   plan ÷ this: 1.13 / 1.02 / 1.01

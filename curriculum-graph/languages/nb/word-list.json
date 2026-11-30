@@ -1574,5 +1574,815 @@
       "pl": "velkomne"
     },
     "source": "agent: judgment (a word of Unit 1 of an A1 course; no openly licensed Norwegian A1 word list was found to check it against)"
+  },
+  {
+    "lemma": "skulle",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "shall, will, be going to; with a place: be off to",
+    "class": "irregular",
+    "forms": {
+      "prs": "skal",
+      "pst": "skulle"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "reise",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to travel",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "ta",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to take",
+    "class": "strong",
+    "forms": {
+      "pst": "tok"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "kjøre",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to drive",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "vente",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to wait",
+    "class": "et",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "besøke",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to visit",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "hente",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to fetch, to pick up",
+    "class": "et",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "møte",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to meet",
+    "class": "te",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "hete",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to be called",
+    "class": "strong",
+    "forms": {
+      "pst": "het"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "pleie",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to usually do (pleier å); to look after",
+    "class": "irregular",
+    "forms": {
+      "pst": "pleide"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "gjøre",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to do",
+    "class": "irregular",
+    "forms": {
+      "prs": "gjør",
+      "pst": "gjorde"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "bli",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to become; to stay",
+    "class": "strong",
+    "forms": {
+      "pst": "ble"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "vite",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to know (a fact)",
+    "class": "irregular",
+    "forms": {
+      "prs": "vet",
+      "pst": "visste"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "lage",
+    "pos": "verb",
+    "level": "A1",
+    "gloss": "to make; lage mat: to cook",
+    "class": "et",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "fly",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "plane",
+    "gender": "n",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "tog",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "train",
+    "gender": "n",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "helg",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "weekend",
+    "gender": "f",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "uke",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "week",
+    "gender": "f",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "flyplass",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "airport",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "mandag",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "Monday",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "tirsdag",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "Tuesday",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "onsdag",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "Wednesday",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "torsdag",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "Thursday",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "fredag",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "Friday",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "lørdag",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "Saturday",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "søndag",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "Sunday",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "mat",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "food",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "familie",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "family",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "mor",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "mother",
+    "gender": "f",
+    "forms": {
+      "pl": "mødre",
+      "def.pl": "mødrene"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "far",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "father",
+    "gender": "m",
+    "forms": {
+      "pl": "fedre",
+      "def.pl": "fedrene"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "bror",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "brother",
+    "gender": "m",
+    "forms": {
+      "pl": "brødre",
+      "def.pl": "brødrene"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "søster",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "sister",
+    "gender": "f",
+    "forms": {
+      "pl": "søstre",
+      "def.pl": "søstrene"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "forelder",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "parent (mostly in the plural, foreldre)",
+    "gender": "m",
+    "forms": {
+      "pl": "foreldre",
+      "def.pl": "foreldrene"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "sønn",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "son",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "datter",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "daughter",
+    "gender": "f",
+    "forms": {
+      "pl": "døtre",
+      "def.pl": "døtrene"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "lyst",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "wish, desire (ha lyst til: feel like, want to)",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "snø",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "snow",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "nordlys",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "northern lights",
+    "gender": "n",
+    "forms": {
+      "pl": "nordlys",
+      "def.pl": "nordlysene"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "himmel",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "sky",
+    "gender": "m",
+    "forms": {
+      "pl": "himler",
+      "def.pl": "himlene"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "stjerne",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "star",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "sol",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "sun",
+    "gender": "f",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "mørketid",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "polar night, the dark season",
+    "gender": "f",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "frokost",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "breakfast",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "ost",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "cheese",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "brunost",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "brown cheese (whey cheese)",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "vann",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "water",
+    "gender": "n",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "laks",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "salmon",
+    "gender": "m",
+    "forms": {
+      "pl": "laks"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "vaffel",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "waffle",
+    "gender": "m",
+    "forms": {
+      "pl": "vafler",
+      "def.pl": "vaflene"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "liten",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "small, little",
+    "forms": {
+      "n.sg": "lite",
+      "pl": "små"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "gammel",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "old",
+    "forms": {
+      "n.sg": "gammelt",
+      "pl": "gamle"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "mørk",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "dark",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "koselig",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "cosy, nice",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "hyggelig",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "nice, pleasant, kind",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "deilig",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "lovely, delicious",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "sulten",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "hungry",
+    "forms": {
+      "n.sg": "sultent",
+      "pl": "sultne"
+    },
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "nord",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "north, in the north",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "lenge",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "long, for a long time",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "ofte",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "often",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "alltid",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "always",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "aldri",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "never",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "kanskje",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "maybe",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "hjemme",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "at home",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "ute",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "out, outside",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "inne",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "in, inside",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "mye",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "much, a lot",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "med",
+    "pos": "preposition",
+    "level": "A1",
+    "gloss": "with; by (med fly, by plane)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "for",
+    "pos": "preposition",
+    "level": "A1",
+    "gloss": "for (takk for: thanks for)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "hver",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "every, each",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "alle",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "all, everyone",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "noe",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "something, anything",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "ingenting",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "nothing",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "eller",
+    "pos": "conjunction",
+    "level": "A1",
+    "gloss": "or",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "hvorfor",
+    "pos": "interrogative",
+    "level": "A1",
+    "gloss": "why",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "fordi",
+    "pos": "conjunction",
+    "level": "A1",
+    "gloss": "because",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "meg",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "me",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "deg",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "you (one person, as object)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "ham",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "him",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "henne",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "her",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "oss",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "us",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "dem",
+    "pos": "pronoun",
+    "level": "A1",
+    "gloss": "them",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "min",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "my (with an en noun)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "mi",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "my (with an ei noun)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "mitt",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "my (with an et noun)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "mine",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "my (with a plural)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "din",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "your (with an en noun)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "di",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "your (with an ei noun)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "ditt",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "your (with an et noun)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "dine",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "your (with a plural)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "hans",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "his",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "hennes",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "her (owner)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "vår",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "our (with an en or ei noun)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "vårt",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "our (with an et noun)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "våre",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "our (with a plural)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "deres",
+    "pos": "determiner",
+    "level": "A1",
+    "gloss": "their; your (more than one)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "neste",
+    "pos": "adjective",
+    "level": "A1",
+    "gloss": "next",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "sky",
+    "pos": "noun",
+    "level": "A1",
+    "gloss": "cloud",
+    "gender": "m",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "hos",
+    "pos": "preposition",
+    "level": "A1",
+    "gloss": "at someone's place (hos Magnus)",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
+  },
+  {
+    "lemma": "igjen",
+    "pos": "adverb",
+    "level": "A1",
+    "gloss": "again",
+    "source": "agent: judgment (a word of Unit 2 of an A1 course, added 2026-11-30; no openly licensed Norwegian A1 word list was found to check it against; pack-check ok, not reviewed by a native speaker)"
   }
 ]
