@@ -35784,6 +35784,22 @@
   },
   {
     "cefr": "A2",
+    "cefrSource": "agent: judgment (frequency band of the pinned file: with the graph's A1 words; A2 as a word of daily talk, as normalement; Wiktionary, read 2026-11-30, gives the forms normale, normaux, normales, the paradigm of général)",
+    "dictionaryId": null,
+    "id": "fr:lex:normal",
+    "lemma": "normal",
+    "paradigms": [
+      "fr:cx:adj.al"
+    ],
+    "pos": "adjective",
+    "senses": [
+      {
+        "gloss": "normal"
+      }
+    ]
+  },
+  {
+    "cefr": "A2",
     "cefrSource": "agent: judgment",
     "dictionaryId": null,
     "id": "fr:lex:normalement",

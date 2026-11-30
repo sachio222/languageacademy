@@ -49,7 +49,7 @@ export async function runAudit({ repoRoot = REPO_ROOT, lang, order, orderFile, N
   });
   const readingIdx = new Map(mine.map((l, i) => [l.readingOf, i]).filter(([k]) => k));
   const viaReading = new Map(); // headword -> reading lesson index (accept places a reading's own words at the reading)
-  for (const m of ours.filter((x) => x.position <= LAST)) for (const w of m.words) if (!placed.has(w) && m.kind === 'reading' && readingIdx.has(m.key)) viaReading.set(w, readingIdx.get(m.key));
+  for (const m of ours.filter((x) => x.position <= LAST)) for (const w of m.words) if (!placed.has(w) && m.kind === 'reading' && m.written && readingIdx.has(m.key)) viaReading.set(w, readingIdx.get(m.key));
 
   const L = Rd.language;
   const index = Rd.index;
@@ -57,6 +57,18 @@ export async function runAudit({ repoRoot = REPO_ROOT, lang, order, orderFile, N
   // spelled forms: every token of every spelling in Units 1..N, with its lesson (a named headword is no token)
   const spelled = new Map();
   mine.forEach((l, i) => { for (const s of spellings(l.spellings)) for (const t of L.tokenize(Rd.bare(s), { isWord })) if (!spelled.has(t.norm)) spelled.set(t.norm, i); });
+  // spelled forms by headword: "headword|token" for every token of every spelling, with the headwords the run reads it
+  // as (the whole spelling's reading for a one-token spelling, each token's own reading in a phrase). An orphan form
+  // counts as spelled only when a lesson spells it as a form of its own headword, so a listed homograph (the noun sens)
+  // does not hide a form of another headword (sens of sentir).
+  const spelledAs = new Set();
+  mine.forEach((l) => {
+    for (const s of spellings(l.spellings)) {
+      const toks = L.tokenize(Rd.bare(s), { isWord });
+      if (toks.length === 1) { for (const h of Rd.read(s)?.ids ?? []) spelledAs.add(`${h}|${toks[0].norm}`); continue; }
+      for (const t of toks) for (const h of Rd.word(L.strictKey(t))?.ids ?? []) spelledAs.add(`${h}|${t.norm}`);
+    }
+  });
   const listedPat = new Map(); mine.forEach((l, i) => { for (const p of l.patterns ?? []) if (!listedPat.has(p)) listedPat.set(p, i); });
   const hwKnown = (h) => U.free.has(h) || placed.has(h);
   const lemma = (h) => hwById.get(h)?.lemma ?? h;
@@ -152,7 +164,7 @@ export async function runAudit({ repoRoot = REPO_ROOT, lang, order, orderFile, N
     const inN = pos >= FIRST;
     const toks = L.tokenize(f.surface, { isWord });
     if (!toks.length) continue;
-    if (toks.every((t) => spelled.has(t.norm))) continue; // exact surface spelled in some lesson of Units 1..N
+    if (toks.length === 1 ? spelledAs.has(`${f.of}|${toks[0].norm}`) : toks.every((t) => spelled.has(t.norm)) && toks.some((t) => spelledAs.has(`${f.of}|${t.norm}`))) continue; // spelled as a form of its own headword in some lesson of Units 1..N
     const w = toks[0].norm;
     const rds = toks.length === 1 ? L.lookupTokenStrict(index, toks[0]).filter((r) => r.headwordId === f.of) : [];
     if (rds.some((r) => regularCovers(w, r))) { regularSkipped.c += 1; if (inN) regularSkipped.b += 1; continue; }

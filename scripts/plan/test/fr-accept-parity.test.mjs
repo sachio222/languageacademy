@@ -266,14 +266,18 @@ test('the Unit 17 graph gaps: tel and gros forms, the contracted forms of lequel
   assert.deepEqual(R.word('Loire'), { ids: [], isForm: false, name: true });
 });
 
-// normal is not added: the course converter reads course labels such as "That's the normal form!" differently once
-// normal is a French headword (content:migrate --check then finds a conflict in 2024-01-24-common-special-forms-2).
-test('three more Unit 17 words: recette, four, fiancée and fiancées of fiancé; normal stays out', async () => {
+// normal: once it is a French headword the course converter marks the old source text of
+// 2024-01-24-common-special-forms-2's concepts differently ("Normal: tu viens"); the module's concepts are a hand edit
+// that never says normal, so the hand edit stays and its merge base in content/fr/legacy/migration-sources.json moved
+// to the new output (2026-11-30), and content:migrate --check passes with normal in the graph.
+test('four more Unit 17 words: recette, four, fiancée and fiancées of fiancé, and normal with normale, normaux, normales', async () => {
   const { graph, pack } = await build({ repoRoot: REPO, lang: 'fr' });
   const R = makeResolver({ graph, pack });
   const hw = new Map(graph.headwords.map((h) => [h.id, h]));
   assert.deepEqual(['recette', 'four'].map((l) => { const h = hw.get(`fr:lex:${l}`); return [h?.pos, h?.gender ?? null]; }), [['noun', 'f'], ['noun', 'm']]);
-  assert.equal(hw.has('fr:lex:normal'), false);
+  assert.deepEqual([hw.get('fr:lex:normal')?.pos, hw.get('fr:lex:normal')?.paradigms], ['adjective', ['fr:cx:adj.al']]);
+  assert.deepEqual(R.word('normal'), { ids: ['fr:lex:normal'], isForm: false });
+  for (const f of ['normale', 'normaux', 'normales']) assert.deepEqual(R.word(f), { ids: ['fr:lex:normal'], isForm: true }, f);
   for (const f of ['fiancée', 'fiancées']) assert.deepEqual(R.word(f), { ids: ['fr:lex:fiance'], isForm: true }, f);
   assert.deepEqual(R.word('recettes'), { ids: ['fr:lex:recette'], isForm: true });
   assert.deepEqual(R.word('fours'), { ids: ['fr:lex:four'], isForm: true });

@@ -35,20 +35,27 @@ export const REPO_ROOT = resolvePath(dirname(fileURLToPath(import.meta.url)), '.
 
 /**
  * One acceptance run. order: the parsed order file; orderFile: its name as the header prints it; N: the unit; args:
- * the flags. Returns { lines, ok }: the lines the command prints, and whether the unit passes.
+ * the flags. Returns { lines, ok, orders }: the lines the command prints, whether the unit passes, and the lessons of
+ * each order as scored ({ today, plan, book, app }, guides included).
  */
 export async function runAccept({ repoRoot = REPO_ROOT, lang, order, orderFile, N, args = [] }) {
   const flag = (n, d) => { const i = args.indexOf(n); return i < 0 ? d : args[i + 1]; };
   // A language with no written course to compare with is scored against its textbook order (book.mjs).
   if (readPack(repoRoot, lang).reference === 'book') return runAcceptBook({ repoRoot, lang, order, orderFile, N, args });
   const noHold = args.includes('--no-hold');
-  const { U, ours, cost: base, graph, plan, taughtAt, fitRows, firstPass, fiveDay, locked, pack, frequency } = await build({ repoRoot, lang });
+  const { U: U0, ours, cost: base, graph, plan, taughtAt, fitRows, firstPass, fiveDay, locked, pack, frequency, withWords } = await build({ repoRoot, lang });
   const R = makeResolver({ graph, pack });
   const { norm, spellings } = R;
   const resolve = R.word;
   const cf = flag('--cf', null) === null ? base.cw : Number(flag('--cf'));
   const unitNo = (u) => Number(String(u).replace(/\D/g, ''));
   const LAST = Math.max(0, ...ours.filter((m) => unitNo(m.unit) <= N).map((m) => m.position));
+  // A headword the order lists in Units 1..N that today's course never teaches joins the item set, so the order is
+  // charged for it and credited with it; today's order teaches it in the held block at the start of Unit N+1 (below).
+  const hwIds = new Set(graph.headwords.map((h) => h.id));
+  const orderOnly = [...new Set(order.lessons.filter((l) => l.unit <= N).flatMap((l) => spellings(l.spellings).flatMap((s) => R.read(s)?.ids ?? [])))]
+    .filter((w) => hwIds.has(w) && !U0.words.has(w) && !U0.free.has(w));
+  const U = withWords(orderOnly);
   const print = [];
 
   // ---- forms: spelled forms of taught headwords that the course teaches (surface differs from the lemma)
@@ -70,7 +77,11 @@ export async function runAccept({ repoRoot = REPO_ROOT, lang, order, orderFile, 
   // ---- regular forms are words too: charged where a vocabulary table lists them, in every order. A row's leading
   // prefix (the pack's rowPrefixes) is taken off first. A spelling that names its headword (`suis [suivre]`) is read as
   // that headword and keyed by its bare text.
-  const regularKey = (s0) => { const s = R.strip(s0); const k = R.key(s); const r = resolve(s); if (!r || !r.isForm) return []; return r.ids.filter((w) => (U.words.has(w) || U.free.has(w)) && !formsOf.get(w)?.has(k) && k !== norm(hwById.get(w).lemma)).map((w) => `${w}|${k}`); };
+  // A spelling read as several headwords (a contraction such as auquel, à + lequel, or c'est) is one spelling a learner
+  // meets: it is charged as one form, and each headword is taught where the spelling is listed. The form is keyed to a
+  // verb among them when there is one (so the verb's form counts for the sentences it opens), else to the last part.
+  const pickOne = (ws) => (ws.length < 2 ? ws : [ws.find((w) => hwById.get(w)?.pos === 'verb') ?? ws.at(-1)]);
+  const regularKey = (s0) => { const s = R.strip(s0); const k = R.key(s); const r = resolve(s); if (!r || !r.isForm) return []; const ws = r.ids.filter((w) => (U.words.has(w) || U.free.has(w)) && k !== norm(hwById.get(w).lemma)); if (ws.some((w) => formsOf.get(w)?.has(k))) return []; return pickOne(ws).map((w) => `${w}|${k}`); };
   const todayRegular = new Map(); // position -> keys, each charged once, where first listed
   const seenRegular = new Set();
   for (const m of ours) {
@@ -94,24 +105,27 @@ export async function runAccept({ repoRoot = REPO_ROOT, lang, order, orderFile, 
       if (!r) { outOfGraph.push(`${l.unit}.${l.lesson} ${s}`); continue; }
       if (r.unread.length) outOfGraph.push(`${l.unit}.${l.lesson} ${s} (${r.unread.join(', ')})`);
       if (r.isForm) for (const w of r.ids) if (hwById.get(w)?.pos === 'verb') { verbForms.set(w, (verbForms.get(w) ?? 0) + 1); if (verbForms.get(w) > 1) verbLesson[i] = true; }
-      for (const w of r.ids) {
-        const k = R.key(s);
-        if (U.free.has(w)) {
-          if (formsOf.get(w)?.has(k) && !formAt.has(`${w}|${k}`)) formAt.set(`${w}|${k}`, i);
-          continue;
-        }
-        if (!U.words.has(w)) continue;
-        if (!placed.has(w)) placed.set(w, i);
-
-        if (formsOf.get(w)?.has(k) && !formAt.has(`${w}|${k}`)) formAt.set(`${w}|${k}`, i);
-      }
+      const k = R.key(s);
+      for (const w of r.ids) if (U.words.has(w) && !placed.has(w)) placed.set(w, i);
+      // the spelled form, charged once however many headwords the spelling reads as (pickOne)
+      for (const w of pickOne(r.ids.filter((x) => (U.words.has(x) || U.free.has(x)) && formsOf.get(x)?.has(k)))) if (!formAt.has(`${w}|${k}`)) formAt.set(`${w}|${k}`, i);
     }
   });
+  // A reading the order names (readingOf) teaches the words of today's reading only when today's reading is written:
+  // then the order's reading is that text. A planned reading's words are its plan's placeholder, which the order's own
+  // reading does not use; they are left over like any other word the order does not place.
   const readingIdx = new Map(mine.map((l, i) => [l.readingOf, i]).filter(([k]) => k));
   const leftOver = [];
-  for (const m of ours.filter((x) => x.position <= LAST)) for (const w of m.words) if (!placed.has(w)) { if (m.kind === 'reading' && readingIdx.has(m.key)) placed.set(w, readingIdx.get(m.key)); else leftOver.push(w); }
+  for (const m of ours.filter((x) => x.position <= LAST)) for (const w of m.words) if (!placed.has(w)) { if (m.kind === 'reading' && m.written && readingIdx.has(m.key)) placed.set(w, readingIdx.get(m.key)); else leftOver.push(w); }
   const addIds = new Set(Object.values(plan.additions ?? {}).flat().map((x) => x.id));
   const held = new Set(noHold ? [] : leftOver.filter((w) => addIds.has(w)));
+  // Today's course is credited only with what its written lessons teach (no bias in baselines). A word the plan adds to
+  // a written module of Units 1..N (plan.additions) is not in that module, and a word only the order lists is in no
+  // module: today's order teaches each in the held block at the start of Unit N+1, whether or not the order places it.
+  const addedTo = new Map(); for (const [k, xs] of Object.entries(plan.additions ?? {})) for (const x of xs) if (!addedTo.has(x.id)) addedTo.set(x.id, k);
+  const todayHeld = new Set();
+  for (const m of ours.filter((x) => x.position <= LAST)) for (const w of m.words) if (held.has(w) || addedTo.get(w) === m.key) todayHeld.add(w);
+  for (const w of orderOnly) todayHeld.add(w);
   // order.defer: { lemma: moduleKey } sends a word of today's Units 1..N the order does not place to a later module of today's
   // course, where it is taught and paid for (a slang word to the slang guide). Every other unplaced word is taught at the start of Unit N+1.
   const deferTo = new Map(); // headword -> module key
@@ -176,10 +190,11 @@ export async function runAccept({ repoRoot = REPO_ROOT, lang, order, orderFile, 
   const tail = ours.filter((m) => m.position > LAST).map((m) => { const words = [...m.words.filter((w) => !moved.has(w)), ...[...deferTo].filter(([, k]) => k === m.key).map(([w]) => w)]; return L(m.unit, m.key, words, m.patterns, !['lesson', 'guide'].includes(m.kind), [...formsAtPos(m.position, (f) => chargedHead.has(f.key)), ...(todayRegular.get(m.position) ?? []).filter((k) => !planRegular.has(k))]); });
   const firstNext = tail.findIndex((l) => unitNo(l.unit) === N + 1);
   const planned = [...head, ...tail.slice(0, firstNext), ...hold, ...holdDropped, ...freeForms, ...tail.slice(firstNext)];
-  // today, with the same held additions in the same place (their early forms go with them)
-  const todayLesson = (m, words) => L(m.unit, m.key, words, m.patterns, !['lesson', 'guide'].includes(m.kind), [...formsAtPos(m.position, (f) => held.has(f.w) && f.pos <= LAST), ...(todayRegular.get(m.position) ?? [])]);
-  const todayHead = ours.filter((m) => m.position <= LAST).map((m) => todayLesson(m, m.words.filter((w) => !held.has(w))));
-  const todayHold = packIds([...held], `unit${N + 1}`, 'hold', (w) => formList.filter((f) => f.w === w && f.pos <= LAST).map((f) => f.key));
+  // today, with the held additions in the same place, and every other word its written modules of Units 1..N lack in that
+  // held block too (todayHeld; their early forms go with them)
+  const todayLesson = (m, words) => L(m.unit, m.key, words, m.patterns, !['lesson', 'guide'].includes(m.kind), [...formsAtPos(m.position, (f) => todayHeld.has(f.w) && f.pos <= LAST), ...(todayRegular.get(m.position) ?? [])]);
+  const todayHead = ours.filter((m) => m.position <= LAST).map((m) => todayLesson(m, m.words.filter((w) => !todayHeld.has(w))));
+  const todayHold = packIds([...todayHeld], `unit${N + 1}`, 'hold', (w) => formList.filter((f) => f.w === w && f.pos <= LAST).map((f) => f.key));
   const todayTail = ours.filter((m) => m.position > LAST).map((m) => todayLesson(m, m.words));
   const todayFull = [...todayHead, ...todayHold, ...todayTail];
 
@@ -259,6 +274,8 @@ export async function runAccept({ repoRoot = REPO_ROOT, lang, order, orderFile, 
   const eta = (ls) => { const xs = ls.map((l) => l.words.length / Math.max(1, PACK_SPELLINGS - Math.min(PACK_SPELLINGS - 1, l.forms))); return xs.reduce((s, x) => s + x, 0) / (xs.length || 1); };
   out.push(`Units 1-${N}: plan ${teach('plan').length} lessons, ${teach('plan').reduce((s, l) => s + l.words.length, 0)} new headwords, mean fill η ${eta(teach('plan')).toFixed(2)} | today ${teach('today').length} lessons, ${teach('today').reduce((s, l) => s + l.words.length, 0)} headwords, η ${eta(teach('today')).toFixed(2)}`);
   out.push(`held equally in both: ${held.size} plan additions; words of today's Units 1-${N} the order does not place, taught at the start of Unit ${N + 1}: ${dropped.length} (${dropped.map((w) => U.words.get(w).lemma).join(', ')}); sent to later modules: ${deferTo.size}; forms of Reference and cognate words moved there: ${freeLeft.length}`);
+  const todayOnly = [...todayHeld].filter((w) => !held.has(w));
+  out.push(`held in today's order alone, at the start of Unit ${N + 1} (words its written modules lack that the order places): ${todayOnly.length}${todayOnly.length ? ` (${todayOnly.map((w) => U.words.get(w).lemma).join(', ')})` : ''}`);
   if (outOfGraph.length) out.push(`not in the graph: ${outOfGraph.join('; ')}`);
   out.push(`at 25 h (patterns / S / words): today ${at25('today')} | plan ${at25('plan')}`);
   const cmpH = [window, 50, 100];
@@ -287,7 +304,7 @@ export async function runAccept({ repoRoot = REPO_ROOT, lang, order, orderFile, 
     out.push(`\nS by study hours: ${hs.join(' ')}`);
     for (const k of ['today', 'plan', 'book', 'app']) out.push(`  ${NAMES[k].padEnd(8)} ${hs.map((h) => valueAt(M.series[k], 'minutes', h * 60, 'reach')).join(' ')}`);
   }
-  return { lines: print, ok };
+  return { lines: print, ok, orders: M.orders };
 }
 
 // ---- the command

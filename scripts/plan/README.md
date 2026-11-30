@@ -104,6 +104,19 @@ teaches in square brackets after the spelling, `suis [suivre]` or `fait [faire]`
 one (`qu' [que]` for `fr:lex:que`, beside the conjunction `fr:lex:que.conjunction`). The run then reads the spelling as
 that headword alone, and as not in the graph when the name is no headword; the spelling still counts as `suis`.
 
+What each order is credited with (accept.mjs):
+
+- Today's course is credited only with what its written lessons teach. A word the plan adds to a written module
+  (`additions` in `course-plan.json`) is not in that module: in the run of Unit N, today's order teaches every such word
+  of Units 1 to N in the held block at the start of Unit N+1, whether or not the order places it. The order teaches it
+  where it lists it, or in the same held block.
+- A word an order lists that no module of today's course teaches joins the item set: the order is charged for it and
+  credited with it where it lists it, and today's order teaches it in the held block.
+- A lesson with `readingOf` takes the words of today's reading only when today's reading is written; a planned
+  reading's words are its plan's placeholder, and the order lists what its own reading teaches.
+- A spelling read as several headwords (a contraction such as `auquel`, à + lequel) is charged as one form; each
+  headword is taught there.
+
 For the acceptance run a language also supplies:
 
 1. In `curriculum-graph/languages/<lang>/settings.json`:

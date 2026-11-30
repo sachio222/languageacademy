@@ -3,18 +3,32 @@
     "cefr": "A1",
     "cefrSource": "agent: Eaquals grammar",
     "contrastsWith": [],
-    "detect": null,
+    "detect": [
+      {
+        "any": [
+          {
+            "cell": "f*"
+          },
+          {
+            "cell": "*pl"
+          }
+        ],
+        "pos": "adjective"
+      }
+    ],
     "examples": {
       "match": [
         "Une petite maison.",
-        "Les chats sont noirs."
+        "Les chats sont noirs.",
+        "Des amies françaises."
       ],
       "noMatch": [
-        "Il parle."
+        "Il parle.",
+        "Un petit chat."
       ]
     },
     "id": "fr:cx:adj.agreement",
-    "label": "Adjective agreement in gender and number with the noun (petit, petite, petits, petites); which noun an adjective agrees with is not visible in the tokens",
+    "label": "Adjective agreement in gender and number with the noun (petit, petite, petits, petites); shown by an adjective in a feminine or plural form; which noun it agrees with is not visible in the tokens",
     "needs": [
       "fr:cx:adj.regular",
       "fr:cx:adj.e",
@@ -25,18 +39,43 @@
     "cefr": "A1",
     "cefrSource": "agent: Eaquals grammar",
     "contrastsWith": [],
-    "detect": null,
+    "detect": [
+      [
+        {
+          "pos": "article"
+        },
+        {
+          "pos": "noun"
+        },
+        {
+          "pos": "adjective"
+        }
+      ],
+      [
+        {
+          "pos": "article"
+        },
+        {
+          "pos": "adjective"
+        },
+        {
+          "pos": "noun"
+        }
+      ]
+    ],
     "examples": {
       "match": [
         "Un petit chat noir.",
-        "Une jeune femme française."
+        "Une jeune femme française.",
+        "Une voiture rouge."
       ],
       "noMatch": [
-        "Le chat mange."
+        "Le chat mange.",
+        "Il est grand."
       ]
     },
     "id": "fr:cx:adj.placement",
-    "label": "Adjective placement: most adjectives follow the noun, short common ones (beau, bon, grand, petit, jeune, vieux, nouveau) come before it; word order with a part-of-speech slot cannot be read from the tokens",
+    "label": "Adjective placement: most adjectives follow the noun, short common ones (beau, bon, grand, petit, jeune, vieux, nouveau) come before it; read where an article starts a noun group with an adjective before or after its noun",
     "needs": [
       "fr:cx:adj.agreement"
     ]
@@ -45,18 +84,32 @@
     "cefr": "A2",
     "cefrSource": "agent: judgment",
     "contrastsWith": [],
-    "detect": null,
+    "detect": [
+      {
+        "pos": "verb"
+      },
+      {
+        "accented": "(?!la$).+",
+        "pos": "adverb",
+        "surface": "(?!(pas|plus|jamais|rien|guere|point|combien|quand|ou|comment|pourquoi)$).+"
+      }
+    ],
     "examples": {
       "match": [
         "Je vais toujours au café.",
-        "Il a bien mangé."
+        "Il a bien mangé.",
+        "Elle parle souvent."
       ],
       "noMatch": [
-        "Je vais au café."
+        "Je vais au café.",
+        "Toujours ?",
+        "Je ne suis pas là.",
+        "C'est combien ?",
+        "Je voudrais la carte."
       ]
     },
     "id": "fr:cx:adverb.placement",
-    "label": "Adverb placement: adverbs usually follow the conjugated verb (je vais toujours, il a bien mangé); the adverb position cannot be read from the tokens",
+    "label": "Adverb placement: adverbs usually follow the conjugated verb (je vais toujours, il a bien mangé); read as a verb followed straight by an adverb that is not a negation or question word (pas, plus, jamais, rien, combien, quand, où, comment, pourquoi), since those belong to their own patterns",
     "needs": []
   },
   {
@@ -6262,18 +6315,28 @@
     "cefr": "A1",
     "cefrSource": "agent: Eaquals grammar",
     "contrastsWith": [],
-    "detect": null,
+    "detect": [
+      {
+        "pos": "article",
+        "surface": "le|la|un|une"
+      },
+      {
+        "pos": "noun"
+      }
+    ],
     "examples": {
       "match": [
         "Le livre est sur la table.",
-        "Une maison et un jardin."
+        "Une maison et un jardin.",
+        "La table."
       ],
       "noMatch": [
-        "Parler."
+        "Parler.",
+        "Je la vois."
       ]
     },
     "id": "fr:cx:noun.gender",
-    "label": "Noun gender: every noun is masculine or feminine (un livre, une maison); gender is a property of the noun, not visible as a pattern in the tokens",
+    "label": "Noun gender: every noun is masculine or feminine (un livre, une maison); shown where le, la, un or une stands before a noun (l' and les do not show it)",
     "needs": []
   },
   {
@@ -7814,18 +7877,30 @@
     "cefr": "A1",
     "cefrSource": "agent: Eaquals grammar",
     "contrastsWith": [],
-    "detect": null,
+    "detect": [
+      {
+        "pos": "pronoun",
+        "surface": "tu|vous"
+      },
+      {
+        "pos": "verb",
+        "surface": "(?!plait$).+"
+      }
+    ],
     "examples": {
       "match": [
         "Tu es gentil.",
-        "Vous êtes gentil, madame."
+        "Vous êtes gentil, madame.",
+        "Vous parlez français ?"
       ],
       "noMatch": [
-        "Il est gentil."
+        "Il est gentil.",
+        "Nous sommes là.",
+        "S'il vous plaît."
       ]
     },
     "id": "fr:cx:pronoun.tu-vous",
-    "label": "tu or vous: informal or formal \"you\"; which one a sentence uses is visible, but the choice of register is not",
+    "label": "tu or vous: informal or formal \"you\"; which one a sentence uses is visible (tu or vous before a verb), but the choice of register is not",
     "needs": [
       "fr:cx:pronoun.subject"
     ]
@@ -7936,20 +8011,68 @@
     "cefr": "B2",
     "cefrSource": "agent: Eaquals grammar",
     "contrastsWith": [],
-    "detect": null,
+    "detect": [
+      [
+        {
+          "surface": "que|qu'"
+        },
+        {
+          "headword": "fr:lex:avoir",
+          "skip": 2
+        },
+        {
+          "any": [
+            {
+              "cell": "ptcp.f*"
+            },
+            {
+              "cell": "ptcp.*pl"
+            }
+          ],
+          "pos": "verb"
+        }
+      ],
+      [
+        {
+          "pos": "pronoun",
+          "surface": "en"
+        },
+        {
+          "headword": "fr:lex:avoir"
+        },
+        {
+          "cell": "ptcp",
+          "pos": "verb"
+        }
+      ],
+      [
+        {
+          "headword": "fr:lex:avoir"
+        },
+        {
+          "surface": "fait"
+        },
+        {
+          "pos": "verb",
+          "via": "lemma"
+        }
+      ]
+    ],
     "examples": {
       "match": [
         "La lettre que j'ai écrite est sur la table.",
         "Des cerises ? J'en ai acheté deux kilos.",
-        "Je les ai fait venir."
+        "Je les ai fait venir.",
+        "Les fleurs qu'il a achetées sont belles."
       ],
       "noMatch": [
         "Il a mangé.",
-        "Elle est partie."
+        "Elle est partie.",
+        "Il a fait ses devoirs."
       ]
     },
     "id": "fr:cx:ptcp.agreement-exceptions",
-    "label": "Past participle agreement in the harder cases after avoir: a direct object placed before makes the participle agree (la lettre que j'ai écrite), with these exceptions: en does not (des cerises, j'en ai acheté deux kilos), fait before an infinitive stays fait (je les ai fait venir), laissé before an infinitive usually stays laissé (je les ai laissé partir), and entendu or vu before an infinitive agrees only when the object does the action (les musiciens que j'ai entendus jouer, les airs que j'ai entendu jouer); which noun a participle agrees with is not visible in the tokens",
+    "label": "Past participle agreement in the harder cases after avoir: a direct object placed before makes the participle agree (la lettre que j'ai écrite), with these exceptions: en does not (des cerises, j'en ai acheté deux kilos), fait before an infinitive stays fait (je les ai fait venir), laissé before an infinitive usually stays laissé (je les ai laissé partir), and entendu or vu before an infinitive agrees only when the object does the action (les musiciens que j'ai entendus jouer, les airs que j'ai entendu jouer); which noun a participle agrees with is not visible in the tokens, so three shapes are read: que + avoir + a feminine or plural participle, en + avoir + a participle, and avoir + fait + an infinitive",
     "needs": [
       "fr:cx:ptcp.agreement",
       "fr:cx:passe-compose.avoir",
@@ -9063,18 +9186,28 @@
     "cefr": "B1",
     "cefrSource": "agent: judgment",
     "contrastsWith": [],
-    "detect": null,
+    "detect": [
+      {
+        "headword": "fr:lex:rendre"
+      },
+      {
+        "pos": "adjective",
+        "skip": 3
+      }
+    ],
     "examples": {
       "match": [
         "Le soleil rend l'herbe verte.",
-        "Le froid rend l'eau glacée."
+        "Le froid rend l'eau glacée.",
+        "Ça me rend heureux."
       ],
       "noMatch": [
-        "Je rends le livre."
+        "Je rends le livre.",
+        "Je rends visite à Paul."
       ]
     },
     "id": "fr:cx:rendre-adjective",
-    "label": "rendre + object + adjective: make something + adjective (le soleil rend l'herbe verte); the adjective slot cannot be told apart from a noun in the tokens",
+    "label": "rendre + object + adjective: make something + adjective (le soleil rend l'herbe verte, ça me rend heureux); read as a form of rendre with an adjective within the next four words",
     "needs": []
   },
   {

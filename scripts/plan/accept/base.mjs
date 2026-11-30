@@ -2,7 +2,7 @@
 // and course modules plan:speed builds, the language's pack, and the size limit of a planned lesson.
 //
 // build({ repoRoot, lang }) -> { plan, graph, U, ours, cost, free, units, taughtAt, fitRows, firstPass, fiveDay, locked,
-//                                pack, paths, frequency }
+//                                pack, paths, frequency, withWords }
 //   ours       today's course in order: { position, unit, key, title, kind, written, minutes, added, words, patterns, order }
 //   cost       study minutes fitted on today's written lessons: c0 a lesson, cw a word, cp a pattern, unit (reading,
 //              practice set and exam) every `every` teaching lessons. S and J are timed with these.
@@ -11,6 +11,8 @@
 //              covers in five days. These are first-pass minutes, never study minutes.
 //   locked     units the plan has locked (content/<lang>/orders/plan-state.json): a size check reports their lessons only
 //   frequency  { file, sha256, pinned }: the frequency file read, checked against the pack's pin (pack.mjs)
+//   withWords  (ids) -> U with those headwords added, for words an order lists that today's course never teaches
+//              (U itself when there are none); each counts as taught after the last module of today's course
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { loadCourse } from '../../content/load.mjs';
@@ -77,5 +79,16 @@ async function make(repoRoot, lang) {
   const unitMin = units.reduce((s, u) => s + overheadOf(u), 0) / units.length;
   const every = Math.max(1, Math.round(units.reduce((s, u) => s + teachingOf(u), 0) / units.length));
   const cost = { c0: Math.max(0, fit.c0), cw: Math.max(0, fit.cw), cp: Math.max(0, fit.cp), unit: unitMin, every, r2: fit.r2 };
-  return { plan, graph, U, ours, cost, free, units, taughtAt: projected.timeline.taughtAt, fitRows, firstPass: firstPassOf(recipes), fiveDay: fiveDayMinutes(recipes.time), locked: pack.locked, pack, paths, frequency };
+  // The item set with headwords added that today's course never teaches (words an order lists): each counted as taught
+  // after the last module, so no module of today's course teaches it and every order that places it pays for it.
+  const after = Math.max(0, ...ordered.map((m) => m.position)) + 1;
+  const extended = new Map();
+  const withWords = (ids) => {
+    const extra = [...new Set(ids)].filter((id) => !U.words.has(id) && !U.free.has(id)).sort();
+    if (!extra.length) return U;
+    const k = extra.join(' ');
+    if (!extended.has(k)) extended.set(k, universe({ graph, table, taughtAt: new Map([...projected.timeline.taughtAt, ...extra.map((id) => [id, after])]), free, ranks, core, families: fam?.members ?? new Map() }));
+    return extended.get(k);
+  };
+  return { plan, graph, U, ours, cost, free, units, taughtAt: projected.timeline.taughtAt, fitRows, firstPass: firstPassOf(recipes), fiveDay: fiveDayMinutes(recipes.time), locked: pack.locked, pack, paths, frequency, withWords };
 }
