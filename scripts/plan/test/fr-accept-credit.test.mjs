@@ -17,6 +17,9 @@ import { fileURLToPath } from 'node:url';
 import { runAccept } from '../accept/accept.mjs';
 import { runAudit } from '../accept/audit.mjs';
 import { build } from '../accept/base.mjs';
+import { skipWithoutFrequency } from './needs-frequency.mjs';
+
+const NO_FR_FREQUENCY = skipWithoutFrequency('fr');
 
 const REPO = join(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
 const load = (f) => JSON.parse(readFileSync(join(REPO, 'content', 'fr', 'orders', f), 'utf8'));
@@ -26,7 +29,7 @@ const run = (order, N, args = []) => runAccept({ repoRoot: REPO, lang: 'fr', ord
 const firstWith = (list, id) => list.find((l) => l.order?.includes(id) || l.words?.includes(id));
 const withUnit16 = (lessons) => { const o = load('unit15.json'); return { ...o, lessons: [...o.lessons, ...lessons] }; };
 
-test('fr: today is not credited with a plan addition its written module lacks (repeter, Unit 1)', async () => {
+test('fr: today is not credited with a plan addition its written module lacks (repeter, Unit 1)', { skip: NO_FR_FREQUENCY }, async () => {
   const { ours, plan } = await build({ repoRoot: REPO, lang: 'fr' });
   const conn = ours.find((m) => m.key === '2024-01-08-connectors');
   assert.equal(unitNo(conn.unit), 1);
@@ -41,7 +44,7 @@ test('fr: today is not credited with a plan addition its written module lacks (r
   assert.equal(unitNo(today.unit), 16, `today teaches repeter at ${today.key} (${today.unit}); expected the held block at the start of Unit 16`);
 });
 
-test('fr: no plan addition to a written module of Units 1..N is taught in today\'s Units 1..N', async () => {
+test('fr: no plan addition to a written module of Units 1..N is taught in today\'s Units 1..N', { skip: NO_FR_FREQUENCY }, async () => {
   const { ours, plan } = await build({ repoRoot: REPO, lang: 'fr' });
   const N = 15;
   const early = new Set(ours.filter((m) => unitNo(m.unit) <= N).map((m) => m.key));
@@ -51,7 +54,7 @@ test('fr: no plan addition to a written module of Units 1..N is taught in today\
   assert.deepEqual(wrong, []);
 });
 
-test('fr: a planned reading of today\'s course gives the order\'s reading none of its placeholder words', async () => {
+test('fr: a planned reading of today\'s course gives the order\'s reading none of its placeholder words', { skip: NO_FR_FREQUENCY }, async () => {
   const order = withUnit16([{ unit: 16, lesson: 1, title: 'Reading 16', extra: true, spellings: '', patterns: [], readingOf: 'unit16-reading' }]);
   const { orders } = await run(order, 16);
   const r16 = orders.plan.find((l) => l.key === 'o-16.1');
@@ -63,7 +66,7 @@ test('fr: a planned reading of today\'s course gives the order\'s reading none o
   assert.ok(r15.words.includes('fr:lex:ile'), 'Reading 15, written, still teaches the words of its table that no lesson places (ile)');
 });
 
-test('fr: a word an order lists that today never teaches is charged and credited (importe, importer)', async () => {
+test('fr: a word an order lists that today never teaches is charged and credited (importe, importer)', { skip: NO_FR_FREQUENCY }, async () => {
   const order = withUnit16([{ unit: 16, lesson: 1, title: 'What to wear', spellings: 'jupe, importe (*n\'importe quoi*)', patterns: [] }]);
   const { orders, lines } = await run(order, 16, ['--lessons']);
   const l16 = orders.plan.find((l) => l.key === 'o-16.1');
@@ -75,7 +78,7 @@ test('fr: a word an order lists that today never teaches is charged and credited
   assert.equal(unitNo(today.unit), 17, `today teaches importer at ${today.key}; expected the held block at the start of Unit 17`);
 });
 
-test('fr: a listed homograph does not hide an orphan form of another headword in the audit (sens, sentir)', async () => {
+test('fr: a listed homograph does not hide an orphan form of another headword in the audit (sens, sentir)', { skip: NO_FR_FREQUENCY }, async () => {
   const order = withUnit16([{ unit: 16, lesson: 1, title: 'The village', spellings: 'sens', patterns: [] }]);
   const out = (await runAudit({ repoRoot: REPO, lang: 'fr', order, orderFile: 'order.json', N: 16 })).join('\n');
   const line = out.split('\n').find((l) => /^ {2}.sentir \(order/.test(l));
@@ -83,7 +86,7 @@ test('fr: a listed homograph does not hide an orphan form of another headword in
   assert.match(line, /sens prs\.1sg/);
 });
 
-test('fr: a spelling read as two headwords is charged as one form (auquel, duquel), and both headwords are taught', async () => {
+test('fr: a spelling read as two headwords is charged as one form (auquel, duquel), and both headwords are taught', { skip: NO_FR_FREQUENCY }, async () => {
   const order = withUnit16([{ unit: 16, lesson: 1, title: 'Around the house', spellings: 'auquel, duquel, desquelles', patterns: [] }]);
   const { orders, lines } = await run(order, 16, ['--lessons']);
   const l16 = orders.plan.find((l) => l.key === 'o-16.1');

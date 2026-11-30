@@ -18,19 +18,19 @@
       "name": "fr-units-1-12.md",
       "from": "projects/product/curriculum/research/course-plan/unit-plans/units-1-12.md",
       "what": "French Units 1 to 12 as planned and written up: every lesson, its words, the cause of its place, its example sentences and culture notes.",
-      "sha256": "6fe359a9ab996773681b36adb4c923c8a7a76dd6a410faa29ddc7853ae951823"
+      "sha256": "239d5a09d89259b0abd9819749b473cae2d066a126c43529d5e5e2046272636f"
     },
     {
       "name": "fr-units-13-15.md",
       "from": "projects/product/curriculum/research/course-plan/unit-plans/units-13-on.md",
       "what": "French Units 13 to 15, written up the same way.",
-      "sha256": "b2dc9a166aaae11303cc0e1dc3cc7da079954360a8100a6d0b383641b16b5c87"
+      "sha256": "541186b2645ec85c04f3591016838cce092c23b7db66b750f8734a4202af4f01"
     },
     {
       "name": "fr-predictions.md",
       "from": "projects/product/curriculum/research/course-plan/unit-plans/accept/predictions.md",
       "what": "The French record: every prediction written before a run, its result, and every review (\"drill\") of a unit.",
-      "sha256": "c7f9a2f774fc933921b3fa5d7fa1827dfae4ed21395e042c7bf198de7f202426"
+      "sha256": "7400ba6cfdd99069e1a8991b75a44db40445db8814b16d6ea4cc1e4f70c14558"
     },
     {
       "name": "nb-unit-1.md",
@@ -54,7 +54,7 @@
       "name": "plan-language-course-SKILL.md",
       "from": "agents/skills/plan-language-course/SKILL.md",
       "what": "The procedure the team's model follows to plan, review and present a unit.",
-      "sha256": "fbdf0c87578a4588996d3e9f77e81511fd6220b503aef0e36cb727430b6914d6"
+      "sha256": "4d5bb4e5b1f61f911f7bb7b607dc4033c82e54154fcce2619479858d8b397d00"
     }
   ]
 }

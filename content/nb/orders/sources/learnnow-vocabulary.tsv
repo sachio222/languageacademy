@@ -1,0 +1,1421 @@
+chapter	row	marker	word	transcription	inflection	english	txt	code
+1	1		Alex	/¹ɑleks/		(proper name)	01A	n
+1	2		Ben	/¹ben/		(proper name)	01B	n
+1	3		Benjamin	/¹benjɑˌmin/		(proper name)	01B	n
+1	4		Cecilie	/se¹siːlie/		(proper name)	01C	n
+1	5	en	dag	/en ¹dɑːg/	dagen, dager, dagene	a day	01B	n
+1	6		Dina	/²diːnɑ/		(proper name)	01D	n
+1	7		du	/¹dʉː/		you	01A	
+1	8		er (å være)	/¹æːr/		am, are, is	01C	v
+1	9		fra	/¹frɑː/		from	01D	p
+1	10		Frankrike	/¹frɑŋˌkriːke/		France	01D	n
+1	11		god	/¹guː/	godt, gode	good	01B	a
+1	12		hallo	/hɑ¹luː/		hello	01C	
+1	13		Hansen	/¹hɑnsṇ/		(proper name)	01C	n
+1	14		hei	/¹hæi/		hi	01A	
+1	15	å	hete	/o ²heːte/	heter, het, har hett	to be named	01B	v
+1	16		heter (å hete)	/²heːter/		am/is/are named	01A	v
+1	17	å	hilse	/o ²hilse/	hilser, hilste, har hilst	to greet	01B	v
+1	18		hva	/¹vɑː/		what	01A	
+1	19		hvor	/¹vur/		where	01D	
+1	20		hyggelig	/²hygeli/	hyggelig, hyggelige	nice, pleasant	01B	a
+1	21		hyggelig å hilse på deg!	/²hygeli o ²hilse po ˌdæi/		nice to meet you	01B	a
+1	22		jeg	/¹jæi/		I	01A	
+1	23		kommer (å komme)	/¹komer/		come(s)	01D	v
+1	24		norsk	/¹noʃk/	norsk, norske	Norwegian	01C	a
+1	25		på	/¹poː/		on, at	01B	p
+1	26		Vidal	/vi¹dɑl/		(proper name)	01B	n
+1	27		å (infinitive marker)	/oː/		to	01B	
+2	1		alt (all)	/¹ɑlt/		all, everything	02C	
+2	2		alt i orden	/¹ɑlt i ¹ordṇ/		all right (everything in order)	02C	
+2	3		bare	/²bɑːre/		just, only	02D	d
+2	4		bare bra!	/²bɑːre ¹brɑː/		just fine!	02D	d
+2	5		bor (å bo)	/buːr/		live(s)	02A	v
+2	6		bra	/¹brɑː/	bra, bra	fine, good, well	02C	a
+2	7	ei	dame	/æi ²dɑːme/	dama, damer, damene	a lady	02A	n
+2	8		de	/¹diː/		they	02B	
+2	9		deg	/¹dæi/		you (singular)	02B	
+2	10		dere	/²deːre/		you (plural)	02C	
+2	11		det	/¹deː/		it, that, the	02B	
+2	12		det går bra!	/de gor ¹brɑː/		I'm fine!	02D	
+2	13	å	dra	/o ¹drɑː/	drar, dro, har dratt	to leave	02D	v
+2	14		ei	/¹æi/		a, an, one (feminine)	02A	
+2	15		Emma	/²emɑ/		(proper name)	02A	n
+2	16		en	/¹eːn/		a, an, one	02B	
+2	17		et	/¹et/		a, an	02B	
+2	18		fem	/¹fem/		five	02A	
+2	19		Fjordvik	/²fjuːrˌviːk/		(proper name)	02B	n
+2	20		fjorten	/²fjuʈɳ̩/		fourteen	02C	
+2	21	et	fly	/et ¹flyː/	flyet, fly, flyene	a plane	02A	n
+2	22	å	flytte	/o ²flyte/	flytter, flyttet, har flyttet	to move	02C	v
+2	23		fransk	/frɑnsk/	fransk, franske	French	02B	a
+2	24		førti	/¹føʈi/		forty	02B	
+2	25		gammel	/²gɑmel/	gammelt, gamle	old	02A	a
+2	26		Gardermoen	/²ɡɑrderˌmuːn̩/		(proper name)	02A	n
+2	27		gift	/¹jift/	gift, gifte	married	02B	a
+2	28	en	gutt	/en ¹gʉt/	gutten, gutter, guttene	a boy	02B	n
+2	29	å	gå	/o ¹goː/	går, gikk, har gått	to walk, go	02D	v
+2	30	å	ha	/o ¹hɑː/	har, hadde, har hatt	to have	02B	v
+2	31		ha det bra!	/¹hɑː de ¹brɑː/		goodbye!	02C	
+2	32		ha det!	/¹hɑː de/		bye!	02C	
+2	33		han	/¹hɑn/		he, him	02A	
+2	34		her	/¹hæːr/		here	02B	d
+2	35		hjem	/et ¹jem/		home	02D	d
+2	36	et	hjem	/¹jem/	hjemmet, hjem, hjemmene	a home	02D	n
+2	37		hun	/¹hʉn/		she	02A	
+2	38		hvordan	/¹vuɖɑn/		how	02D	
+2	39		i	/¹iː/		in, at, on	02A	p
+2	40		igjen	/i¹jen/		again	02D	d
+2	41		ikke	/²ike/		not	02C	d
+2	42		ja	/¹jɑː/		yes	02B	
+2	43	ei	jente	/æi ²jente/	jenta, jenter, jentene	a girl	02B	n
+2	44	en	kafé	/en kɑ¹feː/	kafeen, kafeer, kafeene	a café	02B	n
+2	45	å	kjøre	/o ²çøːre/	kjører, kjørte, har kjørt	to drive	02D	v
+2	46	å	komme	/o ²kome/	kommer, kom, har kommet	to come	02A	v
+2	47	å	kontrollere	/o kuntru¹leːre/	kontrollerer, kontrollerte, har kontrollert	to control, check	02C	v
+2	48		lang	/¹lɑŋ/	langt, lange	long	02D	a
+2	49		ledig	/²leːdi/	ledig, ledige	vacant	02B	a
+2	50		like	/²liːke/		like, same	02B	
+2	51	ei	lufthavn	/æi ¹lʉftˌhɑvn/	lufthavna, lufthavner, lufthavnene	an airport	02B	n
+2	52	en	mamma	/en ²mɑmɑ/	mammaen, mammaer, mammaene	a mummy	02A	n
+2	53	en	mann	/en ¹mɑn/	mannen, menn, mennene	a man	02C	n
+2	54		med	/¹meː/		with	02A	p
+2	55		men	/¹men/		but	02C	
+2	56	en	måte	/en ²moːte/	måten, måter, måtene	a way	02B	n
+2	57		nei	/¹næi/		no	02C	
+2	58		Norge	/²norge/		Norway	02A	n
+2	59		nå	/¹noː/		now	02B	d
+2	60		og	/oːg/		and	02A	
+2	61		også	/¹oso/		too, also	02B	d
+2	62		OK	/¹u:¹koː/		okay, all right	02C	
+2	63		Ola	/²uːlɑ/		(proper name)	02B	n
+2	64	en	orden	/en ¹ordṇ/	ordenen, ordner, ordnene	an order	02C	n
+2	65		Oslo	/²uʃɭu/		(proper name)	02B	n
+2	66		oss	/¹os/		us	02A	
+2	67	en	pappa	/en ²pɑpɑ/	pappaen, pappaer, pappaene	a daddy	02A	n
+2	68		Paris	/pɑ¹riːs/		(proper name)	02A	n
+2	69	et	pass	/et ¹pɑs/	passet, pass, passene	a passport	02C	n
+2	70	en	passkontroll	/en ¹pɑskunˌtrol/	passkontrollen, passkontroller, passkontrollene	a passport control	02C	n
+2	71	å	reise	/o ²ræise/	reiser, reiste, har reist	to travel	02A	v
+2	72	å	rope	/o ²ruːpe/	roper, ropte, har ropt	to call, cry, shout	02D	v
+2	73		sammen	/¹sɑmen/		together	02A	d
+2	74	å	se	/o ¹seː/	ser, så, har sett	to see	02D	v
+2	75	å	sitte	/o ²site/	sitter, satt, har sittet	to sit	02B	v
+2	76	å	snakke	/o ²snɑke/	snakker, snakket, har snakket	to speak	02A	v
+2	77	å	stå	/o ¹stoː/	står, sto, har stått	to stand	02D	v
+2	78		så	/¹soː/		so	02B	d
+2	79	å	ta	/o ¹tɑː/	tar, tok, har tatt	to take	02D	v
+2	80	en	takk	/en ¹tɑk/	takken	a thank you	02B	n
+2	81		takk	/¹tɑk/		thank you	02B	
+2	82		til	/¹til/		to	02A	p
+2	83	en	time	/en ²tiːme/	timen, timer, timene	an hour	02D	n
+2	84		trettiåtte	/treti²ote/		thirty-eight	02C	
+2	85		trøtt	/¹trøt/	trøtt, trøtte	tired	02D	a
+2	86		unnskyld	/¹ʉɳˌʃyl/		excuse me	02B	
+2	87		velkommen	/vel¹komen/		welcome	02D	
+2	88	å	vente	/o ²vente/	venter, ventet, har ventet	to wait	02A	v
+2	89		vi	/¹viː/		we	02A	
+2	90		vær (å være)	/¹væːr/		be	02B	v
+2	91		vær så god	/¹væʃe ¹guː/		you're welcome! please! here you are!	02B	
+2	92	å	være	/o ²væːre/	er, var, har vært	to be, exist	02B	v
+2	93	et	år	/et ¹oːr/	året, år, årene	a year	02A	n
+3	1	ei	adresse	/æi ɑ¹drese/	adressa, adresser, adressene	an address	03B	n
+3	2		alene	/ɑ²leːne/		alone	03D	d
+3	3		Anne	/²ɑne/		(proper name)	03B	n
+3	4		av	/¹ɑːv/		off, of, by, from	03B	p
+3	5	et	bad	/et ¹bɑːd/	badet, bad, badene	a bath	03C	n
+3	6	en	balkong	/en bɑl¹koŋ/	balkongen, balkonger, balkongene	a balcony	03C	n
+3	7	en	barnehage	/en ²bɑːɳeˌhɑːge/	barnehagen, barnehager, barnehagene	a kindergarten	03A	n
+3	8	en	benk	/en ¹beŋk/	benken, benker, benkene	a kitchen counter, bench	03C	n
+3	9	et	besøk	/et be¹søːk/	besøket, besøk, besøkene	a visit	03C	n
+3	10	å	besøke	/o be¹søːke/	besøker, besøkte, har besøkt	to visit	03C	v
+3	11	en	bil	/en ¹biːl/	bilen, biler, bilene	a car	03B	n
+3	12	et	bilde	/et ²bilde/	bildet, bilder, bildene	a picture	03D	n
+3	13	å	bli	/o ¹bliː/	blir, ble, har blitt	to become, will be, turn out	03D	v
+3	14	ei	bluse	/æi ²blʉːse/	blusa, bluser, blusene	a blouse	03D	n
+3	15	å	bo	/o ¹buː/	bor, bodde, har bodd	to live	03A	v
+3	16	et	bord	/et ¹buːr/	bordet, bord, bordene	a table	03A	n
+3	17		borte	/²buʈe/		away, off, over	03C	d
+3	18	ei	bukse	/æi ²bukse/	buksa, bukser, buksene	a pair of trousers	03D	n
+3	19	å	bytte	/o ²byte/	bytter, byttet, har byttet	to change, exchange	03D	v
+3	20	å	bære	/o ²bæːre/	bærer, bar, har båret	to carry	03B	v
+3	21		dem	/¹dem/		them	03C	
+3	22		den	/¹den/		it	03C	
+3	23		der	/¹dæːr/		there	03C	d
+3	24		der borte	/¹dæ:r ²buʈe/		over there	03C	
+3	25		dette	/²dete/		this	03B	
+3	26		din	/¹diːn/	di, ditt, dine	your, yours (singular)	03B	
+3	27		Dinas	/²diːnɑs/		Dina's	03D	n
+3	28		Drammen	/¹drɑmen/		(proper name)	03B	n
+3	29	en	dusj	/en ¹dʉʃ/	dusjen, dusjer, dusjene	a shower	03C	n
+3	30	ei	dør	/æi ¹døːr/	døra, dører, dørene	a door	03D	n
+3	31		ett	/¹et/		one	03B	
+3	32		etter	/²eter/		after	03B	p
+3	33	en	ettermiddag	/²etermiˌdɑːg/	ettermiddagen, ettermiddager, ettermiddagene	an afternoon	03C	n
+3	34		Facebook	/¹feisˌbʉk/		(proper name)	03D	n
+3	35	en	familie	/en fɑ¹miːlje/	familien, familier, familiene	a family	03B	n
+3	36	å	finne	/o ²fine/	finner, fant, har funnet	to find	03A	v
+3	37		fire	/²fiːre/		four	03B	
+3	38	en	flyttebil	/en ²flyteˌbiːl/	flyttebilen, flyttebiler, flyttebilene	a moving truck/lorry	03A	n
+3	39	et	flyttebyrå	/et ²flytebyˌroː/	flyttebyrået, flyttebyråer, flyttebyråene	a moving company	03B	n
+3	40		for	/¹for/		for, because	03D	p
+3	41		foran	/¹forɑn/		in front of	03D	p
+3	42	en	formiddag	/en ²formiˌdɑːɡ/	formiddagen, formiddager, formiddagene	a morning	03B	n
+3	43	en	frokost	/¹fruːkost/	frokosten, frokoster, frokostene	a breakfast	03A	n
+3	44	en	gang	/en ¹gɑŋ/	gangen, ganger, gangene	a corridor, also: a time	03C	n
+3	45	en	garasje	/en ɡɑ¹rɑːʃe/	garasjen, garasjer, garasjene	a garage	03C	n
+3	46	å	gjøre	/o ²jøːre/	gjør, gjorde, har gjort	to do, make	03A	v
+3	47		grei	/¹græi/	greit, greie	all right	03C	a
+3	48		Hans	/¹hɑns/		(proper name)	03B	n
+3	49	å	hente	/o ²hente/	henter, hentet, har hentet	to fetch, pick up	03D	v
+3	50	å	hjelpe	/o ²jelpe/	hjelper, hjalp, har hjulpet	to help	03B	v
+3	51		hjemme	/²jeme/		at home	03A	d
+3	52	et	hjørne	/et ²jøːɳe/	hjørnet, hjørner, hjørnene	corner	03C	n
+3	53	å	hoppe	/o ²hope/	hopper, hoppet, har hoppet	to jump	03C	v
+3	54	et	hus	/et ¹hʉːs/	huset, hus, husene	a house, building	03B	n
+3	55	ei	hylle	/æi ²hyle/	hylla, hyller, hyllene	a shelf	03D	n
+3	56	å	høre	/o ²høːre/	hører, hørte, har hørt	to hear	03D	v
+3	57	et	hår	/et ¹hoːr/	håret, hår, hårene	a hair	03D	n
+3	58		i dag	/i ¹dɑːg/		today	03A	d
+3	59		inn	/¹in/		in, inside, into	03A	d
+3	60	ei	jakke	/æi ²jɑke/	jakka, jakker, jakkene	a jacket	03D	n
+3	61	å	jobbe	/o ²jobe/	jobber, jobbet, har jobbet	to work	03A	v
+3	62		Justin Bieber	/¹dʒøstin ¹biːber/		(proper name)	03D	n
+3	63	å	kalle	/o ²kale/	kaller, kalte, har kalt	to call	03B	v
+3	64	et	kamera	/et ¹kɑːmerɑ/	kameraet, kameraer, kameraene	a camera	03D	n
+3	65		kan (å kunne)	/¹kɑn/		can, be able to	03B	v
+3	66		kjempefint	/²çempeˌfiːnt/	kjempefint, kjempefine	very nice, terrific	03D	a
+3	67	å	kjenne	/o ²çene/	kjenner, kjente, har kjent	to feel, know	03A	v
+3	68	et	kjøkken	/et ¹çøken/	kjøkkenet, kjøkken, kjøkkenene	a kitchen	03C	n
+3	69	et	kjøleskap	/et ²çøːleˌskɑp/	kjøleskapet, kjøleskap, kjøleskapene	a refrigerator	03C	n
+3	70	å	kjøpe	/o ²çøːpe/	kjøper, kjøpte, har kjøpt	to buy	03C	v
+3	71	et	klesskap	/et ²kleːˌskɑːp/	klesskapet, klesskap, klesskapene	a closet	03D	n
+3	72	en	komfyr	/en kum¹fyːr/	komfyren, komfyrer, komfyrene	a stove	03C	n
+3	73	en	kommode	/en ku¹muːde/	kommoden, kommoder, kommodene	a dresser	03D	n
+3	74	ei	kone	/æi ²kuːne/	kona, koner, konene	a wife	03B	n
+3	75	å	kunne	/o ²kʉne/	kan, kunne, har kunnet	(the infinitive of) can, be able to	03B	v
+3	76	et	kvarter	/et kvɑ¹ʈeːr/	kvarteret, kvarterer, kvarterene	a quarter of an hour	03B	n
+3	77	en	kveld	/en ¹kvel/	kvelden, kvelder, kveldene	an evening, night	03D	n
+3	78	en	lastebil	/en ²lɑsteˌbiːl/	lastebilen, lastebiler, lastebilene	a truck	03B	n
+3	79	å	le	/o ¹leː/	ler, lo, har ledd	to laugh	03A	v
+3	80	en	leilighet	/en ²læiliˌheːt/	leiligheten, leiligheter, leilighetene	an apartment	03C	n
+3	81	en	lenestol	/en ²leːneˌstuːl/	lenestolen, lenestoler, lenestolene	an armchair	03C	n
+3	82	å	ligge	/o ²lige/	ligger, lå, har ligget	to lie	03A	v
+3	83	å	like	/o ²liːke/	liker, likte, har likt	to like	03C	v
+3	84	å	løpe	/o ²løːpe/	løper, løp, har løpt	to run	03C	v
+3	85	en	madrass	/en mɑ¹drɑs/	madrassen, madrasser, madrassene	a mattress	03A	n
+3	86	en	mandag	/en ¹mɑnˌdɑːg/	mandagen, mandager, mandagene	a Monday	03A	n
+3	87		meg	/¹mæi/		me	03B	
+3	88		mellom	/¹melom/		between	03D	p
+3	89		min	/¹miːn/	mi, mitt, mine	my, mine	03B	
+3	90	en	morfar	/en ¹murˌfɑr/	morfaren, morfedre, morfedrene	a (maternal) grandfather	03C	n
+3	91	en	morgen	/en ²moːoɳ/	morgenen, morgener, morgenene	a morning	03A	n
+3	92	ei	mormor	/æi ¹murˌmur/	mormora, mormødre, mormødrene	a (maternal) grandmother	03C	n
+3	93		morsom	/²muʃom/	morsomt, morsomme	funny	03A	a
+3	94	en	musikk	/mʉ¹sik/	musikken (uncountable)	music	03D	n
+3	95	et	møbel	/et ¹møːbel/	møbelet, møbler, møblene	a piece of furniture	03B	n
+3	96	å	møte	/o ²møːte/	møter, møtte, har møtt	to meet	03B	v
+3	97		må (å måtte)	/¹moː/		must, has to	03A	v
+3	98	å	måtte	/o ²mote/	må, måtte, har måttet	have to, must	03A	v
+3	99	en	nabo	/en ²nɑːbo/	naboen, naboer, naboene	a neighbour	03B	n
+3	100	et	nabohus	/et ²nɑːboˌhʉːs/	nabohuset, nabohus, nabohusene	a neighbouring house	03B	n
+3	101		noe (noen)	/²nuːe/		something	03A	
+3	102		Olsen	/¹ulsṇ/		(proper name)	03B	n
+3	103	en	oppvaskmaskin	/en ²opˌvɑskmɑˌʃiːn/	oppvaskmaskinen, oppvaskmaskiner, oppvaskmaskinene	a dishwasher	03C	n
+3	104	å	ordne	/o ²ordne/	ordner, ordnet, har ordnet	to fix, organise	03D	v
+3	105		Osloveien	/²uʃɭuˌvæien/		(proper name)	03B	n
+3	106	en	plass	/en ¹plɑs/	plassen, plasser, plassene	a place, space	03C	n
+3	107		riktig	/²rikti/	riktig, riktige	correct, right	03B	a
+3	108	å	ringe	/o ²riŋe/	ringer, ringte, har ringt	to ring, call	03C	v
+3	109	et	rom	/et ¹rum/	rommet, rom, rommene	a room	03D	n
+3	110		rundt	/¹rʉnt/		round, about	03A	p
+3	111	et	salongbord	/et sɑ¹loŋˌbuːr/	salongbordet, salongbord, salongbordene	a coffee table	03C	n
+3	112		seks	/¹seks/		six	03C	
+3	113	ei	seng	/æi ¹seŋ/	senga, senger, sengene	a bed	03D	n
+3	114	å	si	/o ¹siː/	sier, sa, har sagt	to say	03A	v
+3	115	en	sjåfør	/en ʃo¹føːr/	sjåføren, sjåfører, sjåførene	a driver	03B	n
+3	116		skal (å skulle)	/¹skɑl/		will, shall, is going to	03A	v
+3	117	et	skap	/et ¹skɑːp/	skapet, skap, skapene	a cupboard	03D	n
+3	118	et	skjørt	/et ¹ʃøʈ/	skjørtet, skjørt, skjørtene	a skirt	03D	n
+3	119	en	sko	/en ¹skuː/	skoen, sko, skoene	a shoe	03D	n
+3	120	en	skole	/en ²skuːle/	skolen, skoler, skolene	a school	03A	n
+3	121	et	skrivebord	/et ²skriːveˌbuːr/	skrivebordet, skrivebord, skrivebordene	a desk	03D	n
+3	122	å	skulle	/o ²skʉle/	skal, skulle, har skullet	will, shall	03A	v
+3	123	å	smile	/o ²smiːle/	smiler, smilte, har smilt	to smile	03A	v
+3	124	en	sminke	/en ²smiŋke/	sminken, sminker, sminkene	a makeup	03D	n
+3	125		snart	/¹snɑːʈ/	snart, snare	soon	03C	d
+3	126	en	sofa	/en ¹suːfɑ/	sofaen, sofaer, sofaene	a sofa, couch	03C	n
+3	127	et	soverom	/et ²soːveˌrum/	soveromet, soverom, soverommene	a bedroom	03C	n
+3	128	et	speil	/et ¹spæil/	speilet, speil, speilene	a mirror	03D	n
+3	129	å	spise	/o ²spiːse/	spiser, spiste, har spist	to eat	03A	v
+3	130	et	spisebord	/et ²spiːseˌbuːr/	spisebordet, spisebord, spisebordene	a dining table	03C	n
+3	131	å	spørre	/²spøre/	spør, spurte, har spurt	to ask	03C	v
+3	132	en	stol	/en ¹stuːl/	stolen, stoler, stolene	a chair	03B	n
+3	133	å	stoppe	/o ²stope/	stopper, stoppet, har stoppet	to stop	03B	v
+3	134		stor	/¹stuːr/	stort, store	big	03C	a
+3	135	ei	stue	/æi ²stʉːe/	stua, stuer, stuene	a living room	03C	n
+3	136	å	synge	/o ²syŋe/	synger, sang, har sunget	to sing	03D	v
+3	137		så	/¹soː/		then	03D	d
+3	138	en	telefon	/en tele¹fuːn/	telefonen, telefoner, telefonene	a telephone	03C	n
+3	139	å	tenke	/o ²teŋke/	tenker, tenkte, har tenkt	to think	03A	v
+3	140	en	tirsdag	/en ¹tiːʃˌɖɑːg/	tirsdagen, tirsdager, tirsdagene	a Tuesday	03C	n
+3	141		to	/¹tuː/		two	03B	
+3	142	ei	trapp	/æi ¹trɑp/	trappa, trapper, trappene	a staircase, stairs	03C	n
+3	143		tre	/¹treː/		three	03C	
+3	144	ei	T-skjorte	/æi ¹teːˌʃuʈe/	T-skjorta, T-skjorter, T-skjortene	a T-shirt	03D	n
+3	145	en	TV	/en ²teːve/	TV-en, TV-er, TV-ene	a TV	03C	n
+3	146	et	undertøy	/et ²ʉneˌʈøy/	undertøyet, undertøy, undertøyene	an underwear	03D	n
+3	147		ut	/¹ʉːt/		out	03B	d
+3	148		utenfor	/²ʉːtenˌfor/		outside	03B	p
+3	149	å	vaske	/o ²vɑske/	vasker, vasket, har vasket	to wash, clean	03C	v
+3	150	en	vaskemaskin	/en ²vɑskemɑˌʃin/	vaskemaskinen, vaskemaskiner, vaskemaskinene	a washing machine	03C	n
+3	151		ved	/¹veː/		at, by, near, on, to	03D	p
+3	152	en	vegg	/en ¹veɡ/	veggen, vegger, veggene	a wall	03D	n
+3	153	en	venn	/en ¹ven/	vennen, venner, vennene	a friend	03A	n
+3	154		vil (å ville)	/¹vil/		wants to, will	03C	v
+3	155	å	ville	/o ²vile/	vil, ville, har villet	wants to, will	03C	v
+3	156	et	vindu	/et ²vindʉ/	vinduet, vinduer, vinduene	a window	03D	n
+3	157		våken	/²voːken/	våkent, våkne	awake	03A	a
+3	158	å	våkne	/o ²voːkne/	våkner, våknet, har våknet	to wake up	03A	v
+4	1		allerede	/ɑle²reːde/		already	04B	d
+4	2		andre	/²ɑndre/		second, other	04D	
+4	3		august	/æʉ¹ɡʉst/		August	04C	n
+4	4	et	barn	/et ¹bɑːɳ/	barnet, barn, barna	a child	04B	n
+4	5	å	begynne	/o be¹jyne/	begynner, begynte, har begynt	to begin	04A	v
+4	6		Bens	/¹bens/		Ben's	04B	n
+4	7	en	bensinstasjon	/en ben¹siːnstɑˌʃuːn/	bensinstasjonen, bensinstasjoner, bensinstasjonene	a petrol station	04C	n
+4	8	en	brus	/en ¹brʉːs/	brusen, brus, brusene	a (bottle of) soda pop	04A	n
+4	9	en	butikk	/en bʉ¹tik/	butikken, butikker, butikkene	a shop	04A	n
+4	10		cirka (ca.)	/¹sirkɑ/		ca	04D	d
+4	11		da	/¹dɑː/		then	04D	d
+4	12	å	drikke	/o ²drike/	drikker, drakk, har drukket	to drink	04A	v
+4	13	å	dusje	/o ²dʉʃe/	dusjer, dusjet, har dusjet	to take a shower	04B	v
+4	14		eller	/¹eler/		or	04D	
+4	15		fin	/¹fiːn/	fint, fine	fine	04B	a
+4	16	en	forelder	/en for¹elder/	forelderen, foreldre, foreldrene	a parent	04D	n
+4	17		foreldre (en forelder)	/for¹eldre/		parents	04D	n
+4	18	å	forklare	/o for¹klɑːre/	forklarer, forklarte, har forklart	to explain	04D	v
+4	19	å	forstå	/o fo¹ʃʈoː/	forstår, forstod, har forstått	to understand	04D	v
+4	20	en	fotball	/en ²futˌbɑl/	fotballen, fotballer, fotballene	a football	04A	n
+4	21		fram	/¹frɑm/		ahead, on	04D	d
+4	22	en	fødselsdag	/en ¹føtselsˌdɑːɡ/	fødselsdagen, fødselsdager, fødselsdagene	a birthday	04C	n
+4	23		først	/¹føʃʈ/		first	04D	d
+4	24	å	få	/o ¹foː/	får, fikk, har fått	to get, receive	04C	v
+4	25	en	gave	/en ²gɑːve/	gaven, gaver, gavene	a gift, present	04C	n
+4	26	å	gi	/o ¹jiː/	gir, ga, har gitt	to give	04A	v
+4	27		gir (å gi)	/¹jiːr/	gir, ga, har gitt	gives	04A	v
+4	28		gjerne	/²jæːɳe/		rather, would like	04C	d
+4	29		gøy	/¹gøy/		fun	04A	a
+4	30		halv	/¹hɑl/	halvt, halve	half	04B	a
+4	31		ham	/¹hɑm/		him	04A	
+4	32		hans	/¹hɑns/		his	04B	
+4	33		henne	/²hene/		her	04C	
+4	34	en	hjelp	/en ¹jelp/	hjelpen (uncountable)	a help	04C	n
+4	35		hm	/¹hṃ/		hm (for hesitation/doubt)	04D	
+4	36		hos	/¹hus/		at	04A	p
+4	37		hundre	/²hʉndre/		hundred	04D	
+4	38		hver	/¹væːr/	hvert	every, each	04A	
+4	39		hvilken	/¹vilken/		which, what	04C	
+4	40		hvilket	/¹vilket/		which	04C	
+4	41		høyre	/¹høyre/		right	04D	a
+4	42		i nærheten	/i ¹næːrˌheːtṇ/		near, nearby	04C	d
+4	43		ingen	/²iŋen/		no	04A	
+4	44		ingenting	/²iŋenˌtiŋ/		nothing	04D	
+4	45	en	is	/en ¹iːs/	isen, iser, isene	an ice cream, ice	04A	n
+4	46	en	jobb	/en ¹job/	jobben, jobber, jobbene	a job	04B	n
+4	47	en	kaffe	/en ²kɑfe/	kaffen, kaffer, kaffene	a coffee	04A	n
+4	48	et	kart	/et ¹kɑʈ/	kartet, kart, kartene	a map	04D	n
+4	49	en	kilometer	/en ¹çiloˌmeːter/	kilometeren, kilometer, kilometerne	a kilometre	04D	n
+4	50		kjær	/¹çæːr/	kjært, kjære	dear	04D	a
+4	51	en	klasse	/en ²klɑse/	klassen, klasser, klassene	a class	04D	n
+4	52	en	klem	/en ¹klem/	klemmen, klemmer, klemmene	a hug	04A	n
+4	53		klokka	/²klokɑ/		at ___ (o'clock)	04B	
+4	54	et	kontor	/et kun¹tuːr/	kontoret, kontorer, kontorene	an office	04B	n
+4	55		koselig	/²kuːʃɭi/	koselig, koselige	cosy, nice	04A	a
+4	56	et	kryss	/et ¹krys/	krysset, kryss, kryssene	a junction, crossroads	04C	n
+4	57		kvart	/¹kvɑʈ/		quarter	04B	
+4	58	å	lage	/o ²lɑːge/	lager, lagde, har lagd	to make	04B	v
+4	59	å	legge	/o ²lege/	legger, la, har lagt	to lay, put	04D	v
+4	60	å	lese	/o ²leːse/	leser, leste, har lest	to read	04D	v
+4	61		like i nærheten	/²liːke i ¹næːrˌheːtṇ/		close, nearby	04B	
+4	62	ei	lomme	/æi ²lume/	lomma, lommer, lommene	a pocket	04D	n
+4	63	et	lyskryss	/et ²lyːsˌkrys/	lyskrysset, lyskryss, lyskryssene	a traffic light	04C	n
+4	64	å	lære	/o ²læːre/	lærer, lærte, har lært	to learn	04D	v
+4	65	å	løfte	/o ²løfte/	løfter, løftet, har løftet	to lift	04A	v
+4	66	ei	matbu	/²mɑːtˌbʉːɑ/	matbua, matbuer, matbuene	local general store	04C	n
+4	67	å	mene	/o ²meːne/	mener, mente, har ment	to think	04C	v
+4	68	en	meter	/en ¹meːter/	meteren, meter, metrene	a metre	04D	n
+4	69	et	minutt	/et mi¹nʉt/	minuttet, minutter, minuttene	a minute	04A	n
+4	70	ei	mor	/æi ¹muːr/	mora, mødre, mødrene	a mother	04C	n
+4	71	et	nabolag	/et ²nɑːbuˌlɑːɡ/	nabolaget, nabolag, nabolagene	a neighbourhood	04B	n
+4	72		niende	/¹niːende/		ninth	04D	
+4	73		nær	/¹næːr/	nært, nære	near	04B	a
+4	74	en	nærhet	/en ¹næːrˌheːt/	nærheten, - , nærhetene	a vicinity, nearness	04B	n
+4	75	en	onsdag	/en ¹unsˌdɑːg/	onsdagen, onsdager, onsdagene	a Wednesday	04D	n
+4	76		opp	/¹op/		up	04A	d
+4	77		over	/¹oːver/		past, over	04B	p
+4	78	en	pakke	/en ²pɑke/	pakken, pakker, pakkene	a package	04C	n
+4	79	en	post (et postkontor)	/en ¹post/	posten	a post office	04C	n
+4	80	et	postkontor	/et ¹postkunˌtuːr/	postkontoret, postkontor, postkontorene	a post office	04C	n
+4	81		på vei	/po ¹væi/		on the way	04C	
+4	82	en	retning	/en ²retniŋ/	retningen, retninger, retningene	a direction	04C	n
+4	83		rett	/¹ret/	rett, rette	straight, directly	04C	a
+4	84		samme	/²sɑme/		same	04C	
+4	85		sann	/¹sɑn/	sant, sanne	true	04A	a
+4	86		sant (cf. sann)	/¹sɑnt/	sant, sanne	true	04A	a
+4	87		sein	/¹sæin/	seint, seine	late	04C	a
+4	88	å	sende	/o ²sene/	sender, sendte, har sendt	to send	04C	v
+4	89	en	side	/en ²siːde/	siden, sider, sidene	a side, page	04C	n
+4	90		sist	/¹sist/	sist, siste	last	04B	a
+4	91		sju	/¹ʃʉː/		seven	04B	
+4	92	å	spille	/o ²spile/	spiller, spilte, har spilt	to play	04A	v
+4	93		straks	/¹strɑks/		immediately	04C	d
+4	94	et	sykehus	/et ²syːkeˌhʉːs/	sykehuset, sykehus, sykehusene	a hospital	04B	n
+4	95	å	takke	/o ²tɑke/	takker, takket, har takket	to thank	04C	v
+4	96	å	tegne	/o ²tæine/	tegner, tegnet, har tegnet	to draw	04D	v
+4	97		ti	/¹tiː/		ten	04A	
+4	98		tiende	/¹tiːende/		tenth	04C	
+4	99	å	treffe	/o ²trefe/	treffer, traff, har truffet	to meet	04B	v
+4	100	en	tur	/en ¹tʉːr/	turen, turer, turene	a hike, trip	04C	n
+4	101		tusen	/¹tʉːsn̩/		thousand	04C	
+4	102	en	ungdomsskole	/en ²uŋˌdomˌskuːle/	ungdomsskolen, ungdomsskoler, ungdomsskolene	a middle school	04D	n
+4	103		ved siden av	/ve ²siːdn̩ ˌɑːv/		beside	04C	p
+4	104	en	vei	/en ¹væi/	veien, veier, veiene	a road	04C	n
+4	105	et	veikryss	/et ²væiˌkrys/	veikrysset, veikryss, veikryssene	an intersection	04C	n
+4	106	å	vekke	/o ²veke/	vekker, vekket, har vekket	to awaken	04B	v
+4	107		vel	/¹vel/		well	04D	d
+4	108		venstre	/¹venstre/		left	04D	
+4	109	å	vise	/o ²viːse/	viser, viste, har vist	to show	04D	v
+4	110	å	åpne	/o ²oːpne/	åpner, åpnet, har åpnet	to open	04C	v
+4	111		åtte	/²ote/		eight	04B	
+5	1	en	administrasjon	/en ɑdministrɑ¹ʃuːn/	administrasjonen, administrasjoner, administrasjonene	an adminstration, management	05C	n
+5	2		alle	/²ɑle/		all	05B	
+5	3		alltid	/¹ɑlˌtid/		always	05B	d
+5	4	en	appelsin	/en ɑpel¹siːn/	appelsinen, appelsiner, appelsinene	an orange	05D	n
+5	5	å	arbeide	/o ɑr¹bæide/	arbeider, arbeidet, har arbeidet	to work	05C	v
+5	6		atten	/²ɑtṇ/		eighteen	05C	
+5	7	en	banan	/en bɑ¹nɑːn/	bananen, bananer, bananene	a banana	05D	n
+5	8	ei	bestemor	/æi ²besteˌmuːr/	bestemora, bestemødre, bestemødrene	a grandmother	05D	n
+5	9	å	betale	/o be¹tɑːle/	betaler, betalte, har betalt	to pay	05C	v
+5	10		blå	/¹bloː/	blått, blåe	blue	05D	a
+5	11	et	brød	/et ¹brøː/	brødet, brød, brødene	a loaf of bread	05A	n
+5	12	ei	brødskive	/æi ²brøːˌʃiːve/	brødskiva, brødskiver, brødskivene	a slice of bread	05A	n
+5	13	en	CD	/en ²seːˌdeː/	CD-en, CD-er, CD-ene	a CD	05D	n
+5	14		dessverre	/des¹være/		unfortunately	05B	d
+5	15	å	diskutere	/o diskʉ¹teːre/	diskuterer, diskuterte, har diskutert	to discuss	05B	v
+5	16		dyr	/¹dyːr/	dyrt, dyre	expensive	05B	a
+5	17	å	elske	/o ²elske/	elsker, elsket, har elsket	to love	05D	v
+5	18		én	/¹eːn/		one	05B	
+5	19		engelsk	/¹eŋelsk/	engelsk, engelske	English	05B	a
+5	20	et	eple	/et ²eple/	eplet, epler, eplene	an apple	05B	n
+5	21	en	etasje	/en e¹tɑːʃe/	etasjen, etasjer, etasjene	a storey, floor	05B	n
+5	22		Eva	/²eːvɑ/		(proper name)	05D	n
+5	23		ferdig	/²fæːɖi/	ferdig, ferdige	finished, ready, also: exhausted	05C	a
+5	24		fersk	/¹fæʃk/	ferskt, ferske	fresh	05B	a
+5	25	en	fisk	/en ¹fisk/	fisken, fisker, fiskene	a fish	05C	n
+5	26		flink	/¹fliŋk/	flinkt, flinke	good, clever	05B	a
+5	27	å	fortsette	/o ²foʈˌʃete/	fortsetter, forsatte, har fortsatt	to continue	05C	v
+5	28	en	fotballspiller	/en ²futbɑlˌspiler/	fotballspilleren, fotballspillere, fotballspillerne	a soccer player	05B	n
+5	29	en	frukt	/en ¹frʉkt/	frukten, frukter, fruktene	a fruit	05C	n
+5	30		gjennom	/¹jenom/		through	05B	p
+5	31	et	glass	/et ¹ɡlɑs/	glasset, glass, glassene	a glass	05A	n
+5	32	å	glede seg	/o ²gleːde ˌsæi/	gleder seg, gledet seg, har gledet seg	to look forward to	05B	v
+5	33		grov	/¹ɡroːv/	grovt, grove	rough, coarse	05C	a
+5	34	en	grønnsak	/en ²ɡrønˌsɑːk/	grønnsaken, grønnsaker, grønnsakene	a vegetable	05C	n
+5	35		gul	/ɡʉːl/	gult, gule	yellow	05A	a
+5	36	ei	gulrot	/æi ¹ɡʉlˌruːt/	gulrota, gulrøtter, gulrøttene	a carrot	05C	n
+5	37	å	ha lyst på	/o hɑ ¹lyst po/	har lyst på, hadde lyst på, har hatt lyst på	to want	05D	v
+5	38	å	handle	/o ²hɑndle/	handler, handlet, har handlet	to shop	05C	v
+5	39	en	himmel	/en ²himel/	himmelen, himler, himlene	a sky	05B	n
+5	40		hvilke	/¹vilke/		which	05B	
+5	41		ja da	/¹jɑːdɑ/		«Sure», «Not to worry»	05A	
+5	42		kanskje	/²kɑɳʃe/		perhaps, maybe	05C	d
+5	43	ei	kantine	/æi kɑn²tiːne/	kantina, kantiner, kantinene	a canteen	05B	n
+5	44	ei	kasse	/æi ²kɑse/	kassa, kasser, kassene	a cash register	05C	n
+5	45	en	katt	/en ¹kɑt/	katten, katter, kattene	a cat	05A	n
+5	46	et	kilo	/et ¹çiːlu/	kiloet, kiloer, kiloene	a kilogram	05C	n
+5	47	et	kjøtt	/et ¹çøt/	kjøttet	a meat	05C	n
+5	48	å	klappe	/o ²klɑpe/	klapper, klappet, har klappet	to pet, clap	05A	v
+5	49		klar	/¹klɑːr/	klart, klare	bright, clear	05B	a
+5	50		klokka er …	/²klokɑ ¹æːr/	klokka er…	the time is…	05B	
+5	51	en	kollega	/en ko¹leːgɑ/	kollegaen, kollegaer, kollegaene	a colleague	05B	n
+5	52	en	kopp	/en ¹kop/	koppen, kopper, koppene	a cup	05A	n
+5	53	å	kose seg	/o ²kuːse ˌsæi/	koser seg, koste seg, har kost seg	to have a good time, snuggle up	05D	v
+5	54	ei	krone	/æi ²kruːne/	krona, kroner, kronene	a crown	05C	n
+5	55	en	kylling	/en ²çyliŋ/	kyllingen, kyllinger, kyllingene	a chicken	05C	n
+5	56	et	lag	/et ¹lɑːɡ/	laget, lag, lagene	a team	05B	n
+5	57	en	laks	/en ¹lɑks/	laksen, lakser, laksene	a salmon	05C	n
+5	58	en	liter	/en ¹liːter/	literen, liter, literne	a litre	05C	n
+5	59		litt	/¹lit/		a little	05C	a
+5	60	en	loff	/en ¹luf/	loffen, loffer, loffene	a white bread	05C	n
+5	61	en	lunsj	/en ¹løɳʃ/	lunsjen, lunsjer, lunsjene	a lunch	05B	n
+5	62	en	lyst	/en ¹lyst/	lysten, lyster, lystene	a wish, desire, inclination	05D	n
+5	63		lyst på (å ha lyst på noe)	/¹lyst po/		wanting something	05D	
+5	64		mange	/²mɑŋe/		many	05B	a
+5	65		mat	/¹mɑːt/	maten (uncountable)	food	05A	n
+5	66		melk	/¹melk/	melken (uncountable)	milk	05A	n
+5	67		mens	/¹mens/		while	05B	
+5	68		mer	/¹meːr/		more	05C	a
+5	69		mett	/¹met/	mett, mette	full	05A	a
+5	70	en	middag	/en ¹miˌdɑːg/	middagen, middager, middagene	a dinner	05C	n
+5	71		Molde	/²molde/		(proper name)	05B	n
+5	72		mot	/¹muːt/		towards, against	05B	p
+5	73	et	mål	/et ¹moːl/	målet, mål, målene	a goal	05B	n
+5	74		noen	/²nuːen/		some, somebody, any, anybody	05B	
+5	75		nr	/¹numer/		no.	05B	n
+5	76	et	nummer	/et ¹numer/	nummeret, nummer/numre, numrene	a number	05B	n
+5	77		ny	/¹nyː/	nytt, nye	new	05D	a
+5	78		nysgjerrig	/ny¹ʃæri/	nysgjerrig, nysgjerrige	curious	05D	a
+5	79		oi	/¹oi/		excl.: «Oh!»	05D	
+5	80		om	/¹om/		about	05B	
+5	81	en	ost	/¹ust/	osten, oster, ostene	a cheese	05A	n
+5	82	en	paprika	/en ¹pɑːprikɑ/	paprikaen, paprikaer, paprikaene	a pepper	05C	n
+5	83		Paris Saint-Germain	/pɑ¹riːs ¹sɑ̃ː ʃer¹mɑː/		(proper name)	05B	n
+5	84	en	pose	/en ²puːse/	posen, poser, posene	a bag	05C	n
+5	85	en	potet	/en pu¹teːt/	poteten, poteter, potetene	a potato	05C	n
+5	86	å	prate	/o ²prɑːte/	prater, pratet, har pratet	to talk	05D	v
+5	87	å	prøve	/o ²prøːve/	prøver, prøvde, har prøvd	to try	05D	v
+5	88	et	pålegg	/et ²poːˌleɡ/	pålegget, pålegg, påleggene	a spread	05C	n
+5	89		Rosenborg	/¹ruːsṇˌborg/		(proper name)	05B	n
+5	90	et	rundstykke	/et ¹rʉnˌstyke/	rundstykket, rundstykker, rundstykkene	a roll	05B	n
+5	91		rød	/¹røː/	rødt, røde	red	05B	a
+5	92		sakte	/²sɑkte/		slowly	05D	d
+5	93	en	salami	/en sɑ¹lɑːmi/	salamien, salamier, salamiene	a salami	05C	n
+5	94		seg	/¹sæi/		himself, herself, itself, oneself, themselves	05D	
+5	95		selvfølgelig	/sel¹følgeli/	selvfølgelig, selvfølgelige	of course	05B	a
+5	96	å	sette	/o ²sete/	setter, satte, har satt	to put, place, set	05D	v
+5	97	å	sette seg	/o ²sete ˌsæi/	setter seg, satte seg, har satt seg	to sit down	05D	v
+5	98	en	skinke	/en ²ʃiŋke/	skinken, skinker, skinkene	a ham	05A	n
+5	99	å	skinne	/o ²ʃine/	skinner, skinte, har skint	to shine	05B	v
+5	100	ei	skive	/æi ²ʃiːve/	skiva, skiver, skivene	a slice	05A	n
+5	101	å	skynde seg	/o ²ʃyne ˌsæi/	skynder seg, skyndet seg, har skyndet seg	to hurry (up)	05D	v
+5	102	ei	sol	/æi ¹suːl/	sola, soler, solene	a sun	05B	n
+5	103		spansk	/¹spɑnsk/	spansk, spanske	Spanish	05B	a
+5	104		spesiell	/spesi¹el/	spesielt, spesielle	special	05B	a
+5	105	en	spiller	/en ²spiler/	spilleren, spillere, spillerne	a player	05B	n
+5	106		svensk	/¹svensk/	svensk, svenske	Swedish	05B	a
+5	107	en	sykepleier	/en ²syːkeˌplæier/	sykepleieren, sykepleiere, sykepleierne	a nurse	05C	n
+5	108	et	syltetøy	/et ²sylteˌtøy/	syltetøyet, syltetøy, syltetøyene	a jam	05C	n
+5	109		søt	/¹søːt/	søtt, søte	sweet	05A	a
+5	110		så fint!	/so ¹fiːnt/		how nice!	05D	
+5	111		te	/¹teː/	teen (uncountable)	tea	05A	n
+5	112	en	terrasse	/en tæ¹rɑse/	terrassen, terrasser, terrassene	a terrace	05B	n
+5	113		tolv	/¹tol/		twelve	05B	
+5	114		Tone	/²tuːne/		(proper name)	05D	n
+5	115	å	trenge	/o ²treŋe/	trenger, trengte, har trengt	to need	05C	v
+5	116		ung	/¹uŋ/	ungt, unge	young	05B	a
+5	117		ute	/²ʉːte/		out, outside	05A	d
+5	118		veldig	/²veldi/	veldig, veldige	very	05B	a
+5	119	ei	venninne	/æi ve²nine/	venninna, venninner, venninnene	a (female) friend	05D	n
+5	120	en	verden	/en ¹værdṇ/	verdenen, verdener, verdenene	a world	05B	n
+5	121	å	vinne	/o ²vine/	vinner, vant, har vunnet	to win	05B	v
+5	122		vær	/¹væːr/	været (uncountable)	weather	05B	n
+5	123		vår	/¹voːr/		our	05A	
+5	124		Zlatan Ibrahimovic	/¹slɑːtɑn ibrɑ¹hiːmuviʈʃ/		(proper name)	05B	n
+6	1		akkurat	/ɑkʉ¹rɑːt/		exactly, precisely	06C	d
+6	2	å	anbefale	/o ¹ɑnbeˌfɑːle/	anbefaler, anbefalte, har anbefalt	to recommend	06C	v
+6	3		annen	/²ɑnen/	anna (f), annet (n), andre (pl)	other	06C	a
+6	4		annet (cf. annen)	/²ɑnet/		other	06D	a
+6	5	et	apotek	/et ɑpu¹teːk/	apoteket, apoteker, apotekene	a pharmacy	06B	n
+6	6	en	bank	/en ¹bɑŋk/	banken, banker, bankene	a bank	06B	n
+6	7	å	barbere seg	/o bɑr¹beːre ˌsæi/	barberer seg, barberte seg, har barbert seg	to shave	06A	v
+6	8	en	barne-TV	/en ²bɑːɳeˌteːve/	barne-TV-en, barne-TV-er, barne-TV-ene	a children's TV	06B	n
+6	9	å	bestille	/o be¹stile/	bestiller, bestilte, har bestilt	to order	06D	v
+6	10	et	bibliotek	/et biblio¹teːk/	biblioteket, biblioteker, bibliotekene	a library	06D	n
+6	11		billig	/²bili/	billig, billige	inexpensive, cheap	06C	a
+6	12	en	bokstav	/en buk¹stɑːv/	bokstaven, bokstaver, bokstavene	a letter	06C	n
+6	13		brun	/¹brʉːn/	brunt, brune	brown	06A	a
+6	14	en	by	/en ¹byː/	byen, byer, byene	a city	06A	n
+6	15	en	cola	/en ¹kuːlɑ/	colaen, colaer, colaene	a coke	06D	n
+6	16	å	dekke	/o ²deke/	dekker, dekket, har dekket	to set, cover	06A	v
+6	17		denne	/²dene/	dette, disse	this	06A	
+6	18	en	disk	/en ¹disk/	disken, disker, diskene	a counter	06D	n
+6	19		disse	/²dise/		these	06A	
+6	20		dit	/¹diːt/		there, yonder	06B	d
+6	21	et	eksempel	/et ek¹sempel/	eksempelet, eksempler, eksemplene	an example	06C	n
+6	22	en	ekspeditør	/en ekspedi¹tøːr/	ekspeditøren, ekspeditører, ekspeditørene	a shop assistent	06C	n
+6	23		elegant	/ele¹ɡɑnt/	elegant, elegante	elegant	06C	a
+6	24		elleve	/²elve/		eleven	06C	
+6	25	ei	eplekake	/æi ²epleˌkɑːke/	eplekaka, eplekaker, eplekakene	an apple tart	06D	n
+6	26		etterpå	/²eterˌpoː/		afterwards	06A	d
+6	27	en	femhundrelapp	/en ²femhʉnreˌlɑp/	femhundrelappen, femhundrelapper, femhundrelappene	a five hundred note	06C	n
+6	28	ei	flaske	/æi ²flɑske/	flaska, flasker, flaskene	a bottle	06D	n
+6	29		for å	/for o/		(in order) to	06D	
+6	30		forskjellig	/fo¹ʃeli/	forskjellig, forskjellige	different, various	06B	a
+6	31	ei	gate	/æi ²gɑːte/	gata, gater, gatene	a street	06B	n
+6	32	å	gjette	/o ²jete/	gjetter, gjettet, har gjettet	to guess	06A	v
+6	33		glad	/¹glɑː/	glad, glade	happy, glad	06A	a
+6	34	et	grovbrød	/et ²ɡroːvˌbrøː/	grovbrødet, grovbrød, grovbrødene	a brown bread	06A	n
+6	35		grønn	/¹grøn/	grønt, grønne	green	06C	a
+6	36	ei	gågate	/æi ¹goːˌgɑːte/	gågata, gågater, gågatene	a pedestrian area	06B	n
+6	37	å	ha lyst til å …	/o hɑ ¹lyst til o/	har lyst til, hadde lyst til, har hatt lyst til	want to, would like to	06B	v
+6	38		helt	/¹heːlt/		completely	06C	d
+6	39	en	hud	/en ¹hʉ:d/	huden, huder, hudene	a skin	06A	n
+6	40		hvit	/¹viːt/	hvitt, hvite	white	06A	a
+6	41		hvorfor	/¹vurfor/		why	06D	
+6	42		høy	/¹høy/	høyt, høye	loud, high, tall	06C	a
+6	43	en	idé	/en i¹deː/	ideen, ideer, ideene	an idea	06D	n
+6	44		inne	/²ine/		in, inside	06C	d
+6	45		interessant	/intre¹sɑŋkt/	interessant, interessante	interesting	06C	a
+6	46		ja visst	/jɑ ¹vist/		surely, certainly	06D	
+6	47	en	jus (juice)	/en ¹juːs/	jusen, juser, jusene	a juice	06A	n
+6	48	en	kaffe latte	/en kɑfe¹lɑte/	kaffe latten, - latter, - lattene	a coffee latte	06D	n
+6	49	ei	kake	/æi ²kɑːke/	kaka, kaker, kakene	a cake	06D	n
+6	50	et	kakestykke	/et ²kɑːkeˌstyke/	kakestykket, kakestykker, kakestykkene	a piece of cake	06D	n
+6	51	en	kino	/en ¹çiːnu/	kinoen, kinoer, kinoene	a cinema	06D	n
+6	52	ei	kirke	/æi ²çirke/	kirka, kirker, kirkene	a church	06B	n
+6	53		kjempegod	/²çempeˌguː/	kjempegodt, kjempegode	very good	06D	a
+6	54		kjempekoselig	/²çempeˌkuːʃɭ̩i/	kjempekoselig, kjempekoselige	really cosy	06B	a
+6	55	en	kjole	/en ²çuːle/	kjolen, kjoler, kjolene	a dress	06C	n
+6	56	et	kjøpesenter	/et ²çøːpeˌsenter/	kjøpesenteret, kjøpesentre, kjøpesentrene	a shopping centre	06A	n
+6	57		klar	/¹klɑːr/	klart, klare	ready	06A	a
+6	58	å	kle på seg	/o ²kleː po ˌsæi/	kler seg, kledde seg, har kledd seg	to dress	06A	v
+6	59	en	klesbutikk	/en ²kleːsbʉˌtik/	klesbutikken, klesbutikker, klesbutikkene	a clothing store	06C	n
+6	60		klær	/¹klæːr/	klærne	clothes	06C	n
+6	61	en	kniv	/en ¹kniːv/	kniven, kniver, knivene	a knife	06A	n
+6	62	en	kode	/en ²kuːde/	koden, koder, kodene	a code	06D	n
+6	63	å	koke	/o ²kuːke/	koker, kokte, har kokt	to boil	06A	v
+6	64		kort	/¹koʈ/	kort, korte	short	06A	a
+6	65	et	kort	/et ¹koʈ/	kortet, kort, kortene	a card	06D	n
+6	66	å	koste	/o ²koste/	koster, kostet, har kostet	to cost	06C	v
+6	67	en	kvittering	/en kvi¹teːriŋ/	kvitteringen, kvitteringer, kvitteringene	a receipt	06C	n
+6	68	ei	kåpe	/æi ²koːpe/	kåpa, kåper, kåpene	a coat	06C	n
+6	69		lav	/¹lɑːv/	lavt, lave	low	06C	a
+6	70	en	lekebutikk	/en ²leːkebʉˌtik/	lekebutikken, lekebutikker, lekebutikkene	a toy store	06C	n
+6	71		lenge	/²leŋe/	lenger, lengst	long	06C	d
+6	72		lenger	/¹leŋer/		more, anymore	06D	d
+6	73		lita (liten)	/²liːtɑ/		little, small	06C	a
+6	74		lite (liten)	/²liːte/		small	06C	a
+6	75		liten	/²liːtn̩/	lita(f), lite(n), små(pl), det/det lille, de små	small	06B	a
+6	76	ei	lue	/æi ²lʉːe/	lua, luer, luene	a winter hat	06C	n
+6	77		lys	/¹lyːs/	lyst, lyse	bright, light, blonde	06C	a
+6	78		lysebrun	/²lyːseˌbrʉːn/	lysebrunt, lysebrune	light brown	06C	a
+6	79		lyst til (å ha lyst til å ...)	/¹lyst til/		wanting to do something	06B	
+6	80	en	lørdag	/en ¹løːˌɖɑːg/	lørdagen, lørdager, lørdagene	a Saturday	06A	n
+6	81		moderne	/mu¹dæːɳe/	moderne, moderne	modern	06B	a
+6	82	å	møtes	/o ²møːtes/	møtes, møttes, har møttes	to meet up	06C	v
+6	83		naturligvis	/nɑ¹tʉːɭiˌviːs/		naturally	06C	d
+6	84		ned	/¹neːd/		down	06A	d
+6	85		nok	/¹nok/		enough	06D	d
+6	86		nydelig	/²nyːdl̩i/	nydelig, nydelige	very nice, lovely	06C	a
+6	87		når	/¹nor/		when	06C	
+6	88	et	par	/et ¹pɑːr/	paret, par, parene	a pair, couple	06C	n
+6	89	å	parkere	/o pɑr¹keːre/	parkerer, parkerte, har parkert	to park	06B	v
+6	90	en	parkeringsplass	/en pɑr¹keːriŋsˌplɑs/	parkeringsplassen, parkeringsplasser, parkeringsplassene	a parking lot	06B	n
+6	91	å	passe	/o ²pɑse/	passer, passet, har passet	to fit, suit	06C	v
+6	92		penger	/²peŋer/	pengene (plural word)	money	06D	n
+6	93		plutselig	/²plʉtseli/		suddenly	06C	d
+6	94	en	pris	/en ¹priːs/	prisen, priser, prisene	a price	06C	n
+6	95	en	prosent (%)	/en pru¹sent/	prosenten, prosenter, prosentene	a percent (%)	06C	n
+6	96	å	pusse	/o ²pʉse/	pusser, pusset, har pusset	to brush	06A	v
+6	97	en	rabatt	/en rɑ¹bɑt/	rabatten, rabatter, rabattene	a discount	06C	n
+6	98	et	salg	/et ¹sɑlg/	salget, salg, salgene	a sale	06B	n
+6	99	å	se på	/o ¹seː po/		to watch	06B	v
+6	100		seg selv	/sæi ¹sel/		oneself	06A	
+6	101		seinere	/²sæinere/		later	06A	a
+6	102		selv	/¹sel/		self	06A	
+6	103	et	sentrum	/et ¹sentrʉm/	sentret, sentre, sentrene	a (town) centre	06A	n
+6	104		sikkert	/¹sikeʈ/		here: probably. Also: certainly	06C	d
+6	105	en	sjiraff	/en ʃi¹rɑf/	sjiraffen, sjiraffer, sjiraffene	a giraffe	06C	n
+6	106	ei	sjokoladekake	/æi ʃuku²lɑːdeˌkɑːke/	sjokoladekaka, sjokoladekaker, sjokoladekakene	a chocolate cake	06D	n
+6	107	å	skjære	/o ²ʃæːre/	skjærer, skar, har skåret	to cut	06A	v
+6	108	en	skobutikk	/en ¹skuːbʉˌtik/	skobutikken, skobutikker, skobutikkene	a shoe store	06C	n
+6	109	et	smil	/et ¹smiːl/	smilet, smil, smilene	a smile	06A	n
+6	110	et	smør	/et ¹smør/	smøret	a butter	06A	n
+6	111		små (liten)	/¹smoː/		small	06B	a
+6	112		snill	/¹snil/	snilt, snille	kind	06A	a
+6	113	å	sove	/o ²soːve/	sover, sov, har sovet	to sleep	06A	v
+6	114	et	sted	/et ¹steːd/	stedet, steder, stedene	a place	06D	n
+6	115	et	stykke	/et ²styke/	stykket, stykker, stykkene	a piece	06D	n
+6	116		sulten	/²sʉltn̩/	sultent, sultne	hungry	06D	a
+6	117		svart	/¹svɑʈ/	svart, svarte	black	06C	a
+6	118	å	synes	/o ²syːnes/	synes, syntes, har syntes	to think	06C	v
+6	119		syttito	/søti¹tuː/		seventy-two	06D	
+6	120		takk skal du ha	/¹tɑk skɑl dʉ ¹hɑː/		thank you	06D	
+6	121	en	tallerken	/en tɑ¹lærken/	tallerkenen, tallerkner, tallerknene	a plate	06A	n
+6	122	å	taste (tast!)	/aa ²tɑste/	taster, tastet, har tastet	to press (a key)	06D	v
+6	123		tidlig	/²tiːli/	tidlig, tidlige	early	06A	a
+6	124		tilbake	/til¹bɑːke/		back	06C	d
+6	125	et	tilbud	/et ²tilˌbʉːd/	tilbudet, tilbud, tilbudene	a offer, sale	06C	n
+6	126	en	tohundrelapp	/en ²tuːˌhʉndreˌlɑp/	tohundrelappen, tohundrelapper, tohundrelappene	a two hundred note	06D	n
+6	127	en	tomat	/en tu¹mɑːt/	tomaten, tomater, tomatene	a tomato	06A	n
+6	128	et	torg	/et ¹torg/	torget, torg, torgene	a (town) square	06B	n
+6	129	å	tørke	/o ²tørke/	tørker, tørket, har tørket	to dry	06A	v
+6	130	å	tørke seg	/o ²tørke ˌsæi/	tørker seg, tørket seg, har tørket seg	to dry oneself	06A	v
+6	131		tørst	/¹tøʃʈ/	tørst, tørste	thirsty	06D	a
+6	132		vanlig	/²vɑːnli/	vanlig, vanlige	usual, customary	06C	a
+6	133		vann	/¹vɑn/	vannet (uncountable)	water	06A	n
+6	134		vet (å vite)	/¹ve:t/	vet, visste, har visst	to know	06C	v
+6	135	ei	vinterjakke	/æi ²vinterˌjɑke/	vinterjakka, vinterjakker, vinterjakkene	a winter jacket	06C	n
+6	136	et	øyeblikk	/et ²øyeˌblik/	øyeblikket, øyeblikk, øyeblikkene	a moment	06C	n
+7	1		alvorlig	/ɑl¹voːɭi/	alvorlig, alvorlige	serious	07C	a
+7	2	en	arbeidsdag	/en ²arbæidsˌdɑːɡ/	arbeidsdagen, arbeidsdager, arbeidsdagene	a working day	07B	n
+7	3		Arne	/²ɑːɳe/		(proper name)	07B	n
+7	4	ei	avis	/æi ɑ¹viːs/	avisa, aviser, avisene	a newspaper	07C	n
+7	5		bak	/¹bɑːk/		behind	07A	p
+7	6	en	begynnelse	/en be¹jynelse/	begynnelsen, begynnelser, begynnelsene	a beginning	07C	n
+7	7	en	bestevenn	/en ²besteˌven/	bestevennen, bestevenner, bestevennene	a best friend	07C	n
+7	8		bort	/¹buʈ/		away, off, over	07C	d
+7	9	å	bruke	/o ²brʉːke/	bruker, brukte, har brukt	to use	07D	v
+7	10	et	bråk	/et ¹broːk/	bråket	a noise	07D	n
+7	11	et	bygg	/et ¹byg/	bygget, bygg, byggene	a building	07B	n
+7	12	å	bygge	/o ²byge/	bygger, bygde, har bygd	to build	07C	v
+7	13	et	byggfirma	/et ¹byɡˌfirmɑ/	byggfirmaet, byggfirmaer, byggfirmaene	a construction company	07B	n
+7	14		deretter	/¹dæreter/		then, next	07A	d
+7	15		dessuten	/des²ʉːtn̩/		moreover, besides	07D	d
+7	16	en	dimensjon	/en dimen¹ʃuːn/	dimensjonen, dimensjoner, dimensjonene	a dimension	07B	n
+7	17		dro (å dra)	/¹druː/		left (to leave)	07B	v
+7	18		dum	/¹dum/	dumt, dumme	stupid	07D	a
+7	19		dårlig	/²dåːɭi/	dårlig, dårlige	bad, unwell, ill	07C	a
+7	20	en	elev	/en e¹leːv/	eleven, elever, elevene	a pupil, student	07D	n
+7	21	en	e-post	/en ¹eːˌpost/	e-posten, e-poster, e-postene	an e-mail	07B	n
+7	22	et	firma	/et ¹firmɑ/	firmaet, firmaer, firmaene	a company	07B	n
+7	23	en	fjernkontroll	/en ²fjæːɳkunˌtrol/	fjernkontrollen, fjernkontroller, fjernkontrollene	a remote control	07A	n
+7	24		flott	/¹flot/	flott, flotte	great, good	07C	a
+7	25		for - siden	/¹for ²siːdṇ/		(years) ago	07C	p
+7	26	et	fornavn	/et ²foˌɳɑvn/	fornavnet, fornavn, fornavnene	a first name, given name	07D	n
+7	27		fornøyd	/fo¹ɳøyd/	fornøyd, fornøyde	satisfied, pleased	07D	a
+7	28		fort	/¹fuʈ/		fast	07C	d
+7	29	å	fortelle	/o fo¹ʈele/	forteller, fortalte, har fortalt	to tell	07B	v
+7	30		første	/²føʃʈe/		first	07D	d
+7	31		ganske	/²gɑnske/		quite	07D	d
+7	32		gikk (å gå)	/¹jik/		walked, went	07B	v
+7	33		gjør (å gjøre)	/¹jøːr/	gjøre, gjør, har gjort	does, makes	07D	v
+7	34		hadde (å ha)	/²hɑde/		had	07B	v
+7	35		heldigvis	/²heldiˌviːs/		fortunately	07A	d
+7	36		hennes	/²henes/		her, hers	07D	
+7	37		hverandre	/vær²ɑndre/		each other	07D	
+7	38		i går	/i ¹goːr/		yesterday	07A	d
+7	39		i morgen	/i ²moːɳ̩/		tomorrow	07D	d
+7	40		i morges	/I ²morɡes/		this morning	07C	d
+7	41	en	informasjon	/en informɑ²ʃuːn/	informasjonen, informasjoner, informasjonene	an information	07B	n
+7	42	en	ingeniør	/en iŋʃn̩¹jøːr/	ingeniøren, ingeniører, ingeniørene	an engineer	07B	n
+7	43		Ingrid	/²iŋri/		(proper name)	07D	n
+7	44		Jens	/¹jens/		(proper name)	07C	n
+7	45		jo	/¹juː/		yes	07C	
+7	46	en	kamerat	/en kɑme¹rɑːt/	kameraten, kamerater, kameratene	a mate, friend	07C	n
+7	47		kjekk	/¹çek/	kjekt, kjekke	nice, handsome	07D	a
+7	48	en	knapp	/en ¹knɑp/	knappen, knapper, knappene	a button	07A	n
+7	49		kom (å komme)	/¹kom/		came	07B	v
+7	50	en	lego	/en ¹leːɡu/	legoen, legoer, legoene	a Lego	07C	n
+7	51	å	leke	/o ²leːke/	leker, lekte, har lekt	to play	07C	v
+7	52	ei	lekse	/æi ²lekse/	leksa, lekser, leksene	a lesson, homework	07D	n
+7	53		lykkelig	/²lykeli/	lykkelig, lykkelige	happy	07C	a
+7	54	en	lærer	/en ²læːrer/	læreren, lærere, lærerne	a teacher	07D	n
+7	55	å	løse	/o ²løːse/	løser, løste, har løst	to solve	07B	v
+7	56	en	modell	/en mu¹del/	modellen, modeller, modellene	a model	07B	n
+7	57		mye	/²myːe/		much, a lot, plenty	07A	a
+7	58	et	møte	/et ²møːte/	møtet, møter, møtene	a meeting	07B	n
+7	59		nervøs	/nær¹vøːs/	nervøst, nervøse	nervous	07D	a
+7	60		nesten	/²nestn̩/		almost, nearly	07B	d
+7	61		nokså	/¹nokso/		rather	07D	d
+7	62	en	nyhet	/en ¹nyːˌheːt/	nyheten, nyheter, nyhetene	a news	07C	n
+7	63		Ole	/²uːle/		(proper name)	07D	n
+7	64		oppe	/²ope/		up	07A	d
+7	65	en	PC	/en ²peːse/	PC-en, PC-er, PC-ene	a PC	07B	n
+7	66	en	perm	/en ¹pærm/	permen, permer, permene	a binder	07B	n
+7	67	et	personale	/et pæʃu¹nɑːle/	personalet, personaler, personalene	a staff	07C	n
+7	68	et	problem	/et pru¹bleːm/	problemet, problemer, problemene	a problem	07B	n
+7	69	et	prosjekt	/et pru¹ʃekt/	prosjektet, prosjekter, prosjektene	a project	07B	n
+7	70	en	rapport	/en rɑ¹poʈ/	rapporten, rapporter, rapportene	a report	07B	n
+7	71		rar	/¹rɑːr/	rart, rare	strange, odd	07D	a
+7	72	å	regne ut	/o ²ræine ˌʉːt/	regner ut, regnet ut, har regnet ut	to calculate	07B	v
+7	73		siden (cf. for - siden)	/²siːdn̩/		(years) ago, since	07C	p
+7	74		sint	/¹sint/	sint, sinte	angry	07D	a
+7	75	en	sjef	/en ¹ʃeːf/	sjefen, sjefer, sjefene	a boss	07B	n
+7	76		sjenert	/ʃe¹neːʈ/	sjenert, sjenerte	shy	07C	a
+7	77	å	skremme	/o ²skreme/	skremmer, skremte, har skremt	to scare	07A	v
+7	78	å	skrive	/o ²skriːve/	skriver, skrev, skrevet	to write	07B	v
+7	79	å	slå på	/o ¹ʃɭoː ˌpoː/		to turn on	07B	v
+7	80		snakket (å snakke)	/²snɑket/		spoke	07D	v
+7	81		spennende	/²spenene/	spennende, spennende	exciting	07C	a
+7	82		spiste (å spise)	/²spiːste/		ate	07A	v
+7	83		spurte (å spørre)	/²spʉːʈe/		asked	07D	v
+7	84		stille	/²stile/		quiet	07A	a
+7	85		sur	/¹sʉːr/	surt, sure	sour, miserable, grumpy	07D	a
+7	86	en	søndag	/¹sønˌdɑːg/	søndagen, søndager, søndagene	a Sunday	07A	n
+7	87	en	ting	/en ¹tiŋ/	tingen, ting, tingene	a thing	07C	n
+7	88		traff (å treffe)	/¹trɑf/		met	07D	v
+7	89	å	trykke	/o ²tryke/	trykker, trykket, har trykket	to press	07A	v
+7	90	ei	uke	/æi ²ʉːke/	uka, uker, ukene	a week	07B	n
+7	91		under	/¹ʉner/		under, below	07A	p
+7	92		var (å være)	/¹vɑːr/		was, were	07B	v
+7	93		viktig	/²vikti/	viktig, viktige	important	07B	a
+7	94	å	virke	/o ²virke/	virker, virket, har virket	to seem, work	07C	v
+7	95	å	vite	/o ²viːte/	vet, visste, har visst	to know	07C	v
+8	1		aha	/ɑ¹hɑː/		a-ha	08B	
+8	2	en	arm	/en ¹ɑrm/	armen, armer, armene	an arm	08A	n
+8	3		at	/¹ɑt/		that	08D	
+8	4		begge	/²bege/		both	08D	
+8	5	en	beskjed	/en be¹ʃeː/	beskjeden, beskjeder, beskjedene	a message	08A	n
+8	6		best	/¹best/	god, best, beste	best	08D	a
+8	7	å	bestemme	/o be¹steme/	bestemmer, bestemte, har bestemt	to determine	08B	v
+8	8		bestemt	/be¹stemt/	bestemt, bestemte	specific, definite	08C	a
+8	9	å	bla	/o ¹blɑː/	blar, bladde, har bladd	to browse, leaf trough	08C	v
+8	10	en	blyant	/en ¹blyːɑnt/	blyanten, blyanter, blyantene	a pencil	08B	n
+8	11	ei	bok	/æi ¹buːk/	boka, bøker, bøkene	a book	08A	n
+8	12	en	deltaker	/en ²deːlˌtɑːker/	deltakeren, deltakere, deltakerne	a participant	08B	n
+8	13		derfor	/¹dærˌfor/		therefore	08B	d
+8	14	en	disiplin	/en disi¹pliːn/	disiplinen, disipliner, disiplinene	a discipline	08D	n
+8	15		ekstra	/¹ekstrɑ/	ekstra, ekstra	extra, additional	08C	a
+8	16		Eli	/¹eːli/		(proper name)	08A	n
+8	17		enda	/²endɑ/		yet (another)	08A	d
+8	18	en	engelskprøve	/en ²eŋelskˌprøːve/	engelskprøven, engelskprøver, engelskprøvene	an English test	08D	n
+8	19	et	fag	/et ¹fɑːɡ/	faget, fag, fagene	a subject	08D	n
+8	20	et	favorittfag	/et fɑvo¹ritˌfɑːɡ/	favorittfaget, favorittfag, favorittfagene	a favourite subject	08D	n
+8	21		fikk	/¹fik/		got	08D	v
+8	22		flau	/¹flæʉ/	flaut, flaue	embarrassed	08A	a
+8	23		flere	/¹fleːre/		several, more	08C	a
+8	24		fordi	/fo¹ɖiː/		because	08D	
+8	25		fri	/¹friː/	fritt, frie	free	08D	a
+8	26	et	friminutt	/et ¹friːmiˌnʉt/	friminuttet, friminutter, friminuttene	a break	08D	n
+8	27		fulgt (å følge)	/¹fʉlkt/		followed	08C	v
+8	28	å	følge	/o ²føle/	følger, fulgte, har fulgt	to follow	08C	v
+8	29		før	/¹føːr/		before	08B	d
+8	30		fått (å få)	/¹fot/		got	08A	v
+8	31		gjort (å gjøre)	/¹juʈ/		done, made	08C	v
+8	32	å	glemme	/o ²gleme/	glemmer, glemte, har glemt	to forget	08D	v
+8	33	en	gubbe	/en ɡʉbe/	gubben, gubber, gubbene	an old man, geezer	08A	n
+8	34	å	gå på tur	/o ¹goː po ¹tʉːr/		to go for a hike	08A	v
+8	35		gått (å gå)	/¹got/		gone	08A	v
+8	36	en	halvtime	/en ²hɑlˌtiːme/	halvtimen, halvtimer, halvtimene	half an hour	08C	n
+8	37		heldig	/²heldi/	heldig, heldige	lucky	08A	a
+8	38	ei	historie	/æi his¹tuːrie/	historia, historier, historiene	a history	08D	n
+8	39		hit	/¹hiːt/		here	08B	d
+8	40		hvor lenge	/¹vur ²leŋe/		how long	08B	
+8	41	ei	hytte	/æi ²hyte/	hytta, hytter, hyttene	a cabin	08C	n
+8	42	å	høres	/o ²høːres/		to sound	08C	v
+8	43	en	høstdag	/en ²høstˌdɑːɡ/	høstdagen, høstdager, høstdagene	an autumn day	08C	n
+8	44	et	høstsalg	/et ²høstˌsɑlɡ/	høstsalget, høstsalg, høstsalgene	an autumn sale	08C	n
+8	45	ei	hånd	/æi ¹hon/	hånda, hender, hendene	a hand	08A	n
+8	46		jippi	/¹jipi/		yippee	08A	
+8	47	en	karakter	/en kɑrɑk¹teːr/	karakteren, karakterer, karakterene	a grade, rating	08D	n
+8	48	å	kaste	/o ²kɑste/	kaster, kastet, har kastet	to throw	08A	v
+8	49	en	keeper	/en ¹kiːper/	keeperen, keepere, keeperne	a keeper	08A	n
+8	50	å	kikke	/o ²çike/	kikker, kikket, har kikket	to look	08C	v
+8	51		kjedelig	/²çeːdli/	kjedelig, kjedelige	boring	08A	a
+8	52		kjempekjedelig	/²çempeˌçeːdeli/	kjempekjedelig, kjempekjedelige	incredibly boring	08A	a
+8	53		kjempelett	/²çempeˌlet/	kjempelett, kjempelette	really easy	08D	a
+8	54	et	klasserom	/et ²klɑseˌrum/	klasseromet, klasserom, klasserommene	a classroom	08B	n
+8	55	ei	kunstutstilling	/en ¹kʉnstˌʉːtˌstiliŋ/	kunstutstillinga, kunstutstillinger, kunstutstillingene	an art exhibition	08C	n
+8	56	et	kurs	/et ¹kʉːʃ/	kurset, kurs, kursene	a course	08B	n
+8	57	et	land	/et ¹lɑn/	landet, land, landene	a country	08B	n
+8	58	en	lillebror	/en ²lile̩bruːr/	lillebroren, lillebrødre, lillebrødrene	a little/baby brother	08A	n
+8	59	å	låne	/o ²loːne/	låner, lånte, har lånt	to borrow	08A	v
+8	60	å	male	/o ²mɑːle/	maler, malte, har malt	to paint	08A	v
+8	61	en	matematikk	/en mɑtmɑ¹tik/	matematikken, matematikker, matematikkene	mathematics	08D	n
+8	62	et	menneske	/et ²meneske/	mennesket, mennesker, menneskene	a person, human being	08B	n
+8	63		mest	/¹mest/		most	08C	a
+8	64		mine (cf. min)	/²miːne/	min, mitt, mine	my, mine	08D	
+8	65	en	måned	/en ²moːned/	måneden, måneder, månedene	a month	08B	n
+8	66		nam	/¹nɑm/		yum	08A	
+8	67	et	naturfag	/et nɑ¹tʉːrˌfɑːɡ/	naturfaget, naturfag, naturfagene	a science	08D	n
+8	68		neste	/²neste/		next	08B	a
+8	69		nettopp	/¹netˌop/		just	08C	d
+8	70	et	norskkurs	/et ¹noʃˌkʉːʃ/	norskkurset, norskkurs, norskkursene	a Norwegian course	08B	n
+8	71		om	/¹om/		whether, if	08D	
+8	72	ei	oppgave	/æi ²opˌɡɑːve/	oppgava, oppgaver, oppgavene	a task, exercise	08D	n
+8	73		opptatt	/¹opˌtɑt/		busy	08D	a
+8	74		overskyet	/²oːveˌʃyːet/	overskyet, overskyede	cloudy	08C	a
+8	75	å	pakke	/o ²pɑke/	pakker, pakket, har pakket	to pack, wrap	08C	v
+8	76	ei	pannekake	/æi ²pɑneˌkɑːke/	pannekaka, pannekaker, pannekakene	a pancake	08A	n
+8	77	en	pause	/en ²pæʉse/	pausen, pauser, pausene	a break, interval	08B	n
+8	78		pen	/¹peːn/	pent, pene	pretty	08C	a
+8	79		perfekt	/pær¹fekt/	perfekt, perfekte	perfect	08C	a
+8	80	en	prøve	/en ²prøːve/	prøven, prøver, prøvene	a test, sample	08D	n
+8	81	et	regn	/et ¹ræin/	regnet	rain	08C	n
+8	82	ei	rute	/æi ²rʉːte/	ruta, ruter, rutene	a route	08C	n
+8	83	å	rødme	/o ²rødme/	rødmer, rødmet, har rødmet	to blush	08A	v
+8	84	et	samfunnsfag	/et ²sɑmfʉnsˌfɑːɡ/	samfunnsfaget, samfunnsfag, samfunnsfagene	social science	08D	n
+8	85	å	ses	/o ¹seːs/	ses, sås, har settes	to see one another	08C	v
+8	86	en	sjokolade	/en ʃuku¹lɑːde/	sjokoladen, sjokolader, sjokoladene	a chocolate	08C	n
+8	87	en	skog	/en ¹skuːɡ/	skogen, skoger, skogene	a forest	08C	n
+8	88	en	skogsvei	/en ¹skuksˌvæi/	skogsveien, skogsveier, skogsveiene	a forest road	08C	n
+8	89	ei	skrivebok	/æi ²skriːveˌbuːk/	skriveboka, skrivebøker, skrivebøkene	a notebook	08B	n
+8	90	et	språk	/et ¹sproːk/	språket, språk, språkene	a language	08B	n
+8	91		spør (å spørre)	/¹spør/		asks	08D	v
+8	92	å	stenge	/o ²steŋe/	stenger, stengte, har stengt	to close	08A	v
+8	93	ei	storesøster	/æi ²stuːreˌsøster/	storesøstera, storesøstre, storesøstrene	a big sister	08A	n
+8	94	å	studere	/o stʉ¹deːre/	studerer, studerte, har studert	to study	08B	v
+8	95	et	supermarked	/et ¹sʉːperˌmɑrked/	supermarkedet, supermarkeder, supermarkedene	a supermarket	08C	n
+8	96	en	sykkel	/en ¹sykel/	sykkelen, sykler, syklene	a bicycle	08C	n
+8	97	en	sykkeltur	/en ¹sykelˌtʉːr/	sykkelturen, sykkelturer, sykkelturene	a bicycle ride	08C	n
+8	98	å	sykle	/o ²sykle/	sykler, syklet, har syklet	to cycle	08A	v
+8	99	ei	sykling	/æi ²sykliŋ/	syklinga	a cycling	08C	n
+8	100	ei	søster	/æi ²søster/	søstera, søstre, søstrene	a sister	08A	n
+8	101	ei	tavle	/æi ²tɑvle/	tavla, tavler, tavlene	a blackboard	08D	n
+8	102	en	tekst	/en ¹tekst/	teksten, tekster, tekstene	a text	08D	n
+8	103	en	time	/en ²tiːme/	timen, timer, timene	a lesson, appointment	08B	n
+8	104	en	torsdag	/en ¹toːʃˌɖɑːg/	torsdagen, torsdager, torsdagene	a Thursday	08D	n
+8	105	et	trinn	/et ¹trin/	trinnet, trinn, trinnene	a level	08D	n
+8	106		tung	/¹tuŋ/	tungt, tunge	heavy	08B	a
+8	107	en	tursekk	/en ¹tʉːˌʃek/	tursekken, tursekker, tursekkene	a backpack	08C	n
+8	108	å	undervise	/o ²ʉnerˌviːse/	underviser, underviste, har undervist	to teach	08B	v
+8	109		urettferdig	/²ʉːretˌfæːɖi/	urettferdig, urettferdige	unfair	08D	a
+8	110		uten	/²ʉːten/		without	08D	p
+8	111		utrolig	/ʉ¹truːli/	utrolig, utrolige	incredible	08D	a
+8	112	å	uttale	/o ¹ʉːˌtɑːle/	uttaler, uttalte, har uttalt	to pronounce	08B	v
+8	113		vanskelig	/²vɑnskeli/	vanskelig, vanskelige	difficult	08D	a
+8	114		via	/¹viːa/		via	08C	p
+8	115	en	vind	/en ¹vin/	vinden, vinder, vindene	a wind	08C	n
+8	116	et	viskelær	/²viskeˌlæːr/	viskelæret, viskelær, viskelærene	an eraser	08B	n
+8	117		vært (å være)	/¹væʈ/		been	08A	v
+8	118	et	værvarsel	/et ²væːrˌvɑʃɭ̩/	værvarselet, værvarsler, værvarslene	a weather forecast	08C	n
+8	119	å	øve	/o ²øːve/	øver, øvde, har øvd	to practice	08D	v
+9	1		absolutt	/ɑpsu¹lʉt/	absolutt, absolutte	absolutely, absolute	09A	a
+9	2		akutt	/ɑ¹kʉt/	akutt, akutte	acute	09C	a
+9	3	en	analyse	/en ɑnɑ¹lyːse/	analysen, analyser, analysene	an analysis	09C	n
+9	4		Andersen	/²ɑneʃɳ̩/		(proper name)	09C	n
+9	5	et	ansvar	/et ²ɑnˌsvɑːr/	ansvaret	a responsibility	09B	n
+9	6	et	arbeid	/et ²ɑrbæid/	arbeidet, arbeider, arbeidene	a work	09A	n
+9	7	et	arbeidsliv	/et ²ɑrbæidsˌliːv/	arbeidslivet	a working life	09D	n
+9	8	en	artikkel	/en ɑ¹ʈikel/	artikkelen, artikkeler, artikkelene	an article	09D	n
+9	9	et	AS (aksjeselskap)	/et ²ɑːˌes/	AS-et, AS, AS-ene	a corporation (stock company)	09B	n
+9	10	en	avdelingsleder	/en ɑv¹deːliŋsˌleːder/	avdelingslederen, avdelingsledere, avdelingslederne	a department manager	09A	n
+9	11	en	avtale	/en ²ɑːvˌtɑːle/	avtalen, avtaler, avtalene	an agreement	09B	n
+9	12	et	bagasjerom	/et bɑ¹ɡɑːʃeˌrum/	bagasjerommet, bagasjerom, bagasjerommene	trunk (of a car)	09A	n
+9	13	en	baker	/en ²bɑːker/	bakeren, bakere, bakerne	a baker	09D	n
+9	14	en	barnehagelærer	/en ²bɑːɳeˌhɑːɡeˌlæːrer/	barnehagelæreren, barnehagelærere, barnehagelærerne	a kindergarten teacher	09A	n
+9	15	å	behandle	/o be¹hɑndle/	behandler, behandlet, har behandlet	to treat	09C	v
+9	16	et	blod	/et bluː/	blodet	a blood	09C	n
+9	17	en	blodprøve	/en ²bluːˌprøːve/	blodprøven, blodprøver, blodprøvene	a blood sample	09C	n
+9	18	en	blodåre	/en ²bluːˌoːre/	blodåren, blodårer, blodårene	a vein	09C	n
+9	19	en	bomull	/en ²buˌmʉl/	bomullen, bomuller, bomullene	a cotton	09C	n
+9	20	en	bonde	/en ²bune/	bonden, bønder, bøndene	a farmer	09D	n
+9	21	et	budsjett	/et bʉd¹ʃet/	budsjettet, budsjetter, budsjettene	a budget	09B	n
+9	22	å	burde	/o ²bʉɖe/	bør, burde, har burdet	ought to (should)	09C	v
+9	23	en	buss	/en ¹bʉs/	bussen, busser, bussene	a bus	09A	n
+9	24	en	bussjåfør	/en ²bʉsʃoˌføːr/	bussjåføren,bussjåfører, bussjåførene	a bus driver	09A	n
+9	25	et	byggeprosjekt	/et ²byɡepruˌʃekt/	byggeprosjektet, byggeprosjekter, byggeprosjektene	a construction project	09B	n
+9	26	en	bygging	/en ²bygiŋ/	byggingen, bygginger, byggingene	a construction	09B	n
+9	27		bønder (en bonde)	/¹bøner/	bonden, bønder, bøndene	farmers	09D	n
+9	28		bør (å burde)	/¹bør/		ought to (should)	09C	v
+9	29		bøyd	/¹bøyd/	bøyd, bøyde	bent	09C	a
+9	30		både - og	/²boːde ¹oːg/		both - and	09B	d
+9	31	en	datamaskin	/en ¹dɑːtɑmɑˌʃiːn/	datamaskinen, datamaskiner, datamaskinene	a computer	09C	n
+9	32		deres	/²deːres/		your (plural), yours, their, theirs	09A	
+9	33		dine	/²diːne/		your, yours (plural)	09A	
+9	34		direkte	/di¹rekte/	direkte, direkte	direct, directly	09C	a
+9	35		ditt	/¹dit/	dine	your, yours (singular)	09A	
+9	36	et	dokument	/et dukʉ¹ment/	dokumentet, dokumenter, dokumentene	a document	09B	n
+9	37		engasjert	/ɑŋɡɑ¹ʃeːʈ/	engasjert, engasjerte	involved, interested, engaged	09D	a
+9	38		ennå	/²eno/		yet, still	09A	d
+9	39		Erik	/²eːrik/		(proper name)	09A	n
+9	40		fant (å finne)	/¹fɑnt/		found	09A	v
+9	41	en	fisker	/en ²fisker/	fiskeren, fiskere, fiskerne	a fisherman	09D	n
+9	42	en	fjelltur	/en ²fjelˌtʉːr/	fjellturen, fjellturer, fjellturene	a mountain hike	09A	n
+9	43	et	forslag	/et ²foˌʃɭɑːɡ/	forslaget, forslag, forslagene	a suggestion, proposal	09B	n
+9	44	en	frisør	/en fri¹søːr/	frisøren, frisører, frisørene	a hairdresser	09D	n
+9	45	å	fylle	/o ²fylːe/	fyller, fylte, har fylt	to fill	09A	v
+9	46	å	føle	/o ²føːle/	føler, følte, har følt	to feel	09C	v
+9	47	å	få tak i	/o fo ¹tɑːk i/		to get hold of	09A	v
+9	48	å	gjelde	/o ²jele/	gjelder, gjaldt, har gjeldt	to concern, to pertain to	09B	v
+9	49	ei	gjennomføring	/æi ²jenomˌføːriŋ/	gjennomføringa, gjennomføringer, gjennomføringene	an implementation	09B	n
+9	50		god tur!	/¹guː ¹tʉːr/		have a nice trip!	09A	
+9	51	å	greie	/o ²græie/	greier, greide, har greid	to manage	09D	v
+9	52	å	hate	/o ²hɑːte/	hater, hatet, har hatet	to hate	09D	v
+9	53		hel	/¹heːl/	helt, hele	whole, entire	09C	a
+9	54		hele (cf. hel)	/²heːle/		whole	09C	a
+9	55		heller	/¹heler/		rather	09D	d
+9	56	et	hensyn	/et ²henˌsyːn/	hensynet, hensyn, hensynene	a consideration	09B	n
+9	57	å	holde	/o ²hole/	holder, holdt, har holdt	to hold, keep	09C	v
+9	58		hvem	/¹vem/		who	09B	
+9	59	å	håpe	/o ²hoːpe/	håper, håpet, har håpet	to hope	09A	v
+9	60		imens	/i¹mens/		meanwhile	09C	d
+9	61		innen	/²inṇ/		by, within	09A	p
+9	62		interessert	/intre¹seːʈ/	interessert, interesserte	interested	09D	a
+9	63	å	intervjue	/o inter¹vjʉːe/	intervjuer, intervjuet, har intervjuet	to interview	09D	v
+9	64	en	joggesko	/en ²joɡeˌskuː/	joggeskoen, joggesko, joggeskoene	a sneaker	09A	n
+9	65	en	journal	/en ʃu¹ɳɑːl/	journalen, journaler, journalene	a journal, medical record	09C	n
+9	66	en	journalist	/en ʃuɳɑ¹list/	journalisten, journalister, journalistene	a journalist	09D	n
+9	67	en	kakao	/en kɑ¹kɑːu/	kakaoen, kakaoer, kakaoene	a cocoa	09A	n
+9	68	å	klare	/o ²klɑːre/	klarer, klarte, har klart	to manage	09B	v
+9	69	ei	klasseavis	/æi ²klɑseɑˌviːs/	klasseavisa, klasseaviser, klasseavisene	a class newspaper	09D	n
+9	70	en	kommunikasjon	/en kumʉnikɑ¹ʃuːn/	kommunikasjonen, kommunikasjoner, kommunikasjonene	a communication	09C	n
+9	71	en	konsulenthjelp	/en kunsʉ¹lentˌjelp/	konsulenthjelpen, konsulenthjelper, konsulenthjelpene	a consultant help	09B	n
+9	72	en	kontakt	/en kun¹tɑkt/	kontakten, kontakter, kontaktene	a contact	09C	n
+9	73	å	kontakte	/o kon¹tɑkte/	kontakter, kontaktet, har kontaktet	to contact	09A	v
+9	74	en	kontrakt	/en kun¹trɑkt/	kontrakten, kontrakter, kontraktene	a contract	09B	n
+9	75	en	kontroll	/en kun¹trol/	kontrollen, kontroller, kontrollene	a control	09C	n
+9	76		kritisk	/¹kriːtisk/	kritisk, kritiske	critical	09C	a
+9	77		kronisk	/¹kruːnisk/	kronisk, kroniske	chronic	09C	a
+9	78	en	kunnskap	/en ²kʉnˌskɑːp/	kunnskapen, kunnskaper, kunnskapene	a knowledge	09D	n
+9	79	et	laboratorium	/et lɑbrɑ¹tuːriʉm/	laboratoriet, laboratorier, laboratoriene	a laboratory	09C	n
+9	80	en	lege	/en ²leːge/	legen, leger, legene	a doctor, GP	09D	n
+9	81		likevel	/²liːke¹vel/		after all	09A	d
+9	82	å	lure på	/o ²lʉːre ˌpoː/	lurer på, lurte på, har lurt på	to wonder	09B	v
+9	83	et	læreryrke	/et ²læːrerˌyrke/	læreryrket, læreryrker, læreryrkene	a teaching profession	09D	n
+9	84	ei	lønn	/æi ¹løn/	lønna, lønner, lønnene	a salary	09D	n
+9	85		Marit	/²mɑːrit/		(proper name)	09C	n
+9	86		Mathisen	/mɑ¹tiːsṇ/		(proper name)	09B	n
+9	87	en	matpakke	/en ²mɑːtˌpɑke/	matpakken, matpakker, matpakkene	a packed lunch	09A	n
+9	88	å	merke	/o ²mærke/	merker, merket, har merket	to mark, notice	09C	v
+9	89	et	møterom	/et ²møːteˌrum/	møteromet, møterom, møterommene	a meeting room	09B	n
+9	90	et	navn	/et ¹nɑvn/	navnet, navn, navnene	a name	09C	n
+9	91		ni	/¹niː/		nine	09A	
+9	92	å	nikke	/o ²nike/	nikker, nikket, har nikket	to nod	09A	v
+9	93		nyttig	/²nyti/	nyttig, nyttige	useful	09D	a
+9	94		ofte	/²ofte/		often	09C	d
+9	95	et	ord	/et ¹uːr/	ordet, ord, ordene	a word	09B	n
+9	96	å	organisere	/o orɡɑni¹seːre/	organiserer, organiserte, har organisert	to organise	09A	v
+9	97	å	overvåke	/o ²oːverˌvoːke/	overvåker, overvåket, har overvåket	to monitor, supervise	09C	v
+9	98	en	pasient	/en pɑsi¹ent/	pasienten, pasienter, pasientene	a patient	09C	n
+9	99	en	pilot	/en pi¹luːt/	piloten, piloter, pilotene	a pilot	09D	n
+9	100	å	planlegge	/o ²plɑːnˌleɡe/	planlegger, planla, har planlagt	to plan, schedule	09B	v
+9	101	ei	planlegging	/æi ²plɑːnˌleɡiŋ/	planlegginga, planlegginger, planleggingene	a planning	09B	n
+9	102	en	planleggingsperiode	/en ²plɑːnˌleɡiŋspæriˌuːde/	planleggingsperioden, planleggingsperioder, planleggingsperiodene	a planning period	09B	n
+9	103	et	plaster	/et ¹plɑster/	plasteret, plastre, plastrene	a plaster, band-aid	09C	n
+9	104	å	pleie	/o ²plæie/	pleier, pleide, har pleid	to take care of	09C	v
+9	105	ei	popstjerne	/æi ¹popˌstjæːɳe/	popstjerna, popstjerner, popstjernene	a pop star	09D	n
+9	106	en	presentasjon	/en presɑŋtɑ¹ʃuːn/	presentasjonen, presentasjoner, presentasjonene	a presentation	09B	n
+9	107	å	presentere	/o presɑŋ¹teːre/	presenterer, presenterte, har presentert	to present, introduce	09B	v
+9	108		profesjonell	/prufeʃu¹nel/	profesjonelt, profesjonelle	professional	09D	a
+9	109	et	prosjektdokument	/et pru¹ʃektdukʉˌment/	prosjektdokumentet, prosjektdokumenter, prosjektdokumentene	a project document	09B	n
+9	110	en	prosjektleder	/en pru¹ʃektˌleːder/	prosjektlederen, prosjektledere, prosjektlederne	a project manager	09B	n
+9	111		redd	/¹red/	redd, redde	scared	09C	a
+9	112	et	regntøy	/et ²ræinˌtøy/	regntøyet, regntøy, regntøyene	a raincoat	09A	n
+9	113		Rønne Bygg AS	/²røne ¹byɡɡ ¹ɑː ¹es/		(proper name)	09B	n
+9	114		sa (å si)	/¹sɑː/		said	09A	v
+9	115	å	samarbeide	/o ²sɑmɑrˌbæide/	samarbeider, samarbeidet, har samarbeidet	to cooperate	09D	v
+9	116	et	samfunn	/et ²sɑmfʉn/	samfunnet, samfunn, samfunnene	a society	09D	n
+9	117	en	sekk	/en ¹sek/	sekken, sekker, sekkene	a sack	09A	n
+9	118	en	selger	/en ²seler/	selgeren, selgere, selgerne	a salesman, sales assistant	09D	n
+9	119		selvsagt	/²selˌsɑkt/	selvsagt, selvsagte	of course, naturally	09B	a
+9	120	et	senter	/et ¹senter/	senteret, senter, sentrene	a centre	09B	n
+9	121	en	servitør	/en særvi¹tøːr/	servitøren, servitører, servitørene	a waiter	09D	n
+9	122	et	sete	/et ²seːte/	setet, seter, setene	a seat	09A	n
+9	123		sett (å se)	/¹set/		seen	09B	v
+9	124		sikker	/¹siker/	sikkert, sikre	sure	09B	a
+9	125	et	skjema	/et ¹ʃeːmɑ/	skjemaet, skjema, skjemaene	a form	09C	n
+9	126		slik	/¹ʃɭiːk/		so	09B	d
+9	127	å	snu	/o ¹snʉː/	snur, snudde, har snudd	to turn	09C	v
+9	128		som	/¹som/		who/which, as	09B	
+9	129		spent	/¹spent/	spent, spente	excited	09A	a
+9	130	et	spørsmål	/et ¹spøʃˌmoːl/	spørsmålet, spørsmål, spørsmålene	a question	09B	n
+9	131	å	starte	/o ²stɑːʈe/	starter, startet, har startet	to start	09B	v
+9	132	å	stikke	/o ²stike/	stikker, stakk, har stukket	to sting	09C	v
+9	133		stolt	/¹stolt/	stolt, stolte	proud	09B	a
+9	134	et	stress	/et ¹stres/	stresset	a stress	09A	n
+9	135		stressende	/²stresne/	stressende, stressende	stressful	09C	a
+9	136	en	stund	/en ¹stʉn/	stunden, stunder, stundene	a moment, while	09C	n
+9	137	en	støvel	/en ¹støvel/	støvelen, støvler, støvlene	a boot	09A	n
+9	138		svimmel	/¹svimel/	svimmelt, svimle	dizzy	09C	a
+9	139		syk	/¹syːk/	sykt, syke	ill	09A	a
+9	140	en	sykdom	/en ²syːkˌdom/	sykdommen, sykdommer, sykdommene	a disease	09C	n
+9	141		sånn	/¹son/		so, like that	09C	d
+9	142	et	tall	/et ¹tɑl/	tallet, tall, tallene	a figure, number	09B	n
+9	143	et	telefonnummer	/et tele¹fuːˌnumer/	telefonnummeret, telefonnummer, telefonnumrene	a phone number	09D	n
+9	144	en	termos	/en ¹tærmus/	termosen, termoser, termosene	a thermos flask	09A	n
+9	145		Thomas	/¹tomas/		(proper name)	09D	n
+9	146	ei	tid	/æi ¹tiː/	tida, tider, tidene	a time	09C	n
+9	147	en	tidsfrist	/en ¹titsˌfrist/	tidsfristen, tidsfrister, tidsfristene	a deadline	09B	n
+9	148	en	undersøkelse	/en ²ʉndeˌʃøːkelse/	undersøkelsen, undersøkelser, undersøkelsene	a medical	09C	n
+9	149	ei	utdanning	/æi ¹ʉːtˌdɑniŋ/	utdanninga, utdanninger, utdanningene	an education	09D	
+9	150	ei	utfordring	/æi ¹ʉːtˌfordriŋ/	utfordringa, utfordringer, utfordringene	a challenge	09C	n
+9	151		vanligvis	/²vɑːnliˌviːs/		usually	09C	d
+9	152	en	veileder	/en ²væiˌleːder/	veilederen, veiledere, veilederne	a supervisor, guide	09C	n
+9	153	å	velge	/o ²velɡe/	velger, valgte, har valgt	to select	09D	v
+9	154	en	vikar	/en vi¹kɑːr/	vikaren, vikarer, vikarene	a substitute	09A	n
+9	155	et	vikarbyrå	/et vi¹kɑːrbyˌroː/	vikarbyrået, vikarbyråer, vikarbyråene	an employment agency	09A	n
+9	156		vondt	/¹vunt/	vondt, vonde	painful, sore	09C	a
+9	157	et	yrke	/et ²yrke/	yrket, yrker, yrkene	a profession	09D	n
+9	158		øyeblikkelig	/øye¹blikeli/	øyeblikkelig, øyeblikkelige	immediately	09C	a
+10	1		aktiv	/¹ɑktiv/	aktivt, aktive	active	10D	a
+10	2		aldri	/²ɑlːdri/		never	10D	d
+10	3		altså	/¹ɑltso/		i.e.	10B	d
+10	4		avansert	/ɑvɑŋ¹seːʈ/	avansert, avanserte	advanced	10C	a
+10	5	en	ball	/en ¹bɑl/	ballen, baller, ballene	a ball	10D	n
+10	6		bedre	/¹beːdre/		better	10A	a
+10	7	ei	bedring	/æi ²beːdriŋ/	bedringa, bedringer, bedringene	an improvement	10B	n
+10	8	et	bein	/et ¹bæin/	beinet, bein, beina	a leg, bone	10D	n
+10	9		bærbar	/²bæːrˌbɑːr/	bærbart, bærbare	portable	10B	a
+10	10	en	bærbar PC	/en ²bæːrˌbɑːr ²peːˌseː/	den bærebare PC-en, b- PC-er, de b- PC-ene	a laptop	10B	n
+10	11	et	C-vitamin	/et ¹seːvitɑˌmiːn/	C-vitaminet, C-vitaminer, C-vitaminene	a vitamin C	10B	n
+10	12	en	drøm	/en ¹drøm/	drømmen, drømmer, drømmene	a dream	10D	n
+10	13	å	drømme	/o ²drøme/	drømmer, drømte, har drømt	to dream	10A	v
+10	14		dårligst	/¹doːɭikst/		poorest, worst	10B	a
+10	15	ei	egenmelding	/æi ²eːɡenˌmeliŋ/	egenmeldinga, egenmeldinger, egenmeldingene	a self-certification	10B	n
+10	16	en	ekspert	/en eks¹pæʈ/	eksperten, eksperter, ekspertene	an expert	10A	n
+10	17		ellers	/¹eleʃ/		otherwise, else	10B	
+10	18		enn	/¹en/		than	10B	
+10	19	et	fall	/et ¹fɑl/	fallet, fall, fallene	a case	10B	n
+10	20	en	far	/en ¹fɑːr/	faren, fedre, fedrene	a father	10B	n
+10	21	en	feber	/en ¹feːber/	feberen, febere, feberne	a fever	10A	n
+10	22	å	feile	/o ²fæile/	feiler, feilet, har feilet	to ail (be wrong), fail	10A	v
+10	23	en	finger	/en ¹fiŋer/	fingeren, fingre, fingrene	a finger	10C	n
+10	24	en	form	/en ¹form/	formen, former, formene	a shape, condition	10D	n
+10	25		forresten	/fo¹restn̩/		by the way, incidentally	10A	d
+10	26	en	fredag	/en ¹freːˌdɑːg/	fredagen, fredager, fredagene	Friday	10B	n
+10	27		frisk	/¹frisk/	friskt, friske	well, healthy, sound	10C	a
+10	28	en	grad	/en ¹ɡrɑːd/	graden, grader, gradene	a degree	10A	n
+10	29	å	gråte	/o ²ɡroːte/	gråter, gråt, har grått	to cry, weep	10A	v
+10	30	en	hals	/en ¹hɑls/	halsen, halser, halsene	a throat, neck	10A	n
+10	31		hardere	/²hɑːrere/		harder	10D	a
+10	32	ei	helg	/¹helg/	helga, helger, helgene	a weekend	10D	n
+10	33	ei	helse	/æi ²helse/	helsa, helser, helsene	a health	10B	n
+10	34	en	hevelse	/en ²heːvelse/	hevelsen, hevelser, hevelsene	a swelling	10C	n
+10	35		hjemmefra	/²jemeˌfrɑː/		from home	10B	d
+10	36	et	hjerte	/et ²jæʈe/	hjertet, hjerter, hjertene	a heart	10C	n
+10	37	ei	hjerte- og lungeredning	/æi ²jæʈe o ²luŋeˌredniŋ/	-redninga, -redninger, -redningene	a pulmonary rescue	10C	n
+10	38	et	hode	/et ²hu:de/	hodet, hoder, hodene	a head	10D	n
+10	39	å	hoste	/o ²huste/	hoster, hostet, har hostet	to cough	10A	v
+10	40		huff	/¹hʉf/		exclamation: Oh! Ugh!	10B	
+10	41		hva feiler ham?			what's wrong with him?	10A	
+10	42		hvis	/¹viːs/		if	10B	
+10	43	en	høst	/en ¹høst/	høsten, høster, høstene	an autumn	10B	n
+10	44		høyt (cf. høy)	/¹høyt/		loud, high, tall	10D	a
+10	45	en	håndball	/en ²honˌbɑl/	håndballen, håndballer, håndballene	a handball	10D	n
+10	46	en	håndballspiller	/en ²honbɑlˌspiler/	håndballspilleren, håndballspillere, håndballspillerne	a handball player	10D	n
+10	47		i alle fall	/i ²ɑle ˌfɑl/		in any case	10B	
+10	48	en	idrett	/en ²iːdret/	idretten, idretter, idrettene	a sport	10D	n
+10	49	en	influensa	/en inflʉ¹ensɑ/	influensaen, influensaer, influensaene	an influenza, flu	10A	n
+10	50		innom	/²inom/		by	10B	p
+10	51	et	jentelag	/et ²jenteˌlɑːɡ/	jentelaget, jentelag, jentelagene	a girl team	10D	n
+10	52		John	/¹jun/		(proper name)	10B	n
+10	53		kald	/¹kɑl/	kaldt, kalde	cold	10A	a
+10	54		kaldere	/²kɑlere/		colder	10A	a
+10	55	en	kamp	/en ¹kɑmp/	kampen, kamper, kampene	a match	10D	n
+10	56	å	kaste opp	/²kɑste ˌop/	kaster opp, kastet opp, har kastet opp	to throw up, vomit	10A	v
+10	57		kjempeflink	/²çempeˌfliŋk/	kjempeflinkt, kjempeflinke	very good, clever	10D	a
+10	58	å	klemme	/o ²kleme/	klemmer, klemte, har klemt	to squeeze	10A	v
+10	59	en	kondisjon	/en kundi¹ʃuːn/	kondisjonen, kondisjoner, kondisjonene	a (physical) condition	10D	n
+10	60	en	kropp	/en ¹krop/	kroppen, kropper, kroppene	a body	10D	n
+10	61		kul	/¹kʉːl/	kult, kule	cool	10D	a
+10	62		kvalm	/¹kvɑlm/	kvalmt, kvalme	queasy	10A	a
+10	63		la (å legge)	/¹lɑː/		laid	10A	v
+10	64	et	landslag	/et ¹lɑnsˌlɑːɡ/	landslaget, landslag, landslagene	a national team	10D	n
+10	65	en	legeattest	/en ²leːɡeɑˌtest/	legeattesten, legeattester, legeattestene	a medical certificate	10B	n
+10	66	ei	legeerklæring	/æi ²leːɡeærˌklæːriŋ/	legeerklæringa, legeerklæringer, legeerklæringene	a medical certificate	10B	n
+10	67	ei	leppe	/æi ²lepe/	leppa, lepper, leppene	a lip	10C	n
+10	68		lett	/¹let/	lett, lette	easy	10D	a
+10	69	å	levere	/o le¹veːre/	leverer, leverte, har levert	to deliver, supply	10B	v
+10	70	ei	lunge	/æi ²luŋe/	lunga, lunger, lungene	a lung	10C	n
+10	71	en	mage	/en ²mɑːɡe/	magen, mager, magene	a stomach	10A	n
+10	72	et	medisinskap	/et medi¹siːnˌskɑːp/	medisinskapet, medisinskap, medisinskapene	a medicine cabinet	10C	n
+10	73	en	mester	/en ¹mester/	mesteren, mestre, mestrene	a master	10D	n
+10	74		midt på	/¹mit ¹poː/		in the middle of	10A	p
+10	75		morsomst	/¹muˌʃomst/		funniest	10D	a
+10	76	en	munn	/en ¹mʉn/	munnen, munner, munnene	a mouth	10C	n
+10	77	en	muskel	/en ¹mʉskel/	muskelen, muskeler, muskelene	a muscle	10D	n
+10	78	ei	natt	/æi ¹nɑt/	natta, netter, nettene	a night	10A	n
+10	79		normal	/nur¹mɑːl/	normalt, normale	normal	10B	a
+10	80		NRK (Norsk rikskringkasting)	/¹enˌær¹koː/		Norwegian Broadcasting Corporation	10B	n
+10	81		oktober	/uk¹tuːber/		October	10A	n
+10	82	et	OL	/et ²uːel/	OL-et, OL, OL-ene	olympic games	10D	n
+10	83		olympisk	/u¹lympisk/	olympisk, olympiske	olympic	10D	a
+10	84	en	ordning	/en ²ordniŋ/	ordningen, ordninger, ordningene	a arrangement, system	10B	n
+10	85	ei	overtid	/æi ²oːveˌʈiːd/	overtida, overtider, overtidene	an overtime	10B	n
+10	86	ei	panne	/æi ²pɑne/	panna, panner, pannene	a forehead	10A	n
+10	87	å	peke	/o ²peːke/	peker, pekte, har pekt	to point	10C	v
+10	88	en	periode	/en peri²uːde/	perioden, perioder, periodene	a period	10B	n
+10	89		Planbygg	/²plɑːnˌbyɡ/		(proper name)	10B	n
+10	90	å	puste	/o ²pʉste/	puster, pustet, har pustet	to breathe	10A	v
+10	91	ei	pyjamasjakke	/æi py¹ʃɑːmɑsˌjɑke/	pyjamasjakka, pyjamasjakker, pyjamasjakkene	a pyjama jacket	10A	n
+10	92		rask	/¹rɑsk/	rask, raske	fast	10D	a
+10	93	å	regne	/o ²ræine/	regner, regnet, har regnet	to rain	10A	v
+10	94	å	representere	/o represṇ¹teːre/	representerer, representerte, har representert	to represent	10D	v
+10	95	en	resept	/en re¹sept/	resepten, resepter, reseptene	a prescription	10C	n
+10	96	en	rest	/en ¹rest/	resten, rester, restene	a remainder, remnant, rest	10C	n
+10	97	å	risikere	/o risi¹keːre/	risikerer, risikerte, har risikert	to risk	10C	v
+10	98		Robin	/¹robin/		(proper name)	10A	n
+10	99	en	rygg	/en ¹ryɡ/	ryggen, rygger, ryggene	a back	10A	n
+10	100	en	sesong	/en se¹soŋ/	sesongen, sesonger, sesongene	a season	10D	n
+10	101		sin	/¹siːn/	sin, si, sitt, sine	his, hers, its, one's, theirs	10C	
+10	102		sine (cf. sin)	/²siːne/	sin, si, sitt, sine	his, hers, its, one's, theirs	10C	
+10	103		Sissel	/²sisel/		(proper name)	10C	n
+10	104		sitt (cf. sin)	/¹sit/	sin, si, sitt, sine	his, hers, its, one's, theirs	10C	
+10	105		skadet	/²skɑːdet/	skadet, skadede	hurt, damaged	10D	a
+10	106	å	skjønne	/o ²ʃøne/	skjønner, skjønte, har skjønt	to understand	10C	v
+10	107	en	skogstur	/en ¹skuksˌtʉːr/	skogsturen, skogsturer, skogsturene	a forest tour	10A	n
+10	108	en	skranke	/en ²skrɑŋke/	skranken, skranker, skrankene	a front desk, counter	10C	n
+10	109		skummel	/¹skʉmel/	skummelt, skumle	creepy	10A	a
+10	110		slapp	/¹ʃɭɑp/	slapt, slappe	peaky, in poor shape	10A	a
+10	111	å	slå seg	/o ¹ʃɭoː ˌsæi/		to hurt oneself	10D	v
+10	112	å	smake	/o ²smɑːke/	smaker, smakte, har smakt	to taste	10B	v
+10	113		smertestillende	/en ²smæʈeˌstilṇe/		analgesic, painkilling	10C	a
+10	114	å	smitte	/o ²smite/	smitter, smittet, har smittet	to infect, contaminate	10A	v
+10	115	å	sovne	/o ²sovne/	sovner, sovnet, har sovnet	to fall asleep	10A	v
+10	116	en	sport	/en ¹spoʈ/	sporten, sporter, sportene	a sport	10D	n
+10	117		stakkars	/²stɑkɑʃ/	stakkars, stakkars	poor	10A	a
+10	118	å	stanse	/o ²stɑnse/	stanser, stanset, har stanset	to stop	10C	v
+10	119		sterk	/¹stærk/	sterkt, sterke	strong	10D	a
+10	120		sterkere	/²stærkere/		stronger	10D	a
+10	121	å	stryke	/o ²stryːke/	stryker, strøk, har strøket	to stroke, caress	10A	v
+10	122		størst	/¹støʃʈ/		greatest	10D	a
+10	123		super	/¹sʉːper/	supert, supre	super	10B	a
+10	124	å	svare	/o ²svɑːre/	svarer, svarte, har svart	to answer	10C	v
+10	125	å	svikte	/o ²svikte/	svikter, sviktet, har sviktet	to fail	10C	v
+10	126	en	tablett	/en tɑ¹blet/	tabletten, tabletter, tablettene	a tablet, pill	10C	n
+10	127	en	taktikk	/en tɑk¹tik/	taktikken, taktikker, taktikkene	a tactic	10D	n
+10	128	ei	tann	/æi ¹tɑn/	tanna, tenner, tennene	a tooth	10C	n
+10	129	en	tannlege	/en ²tɑŋˌleːɡe/	tannlegen, tannleger, tannlegene	a dentist	10C	n
+10	130	en	tannlegetime	/en ²tɑnleɡeˌtiːme/	tannlegetimen, tannlegetimer, tannlegetimene	a dentist appointment	10C	n
+10	131	en	tegnefilm	/en ²tæineˌfilm/	tegnefilmen, tegnefilmer, tegnefilmene	a cartoon	10B	n
+10	132	en	temperatur	/en temprɑ¹tʉːr/	temperaturen, temperaturer, temperaturene	a temperature	10A	n
+10	133	et	termometer	/et tærmu¹meːter/	termometeret, termometer, termometerne	a thermometer	10A	n
+10	134		til sammen	/til ¹sɑmen/		together, in all	10B	
+10	135		tok (å ta)	/¹tuːk/		took	10C	v
+10	136	ei	tran	/æi ¹trɑːn/	trana	a cod liver oil	10B	n
+10	137	en	trankapsel	/en ²trɑːnˌkɑpʃɭ̩/	trankapselen, trankapsler, trankapslene	a cod liver oil capsule	10B	n
+10	138		travel	/¹trɑːvel/	travelt, travle	busy	10B	a
+10	139	å	trekke	/o ²treke/	trekker, trakk, har trukket	to draw, pull	10C	v
+10	140	en	trener	/en ²treːner/	treneren, trenere, trenerne	a coach	10D	n
+10	141	ei	trening	/æi ²treːniŋ/	treninga, treninger, treningene	a training session, practice session, exercise	10D	n
+10	142	å	tro	/o ¹truː/	tror, trodde, har trodd	to believe	10A	v
+10	143		tror (å tro)	/¹truːr/		believe	10A	v
+10	144		tydelig	/²tyːdl̩i/	tydelig, tydelige	clear, explicit	10A	a
+10	145		tøff	/¹tøf/	tøft, tøffe	tough	10D	a
+10	146	ei	tåke	/æi ²toːke/	tåka, tåker, tåkene	a fog	10B	n
+10	147		urolig	/ʉ¹ruːli/	urolig, urolige	restless	10A	a
+10	148	et	utslett	/et ²ʉːtˌʃɭet/	utslettet, utslett, utslettene	a rash	10A	n
+10	149	å	vare	/o ²vɑːre/	varer, varte, har vart	to last	10C	v
+10	150		varm	/¹vɑrm/	varmt, varme	warm, hot	10A	a
+10	151	en	varmegrad	/en ²vɑrmeˌgrɑːd/	varmegraden, varmegrader, varmegradene	one degree above zero	10A	n
+10	152		videre	/²viːdere/		on, onwards, further	10B	a
+10	153	en	vinter	/en ¹vinter/	vinteren, vintre, vintrene	a winter	10B	n
+10	154		virkelig	/²virkeli/		really	10B	d
+10	155		vondt i magen	/¹vunt i ²mɑːɡen/		stomach ache	10A	
+11	1	en	alder	/en ¹ɑlder/	alderen, aldre, aldrene	an age	11D	n
+11	2		Alf Prøysen	/¹ɑlf ¹prøysṇ/		(proper name)	11A	n
+11	3		all	/¹ɑl/		all	11D	
+11	4		begeistret	/be¹ɡæistret/	begeistret, begeistrede	excited	11A	a
+11	5	en	billett	/en bi¹let/	billetten, billetter, billettene	a ticket	11D	n
+11	6		bitte liten	/²bite liːtn̩/		very small, tiny	11B	d
+11	7		bratt	/¹brɑt/	bratt, bratte	steep	11B	a
+11	8	et	bryllup	/et ²brylʉp/	bryllupet, brylluper, bryllupene	a wedding	11C	n
+11	9	en	bygning	/en ²bygniŋ/	bygningen, bygninger, bygningene	a building	11C	n
+11	10	et	dikt	/et ¹dikt/	diktet, dikt, diktene	a poem	11B	n
+11	11	ei	dokke	/æi ²doke/	dokka, dokker, dokkene	a doll	11A	n
+11	12	et	dokketeater	/et ²doketeˌɑːter/	dokketeateret, dokketeatre, dokketeatrene	a puppet theater	11A	n
+11	13		ekte	/²ekte/	ekte, ekte	real, genuine	11B	a
+11	14	et	ektepar	/et ²ekteˌpɑːr/	ekteparet, ektepar, ekteparene	a married couple	11A	n
+11	15		endelig	/²endeli/		finally	11B	d
+11	16	et	eventyr	/et ²eːvenˌtyːr/	eventyret, eventyr, eventyrene	a fairy tale	11A	n
+11	17	et	eventyrteater	/et ²eːvenˌtyːʈeˌɑːter/	eventyrteateret, eventyrteatre, eventyrteatrene	a fairy tale theatre	11A	n
+11	18		faktisk	/¹fɑktisk/		actually	11C	d
+11	19	en	fan	/en ¹fæːn/	fansen, fans, fansene	a fan	11D	n
+11	20		fantastisk	/fɑn¹tɑstisk/	fantastisk, fantastiske	fantastic	11C	a
+11	21	en	fest	/en ¹fest/	festen, fester, festene	a party, fiest	11A	n
+11	22		Figaros bryllup	/¹fiːɡɑrus ²brylʉp/		The Marriage of Figaro	11C	n
+11	23	en	fiskelykke	/en ²fiskeˌlyke/	fiskelykken, fiskelykker, fiskelykkene	a fishing luck	11B	n
+11	24	ei	fiskestang	/æi ²fiskeˌstɑŋ/	fiskestanga, fiskestanger, fiskestangene	a rod	11B	n
+11	25	et	fjell	/et ¹fjel/	fjellet, fjell, fjellene	a mountain	11B	n
+11	26	en	flyplass	/en ¹flyːˌplɑs/	flyplassen, flyplasser, flyplassene	an airport	11D	n
+11	27	et	folk	/et ¹folk/	folket, folk, folkene	a people	11A	n
+11	28	en	forestilling	/en ²foːreˌstiliŋ/	forestillingen, forestillinger, forestillingene	a show	11A	n
+11	29	et	galleri	/et ɡɑle¹riː/	galleriet, gallerier, galleriene	a gallery	11C	n
+11	30		gammeldags	/²ɡɑmelˌdɑks/	gammeldags, gammeldagse	old fashioned	11B	a
+11	31	en	gitar	/en gi¹tɑːr/	gitaren, gitarer, gitarene	a guitar	11C	n
+11	32		gjorde (å gjøre)	/²juːre/		did, made	11D	v
+11	33		gratis	/¹grɑːtis/	gratis, gratis	free (of charge), gratis	11D	a
+11	34		Harald Sohlberg	/²hɑrɑl ²suːlˌbær/		(proper name)	11C	n
+11	35		hjelpsom	/²jelpˌsom/	hjelpsomt, hjelpsome	helpful	11A	a
+11	36		hjemover	/¹jemˌoːver/		homewards	11D	d
+11	37	en	hovedstad	/en ²huːvedˌstɑːd/	hovedstaden, hovedstader, hovedstadene	a capital	11C	n
+11	38	et	hull	/et ¹hʉl/	hullet, hull, hullene	a hole	11B	n
+11	39	å	huske	/o ²hʉske/	husker, husket, har husket	to remember	11A	v
+11	40	å	hyle	/o ²hyːle/	hyler, hylte, har hylt	to scream, yell	11D	v
+11	41	en	hyling	/en ²hyːliŋ/	hylingen, hylinger, hylingene	a screaming	11D	n
+11	42	en	hyttetradisjon	/en ²hytetrɑdiˌʃuːn/	hyttetradisjonen, hyttetradisjoner, hyttetradisjonene	a cottage tradition	11B	n
+11	43	en	hyttetur	/en ²hyteˌtʉːr/	hytteturen, hytteturer, hytteturene	a trip to a cottage	11B	n
+11	44		i nærheten av	/i ¹næːrˌheːtn̩ ɑv/		near, close to	11D	p
+11	45		i stedet	/i ¹ste:de/		instead	11C	
+11	46		ikke sant?	/²ike ¹sɑnt/		right?	11D	
+11	47		innover	/¹inˌoːver/		inward	11B	p
+11	48	en	invitasjon	/en invitɑ¹ʃuːn/	invitasjonen, invitasjoner, invitasjonene	an invitation	11C	n
+11	49	å	invitere	/o invi¹teːre/	inviterer, inviterte, har invitert	to invite	11A	v
+11	50	et	kaos	/et ¹kɑːus/	kaoset	a chaos	11D	n
+11	51		kjempebra	/²çempeˌbrɑː/	kjempebra, kjempebra	awesome	11D	a
+11	52		kjølig	/²çøːli/	kjølig, kjølige	cool, chilly	11B	a
+11	53	en	konge	/en ²koŋe/	kongen, konger, kongene	a king	11B	n
+11	54	en	konsert	/en kun¹sæʈ/	konserten, konserter, konsertene	a concert	11D	n
+11	55	et	kor	/et ¹kuːr/	koret, kor, korene	a chorus	11C	n
+11	56	en	kultur	/en kʉl¹tʉːr/	kulturen, kulturer, kulturene	a culture	11C	n
+11	57	en	kunst	/en ¹kʉnst/	kunsten, kunster, kunstene	an art	11C	n
+11	58	en	larm	/en ¹lɑrm/	larmen	a noise	11B	n
+11	59		lei seg	/¹læi ˌsæi/	lei segt, lei sege	upset, sorry	11A	a
+11	60		lenge siden	/²leŋe ˌsiːdn̩/		long ago	11C	d
+11	61	å	ligne	/o ²liŋne/	ligner, lignet, har lignet	to resemble	11D	v
+11	62		lille (liten)	/²lile/		small	11A	a
+11	63	et	liv	/et ¹liːv/	livet, liv, livene	a life	11B	n
+11	64	å	love	/o ²loːve/	lover, lovte, har lovt	to promise	11D	v
+11	65	å	lukte	/o ²lukte/	lukter, luktet, har luktet	to smell	11B	v
+11	66	en	lykke	/en ²lyke/	lykken, lykker, lykkene	a happiness	11D	n
+11	67	et	maleri	/et mɑle¹riː/	maleriet, malerier, maleriene	a painting	11C	n
+11	68	ei	melding	/æi ²meliŋ/	meldinga, meldinger, meldingene	a message	11D	n
+11	69		midt i	/¹mit ¹iː/		in the middle of	11D	d
+11	70		mindre	/¹mindre/		less	11A	a
+11	71	å	miste	/o ²miste/	mister, mistet, har mistet	to lose	11A	v
+11	72		Mozart	/¹muːsɑʈ/		(proper name)	11C	n
+11	73	et	nasjonalgalleri	/et nɑʃu¹nɑːlɡɑleˌriː/	nasjonalgalleriet, nasjonalgallerier, nasjonalgalleriene	a national gallery	11C	n
+11	74	en	natur	/en nɑ¹tʉːr/	naturen, naturer, naturene	a nature	11B	n
+11	75		nede	/²neːde/		down, downstairs	11B	d
+11	76		Nina	/²niːnɑ/		(proper name)	11C	n
+11	77	en	nordmann	/en ¹nurˌmɑn/	nordmannen, nordmenn, nordmennene	a Norwegian	11B	n
+11	78	en	opera	/en ¹uːprɑ/	operaen, operaer, operaene	an opera	11C	n
+11	79	å	oppleve	/o ¹opˌleːve/	opplever, opplevde, har opplevd	to experience, enjoy	11C	v
+11	80		ordentlig	/¹oɳʈɭi/	ordentlig, ordentlige	properly	11A	a
+11	81	å	overnatte	/o ²oːveˌɳɑte/	overnatter, overnattet, har overnattet	to stay the night	11D	v
+11	82		Peer Gynt	/per ¹ɡynt/		(proper name)	11C	n
+11	83	et	politi	/et puli¹tiː/	politiet	a police	11D	n
+11	84	ei	ramme	/æi ²rɑme/	ramma, rammer, rammene	a frame	11B	n
+11	85	en	ring	/en ¹riŋ/	ringen, ringer, ringene	a ring	11A	n
+11	86	en	romantiker	/en ru¹mɑntiker/	romantikeren, romantikere, romantikerne	a romantic	11B	n
+11	87		rotete	/²ruːtete/	rotete, rotete	messy	11A	a
+11	88	å	rusle	/o ²rʉʃɭe/	rusler, ruslet, har ruslet	to stroll	11B	v
+11	89	å	rydde	/o ²ryde/	rydder, ryddet, har ryddet	to tidy	11A	v
+11	90		ryddig	/²rydi/	ryddig, ryddige	tidy	11A	a
+11	91	en	ryggsekk	/en ²ryɡˌsek/	ryggsekken, ryggsekker, ryggsekkene	a backpack	11B	n
+11	92	et	rykte	/et ²rykte/	ryktet, rykter, ryktene	a rumour, reputation	11D	n
+11	93		samlet	/²sɑmlet/	samlet, samlede	gathered	11D	a
+11	94	en	sang	/en ¹sɑŋ/	sangen, sanger, sangene	a song	11C	n
+11	95	en	scene	/en ²seːne/	scenen, scener, scenene	a scene	11D	n
+11	96	et	show	/et ¹ʃov/	showet, show, showene	a show	11D	n
+11	97		si	/¹siː/	sin, si, sitt, sine	his, hers, its, one's, theirs	11B	
+11	98	å	sjekke	/o ²ʃeke/	sjekker, sjekket, har sjekket	to check	11D	v
+11	99		skitten	/²ʃitṇ/	skittent, skitne	dirty	11A	a
+11	100	å	skje	/o ¹ʃeː/	skjer, skjedde, har skjedd	to happen, occur	11D	v
+11	101	en	skjønnhet	/en ¹ʃønˌheːt/	skjønnheten, skjønnheter, skjønnhetene	a beauty	11B	n
+11	102	en	skomaker	/en ¹skuːˌmɑːker/	skomakeren, skomakere, skomakerne	a shoemaker	11A	n
+11	103	å	skulke	/o ²skʉlke/	skulker, skulket, har skulket	to shirk	11D	v
+11	104	å	slappe av	/o ²ʃlɑpe ˌɑːv/	slapper av, slappet av, har slappet av	to relax	11B	v
+11	105		sliten	/²ʃliːtn̩/	slitent, slitne	tired	11B	a
+11	106	en	slutt	/en ¹ʃlʉt/	slutten, slutter, sluttene	an end	11A	n
+11	107	en	sti	/en ¹stiː/	stien, stier, stiene	a path	11B	n
+11	108	å	stige på	/o ²stiːɡe ¹poː/	stiger på, steg på, har steget på	to enter	11B	v
+11	109	en	storby	/en ²stuːrˌbyː/	storbyen, storbyer, storbyene	a city	11B	n
+11	110	en	strøm	/en ¹strøm/	strømmen, strømmer, strømmene	a power, electricity	11B	n
+11	111	ei	synd	/æi ¹syn/	synda, synder, syndene	a pity	11A	n
+11	112	et	tak	/et ¹tɑːk/	taket, tak, takene	a roof	11D	n
+11	113		tankefull	/²tɑŋkeˌfʉl/	tankefullt, tankefulle	pensive, thoughtful	11A	a
+11	114	et	teater	/et te¹ɑːter/	teateret, teatre, teatrene	a theatre	11C	n
+11	115	en	teaterforestilling	/en te¹ɑːterˌfoːreˌstiliŋ/	teaterforestillingen, teaterforestillinger, teaterforestillingene	a (theatre) play	11A	n
+11	116	en	tenåring	/en ²tenˌoːriŋ/	tenåringen, tenåringer, tenåringene	a teenager	11C	n
+11	117	ei	tenåringsjente	/æi ²tenoriŋsˌjente/	tenåringsjenta, tenåringsjenter, tenåringsjentene	a teenage girl	11D	n
+11	118		til slutt	/til ¹ʃlʉt/		finally, in the end, eventually	11A	
+11	119	et	toalett	/et tuɑ¹let/	toalettet, toaletter, toalettene	a toilet	11B	n
+11	120		totalt	/tu¹tɑːlt/		total	11D	a
+11	121	en	tåre	/en ²toːre/	tåren, tårer, tårene	a tear	11D	n
+11	122		usikker	/²ʉːˌsiker/	usikkert, usikre	uncertain	11D	a
+11	123	en	utedo	/en ²ʉːteˌduː/	utedoen, utedoer, utedoene	an outhouse	11B	n
+11	124	en	utsikt	/en ²ʉːtsikt/	utsikten, utsikter, utsiktene	a view	11B	n
+11	125	en	utstilling	/en ¹ʉːtˌstiliŋ/	utstillingen, utstillinger, utstillingene	an exhibition	11C	n
+11	126		vakker	/¹vɑker/	vakkert, vakre	beautiful	11B	a
+11	127	et	vann	/et ¹vɑn/	vannet, vann, vannene	a lake	11B	n
+11	128		visste (å vite)	/²viste/		knew	11B	v
+11	129		vunnet (å vinne)	/²vʉnet/		won	11A	v
+11	130		Wagner	/¹vɑːɡner/		(proper name)	11C	n
+11	131	en	ørret	/en ²øret/	ørreten, ørreter, ørretene	a trout	11B	n
+11	132	ei	årstid	/æi ¹oːʃˌtiːd/	årstida, årstider, årstidene	a season	11B	n
+12	1	en	akevitt	/en ɑke¹vit/	akevitten, akevitter, akevittene	an aquavit	12C	n
+12	2		altfor	/¹ɑltˌfor/		far too	12B	d
+12	3		Anders	/²ɑneʃ/		(proper name)	12B	n
+12	4	et	barnebarn	/et ²bɑːɳeˌbɑːɳ/	barnebarnet, barnebarn, barnebarna	a grandchild	12B	n
+12	5	å	be	/o ¹beː/	ber, ba, har bedt	to ask, request, pray	12D	v
+12	6	en	besteforelder	/en ²besteforˌelder/	besteforelderen, besteforeldre, besteforeldrene	a grandparent	12B	n
+12	7		besteforeldre	/²besteforˌeldre/	besteforeldrene	grandparents	12B	n
+12	8	å	beundre	/o be¹ʉndre/	beundrer, beundret, har beundret	to admire	12B	v
+12	9		bortskjemt	/¹buʈˌʃemt/	bortskjemt, bortskjemte	spoiled	12B	a
+12	10	en	bror	/en ¹bruːr/	broren, brødre, brødrene	a brother	12A	n
+12	11	et	byggesett	/et ²byɡeˌset/	byggesettet, byggesett, byggesettene	a kit, building set	12D	n
+12	12	en	dekorasjon	/en dekurɑ¹ʃuːn/	dekorasjonen, dekorasjoner, dekorasjonene	a decoration	12C	n
+12	13		desember	/de¹sember/		December	12A	n
+12	14	en	dessert	/en de¹sæːr/	desserten, desserter, dessertene	a dessert	12B	n
+12	15		di	/¹diː/	di, ditt, dine	your, yours (singular)	12A	
+12	16	en	do	/en ¹duː/	doen, doer, doene	a toilet	12C	n
+12	17	å	dufte	/o ²dʉfte/	dufter, duftet, har duftet	to smell (good)	12C	v
+12	18	et	dunk	/et ¹duŋk/	dunket, dunk, dunkene	a bump	12A	n
+12	19		egen	/²eːɡen/	eget, egne	own	12C	a
+12	20		enig	/²eːni/	enig, enige	agree	12B	a
+12	21	ei	eske	/æi ²eske/	eska, esker, eskene	a box	12D	n
+12	22	å	feire	/o ²fæire/	feirer, feiret, har feiret	to celebrate	12B	v
+12	23	et	flagg	/et ¹flɑg/	flagget, flagg, flaggene	a flag	12C	n
+12	24	å	forsyne	/o fo¹ʃyːne/	forsyner, forsynte, har forsynt	to supply	12C	v
+12	25		fortere	/²fuʈere/		faster	12A	a
+12	26	å	fotografere	/o futuɡrɑ¹feːre/	fotograferer, fotograferte, har fotografert	to shoot, photograph	12A	v
+12	27	å	fryse	/o ²fryːse/	fryser, frøs, har frosset	to be cold, freeze	12B	v
+12	28		funnet (å finne)	/²fʉnet/		found	12D	v
+12	29	å	få lov til	/o fo ¹loːv til/		being allowed to	12D	v
+12	30	en	genser	/en ¹genser/	genseren, gensere, genserne	a sweater	12A	n
+12	31	en	gjest	/en ¹jest/	gjesten, gjester, gjestene	a guest	12B	n
+12	32	et	glitter	/et ¹ɡliter/	glitteret	a glitter	12C	n
+12	33	et	gulv	/et ¹gʉlv/	gulvet, gulv, gulvene	a floor	12D	n
+12	34	en	hage	/en ²hɑːɡe/	hagen, hager, hagene	a garden	12A	n
+12	35		herlig	/²hæːɭi/	herlig, herlige	lovely, delicious	12C	a
+12	36		i gamle dager	/i ²gɑmle ˌdɑːger/		in the old days	12C	d
+12	37		imot (ta imot)	/i¹muːt/		against	12B	p
+12	38		Inger	/²iŋer/		(proper name)	12B	n
+12	39	ei	jul	/æi ¹jʉːl/	jula, juler, julene	a Christmas	12B	n
+12	40	en	julaften	/en ²jʉːlˌɑftn̩/	julaftenen, julaftener, julaftenene	a Christmas Eve	12A	n
+12	41	en	juleblomst	/en ²jʉːleˌblomst/	juleblomsten, juleblomster, juleblomstene	a Christmas flower	12C	n
+12	42	en	julegave	/en ²jʉːleˌgɑːve/	julegaven, julegaver, julegavene	a Christmas gift	12A	n
+12	43	ei	julegaveåpning	/æi ²jʉːleˌɡɑːveˌoːpniŋ/	julegaveåpninga, julegaveåpninger, julegaveåpningene	a Christmas present opening	12D	n
+12	44	ei	julekule	/æi ²jʉːleˌkʉːle/	julekula, julekuler, julekulene	a Christmas ball	12C	n
+12	45	en	julemiddag	/en ²jʉːleˌmidɑg/	julemiddagen, julemiddager, julemiddagene	a Christmas dinner	12C	n
+12	46	en	julepynt	/en ²jʉːleˌpynt/	julepynten, julepynter, julepyntene	a Christmas decoration	12C	n
+12	47	et	juletre	/et ²jʉːleˌtreː/	juletreet, juletrær, juletrærne	a Christmas tree	12A	n
+12	48		kaldt (cf. kald)	/¹kalt/	kald, kaldt, kalde	cold	12A	a
+12	49	en	karamellpudding	/en kɑrɑ¹melˌpʉdiŋ/	karamellpuddingen, karamellpuddinger, karamellpuddingene	a caramel pudding	12C	n
+12	50		Kari	/²kɑːri/		(proper name)	12D	n
+12	51	et	kinn	/et ¹çin/	kinnet, kinn, kinnene	a cheek	12B	n
+12	52	å	kle	/o ¹kleː/	kler, kledde, har kledd	to dress	12A	v
+12	53	å	konsentrere seg	/o konsen¹treːre ˌsæi/	konsentrerer, konsentrerte, har konsentrert	to concentrate	12A	v
+12	54	å	legge seg	/o ²lege ˌsæi/	legger seg, la seg, har lagt seg	to lie down, go to bed	12D	v
+12	55		like god	/²liːke ¹ɡuː/		as good	12C	
+12	56	en	lov	/en ¹loːv/	loven, lover, lovene	a law	12D	n
+12	57	en	lutefisk	/en ²lʉːteˌfisk/	lutefisken, lutefisker, lutefiskene	«lie fish» (lut = lie/sodium hydroxide)	12C	n
+12	58		man	/¹mɑn/		one, you	12C	
+12	59		masse	/²mɑse/		a lot of	12C	
+12	60	en	matrett	/en ²mɑːtˌret/	matretten, matretter, matrettene	a dish	12C	n
+12	61		merkelig	/²mærkeli/	merkelig, merkelige	strange, odd	12C	a
+12	62		minst	/¹minst/		at least	12C	a
+12	63	en	nese	/en ²neːse/	nesen, neser, nesene	a nose	12A	n
+12	64	en	nisse	/en ²nise/	nissen, nisser, nissene	a Santa	12C	n
+12	65	en	nysnø	/en ²nyːˌsnøː/	nysnøen	a fresh snow	12A	n
+12	66		nærmere	/²nærmere/		closer	12D	a
+12	67	en	onkel	/en ¹uŋkel/	onkelen, onkler, onklene	an uncle	12D	n
+12	68		oppå	/²opo/		on top of	12A	p
+12	69		overalt	/over¹ɑlt/		everywhere	12C	d
+12	70	en	overraskelse	/en ²oːveˌrɑskelse/	overraskelsen, overraskelser, overraskelsene	a surprise	12C	n
+12	71	en	pakkesjef	/en ²pɑkeˌʃeːf/	pakkesjefen, pakkesjefer, pakkesjefene	a parcel manager	12D	n
+12	72	et	papir	/et pɑ¹piːr/	papiret, papirer, papirene	a paper	12D	n
+12	73		Per	/¹peːr/		(proper name)	12D	n
+12	74	et	pinnekjøtt	/et ²pineˌçøt/	pinnekjøttet	«stick meat» (dish of mutton)	12C	n
+12	75	en	presang	/en pre¹sɑŋ/	presangen, presanger, presangene	a present	12B	n
+12	76	en	pudding	/en ²pʉdiŋ/	puddingen, puddinger, puddingene	a pudding	12C	n
+12	77	en	rett	/en ¹ret/	retten, retter, rettene	a dish	12C	n
+12	78	ei	ribbe	/æi ²ribe/	ribba, ribber, ribbene	pork ribs	12C	n
+12	79	å	rive	/o ²riːve/	river, reiv, har revet	to tear	12D	v
+12	80	en	ro (ta det med ro)	/en ¹ruː/	roen	a peace, quietness	12C	n
+12	81		satt (å sette)	/¹sɑt/		put, placed	12C	v
+12	82	å	servere	/o sær¹veːre/	serverer, serverte, har servert	to serve	12C	v
+12	83		skeptisk	/¹skeptisk/	skeptisk, skeptiske	sceptical	12C	a
+12	84	å	skifte	/o ²ʃifte/	skifter, skiftet, har skiftet	to change	12B	v
+12	85	et	skjerf	/et ¹ʃærf/	skjerfet, skjerf, skjerfene	a scarf	12A	n
+12	86	å	skåle	/o ²skoːle/	skåler, skålte, har skålt	to (drink a) toast	12C	v
+12	87		snø	/¹snøː/	snøen (uncountable)	snow	12A	n
+12	88	en	snøball	/en ²snøːˌbɑl/	snøballen, snøballer, snøballene	a snowball	12A	n
+12	89	en	snøballkrig	/en ²snøːbɑlˌkriːɡ/	snøballkrigen, snøballkriger, snøballkrigene	a snowball fight	12A	n
+12	90	en	snømann	/en ²snøːˌmɑn/	snømannen, snømanner, snømannene	a snowman	12A	n
+12	91	et	speilreflekskamera	/et ²spæilreˌfleksˌkɑːmerɑ/	speilreflekskameraet, speilreflekskameraer, speilreflekskameraene	an SLR (single-lens reflex camera)	12D	n
+12	92	en	svigerforelder	/en ¹sviːɡerfoˌrelder/	svigerforelderen, svigerforeldre, svigerforeldrene	a parent-in-law	12B	n
+12	93	ei	svigermor	/æi ¹sviːɡerˌmuːr/	svigermora, svigermødre, svigermødrene	a mother-in-law	12B	n
+12	94	ei	svineribbe	/æi ²sviːneˌribe/	svineribba, svineribber, svineribbene	a breast of pork, ribs	12C	n
+12	95		så (å se)	/¹soː/		saw	12C	v
+12	96	å	ta det med ro	/o ¹tɑː de me ¹ruː/		take it easy	12C	v
+12	97	å	ta imot	/o tɑ i¹muːt/		to welcome, receive, catch	12B	v
+12	98	ei	tante	/æi ²tɑnte/	tanta, tanter, tantene	an aunt	12D	n
+12	99		til bords	/til ¹buːʃ/		to the table	12C	
+12	100	en	torsk	/en ¹toʃk/	torsken, torsker, torskene	a cod	12C	n
+12	101	en	tradisjon	/en trɑdi¹ʃuːn/	tradisjonen, tradisjoner, tradisjonene	a tradition	12B	n
+12	102	et	tre	/et ¹treː/	treet, trær, trærne	a tree	12A	n
+12	103	å	tulle	/o ²tʉle/	tuller, tullet, har tullet	to joke, kid	12C	v
+12	104		tykk	/¹tyk/	tykt, tykke	thick	12A	a
+12	105		typisk	/¹tyːpisk/	typisk, typiske	typical	12D	a
+12	106		uskarp	/²ʉːˌskɑrp/	uskarpt, uskarpe	blurred	12A	a
+12	107		vel bekomme	/¹vel be¹kome/		you're welcome	12C	
+12	108	et	vinterbilde	/et ²vinterˌbilde/	vinterbildet, vinterbilder, vinterbildene	a winter picture	12A	n
+12	109	en	vott	/en ¹vot/	votten, votter, vottene	a mitten	12A	n
+12	110		våt	/¹voːt/	vått, våte	wet	12B	a
+12	111	et	øl	/et ¹øl/	ølet, øl, ølene	a beer	12C	n
+12	112	å	ønske	/o ²ønske/	ønsker, ønsket, har ønsket	to wish	12C	v

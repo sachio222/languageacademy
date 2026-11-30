@@ -47,7 +47,7 @@ Beside this file: `references/failure-classes.md` (each failure this project hit
 - **Acceptance run.** `node accept.mjs <order.json> <N>` from A. It prints PASS or FAIL for Unit N.
 - **Today's course.** The French course as written, the run's reference order. **Baselines** are two outside orders of the same items: a textbook's and an app's.
 - **First-pass minutes** are the time to go through a lesson once; the size limit is 35 of them. **Study minutes** are first pass plus reviews, fitted on written lessons; they time S and J only. The two are different numbers and never stand in for each other.
-- **Held word.** A word the plan adds that no lesson places yet; the run keeps it in the same place in both orders.
+- **Held word.** A word the plan adds that no lesson places yet; the run keeps it in the same place in both orders, the start of Unit N+1. Today's course is credited only with what its written lessons teach (since 2026-11-30), so today's order also holds there every plan addition the order does place, and every word only the order lists; the order is charged and credited for those where it lists them. The run prints both counts.
 - **Language pack.** Everything one language supplies to the tools (design, section 3).
 - **Drill.** The review of a planned unit, recorded in `A/predictions.md` as "ON PAR, accepted" or "NOT accepted as is".
 

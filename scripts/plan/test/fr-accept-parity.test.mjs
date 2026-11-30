@@ -14,6 +14,9 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { build } from '../accept/base.mjs';
 import { makeResolver } from '../accept/resolve.mjs';
+import { skipWithoutFrequency } from './needs-frequency.mjs';
+
+const NO_FR_FREQUENCY = skipWithoutFrequency('fr');
 
 const REPO = join(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
 const ORDERS = join(REPO, 'content', 'fr', 'orders');
@@ -188,7 +191,7 @@ const DIFFERENCES = [
   "(c) unes -> jeunes: fr:lex:un (form) => fr:lex:jeune (form)",
 ];
 
-test('every French spelling and row reads as before, except the listed differences', async () => {
+test('every French spelling and row reads as before, except the listed differences', { skip: NO_FR_FREQUENCY }, async () => {
   const { graph, ours, pack, paths } = await build({ repoRoot: REPO, lang: 'fr' });
   const old = legacy(graph);
   const now = makeResolver({ graph, pack });
@@ -218,7 +221,7 @@ test('every French spelling and row reads as before, except the listed differenc
   assert.deepEqual([...found].sort(), [...DIFFERENCES].sort());
 });
 
-test('a French homograph named in the order reads as the headword it names: suis [suivre]', async () => {
+test('a French homograph named in the order reads as the headword it names: suis [suivre]', { skip: NO_FR_FREQUENCY }, async () => {
   const { graph, pack } = await build({ repoRoot: REPO, lang: 'fr' });
   const R = makeResolver({ graph, pack });
   assert.deepEqual(R.read('suis'), { ids: ['fr:lex:etre'], isForm: true, unread: [] }, 'suis alone is still être');
@@ -228,7 +231,7 @@ test('a French homograph named in the order reads as the headword it names: suis
   assert.equal(R.read('suis [suivr]'), null, 'a name with no headword leaves the spelling unread');
 });
 
-test('every French fallback is needed: an unreadable entry is one the form index cannot read, a kept one it reads otherwise', async () => {
+test('every French fallback is needed: an unreadable entry is one the form index cannot read, a kept one it reads otherwise', { skip: NO_FR_FREQUENCY }, async () => {
   const { graph, pack } = await build({ repoRoot: REPO, lang: 'fr' });
   const bare = makeResolver({ graph, pack: { ...pack, fallbacks: { kept: {}, unreadable: {} } } });
   const { kept, unreadable } = pack.fallbacks;
@@ -244,14 +247,14 @@ test('every French fallback is needed: an unreadable entry is one the form index
   assert.deepEqual([Object.keys(kept).length, Object.keys(unreadable).length], [19, 0]);
 });
 
-test("importe, the verb of n'importe, reads as importer, a regular -er verb", async () => {
+test("importe, the verb of n'importe, reads as importer, a regular -er verb", { skip: NO_FR_FREQUENCY }, async () => {
   const { graph, pack } = await build({ repoRoot: REPO, lang: 'fr' });
   const R = makeResolver({ graph, pack });
   for (const f of ['importe', 'importes', 'importent', 'importons', 'importez']) assert.deepEqual(R.word(f), { ids: ['fr:lex:importer'], isForm: true }, f);
   assert.deepEqual(R.read("n'importe quoi").unread, []);
 });
 
-test('the Unit 17 graph gaps: tel and gros forms, the contracted forms of lequel, papi and mamie, the name Loire', async () => {
+test('the Unit 17 graph gaps: tel and gros forms, the contracted forms of lequel, papi and mamie, the name Loire', { skip: NO_FR_FREQUENCY }, async () => {
   const { graph, pack } = await build({ repoRoot: REPO, lang: 'fr' });
   const R = makeResolver({ graph, pack });
   for (const f of ['telle', 'tels', 'telles']) assert.deepEqual(R.word(f), { ids: ['fr:lex:tel'], isForm: true }, f);
@@ -270,7 +273,7 @@ test('the Unit 17 graph gaps: tel and gros forms, the contracted forms of lequel
 // 2024-01-24-common-special-forms-2's concepts differently ("Normal: tu viens"); the module's concepts are a hand edit
 // that never says normal, so the hand edit stays and its merge base in content/fr/legacy/migration-sources.json moved
 // to the new output (2026-11-30), and content:migrate --check passes with normal in the graph.
-test('four more Unit 17 words: recette, four, fiancée and fiancées of fiancé, and normal with normale, normaux, normales', async () => {
+test('four more Unit 17 words: recette, four, fiancée and fiancées of fiancé, and normal with normale, normaux, normales', { skip: NO_FR_FREQUENCY }, async () => {
   const { graph, pack } = await build({ repoRoot: REPO, lang: 'fr' });
   const R = makeResolver({ graph, pack });
   const hw = new Map(graph.headwords.map((h) => [h.id, h]));

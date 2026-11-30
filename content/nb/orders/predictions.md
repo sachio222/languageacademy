@@ -294,3 +294,112 @@ Result (hand count `nbu2/probe.py`, `probe2.py`; costs read from the run's own c
 Why the book gained so little: the book file puts a moved pattern after its chapter's words, so the 28 Unit 2 words of chapters 2 and 3 now come before the present tense (end of chapter 2) and the auxiliary verbs (end of chapter 3), which pushes both later. S at 2.5 hours falls from 7,168 to 372; from 10 hours on the extended book is ahead of the frozen one (116,669 against 98,586). The prediction counted the earlier patterns and missed the later present tense.
 
 What it means for the blind test. As fitted, the plan beats the book by 1.27 under the frozen file and by 1.25 under the file extended by its own rule, so the J check does not depend on the freeze. One sensitivity variant does: with no fixed cost a lesson (c0 = 0, a word 3.03 and a pattern 7.53 minutes, the fit through the origin), the plan leads the frozen book by 1.03 and trails the extended book at 0.95. Under the extended file the run would print FAIL on "every sensitivity variant faster than the book order". With no fixed cost a lesson, the plan's lead comes only from the order of its items, and the extended book's chapter 3 holds *skal*, the object pronouns and the definite plural. A candidate fix to the plan, not counted here: bring *skal* and the object pronouns forward to Unit 2 Lessons 1 and 2, since each adds a verb slot for every known verb. The scored plan stays as it is.
+
+## Units 1 and 2 against the outside orders completed from their whole sources: predictions written before any run (2026-11-30, appended at 10:47:37 UTC by the file log; the runs started after it)
+
+The comparison rules are those of the second freeze in `FREEZE.md` (10:46 UTC): the book order now places every word of LearnNoW's twelve chapter vocabularies and every grammar item its twelve lists name, and the app order every entry of duome.eu's skills 1 to 62. The plans are unchanged (`unit1.json`, `unit2.json`); ten listed spellings that new homographs share now name their headword, and each of the 358 listed spellings reads to the same headwords as before. No acceptance run, `controlOrders` call or audit has run since the freeze.
+
+### How the numbers were counted
+
+The hand count of the Unit 2 record (`sim.py`, `variants.py`, `control.py`, copied to scratchpad `nbbase/hc/`, with the unit number made a setting), on readings dumped from the extended pack. It calls none of the run's scoring code. Checked first on the first-freeze orders: Unit 1 plan 29,029, book 18,444, app 24,692 (recorded 29,031, 18,453, 24,703); Unit 2 plan 138,214, book 108,479, app 117,836 (recorded 138,214, 108,513, 117,859). The item sets do not change: 89 words, 20 patterns and 35 forms for Unit 1; 187, 31 and 76 for Unit 2; 101 words known from the start.
+
+### What the completed book order does differently
+
+- LearnNoW's lists name 82 of Unit 2's 98 words; each now sits in its chapter.
+- The object pronouns, *skal* and the definite plural now come at the end of chapter 3, the adjective plural at the end of chapter 5, *har lyst til å* and *pleier å* at the end of chapter 6, *fordi* at the end of chapter 8, the possessive at the end of chapter 9.
+- Three Unit 1 patterns move as well: *hvor mange* to chapter 1 (earlier than before), *liker å* to chapter 6 and *i dag* to chapter 10 (both later). *på* with a day moves to chapter 10.
+- Inside a chapter, every listed word comes before the chapter's patterns, so the 28 Unit 2 words of chapters 2 and 3 push the present tense and the modal verbs later than in the first-freeze order.
+
+### Unit 1
+
+| Measure | Prediction | Source |
+|---|---|---|
+| Hours; S, VP, K, F at the end | 8.0; 79,440, 312, 253, 192 | unchanged plan |
+| J of the plan | 29,029 | hand count |
+| J of the book order; plan ÷ book | 16,554; 1.75 (first freeze 18,453, 1.57) | hand count |
+| J of the app order; level order | 25,941 (1.12); 17,228 (1.69) | hand count; the level order does not change |
+| S at 2.5 / 5 / 7.5 / 10 h | plan 279 / 40,172 / 78,188 / 79,440; book 18 / 9,959 / 62,966 / 79,440 | hand count |
+| Sensitivity variants (plan ÷ book) | as fitted 1.75; no fixed lesson cost 1.16; no reading, practice or exam time 1.61; forms free 1.94: all faster | `variants.py` |
+| Size check | pass, longest 1.3 at 35 | unchanged plan |
+| Order problems; words in the graph; warm-up | pass; pass; pass | plan has 0 order problems |
+| Book order as the plan | fails, J 16,015 against 16,015 (window 7.94 h) | `control.py` |
+| Random order, seed 1 | fails, J 13,407 against 14,245 (0.94), the closest margin in this table | `control.py` |
+| Verdict | **PASS** | |
+
+### Unit 2
+
+| Measure | Prediction | Source |
+|---|---|---|
+| Hours; S, VP, K, F at the end | 16.6; 376,790, 636, 591, 278 | unchanged plan |
+| J of the plan | 138,214 | hand count |
+| J of the book order; plan ÷ book | 97,705; 1.41 (first freeze 108,513, 1.27) | hand count |
+| J of the app order; level order | 119,104 (1.16); 122,136 (1.13) | hand count; level order unchanged |
+| S at 10 / 20 h | plan 162,994 / 376,790; book 106,206 / 376,790 | hand count |
+| Sensitivity variants (plan ÷ book) | as fitted 1.41; **no fixed lesson cost 0.92, slower**; no reading, practice or exam time 1.38; forms free 1.53 | `variants.py` |
+| Size check | pass, longest 1.3 at 35; Unit 2 longest 33 | unchanged plan |
+| Order problems; words in the graph; warm-up | pass; pass; pass | |
+| Book order as the plan | fails, J 93,269 against 93,269 (window 16.26 h) | `control.py` |
+| Random order, seed 1 | fails, J 72,064 against 84,664 (0.85) | `control.py` |
+| Verdict | **FAIL**, on "every sensitivity variant faster than the book order" alone | |
+
+Each unit is run once, Unit 2 through `run-unit2.mjs`, which checks the freeze first; Unit 1 after `freeze-check.mjs`.
+
+### Results (run once each at 10:47 UTC, after `freeze-check.mjs` printed `freeze ok: 24 files match FREEZE.md`; output kept in scratchpad `nbbase/run-u1.txt` and `run-u2.txt`, recorded in `EXPECTED.txt`)
+
+```
+ACCEPTANCE Unit 1: PASS   (unit1.json; reference: book order, no written course; cf = 1.25; c0 19.8, cw 1.25, cp 2.63, 25.0 min every 10)
+  pass  J over the first 8.0 h (to the end of Unit 1) beats the book order: 29031 vs 16563
+  pass  every sensitivity variant faster than the book order: as fitted: faster; no fixed lesson cost: faster; no reading, practice, exam time: faster; forms free (cf = 0): faster
+  pass  no lesson over 35 first-pass minutes: none (longest 1.3, 35 min)
+  pass  order problems not above the book order: 0 vs 3
+  pass  every listed word in the graph: 0 not found
+  pass  the first lesson teaches only warm-up words: yes
+  pass  negative controls fail: book order as the plan FAIL (J 15989 vs 16179); random order, seed 1 FAIL (J 13382 vs 14379)
+  plan 29031, book 16563 (1.75), duolingo 25952 (1.12), level 17228 (1.69)
+  S by study hours 2.5 / 5 / 7.5 / 10: plan 279 / 40172 / 78188 / 79440; book 18 / 9959 / 62966 / 79440
+
+ACCEPTANCE Unit 2: FAIL   (unit2.json, through run-unit2.mjs; same costs)
+  pass  J over the first 16.6 h (to the end of Unit 2) beats the book order: 138214 vs 97752
+  FAIL  every sensitivity variant faster than the book order: as fitted: faster; no fixed lesson cost: SLOWER; no reading, practice, exam time: faster; forms free (cf = 0): faster
+  pass  no lesson over 35 first-pass minutes: none (longest 1.3, 35 min)
+  pass  order problems not above the book order: 0 vs 9
+  pass  every listed word in the graph: 0 not found
+  pass  the first lesson teaches only warm-up words: yes
+  pass  negative controls fail: book order as the plan FAIL (J 93297 vs 93859); random order, seed 1 FAIL (J 72100 vs 85131)
+  end of Unit 2: plan 16.6 h, S 376790, VP 636, K 591, F 278 | book at the same hours: S 317602, 160 words, VP 636, K 498, F 238
+  plan 138214, book 97752 (1.41), duolingo 119145 (1.16), level 122136 (1.13)
+  S by study hours 10 / 20: plan 162994 / 376790; book 106206 / 376790
+```
+
+| Measure | Predicted | Run | Score |
+|---|---|---|---|
+| Unit 1: J plan; book; plan ÷ book | 29,029; 16,554; 1.75 | 29,031; 16,563; 1.75 | HIT |
+| Unit 1: app; level | 25,941; 17,228 | 25,952; 17,228 | HIT |
+| Unit 1: S at 2.5 / 5 / 7.5 / 10 h, plan and book | as predicted | the same | HIT |
+| Unit 1: sensitivity variants | all faster | all faster | HIT |
+| Unit 1: size, order problems, words, warm-up | pass | pass (order problems 0 vs 3) | HIT |
+| Unit 1: book order as the plan | fails, 16,015 = 16,015 | fails, 15,989 against 16,179 | HIT on the verdict and within 1.2%; MISS on "equal" |
+| Unit 1: random order, seed 1 | fails, 13,407 against 14,245 | fails, 13,382 against 14,379 | HIT |
+| Unit 1: verdict | PASS | PASS | HIT |
+| Unit 2: J plan; book; plan ÷ book | 138,214; 97,705; 1.41 | 138,214; 97,752; 1.41 | HIT |
+| Unit 2: app; level | 119,104; 122,136 | 119,145; 122,136 | HIT |
+| Unit 2: S at 10 / 20 h | plan 162,994 / 376,790; book 106,206 / 376,790 | the same | HIT |
+| Unit 2: sensitivity variants | no fixed lesson cost slower (0.92), the rest faster | the same (the run prints no ratio) | HIT |
+| Unit 2: size, order problems, words, warm-up | pass | pass (0 vs 9) | HIT |
+| Unit 2: book order as the plan | fails, 93,269 = 93,269 | fails, 93,297 against 93,859 | HIT on the verdict and within 0.7%; MISS on "equal" |
+| Unit 2: random order, seed 1 | fails, 72,064 against 84,664 | fails, 72,100 against 85,131 | HIT |
+| Unit 2: verdict | FAIL on the sensitivity check alone | FAIL on the sensitivity check alone | HIT |
+
+The one miss is the same in both units: the book order fed in as the plan no longer ties the book order. Under the first freeze it tied exactly. The control is written as spellings with no headword named (`book.mjs` `asOrder`), and three form spellings it lists now also read as forms of new nouns: *jobber* (of *jobb* as well as *jobbe*) and *drikker* (of *drikk*) in Unit 1, and *møter* (of the noun *møte*) in Unit 2. The control is charged for those extra forms and the book order is not. The control still fails, as it must; it fails by a little more than it did, which makes it a slightly weaker test of the run. Fixing it needs a change to shared code (the control would have to write the headword it means), so it is reported here and not changed.
+
+### Why Unit 2 fails "no fixed lesson cost": the backward chain (on the hand count that reproduced both runs above)
+
+1. **Outcome.** With no fixed cost a lesson (each word 3.04 minutes and each pattern 7.54, the run's grid fitted through the origin), the plan's window to the end of Unit 2 is 18.71 hours; J is 128,481 for the plan and 139,933 for the book, 0.918. The plan would need 214,232 more sentence-hours (11,452 × 18.71) to tie.
+2. **Where the deficit sits.** By two-hour band, book minus plan: 2 to 4 h 8,526; 4 to 6 h 38,063; 6 to 8 h 29,838; 8 to 10 h 75,834; 10 to 12 h 71,638; 12 to 14 h 17,340; 14 to 16 h −29,432; 16 to 18 h −4,253; the last 0.71 h 7,113. Under this variant Unit 1 ends at 10.0 h, so 152,266 of the 214,232 (71%) builds up during Unit 1's hours, which this revision cannot touch.
+3. **What makes the book's S higher there.** VP: at 8 h the book has 378 verb phrases against the plan's 312, at 10 h 440 against 312. The book teaches every verb-slot pattern early under this variant: the modal frames at 3.26 to 3.51 h, *skal* at 4.68 h, the object pronouns at 4.93 h, *liker å* and *pleier å* at 5.18 h, *har lyst til å* at 6.04 h, all inside LearnNoW's chapters 3 and 6. The plan teaches the modal frames at 5.23 and 7.58 h, *liker å* at 6.82 h, and the four others only in Unit 2: *pleier å* and *har lyst til å* at 10.26 h, *skal* at 12.53 h, the object pronouns at 15.05 h.
+4. **What Unit 2 would need.** To pass with Unit 1 as it is, Unit 2's hours must turn a 62,000 sentence-hour deficit into a 152,000 lead: an average S about 24,600 higher than now across the 8.7 hours of Unit 2.
+5. **What the method's order gives.** The method orders a unit's lessons by the largest gain in S per study minute, one step at a time (`nbbase/hc/greedy2.py`). With the run's fitted costs that order is plan A's order exactly (Lesson 2.1 first at 760 sentences a minute, then 2.2 at 847, 2.4 at 731, 2.5 at 879 ...); with the variant's own costs it swaps 2.4 and 2.5 and moves 2.7 after 2.10, and scores 0.919. Opening Unit 2 with *skal* (2.5) and the object pronouns (2.9), the change the record had named as a candidate, scores lower: 0.902 (0.901 the other way round), because those two lessons gain fewer sentences per minute at the start of Unit 2 (494 and 293) than *pleier å* and *har lyst til å* (760), the definite plural (652) and the possessive (563).
+
+**Conclusion.** No reordering of Unit 2's lessons passes, and the order the method gives is the order already scored. A version B with no teaching cause would be a change made to pass, which the method does not allow, so none was made. The part that would have to change is Unit 1's span: the plan teaches *skal*, the object pronouns and the infinitive frames after the whole of Unit 1, where LearnNoW teaches them in its first three and sixth chapters. That is a question about Unit 1, which Jake approved; it goes to him with these numbers through the reviewer.
+
+The verdict does not rest on the new pattern moves a reviewer may question (*liker å*, *pleier å* and *har lyst til å* at chapter 6, *fordi* at chapter 8, *i dag* and *på* with a day at chapter 10, *hvor mange* at chapter 1): the earlier probe, which moved only the six Unit 2 patterns and placed *fordi* at chapter 11, also gave 0.95 on this variant.

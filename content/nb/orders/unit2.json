@@ -241,7 +241,7 @@
         "hvor",
         "kommer",
         "liker",
-        "drikker"
+        "drikker [drikke]"
       ],
       "patterns": [
         "nb:cx:verb.present",
@@ -389,10 +389,10 @@
         "bo",
         "bor",
         "jobbe",
-        "jobber",
+        "jobber [jobbe]",
         "å",
-        "norsk",
-        "engelsk"
+        "norsk [norsk]",
+        "engelsk [engelsk]"
       ],
       "patterns": [
         "nb:cx:frame.like-a-infinitive"
@@ -420,7 +420,7 @@
         "snart",
         "først",
         "så",
-        "hjem",
+        "hjem [hjem]",
         "når",
         "hvem",
         "hvordan",
@@ -485,7 +485,7 @@
       "title": "Numbers 1 to 10",
       "spellings": [
         "to",
-        "tre",
+        "tre [tre]",
         "fire",
         "fem",
         "seks",
@@ -710,7 +710,7 @@
       "spellings": [
         "skal",
         "med",
-        "fly",
+        "fly [fly]",
         "tog",
         "helg",
         "helga",
@@ -902,8 +902,8 @@
         "besøker",
         "hente",
         "henter",
-        "møte",
-        "møter",
+        "møte [møte]",
+        "møter [møte]",
         "hjemme",
         "inne",
         "koselig",
@@ -968,7 +968,7 @@
       "kind": "lesson",
       "title": "Winter in the north: snow, dark and the northern lights",
       "spellings": [
-        "snø",
+        "snø [snø]",
         "nordlys",
         "nordlyset",
         "himmel",

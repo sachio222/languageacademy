@@ -33,6 +33,16 @@ test('FREEZE.md lists the acceptance tools, both outside orders, the settings an
   for (const x of frozenList(FREEZE)) assert.match(x.sha256, /^[0-9a-f]{64}$/);
 });
 
+test('a FREEZE file with several freezes is read by its newest list only', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'nb-freeze-'));
+  try {
+    const f = join(dir, 'FREEZE.md');
+    const a = 'a'.repeat(64); const b = 'b'.repeat(64);
+    writeFileSync(f, `# first\n\n\`\`\`\n${a}  old/one.json\n${a}  old/two.json\n\`\`\`\n\n## second\n\n\`\`\`\n${b}  new/one.json\n\`\`\`\n`);
+    assert.deepEqual(frozenList(f), [{ sha256: b, path: 'new/one.json' }]);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
 test('an unchanged copy passes', () => {
   const dir = scratchCopy();
   try {
