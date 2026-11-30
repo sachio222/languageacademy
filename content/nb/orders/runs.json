@@ -17,6 +17,14 @@
     [
       "unit2.B.json",
       2
+    ],
+    [
+      "unit1.C.json",
+      1
+    ],
+    [
+      "unit2.C.json",
+      2
     ]
   ]
 }

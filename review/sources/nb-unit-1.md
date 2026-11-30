@@ -1,8 +1,10 @@
 # Norwegian for English speakers: Unit 1, planned by the Language Academy method
 
+Units 1 and 2 now exist in three versions, and the method recommends version C, the last. Version A, the plan in this file that Jake approved, passes Unit 1's acceptance run against the LearnNoW textbook order under all four ways the run costs study time, and fails Unit 2 under one of them, the one with no fixed cost a lesson. Version B teaches A's lessons in the order of the largest gain in sentences per study minute, each lesson costed at the most it takes under any of the four; it passes Unit 2 and fails Unit 1 under that one variant. Version C teaches *kan*, *vil*, *må* and *skal* together in Lesson 7, right after the lessons Jake approved, lists in each lesson only the forms its sentences say, and orders the rest as B does. Over the 16.6 study hours of both units a learner on C can say 162,978 sentences on average (J), against 152,863 on B, 138,214 on A and 97,752 on the textbook order. C passes Unit 2 under all four variants and fails Unit 1 under the no-fixed-cost variant (0.87 of the textbook order; B 0.83), because the lessons it brings into Unit 1 bring their textbook chapters into Unit 1's comparison, and the textbook teaches those early. Counted on the same words and patterns, a learner on C can say more sentences than a learner on A or B at the end of each version's Unit 1 and at the end of Unit 2, under every way of costing time: 1.18 to 1.40 times as many as on A, 1.05 to 1.24 times as many as on B. No version passes every check of both units. Versions B and C, with each lesson that moved and why, are in the sections "Version B" and "Version C" at the end of this file; version A below is unchanged.
+
 This plans the whole of Unit 1 of a Norwegian (Bokmål) course for English speakers, built only from the method in `PLANNING-METHOD.md`, so that Jake can judge whether the method carries over from French. It replaces `norwegian-lessons-1-5.md`, which Jake approved on 2026-11-29 with two rulings: teach all three genders (*en*, *ei*, *et*), and treat cognates as words heard, since the app plays every word aloud. The method scores a plan by S, the number of sentence shapes a learner can build from the verbs, patterns and words taught so far. By that count, a learner who finishes Unit 1, after about 12.3 study hours, can build 77,552 sentence shapes. Of those, 70,018 depend on Lesson 4, a guide to Norwegian words an English speaker already knows by ear, and no English speaker has yet listened to that list.
 
-The acceptance run accepts this Unit 1 (stage (c) of the any-language design, 2026-11-30). Rerun from the course repository on a Norwegian language pack, it takes its costs from the course's recipe time constants: the plan reaches the end of Unit 1 after 8.0 study hours with 79,440 sentence shapes, and its average over those hours (J) is 29,031, against 18,453 for the LearnNoW textbook order of the same words and patterns (1.57 times as many) and 24,703 for the Duolingo order. The run also feeds it two orders it must reject, and it rejects both: the textbook order given as the plan ties itself (18,236 against 18,236), and a shuffled order falls below it (13,408 against 15,839). Every lesson fits in 35 first-pass minutes. The first run that day failed; three changes stand between the two. The run now counts the 101 words of the Lesson 4 guide as known from the start in every compared order, as it counts French cognates, so the guide costs its 10 reading minutes. The textbook order takes its words from LearnNoW's own chapter vocabulary lists, chapter by chapter, where it took them from a frequency list. Norwegian word ids keep æ, ø and å, so *skål* and *skal* stay apart. The run's hours are shorter than this plan's hand count of 12.3 because its costs are the recipe constants, not costs fitted on written French lessons, and its S is 2.4% higher because it counts every known adverb and adjective in a slot. Where its numbers differ from the hand count below, the run's are quoted beside them. Run record: `content/nb/orders/predictions.md` and `EXPECTED.txt` in the course repository; `node scripts/plan/accept/verify.mjs nb` reruns it.
+The acceptance run accepts this Unit 1 (stage (c) of the any-language design, 2026-11-30). Rerun from the course repository on a Norwegian language pack, it takes its costs from the course's recipe time constants: the plan reaches the end of Unit 1 after 8.0 study hours with 79,440 sentence shapes, and its average over those hours (J) is 29,031, against 16,563 for the LearnNoW textbook order of the same words and patterns (1.75 times as many) and 25,952 for the Duolingo order. The plan is faster under all four cost variants. The run also feeds it two orders it must reject, and it rejects both: the textbook order given as the plan does not beat the textbook order (15,989 against 16,179), and a shuffled order falls below it (13,382 against 14,379). Every lesson fits in 35 first-pass minutes. These are the numbers since both outside orders were completed from their whole sources on 2026-11-30: every word of LearnNoW's twelve chapter vocabularies and of the Duolingo skills 1 to 62 now has its place, and every grammar item LearnNoW's chapter lists name sits at its chapter. Before that, the textbook order averaged 18,453 (1.57) and the Duolingo order 24,703; the textbook order now teaches *liker å* in its chapter 6 and *i dag* in its chapter 10, later than the frequency rule had put them. The first run that day failed; three changes stand between the two. The run now counts the 101 words of the Lesson 4 guide as known from the start in every compared order, as it counts French cognates, so the guide costs its 10 reading minutes. The textbook order takes its words from LearnNoW's own chapter vocabulary lists, chapter by chapter, where it took them from a frequency list. Norwegian word ids keep æ, ø and å, so *skål* and *skal* stay apart. The run's hours are shorter than this plan's hand count of 12.3 because its costs are the recipe constants, not costs fitted on written French lessons, and its S is 2.4% higher because it counts every known adverb and adjective in a slot. Where its numbers differ from the hand count below, the run's are quoted beside them. Run record: `content/nb/orders/predictions.md` and `EXPECTED.txt` in the course repository; `node scripts/plan/accept/verify.mjs nb` reruns it.
 
 The unit follows Ingrid Haugen, a young woman from Bergen, through a weekend at her family's cabin by a fjord. By its end a learner can introduce themselves and their friends, say what people have, like, want, can and must do, ask who, what, where, when and how, count to ten, talk about the weather, and plan a day at the cabin together.
 
@@ -456,3 +458,334 @@ What the comparison says about this plan: its lead over the textbook as taught c
 - *skal* (shall, for plans) and the object pronouns (*meg*, *deg*, *dem*) come early in the textbook and are not in this unit. Default: Unit 2 opens with them, since the same gain rule ranks a fourth modal high.
 - Bokmål only, with Nynorsk forms left out. Default: keep, and show a dialect form only where a culture note needs it.
 - The unit runs 12.3 study hours against 9.0 for locked French Unit 1 by the same costs. Default: keep it as one unit, since every lesson fits its 35 minutes and the unit has one setting and one goal.
+
+## Version B (2026-11-30)
+
+Version B teaches version A's lessons in another order, set by one rule written before any lesson was ordered (`content/nb/orders/predictions.md` in the course repository, "Version B of Units 1 and 2: the planning rule", 11:06 UTC). Lessons go in the order of the largest gain in S per study minute, and a lesson's minutes are the most it takes under any of the four cost variants the acceptance run checks: as fitted (19.8 minutes a lesson, 1.25 a word or form, 2.63 a pattern), no fixed lesson cost (0, 3.04, 7.54), no reading, practice or exam time, and forms free. Lessons 1 to 6 keep the order Jake approved. Unit 1 keeps eleven teaching lessons, the warm-up included, and Unit 2 takes the other fourteen. The order files are `content/nb/orders/unit1.B.json` and `unit2.B.json`; each lesson names its version A lesson in `fromA`. The steps of the rule are in scratchpad `nbB/greedyB.out`.
+
+### Where Unit 1's lessons went, and why
+
+Gain a minute is the rise in S per worst-case study minute at the step where the rule placed the lesson. The runner-up is the lesson with the next largest gain at that step.
+
+| Version A | Version B | Why it is there |
+|---|---|---|
+| Lessons 1 to 7, 9 and 10 | Lessons 1 to 7, 9 and 10 | Lessons 1 to 6 by Jake's approval. Lesson 7 (Plurals) has the largest gain after them (213 a minute; runner-up the definite forms, 168), and so do Lesson 9 (Definite forms, 263) and Lesson 10 (Everyday verbs, 339) at their steps |
+| Lesson 8 (*kan* and *vil*) | Lesson 13 | Its twelve spellings and three patterns cost 59.1 minutes at the worst case, the most of any lesson, so cheaper lessons outranked it until the sixth step (473 a minute) |
+| Lesson 11 (*må*, and when) | Unit 2, Lesson 2 | Ninth at 635 a minute, after Unit 1's eleven teaching lessons were full |
+| Lesson 12 (Adjectives and weather) | Unit 2, Lesson 11 | 449 a minute at the seventeenth step: each adjective fills one slot, while a frame or a noun form multiplies every verb or noun the learner knows |
+| Lesson 13 (Numbers 1 to 10) | Unit 2, Lesson 15 | 84 a minute, the smallest gain of all, since numbers fill no slot |
+| Lesson 14 (Guide: the verb comes second) | Unit 2, Lesson 3 | Right after the lesson that puts a time word first, the last rule it gathers |
+| Unit 2, Lesson 1 (*pleier å* and *har lyst til å*) | Lesson 8 | 236 a minute right after the plurals (runner-up *kan* and *vil*, 178): two frames that take every known verb |
+| Unit 2, Lesson 2 (Definite plural) | Lesson 11 | 465 a minute once the plural and the definite are taught |
+| Unit 2, Lesson 3 (Guide: the four forms of a noun) | Lesson 12 | Right after the definite plural |
+| Unit 2, Lesson 5 (*skal*) | Lesson 14 | 532 a minute after *kan* and *vil* (runner-up the possessives, 491) |
+
+Two words moved into Lesson 8 with the *har lyst til å* frame, so the frame is taught whole: *til*, from Reading 1's word table, and *å*, from Lesson 10. Every other word, form and pattern stays in the lesson where version A teaches it.
+
+### Examples rewritten for version B
+
+Each line below used a word, a form or a word order that version B has not taught by then. In B, *på*, *i*, *kan*, *vil*, *litt*, *kveld* and *også* come in Lesson 13; *må*, *hvem*, *når*, *først*, *så*, *middag* and the time word first in Unit 2, Lesson 2; *fin*, *stor*, *veldig*, *vær* and the *-t* forms in Unit 2, Lesson 11; the numbers in Unit 2, Lesson 15. Unit 2's lessons that moved into Unit 1 have their rewritten lines in the Unit 2 write-up.
+
+| Line | Version A | Version B |
+|---|---|---|
+| 9a | *Vi er på hytta.* | *Hytta er her!* The cabin is here! |
+| 9f | *Jenta og gutten er på hytta.* | *Jenta og gutten er her.* The girl and the boy are here. |
+| 9g | *Hvor er huset? Det er i Oslo.* | *Hvor er bilen? Den er ved huset.* Where's the car? It's by the house. |
+| 9i | *Magnus vil svømme i fjorden.* | *Magnus har lyst til å se fjorden.* Magnus would like to see the fjord. |
+| 9j | *Kan du parkere bilen der?* | *Parkerer du bilen der? Ja!* Are you parking the car there? Yes! |
+| 10a | *Snakker du engelsk? Ja, og jeg snakker litt norsk.* | *Snakker du engelsk? Ja, og jeg snakker norsk!* Do you speak English? Yes, and I speak Norwegian! |
+| 10c | *Hvor bor du? Jeg bor i Bergen.* | *Hvor bor du? Jeg bor ved fjorden.* Where do you live? I live by the fjord. |
+| 10d | *Vi spiser på hytta i kveld.* | *Hva spiser vi? Fisk!* What are we eating? Fish! |
+| 10e | *Hun jobber i byen.* | *Hun studerer, og han jobber.* She studies, and he works. |
+| 10h | *Jeg vil snakke norsk!* | *Jeg har lyst til å snakke norsk!* I'd like to speak Norwegian! |
+| 10i | *Jobber du i dag? Nei, ikke i dag!* | *Jobber du nå? Nei, ikke nå!* Are you working now? No, not now! |
+| 10j | *Hun liker også å svømme.* | *Hun liker å svømme!* She likes swimming! |
+| Rb | *... Den er ikke stor, men den er veldig fin.* | *Dette er hytta ved fjorden. Den er ikke ny, men den er perfekt.* This is the cabin by the fjord. It isn't new, but it's perfect. |
+| Rc | *Det er fint vær i dag, men det er ikke varmt.* | *Det er sommer, og alle har lyst til å være ute.* It's summer, and everyone wants to be outside. |
+| Rd | *I dag er vi fire venner og to barn på hytta.* | *Vi har venner og barn på hytta i helga.* We have friends and children at the cabin this weekend. |
+| Re | *Hvem er det? Det er Magnus! ...* | *Er det Magnus? Ja! Han er en venn fra Tromsø, og han har en hund, Bamse.* Is that Magnus? Yes! He's a friend from Tromsø, and he has a dog, Bamse. |
+| Rf | *Bamse er ti år, og han liker fisk.* | *Bamse liker fisk, og han liker å svømme!* Bamse likes fish, and he likes swimming! |
+| Rg | *Når kommer Sofie og Henrik? Nå! Der er de!* | *Kommer Sofie og Henrik? Ja, nå! «Hei, Sofie! Hei, Henrik!»* Are Sofie and Henrik coming? Yes, now! "Hi, Sofie! Hi, Henrik!" |
+| Ri | *De har to barn, ei jente og en gutt. Jenta er seks, og gutten er tre.* | *De har barn, ei jente og en gutt. Barna er ute med Bamse.* They have children, a girl and a boy. The children are outside with Bamse. |
+| Rk | *Hva drikker vi? Kaffe? Ja, gjerne! Det er godt.* | *Hva drikker vi? Kaffe? Ja, gjerne! Kaffen er god.* What are we drinking? Coffee? Yes, please! The coffee is good. |
+| Rm | *Først må vi gå på tur sammen, så spiser vi middag på hytta.* | *Vi skal gå på tur sammen, og vi skal spise på hytta i kveld.* We're going for a walk together, and we'll eat at the cabin this evening. |
+
+Reading 1 keeps its story and its 14 lines. It now has 165 words, its table holds *velkommen* and *men*, and it shows 17 of the 19 patterns taught by then by the graph's detectors. Checked three ways: a script tests every word of every line against what version B has taught by then (scratchpad `nbB/checkB.py`, the audit's rule written out); a second script looks for a time word first and an adjective's *-t* form before their lessons (`nbB/scanB.py`); and the run's audit (`audit.mjs nb content/nb/orders/unit1.B.json 1`) finds 0 words not known in Unit 1's 122 example lines and in the reading. No native speaker has read the new lines.
+
+### Results for Unit 1
+
+Every number below was predicted before the run (`predictions.md`, "Version B: the order the rule gave, and predictions written before the runs", 11:14 UTC) and came out within 1.1%; the one MISS is a number no check uses. B's Unit 1 run compares its own items, which include A's Unit 2 Lessons 1, 2 and 5, so its textbook and Duolingo numbers differ from A's.
+
+| | Version A | Version B |
+|---|---|---|
+| Study hours to the end of Unit 1 | 8.0 | 7.9 |
+| Sentence shapes at the end (S) | 79,440 | 118,994 |
+| J of the plan against the textbook order | 29,031 against 16,563 (1.75) | 30,686 against 17,289 (1.77) |
+| J against the Duolingo order | 25,952 (1.12) | 28,298 (1.08) |
+| Faster than the textbook order as fitted; with no reading, practice or exam time; with forms free | yes, yes, yes | yes, yes, yes |
+| Faster with no fixed lesson cost (hand count ratio) | yes (1.16) | **no (0.83)** |
+| Textbook order fed in as the plan | fails, 15,989 against 16,179 | fails, 14,844 against 14,926 |
+| Random order, seed 1 | fails, 13,382 against 14,379 | fails, 5,973 against 15,225 |
+| Longest lesson | 1.3 at 35 first-pass minutes | the same |
+| Verdict | PASS | FAIL, on "no fixed lesson cost" alone |
+
+Why B's Unit 1 fails, traced backward on the hand count. With no fixed lesson cost, Unit 1 ends at 9.38 hours, and the plan is 59,324 sentence-hours short of the textbook order, 97% of it after 6 hours. Under that variant the textbook teaches *kan* and *vil* at 3.8 hours, *må* at 4.1 and *skal* at 5.6; B teaches *kan* and *vil* at 8.7, *skal* at 9.3 and *må* in Unit 2. The rule put *kan* and *vil* sixth because their lesson is the dearest at the worst case: it charges the headwords *kunne* and *ville* beside *kan* and *vil*, and the chunk *i dag*, which adds no sentence. Moving three Unit 2 lessons into Unit 1 also brings their textbook chapters into Unit 1's comparison: the textbook order's J over Unit 1 under that variant is 36,792 on B's items, against 24,361 on A's. Counted on the same items, B is still ahead of A over those hours (30,484 against 26,532). No version C was made.
+
+### What a learner notices in version B
+
+- By the end of Unit 1, about 8 study hours in, the learner can say what people usually do, would like to do, can, want and are going to do (*pleier å*, *har lyst til å*, *kan*, *vil*, *skal*), and talk about all the cars, cabins and children (*bilene*, *hyttene*, *barna*). In version A, *pleier å*, *har lyst til å*, *skal* and the definite plural wait for Unit 2.
+- *på* and *i* (at, in) arrive in Lesson 13 instead of Lesson 8, so the lessons before it say *her*, *der* and *ved fjorden* where version A says *på hytta* and *i Bergen*.
+- *må* and starting a sentence with a time word move to the second lesson of Unit 2. Adjectives such as *fin* and *stor*, and talk about the weather, move to Unit 2, Lesson 11. The numbers come last, in Unit 2, Lesson 15, so the learner cannot give an age or count to ten until the end of Unit 2.
+- Reading 1 tells the same afternoon at the cabin with plans (*skal*, *har lyst til å*) in place of numbers and weather.
+
+## Version C (2026-11-30)
+
+Version C is the last version of Units 1 and 2. Its rule was written before any lesson was planned (`content/nb/orders/predictions.md` in the course repository, "Version C of Units 1 and 2: the planning rule", 11:27 UTC), in three parts:
+
+1. Each lesson teaches only the forms a learner says in it. A modal lesson teaches the present form (*kan*, *vil*, *må*, *skal*) as the word, and the infinitive (*kunne*, *ville*, *måtte*, *skulle*) only when a sentence needs it. No lesson carries a chunk that adds no sentence.
+2. The modal frames come as early as the lessons they build on allow, after the first verb group, so they have verbs to take: each modal in a lesson of its own, or all four in one lesson if it fits in 35 first-pass minutes.
+3. Every other lesson goes in version B's order: the largest gain in sentences per study minute, each lesson costed at the most it takes under any of the four cost variants.
+
+C differs from B in three ways. B kept A's lessons whole and only reordered them; C changes what four of them hold. B ranked the *kan* and *vil* lesson by its cost, which put it at Lesson 13; C places all four modals by rule 2 before any ranking. And C lists only the forms its lessons' sentences say. The order files are `content/nb/orders/unit1.C.json` and `unit2.C.json`; each lesson names its version A lesson in `fromA`. The steps of the ranking are in scratchpad `nbC/greedyC.out`.
+
+### What changed inside the lessons
+
+- **One modal lesson.** Lesson 7 teaches *kan*, *vil*, *må* and *skal*, their four frames, and the fillers its sentences say: *gjerne*, *også*, *sammen*, *på*, *tur* and *i*. Ten spellings and four patterns take 31 first-pass minutes, so the four modals fit in one lesson. The frames need only the subject pronouns of Lesson 2. The verbs they take are the 30 verbs of the Lesson 4 guide, which a learner hears in the infinitive, and *ha*, *komme*, *like* and *drikke* of Lesson 5. So the lesson comes right after Lesson 6, the earliest place the approved lessons leave.
+- **What the run still charges.** The acceptance run reads *kan* as a form of *kunne* and charges the headword *kunne* beside the form, whatever the lesson lists, in every compared order alike. The lesson lists no infinitive, yet the run charges it ten words, four forms and four patterns: 47.8 study minutes as fitted, 69.7 with no fixed lesson cost.
+- ***i dag* and *kveld*.** The chunk *i dag* (with *i kveld* and *i morgen*) and the word *kveld* leave A's Lesson 8 for the lesson where a time phrase starts a sentence: A's Lesson 11, now "When: *i dag*, *i kveld*, and the time word first", without *må*.
+- ***litt*** moves to A's Lesson 10, which says *jeg snakker litt norsk*.
+- ***skal*** leaves A's Unit 2, Lesson 5, which keeps its eight words as "Plans: next week, the weekend, by plane".
+- **Forms said.** *pleie* and *hete* are no longer listed: no sentence of their lessons needs the infinitive, and *pleier* and *heter* still teach the verbs. Eighteen lines were added so that every other listed form is said in its lesson, such as *Byen er fantastisk!* and *God helg!*. Lesson 2 lists *være*, *hun*, *dere* and *det* without saying them; it is one of the lessons Jake approved and stays as it is.
+
+### Where Unit 1's lessons went, and why
+
+Gain a minute is the rise in S per worst-case study minute at the step where the ranking placed the lesson; the runner-up had the next largest gain at that step.
+
+| Version A | Version C | Why it is there |
+|---|---|---|
+| Lessons 1 to 6 | Lessons 1 to 6 | Jake's approval |
+| Lesson 8 (*kan* and *vil*) | Lesson 7, now *kan*, *vil*, *må* and *skal* | Rule 2: the earliest place after the first verb group; one lesson, since it takes 31 first-pass minutes |
+| Lesson 7 (Plurals) | Lesson 8 | The largest gain after the modals, 488 a minute (runner-up the definite forms, 383) |
+| Lesson 9 (Definite forms) | Lesson 9 | 383 a minute (runner-up *pleier å* and *har lyst til å*, 289) |
+| Unit 2, Lesson 2 (Definite plural) | Lesson 10 | 488 a minute once the plural and the definite are taught |
+| Unit 2, Lesson 3 (Guide: the four forms of a noun) | Lesson 11 | Right after the definite plural |
+| Unit 2, Lesson 1 (*pleier å* and *har lyst til å*) | Lesson 12 | 575 a minute (runner-up the everyday verbs, 481). It also teaches *til* and *å*, the frame's own words |
+| Lesson 10 (Everyday verbs) | Lesson 13 | 598 a minute; it now also teaches *litt* |
+| Unit 2, Lesson 4 (Possessives) | Lesson 14 | 622 a minute, the last of Unit 1's eleven teaching lessons (runner-up the travel verbs, 439) |
+| Lesson 11 (*må*, and when) | Unit 2, Lesson 8, without *må*, with *i dag* and *kveld* | 425 a minute at the fourteenth step |
+| Lesson 14 (Guide: the verb comes second) | Unit 2, Lesson 9 | Right after the time-word lesson |
+| Lesson 12 (Adjectives and weather) | Unit 2, Lesson 10 | 436 a minute |
+| Lesson 13 (Numbers 1 to 10) | Unit 2, Lesson 15 | 84 a minute, the smallest gain of all |
+| Unit 2, Lesson 5 (*skal*) | *skal* in Lesson 7; the rest Unit 2, Lesson 11 | 443 a minute for the lesson on plans |
+
+### Example lines in version C
+
+A line that used a word, a form or a pattern C teaches later was rewritten: 62 lines in the two units, 25 of them B's rewrite word for word, and 5 lines dropped. Most of them follow from the time-word lesson coming in Unit 2: every earlier line that said *i dag*, *i kveld* or *i morgen*, or put a time word first, now says *nå* or puts the day at the end (*Jeg reiser til Tromsø på fredag*). Below are every line of the lessons new to Unit 1 and the lines that changed in the others, with English.
+
+Checked three ways: a script tests every word of every line against what C has taught by then (scratchpad `nbB/checkB.py`, the audit's rule written out); a second looks for a time word first, an adjective's *-t* form, a plural *-e*, *hvor mange* and *i dag*, *i kveld* or *i morgen* before their lessons (`nbC/scanC.py`); and the run's audit (`audit.mjs nb content/nb/orders/unit1.C.json 1`) finds 0 words not known in Unit 1's 129 example lines and in the reading. A third script (`nbC/said.py`) finds every listed form said in its lesson, except the four of Lesson 2. No native speaker has read the new lines.
+
+**Lesson 7: kan, vil, må, skal: can, want, must, shall** (version A: Lesson 8)
+
+- (7a) *Vil du ha kaffe? Ja, gjerne!* Would you like some coffee? Yes, please!
+- (7b) *Jeg vil gjerne se en fjord.* I'd like to see a fjord.
+- (7c) *Kan du hjelpe? Ja, jeg kan!* Can you help? Yes, I can!
+- (7d) *Vi kan synge og danse sammen.* We can sing and dance together.
+- (7e) *Hun vil også ha ei kake.* She wants a cake too.
+- (7f) *Jeg kan ikke komme nå.* I can't come now.
+- (7g) *Vi kan gå på tur sammen.* We can go for a walk together.
+- (7h) *Må du gå nå? Ja, ha det bra!* Do you have to go now? Yes, bye!
+- (7i) *Du må se Bergen!* You must see Bergen!
+- (7j) *Skal vi se en film? Ja, gjerne!* Shall we watch a film? Yes, let's!
+- (7k) *Hva skal du drikke? Kaffe, takk!* What are you going to drink? Coffee, please!
+- (7l) *Hun skal studere i Oslo.* She's going to study in Oslo.
+- (7m) *Skal vi bake ei kake sammen?* Shall we bake a cake together?
+
+**Lesson 9: The cabin, the fjord: bilen, hytta, huset** (version A: Lesson 9), the lines that changed
+
+- (9k) *Byen er fantastisk!* The city is fantastic!
+
+**Lesson 10: bilene, hyttene, barna: the definite plural** (version A: Unit 2, Lesson 2)
+
+- (10a) *Alle barna er ute.* All the children are outside.
+- (10b) *Hvor er bilene? De er ved hytta.* Where are the cars? They're by the cabin.
+- (10c) *Vennene kommer nå!* The friends are coming now!
+- (10d) *Jentene og guttene vil synge sammen.* The girls and the boys want to sing together.
+- (10e) *Hyttene er ved fjorden.* The cabins are by the fjord.
+- (10f) *Er alle vennene her? Ja, alle!* Are all the friends here? Yes, all of them!
+- (10g) *Barna vil være ute.* The children want to be outside.
+- (10h) *Jeg liker byene i Norge.* I like the cities in Norway.
+- (10i) *Vi liker husene i Bergen.* We like the houses in Bergen.
+- (10j) *Er Bamse ute? Ja, og barna også!* Is Bamse outside? Yes, and the children too!
+- (10k) *Hei, hei! Hvor er barna? De sitter i bilen.* Hi there! Where are the children? They're sitting in the car.
+
+**Lesson 12: pleier å and har lyst til å: what you usually do, and what you feel like doing** (version A: Unit 2, Lesson 1)
+
+- (12a) *Har du lyst til å komme til Tromsø?* Do you feel like coming to Tromsø?
+- (12b) *Ja! Jeg har lyst til å se Tromsø.* Yes! I'd love to see Tromsø.
+- (12c) *Vi pleier å gå på tur sammen.* We usually go for walks together.
+- (12d) *Hva pleier du å drikke? Te, takk.* What do you usually drink? Tea, please.
+- (12e) *Magnus drikker alltid kaffe.* Magnus always drinks coffee.
+- (12f) *Henrik og Sofie ser ofte film.* Henrik and Sofie often watch films.
+- (12g) *Hun svømmer aldri i fjorden. Den er kald!* She never swims in the fjord. It's cold!
+- (12h) *Har dere lyst til å se en film sammen? Ja, gjerne!* Would you like to watch a film together? Yes, let's!
+- (12i) *Ingrid har lyst til å synge og danse.* Ingrid feels like singing and dancing.
+- (12j) *Bamse har alltid lyst til å svømme!* Bamse always wants to swim!
+- (12k) *Har noen lyst til å bake ei kake? Jeg!* Does anyone feel like baking a cake? Me!
+- (12l) *Ingrid vinner alltid!* Ingrid always wins!
+- (12m) *Jeg pleier å bake brød.* I usually bake bread.
+
+**Lesson 13: Everyday verbs, and what you like to do** (version A: Lesson 10), the lines that changed
+
+- (13d) *Vi spiser sammen på hytta.* We eat together at the cabin.
+- (13i) *Jobber du nå? Nei, ikke nå!* Are you working now? No, not now!
+- (13k) *Vil du bo i Bergen? Ja, gjerne!* Would you like to live in Bergen? Yes, I'd love to!
+- (13l) *Jeg må jobbe nå.* I have to work now.
+
+**Lesson 14: min, din, hans: whose** (version A: Unit 2, Lesson 4)
+
+- (14a) *Dette er hytta mi.* This is my cabin.
+- (14b) *Er det bilen din? Nei, den er ikke min.* Is that your car? No, it isn't mine.
+- (14c) *Huset mitt er i Bergen.* My house is in Bergen.
+- (14d) *Vennene mine bor i Oslo.* My friends live in Oslo.
+- (14e) *Hvor er telefonen min? Jeg finner den ikke!* Where's my phone? I can't find it!
+- (14f) *Bilen min er rød. Er bilen din ny?* My car is red. Is your car new?
+- (14g) *Har vennene dine det bra?* Are your friends well?
+- (14h) *Kaffen din er fantastisk!* Your coffee is fantastic!
+- (14i) *Bamse er hunden hans.* Bamse is his dog.
+- (14j) *Sofie og mannen hennes bor i Oslo.* Sofie and her husband live in Oslo.
+- (14k) *Hytta vår er ved fjorden.* Our cabin is by the fjord.
+- (14l) *Huset vårt er ikke i Oslo. Det er i Bergen.* Our house isn't in Oslo. It's in Bergen.
+- (14m) *Er det barna deres? Ja, de er våre!* Are those your children? Yes, they're ours!
+- (14n) *Boka di er her.* Your book is here.
+- (14o) *Har du lyst til å se huset mitt?* Would you like to see my house?
+- (14p) *Er det huset ditt? Ja, det er mitt.* Is that your house? Yes, it's mine.
+
+**Reading 1: Reading 1: Velkommen til hytta!** (version A: Reading 1), the lines that changed
+
+- (Rb) *Dette er hytta ved fjorden. Den er ikke ny, men den er perfekt.* This is the cabin by the fjord. It isn't new, but it's perfect.
+- (Rc) *Det er sommer, og alle har lyst til å være ute.* It's summer, and everyone wants to be outside.
+- (Rd) *Vennene mine og barna er på hytta.* My friends and the children are at the cabin.
+- (Re) *Er det Magnus? Ja! Han er en venn fra Tromsø, og han har en hund, Bamse.* Is that Magnus? Yes! He's a friend from Tromsø, and he has a dog, Bamse.
+- (Rf) *Bamse liker fisk, og han liker å svømme!* Bamse likes fish, and he likes swimming!
+- (Rg) *Kommer Sofie og Henrik? Ja, nå! «Hei, Sofie! Hei, Henrik!»* Are Sofie and Henrik coming? Yes, now! "Hi, Sofie! Hi, Henrik!"
+- (Ri) *De har barn, ei jente og en gutt. Barna er ute.* They have children, a girl and a boy. The children are outside.
+- (Rk) *Hva drikker vi? Kaffe? Ja, gjerne! Kaffen er god.* What are we drinking? Coffee? Yes, please! The coffee is good.
+- (Rm) *Vi skal gå på tur sammen, og vi skal spise på hytta.* We're going for a walk together, and we'll eat at the cabin.
+- (Rn) *Kan du også komme? Velkommen til hytta! Ha det bra!* Can you come too? Welcome to the cabin! Bye!
+
+Reading 1 keeps its story and its 14 lines, ten of them changed. It has 158 words, its table holds *velkommen* and *men*, and it shows 17 of the 20 patterns taught by then.
+
+The lines version C writes or takes from version B in Unit 2 are listed here as well, with English, so that the native-speaker checklist, which reads this file, shows them; the Unit 2 write-up sets each beside version A's line.
+
+**Unit 2, Lesson 1: Going places: reise, ta, kjøre, vente**
+
+- (1a) *Jeg skal reise til Tromsø!* I'm going to travel to Tromsø!
+- (1b) *Hvor reiser du? Til Tromsø! Jeg tar båten fra Bergen.* Where are you travelling? To Tromsø! I'm taking the boat from Bergen.
+- (1f) *Vi venter på flyplassen.* We're waiting at the airport.
+- (1g) *Hvor lenge skal du være i Tromsø? Ikke lenge!* How long will you be in Tromsø? Not long!
+- (1k) *Kan du sjekke hvor bussen stopper?* Can you check where the bus stops?
+- (1m) *Liker du å reise? Ja, og jeg reiser ofte!* Do you like travelling? Yes, and I travel often!
+- (1o) *Hun reiser ofte til Bergen.* She often travels to Bergen.
+- (1p) *Kan du vente litt? Ja, gjerne.* Can you wait a bit? Yes, of course.
+- (1q) *Tromsø har en flyplass.* Tromsø has an airport.
+
+**Unit 2, Lesson 2: lage: food and meals**
+
+- (2d) *Kari lager laks til barna.* Kari is making salmon for the children.
+- (2i) *Vafler og brunost? Perfekt!* Waffles and brown cheese? Perfect!
+- (2j) *Brunost er populær i Norge.* Brown cheese is popular in Norway.
+- (2l) *Vi spiser fisk og salat.* We're having fish and salad.
+- (2n) *Suppe er deilig!* Soup is delicious!
+- (2q) *Kari lager mange vafler, og Bamse vil ha en!* Kari makes lots of waffles, and Bamse wants one!
+- (2s) *Skal vi lage pizza?* Shall we make pizza?
+- (2u) *Vil du ha en vaffel? Ja, takk!* Would you like a waffle? Yes, please!
+
+**Unit 2, Lesson 3: heter: names in the family**
+
+- (3f) *Har du brødre? Ja, og søstre!* Do you have brothers? Yes, and sisters!
+- (3j) *Vi er mange i familien.* There are lots of us in the family.
+- (3k) *Er det broren din? Ja, det er broren min!* Is that your brother? Yes, it's my brother!
+- (3l) *Ingrid er et fantastisk navn!* Ingrid is a fantastic name!
+- (3n) *Har du familie i Norge? Ja, mor og far.* Do you have family in Norway? Yes, my mother and father.
+- (3o) *Har du en bror? Nei, men jeg har ei søster.* Do you have a brother? No, but I have a sister.
+- (3p) *Barn og foreldre er velkommen!* Children and parents are welcome!
+
+**Unit 2, Lesson 4: Days of the week**
+
+- (4a) *Er det mandag? Nei, det er tirsdag.* Is it Monday? No, it's Tuesday.
+- (4b) *Jeg reiser til Tromsø på fredag.* I'm travelling to Tromsø on Friday.
+- (4f) *Jeg må jobbe på mandag.* I have to work on Monday.
+- (4h) *Vi lager vafler hver lørdag.* We make waffles every Saturday.
+- (4i) *Jeg har fri på tirsdag, og vi ser en film på onsdag.* I'm off on Tuesday, and we're watching a film on Wednesday.
+- (4l) *Vi vasker bilen på lørdag.* We're washing the car on Saturday.
+- (4m) *Vi skal på museum på søndag. Det er interessant!* We're going to a museum on Sunday. It's interesting!
+
+**Unit 2, Lesson 5: meg, deg, oss: me, you, us**
+
+- (5c) *Magnus ringer meg på lørdag.* Magnus is calling me on Saturday.
+
+**Unit 2, Lesson 6: Visiting: besøke, hente, møte**
+
+- (6c) *Jeg møter foreldrene hans på fredag.* I'm meeting his parents on Friday.
+- (6d) *Er du hjemme på søndag?* Are you at home on Sunday?
+- (6e) *Vi er inne, og barna er ute.* We're inside, and the children are outside.
+- (6f) *Hytta er koselig!* The cabin is cosy!
+- (6g) *Familien hans er hyggelig.* His family is nice.
+- (6m) *Vi spiser på en restaurant i byen på lørdag.* We're eating at a restaurant in town on Saturday.
+- (6n) *Vil du møte Kari? Ja, gjerne!* Would you like to meet Kari? Yes, I'd love to!
+
+**Unit 2, Lesson 7: Winter in the north: snow, dark and the northern lights**
+
+- (7b) *Det er mørketid, og vi ser ikke sola.* It's the dark season, and we don't see the sun.
+- (7c) *Det er mørkt, men det er koselig.* It's dark, but it's cosy.
+- (7i) *Vi har lyst til å se sola!* We'd love to see the sun!
+- (7k) *Det er en mørk natt, og det er mange stjerner.* It's a dark night, and there are lots of stars.
+- (7n) *Det er nordlys på himmelen!* There are northern lights in the sky!
+- (7o) *Det er sol og blå himmel!* It's sunny with a blue sky!
+- (7p) *Se! En stjerne!* Look! A star!
+
+**Unit 2, Lesson 10: Big, nice, warm: adjectives and weather**
+
+- (10l) *Det er fint vær!* The weather is nice!
+
+**Unit 2, Lesson 11: Plans: next week, the weekend, by plane**
+
+- (11p) *God helg!* Have a nice weekend!
+
+**Unit 2, Lesson 13: vite: I know, and why**
+
+- (13n) *Vil du vite hvor Magnus bor?* Do you want to know where Magnus lives?
+
+**Unit 2, Lesson 14: bli: getting cold, staying on, coming along**
+
+- (14f) *Bamse er gammel, men han liker snø.* Bamse is old, but he likes snow.
+- (14l) *Sigrid har noen små katter.* Sigrid has some little cats.
+- (14m) *Vil du bli med? Ja, gjerne!* Do you want to come along? Yes, I'd love to!
+
+### Results for Unit 1
+
+Version C's numbers were predicted before its run (`predictions.md`, "Version C: the lessons the rule gave, and predictions written before the runs", 11:33 UTC) and came out within 0.2%; the one MISS is a word count in the prediction's prose. Each version's Unit 1 run compares its own items, and C's Unit 1 holds A's Unit 2 Lessons 1, 2 and 4 and the modals *må* and *skal*, so the textbook and Duolingo numbers differ between columns.
+
+| | Version A | Version B | Version C |
+|---|---|---|---|
+| Study hours to the end of Unit 1 | 8.0 | 7.9 | 8.1 |
+| Sentence shapes at the end (S) | 79,440 | 118,994 | 156,228 |
+| J of the plan against the textbook order | 29,031 against 16,563 (1.75) | 30,686 against 17,289 (1.77) | 40,213 against 20,346 (1.98) |
+| J against the Duolingo order | 25,952 (1.12) | 28,298 (1.08) | 32,485 (1.24) |
+| Faster than the textbook order as fitted; with no reading, practice or exam time; with forms free | yes, yes, yes | yes, yes, yes | yes, yes, yes |
+| Faster with no fixed lesson cost (hand count ratio) | yes (1.16) | **no (0.83)** | **no (0.87)** |
+| Textbook order fed in as the plan | fails, 15,989 against 16,179 | fails, 14,844 against 14,926 | fails, 16,465 against 16,625 |
+| Random order, seed 1 | fails, 13,382 against 14,379 | fails, 5,973 against 15,225 | fails, 17,871 against 18,190 |
+| Longest lesson | 1.3 at 35 first-pass minutes | the same | the same; the modal lesson 31 |
+| Verdict | PASS | FAIL, on "no fixed lesson cost" alone | FAIL, on "no fixed lesson cost" alone |
+
+Why C's Unit 1 fails, traced backward on the hand count. With no fixed lesson cost, C's Unit 1 ends at 9.86 hours, and the plan's J is 39,248 against the textbook order's 44,963. The modals are no longer late: they arrive at 4.83 hours, where the textbook teaches *kan* and *vil* at 3.84, *må* at 4.09 and *skal* at 5.56. The shortfall comes from what Unit 1 is compared on. The textbook order's J over those hours depends only on the words and patterns in the comparison: 25,219 on A's Unit 1 items, 44,981 on C's. C's Unit 1 adds 22 words and 5 patterns, A's Unit 2 lessons on *pleier å* and *har lyst til å*, the definite plural and the possessives, and *må* and *skal*, and LearnNoW teaches most of them early: *skal* and the definite plural in its chapter 3, *pleier å* and *har lyst til å* in chapter 6. On A's items C would lead the textbook order by 1.56. To pass, Unit 1 would have to keep A's Unit 2 lessons out, which rule 3's ranking put in, or the comparison would have to stop growing with the lessons a unit lists. Neither is changed: C is the last version.
+
+### What a learner notices in version C
+
+- In Lesson 7, under four study hours in, the learner meets *kan*, *vil*, *må* and *skal* together and can say what people can, want, must and are going to do with every verb they already know by ear: *Vil du ha kaffe?*, *Du må se Bergen!*, *Skal vi se en film?* In version A, *må* waits for Lesson 11 and *skal* for Unit 2; in version B, *kan* and *vil* wait for Lesson 13 and *må* for Unit 2.
+- Each modal comes as the word the learner says. No card asks for *kunne*, *ville*, *måtte* or *skulle*.
+- Every later verb lesson can lean on the modals: *Vil du bo i Bergen?*, *Jeg må jobbe nå.*
+- *i dag*, *i kveld* and starting a sentence with a time word come in Unit 2, Lesson 8. Until then the lessons say *nå*, or put the day at the end of the sentence.
+- As in B, Unit 1 ends with what people usually do and would like to do, the definite plural and whose things are, and adjectives, the weather and the numbers wait for Unit 2.
+- Fewer Unit 1 words come back in Unit 2: 38 of 197 do not (B 30 of 191, A 18 of 198), most of them possessive forms now taught at the end of Unit 1 (*mitt*, *ditt*, *vår*, *vårt*, *hennes*, *dine*) and guide verbs such as *synge* and *svømme*. The reuse rule allows three units, so Units 3 and 4 can still bring them back.
