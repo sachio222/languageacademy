@@ -421,9 +421,9 @@
   {
    "unit": 3,
    "lesson": 10,
-   "title": "Object pronouns",
+   "title": "Object pronouns, and the family",
    "extra": false,
-   "spellings": "me, voici, là, déjà, souvent, toujours, parfois, tous, jours (*tous les jours*)",
+   "spellings": "me, voici, là, déjà, souvent, toujours, parfois, tous, jours (*tous les jours*), père, mère, frère, sœur, fils, fille",
    "patterns": [
     "fr:cx:pronoun.direct-object",
     "fr:cx:adverb.placement"
@@ -432,9 +432,9 @@
   {
    "unit": 3,
    "lesson": 11,
-   "title": "My, your, his and her",
+   "title": "My, your, his and her; our, your, their",
    "extra": false,
-   "spellings": "mes, ton, ta, tes, son, ses, père, mère, frère, sœur, fils, fille",
+   "spellings": "mes, ton, ta, tes, son, ses, notre, nos, votre, vos, leur, leurs, famille, parents, mari",
    "patterns": [
     "fr:cx:possessive.adjective"
    ]
@@ -442,24 +442,16 @@
   {
    "unit": 3,
    "lesson": 12,
-   "title": "Our, your, their",
+   "title": "Mine and yours, and the grandparents",
    "extra": false,
-   "spellings": "notre, nos, votre, vos, leur, leurs, famille, parents, mari, grand-père, grand-mère",
-   "patterns": []
-  },
-  {
-   "unit": 3,
-   "lesson": 13,
-   "title": "Mine and yours",
-   "extra": false,
-   "spellings": "mien, mienne, tien, tienne [tien], sien, sienne, nôtre, vôtre, clés, valise, place, manteau",
+   "spellings": "mien, mienne, tien, tienne [tien], sien, sienne, nôtre, vôtre, clés, valise, place, manteau, grand-père, grand-mère",
    "patterns": [
     "fr:cx:possessive.pronoun"
    ]
   },
   {
    "unit": 3,
-   "lesson": 14,
+   "lesson": 13,
    "title": "Reading 3: La Première Page",
    "extra": true,
    "spellings": "",
@@ -468,7 +460,7 @@
   },
   {
    "unit": 3,
-   "lesson": 15,
+   "lesson": 14,
    "title": "Unit 3 Practice",
    "extra": true,
    "spellings": "",
@@ -476,7 +468,7 @@
   },
   {
    "unit": 3,
-   "lesson": 16,
+   "lesson": 15,
    "title": "Unit 3 Exam",
    "extra": true,
    "spellings": "",
@@ -591,9 +583,9 @@
   {
    "unit": 5,
    "lesson": 1,
-   "title": "Breakfast: *il y a* and *du*, *de la*",
+   "title": "Meals: *il y a* and *du*, *de la*",
    "extra": false,
-   "spellings": "croissant, croissants, baguette, beurre, lait, jus (*un jus d'orange*), orange, sucre, œufs, fruits, pomme, petit-déjeuner",
+   "spellings": "croissant, croissants, baguette, beurre, lait, jus (*un jus d'orange*), orange, sucre, œufs, fruits, pomme, petit-déjeuner, déjeuner, dîner, viande, légumes",
    "patterns": [
     "fr:cx:il-y-a"
    ]
@@ -603,20 +595,12 @@
    "lesson": 2,
    "title": "*boire*",
    "extra": false,
-   "spellings": "boire, bois [boire], boit, buvons, buvez, boivent, vin, bière, bouteille, tasse, santé (*Santé !*), soif",
+   "spellings": "boire, bois [boire], boit, buvons, buvez, boivent, vin, bière, bouteille, tasse, santé (*Santé !*), soif, poisson",
    "patterns": []
   },
   {
    "unit": 5,
    "lesson": 3,
-   "title": "Lunch and dinner",
-   "extra": false,
-   "spellings": "déjeuner, dîner, viande, poulet, poisson, légumes, frites, riz, pâtes, pizza, sel, poivre",
-   "patterns": []
-  },
-  {
-   "unit": 5,
-   "lesson": 4,
    "title": "How it was: *c'était*, *il y avait*",
    "extra": false,
    "spellings": "étais, était (*c'était*), étions, étiez, étaient, avais, avait (*il y avait*), avions, aviez, avaient",
@@ -629,25 +613,25 @@
   },
   {
    "unit": 5,
-   "lesson": 5,
+   "lesson": 4,
    "title": "What you need: *avoir faim*, *avoir besoin de*",
    "extra": false,
-   "spellings": "faim, raison, tort, envie (*avoir envie de*), chaud, froid, peur, sommeil, besoin (*j'ai besoin de partir*), mois, quelqu'un, faisait (*il faisait chaud*)",
+   "spellings": "faim, raison, tort, envie (*avoir envie de*), chaud, froid, peur, sommeil, besoin (*j'ai besoin de partir*), mois, quelqu'un, faisait (*il faisait chaud*), poulet, frites, sel, poivre",
    "patterns": [
     "fr:cx:frame.avoir-besoin-de"
    ]
   },
   {
    "unit": 5,
-   "lesson": 6,
+   "lesson": 5,
    "title": "Verbs for an evening out",
    "extra": false,
-   "spellings": "appeler, apporter, retrouver, raconter, chanter, dessiner, étudier, gagner, garder, fermer, monter, laisser, génial, toute (*toute la nuit*)",
+   "spellings": "appeler, apporter, retrouver, raconter, chanter, dessiner, étudier, gagner, garder, fermer, monter, laisser, génial, toute (*toute la nuit*), pâtes, riz",
    "patterns": []
   },
   {
    "unit": 5,
-   "lesson": 7,
+   "lesson": 6,
    "title": "Guide: Which past?",
    "extra": false,
    "spellings": "",
@@ -660,7 +644,7 @@
   },
   {
    "unit": 5,
-   "lesson": 8,
+   "lesson": 7,
    "title": "More and less",
    "extra": false,
    "spellings": "moins, trop, tableau, tableaux, couleurs, peintre, peintures, étoiles, soleil, lumière, art, gens",
@@ -670,10 +654,10 @@
   },
   {
    "unit": 5,
-   "lesson": 9,
+   "lesson": 8,
    "title": "Better and best",
    "extra": false,
-   "spellings": "meilleure, meilleures, mieux, préféré, préférée, fromage, gâteau, glace, dessert, plat, tarte (*une tarte aux pommes*), pommes",
+   "spellings": "meilleure, meilleures, mieux, préféré, préférée, fromage, gâteau, glace, dessert, plat, tarte (*une tarte aux pommes*), pommes, pizza",
    "patterns": [
     "fr:cx:comparative.irregular",
     "fr:cx:superlative"
@@ -681,7 +665,7 @@
   },
   {
    "unit": 5,
-   "lesson": 10,
+   "lesson": 9,
    "title": "Could and would like",
    "extra": false,
    "spellings": "pourrais, pourrait, pourrions, pourriez, pourraient, voudrait, voudriez, voudraient, aimerais, serveur, volontiers, terrasse (*en terrasse*)",
@@ -692,7 +676,7 @@
   },
   {
    "unit": 5,
-   "lesson": 11,
+   "lesson": 10,
    "title": "Reading 5: La fée verte",
    "extra": true,
    "spellings": "",
@@ -701,7 +685,7 @@
   },
   {
    "unit": 5,
-   "lesson": 12,
+   "lesson": 11,
    "title": "Unit 5 Practice",
    "extra": true,
    "spellings": "",
@@ -709,7 +693,7 @@
   },
   {
    "unit": 5,
-   "lesson": 13,
+   "lesson": 12,
    "title": "Unit 5 Exam",
    "extra": true,
    "spellings": "",

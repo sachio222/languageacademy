@@ -71,11 +71,11 @@
       "spellings": "",
       "examples_ahead": ["tableau (Unit 5 Lesson 8)"]
     },
-    "5.7": {
+    "5.6": {
       "title": "Guide: Which past?",
       "module": "which-past-guide",
       "rule": "The imperfect sets the scene and the passé composé says what happened: *J'avais faim et j'ai mangé une pomme.*",
-      "credit": "It gathers the imperfect (Lesson 4) and the past with *avoir* (Unit 4 Lesson 6); no new word.",
+      "credit": "It gathers the imperfect (Lesson 3) and the past with *avoir* (Unit 4 Lesson 6); no new word.",
       "patterns": [],
       "gathers": ["fr:cx:imparfait", "fr:cx:passe-compose.avoir"],
       "spellings": ""
@@ -107,11 +107,11 @@
       "gathers": ["fr:cx:pronoun.reflexive", "fr:cx:passe-compose.reflexive", "fr:cx:reciprocal"],
       "spellings": ""
     },
-    "9.5": {
+    "9.4": {
       "title": "Guide: The past with *être*: which verbs, which endings",
       "module": "past-with-etre-guide",
       "rule": "Verbs of coming, going and change (*aller*, *venir*, *partir*, *arriver*, *naître*, *mourir* and their like) and every verb with *se* build the past with *être*; the participle then agrees with the subject as an adjective does (*elle est partie*, *ils sont partis*), a group of men and women takes the masculine (*Pierre et Marie sont partis*), and the same verbs keep *être* in the pluperfect (*elle était déjà partie*).",
-      "credit": "It gathers the past with *être*, the past of verbs with *se* and participle agreement (Unit 8 Lesson 3). It teaches the pluperfect with *être* first: the run counts that pattern from here, and Unit 15 Lesson 5 gives it its lesson. No new word.",
+      "credit": "It gathers the past with *être*, the past of verbs with *se* and participle agreement (Unit 8 Lesson 3). It teaches the pluperfect with *être* first: the run counts that pattern from here, and Unit 15 Lesson 3 gives it its lesson. No new word.",
       "patterns": [],
       "gathers": ["fr:cx:passe-compose.etre", "fr:cx:passe-compose.reflexive", "fr:cx:ptcp.agreement", "fr:cx:plus-que-parfait.etre"],
       "spellings": "",
@@ -126,29 +126,29 @@
       "gathers": ["fr:cx:subj.il-faut-que", "fr:cx:subj.vouloir-que", "fr:cx:subj.emotion-que", "fr:cx:subj.ne-pas-penser-que", "fr:cx:subj.douter-que", "fr:cx:subj.possible-que", "fr:cx:subj.avant-que", "fr:cx:subj.pour-que", "fr:cx:subj.bien-que"],
       "spellings": ""
     },
-    "10.12": {
+    "10.11": {
       "title": "Guide: Will and Would, One Stem",
       "module": "future-conditional-guide",
       "rule": "The future and the conditional share one stem and differ in the ending: *je serai* and *je serais*, *j'aurai* and *j'aurais*, *j'irai* and *j'irais*, *je ferai* and *je ferais*, *nous pourrons* and *nous pourrions*.",
-      "credit": "It gathers the future (Unit 6 Lesson 1) and the conditional (Unit 5 Lesson 10); no new word.",
+      "credit": "It gathers the future (Unit 6 Lesson 1) and the conditional (Unit 5 Lesson 9); no new word.",
       "patterns": [],
       "gathers": ["fr:cx:futur-simple", "fr:cx:verb.future", "fr:cx:conditionnel-present"],
       "spellings": ""
     },
-    "11.8": {
+    "11.7": {
       "title": "Guide: Two pronouns before the verb",
       "module": "pronoun-order-guide",
       "rule": "Before the verb, two pronouns keep one order: *me*, *te*, *nous*, *vous*, then *le*, *la*, *les*, then *lui*, *leur*, then *y* and *en* (*je te le donne*, *je le lui dis*, *je leur en parle*); after a command the order is *Donne-le-moi !*",
-      "credit": "It gathers two pronouns together (Lesson 7), *lui* and *leur* (Lesson 1) and commands with a pronoun (Unit 8 Lesson 4); no new word.",
+      "credit": "It gathers two pronouns together (Lesson 5), *lui* and *leur* (Lesson 1) and commands with a pronoun (Unit 8 Lesson 4); no new word.",
       "patterns": [],
       "gathers": ["fr:cx:pronoun.double", "fr:cx:pronoun.indirect-object", "fr:cx:pronoun.direct-object", "fr:cx:imperative.pronouns"],
       "spellings": ""
     },
-    "12.3": {
+    "12.2": {
       "title": "Guide: Who and what questions",
       "module": "who-what-questions-guide",
       "rule": "The first word asks about a person (*qui*) or a thing (*que*), and the last word says whether it does the action (*qui*) or receives it (*que*): *qui est-ce qui parle ?*, *qui est-ce que tu vois ?*, *qu'est-ce qui tombe ?*, *qu'est-ce que tu veux ?* A verb straight after means *qui*; a subject means *que*.",
-      "credit": "It gathers the four long question forms (Lessons 1 and 2, and Unit 2 Lesson 8); no new word.",
+      "credit": "It gathers the four long question forms (Lesson 1 and Unit 2 Lesson 8); no new word.",
       "patterns": [],
       "gathers": ["fr:cx:q.qui-est-ce-qui", "fr:cx:q.qui-est-ce-que", "fr:cx:q.quest-ce-qui", "fr:cx:q.quest-ce-que"],
       "spellings": "",
@@ -164,16 +164,16 @@
       "spellings": "",
       "examples_ahead": ["pote (Unit 13 Lesson 8)", "dont (Unit 13 Lesson 8)"]
     },
-    "13.9": {
+    "13.8": {
       "title": "Guide: Which relative?",
       "module": "which-relative-guide",
       "rule": "What follows the noun picks the word: a verb takes *qui*, a new subject takes *que*, a place or a time takes *où*, a word used with *de* takes *dont*; with no noun before them, *ce qui* and *ce que* do the same.",
-      "credit": "It gathers the relatives of Lessons 1, 2, 3 and 8; no new word.",
+      "credit": "It gathers the relatives of Lessons 1, 2, 3 and 4; no new word.",
       "patterns": [],
       "gathers": ["fr:cx:relative.qui", "fr:cx:relative.que", "fr:cx:relative.ou", "fr:cx:relative.ce-que", "fr:cx:relative.dont"],
       "spellings": ""
     },
-    "14.7": {
+    "14.5": {
       "title": "Guide: Spelling changes in -er verbs",
       "module": "spelling-changes-guide",
       "rule": "In -er verbs the stem changes where the ending is silent: *è* (*j'achète*, *je préfère*, *j'espère*, *je répète*, *j'emmène*, *je me lève*), a double consonant (*j'appelle*, *je rappelle*), and an *e* kept before -ons (*nous mangeons*, *nous nageons*).",
@@ -182,7 +182,7 @@
       "gathers": [],
       "spellings": ""
     },
-    "14.11": {
+    "14.9": {
       "title": "Guide: Verb patterns, part 2",
       "module": "three-verb-groups-guide",
       "rule": "-er, -ir and -re verbs set side by side in four places: the present (*je parle*, *je finis*, *je vends*), the participle (*parlé*, *fini*, *vendu*), the form after *que* (*que je parle*, *que je finisse*, *que je vende*) and *en* + -ant (*en parlant*, *en finissant*, *en vendant*); then the verbs that keep one group's endings: *partir*, *sortir*, *dormir* and *servir* (no *-iss-*), *ouvrir* and *offrir* (-er endings), *prendre* and *mettre*.",
@@ -191,16 +191,16 @@
       "gathers": ["fr:cx:verb.er.present", "fr:cx:verb.ir.present", "fr:cx:verb.re.present", "fr:cx:ptcp.er", "fr:cx:ptcp.ir", "fr:cx:ptcp.re", "fr:cx:verb.ir.subjunctive", "fr:cx:prsptcp.er"],
       "spellings": ""
     },
-    "15.4": {
+    "15.2": {
       "title": "Guide: Three kinds of if",
       "module": "three-kinds-of-if-guide",
       "rule": "Three *si* sentences, by how real they are: a real plan takes the present (*si tu veux, on y va*), a daydream takes the imperfect and the conditional (*si j'étais riche, je voyagerais*), and a past that did not happen takes the pluperfect and the past conditional (*si j'avais su, je serais venue*).",
-      "credit": "It gathers *si* + present (Unit 7 Lesson 1), *si* + imperfect (Unit 10 Lesson 11), *si* + pluperfect (Unit 10 Lesson 13) and the past conditional (Lessons 2 and 3); no new word.",
+      "credit": "It gathers *si* + present (Unit 7 Lesson 1), *si* + imperfect (Unit 10 Lesson 10), *si* + pluperfect (Unit 10 Lesson 10) and the past conditional (Lesson 1); no new word.",
       "patterns": [],
       "gathers": ["fr:cx:si.present", "fr:cx:si.imparfait-conditionnel", "fr:cx:si.plus-que-parfait-conditionnel-passe", "fr:cx:conditionnel-passe.avoir", "fr:cx:conditionnel-passe.etre"],
       "spellings": ""
     },
-    "15.11": {
+    "15.7": {
       "title": "Guide: Every compound tense is a helper + participle",
       "module": "compound-tenses-guide",
       "rule": "*avoir* or *être* in the present, the imperfect, the conditional or the future, plus the participle, gives every compound tense (*j'ai fait*, *j'avais fait*, *j'aurais fait*, *j'aurai fait*), and *être* plus the participle of an *avoir* verb gives the passive (*je suis aimé*); the participle agrees by one rule in every row.",

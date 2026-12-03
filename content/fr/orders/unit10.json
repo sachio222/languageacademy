@@ -421,9 +421,9 @@
   {
    "unit": 3,
    "lesson": 10,
-   "title": "Object pronouns",
+   "title": "Object pronouns, and the family",
    "extra": false,
-   "spellings": "me, voici, là, déjà, souvent, toujours, parfois, tous, jours (*tous les jours*)",
+   "spellings": "me, voici, là, déjà, souvent, toujours, parfois, tous, jours (*tous les jours*), père, mère, frère, sœur, fils, fille",
    "patterns": [
     "fr:cx:pronoun.direct-object",
     "fr:cx:adverb.placement"
@@ -432,9 +432,9 @@
   {
    "unit": 3,
    "lesson": 11,
-   "title": "My, your, his and her",
+   "title": "My, your, his and her; our, your, their",
    "extra": false,
-   "spellings": "mes, ton, ta, tes, son, ses, père, mère, frère, sœur, fils, fille",
+   "spellings": "mes, ton, ta, tes, son, ses, notre, nos, votre, vos, leur, leurs, famille, parents, mari",
    "patterns": [
     "fr:cx:possessive.adjective"
    ]
@@ -442,24 +442,16 @@
   {
    "unit": 3,
    "lesson": 12,
-   "title": "Our, your, their",
+   "title": "Mine and yours, and the grandparents",
    "extra": false,
-   "spellings": "notre, nos, votre, vos, leur, leurs, famille, parents, mari, grand-père, grand-mère",
-   "patterns": []
-  },
-  {
-   "unit": 3,
-   "lesson": 13,
-   "title": "Mine and yours",
-   "extra": false,
-   "spellings": "mien, mienne, tien, tienne [tien], sien, sienne, nôtre, vôtre, clés, valise, place, manteau",
+   "spellings": "mien, mienne, tien, tienne [tien], sien, sienne, nôtre, vôtre, clés, valise, place, manteau, grand-père, grand-mère",
    "patterns": [
     "fr:cx:possessive.pronoun"
    ]
   },
   {
    "unit": 3,
-   "lesson": 14,
+   "lesson": 13,
    "title": "Reading 3: La Première Page",
    "extra": true,
    "spellings": "",
@@ -468,7 +460,7 @@
   },
   {
    "unit": 3,
-   "lesson": 15,
+   "lesson": 14,
    "title": "Unit 3 Practice",
    "extra": true,
    "spellings": "",
@@ -476,7 +468,7 @@
   },
   {
    "unit": 3,
-   "lesson": 16,
+   "lesson": 15,
    "title": "Unit 3 Exam",
    "extra": true,
    "spellings": "",
@@ -591,9 +583,9 @@
   {
    "unit": 5,
    "lesson": 1,
-   "title": "Breakfast: *il y a* and *du*, *de la*",
+   "title": "Meals: *il y a* and *du*, *de la*",
    "extra": false,
-   "spellings": "croissant, croissants, baguette, beurre, lait, jus (*un jus d'orange*), orange, sucre, œufs, fruits, pomme, petit-déjeuner",
+   "spellings": "croissant, croissants, baguette, beurre, lait, jus (*un jus d'orange*), orange, sucre, œufs, fruits, pomme, petit-déjeuner, déjeuner, dîner, viande, légumes",
    "patterns": [
     "fr:cx:il-y-a"
    ]
@@ -603,20 +595,12 @@
    "lesson": 2,
    "title": "*boire*",
    "extra": false,
-   "spellings": "boire, bois [boire], boit, buvons, buvez, boivent, vin, bière, bouteille, tasse, santé (*Santé !*), soif",
+   "spellings": "boire, bois [boire], boit, buvons, buvez, boivent, vin, bière, bouteille, tasse, santé (*Santé !*), soif, poisson",
    "patterns": []
   },
   {
    "unit": 5,
    "lesson": 3,
-   "title": "Lunch and dinner",
-   "extra": false,
-   "spellings": "déjeuner, dîner, viande, poulet, poisson, légumes, frites, riz, pâtes, pizza, sel, poivre",
-   "patterns": []
-  },
-  {
-   "unit": 5,
-   "lesson": 4,
    "title": "How it was: *c'était*, *il y avait*",
    "extra": false,
    "spellings": "étais, était (*c'était*), étions, étiez, étaient, avais, avait (*il y avait*), avions, aviez, avaient",
@@ -629,25 +613,25 @@
   },
   {
    "unit": 5,
-   "lesson": 5,
+   "lesson": 4,
    "title": "What you need: *avoir faim*, *avoir besoin de*",
    "extra": false,
-   "spellings": "faim, raison, tort, envie (*avoir envie de*), chaud, froid, peur, sommeil, besoin (*j'ai besoin de partir*), mois, quelqu'un, faisait (*il faisait chaud*)",
+   "spellings": "faim, raison, tort, envie (*avoir envie de*), chaud, froid, peur, sommeil, besoin (*j'ai besoin de partir*), mois, quelqu'un, faisait (*il faisait chaud*), poulet, frites, sel, poivre",
    "patterns": [
     "fr:cx:frame.avoir-besoin-de"
    ]
   },
   {
    "unit": 5,
-   "lesson": 6,
+   "lesson": 5,
    "title": "Verbs for an evening out",
    "extra": false,
-   "spellings": "appeler, apporter, retrouver, raconter, chanter, dessiner, étudier, gagner, garder, fermer, monter, laisser, génial, toute (*toute la nuit*)",
+   "spellings": "appeler, apporter, retrouver, raconter, chanter, dessiner, étudier, gagner, garder, fermer, monter, laisser, génial, toute (*toute la nuit*), pâtes, riz",
    "patterns": []
   },
   {
    "unit": 5,
-   "lesson": 7,
+   "lesson": 6,
    "title": "Guide: Which past?",
    "extra": false,
    "spellings": "",
@@ -660,7 +644,7 @@
   },
   {
    "unit": 5,
-   "lesson": 8,
+   "lesson": 7,
    "title": "More and less",
    "extra": false,
    "spellings": "moins, trop, tableau, tableaux, couleurs, peintre, peintures, étoiles, soleil, lumière, art, gens",
@@ -670,10 +654,10 @@
   },
   {
    "unit": 5,
-   "lesson": 9,
+   "lesson": 8,
    "title": "Better and best",
    "extra": false,
-   "spellings": "meilleure, meilleures, mieux, préféré, préférée, fromage, gâteau, glace, dessert, plat, tarte (*une tarte aux pommes*), pommes",
+   "spellings": "meilleure, meilleures, mieux, préféré, préférée, fromage, gâteau, glace, dessert, plat, tarte (*une tarte aux pommes*), pommes, pizza",
    "patterns": [
     "fr:cx:comparative.irregular",
     "fr:cx:superlative"
@@ -681,7 +665,7 @@
   },
   {
    "unit": 5,
-   "lesson": 10,
+   "lesson": 9,
    "title": "Could and would like",
    "extra": false,
    "spellings": "pourrais, pourrait, pourrions, pourriez, pourraient, voudrait, voudriez, voudraient, aimerais, serveur, volontiers, terrasse (*en terrasse*)",
@@ -692,7 +676,7 @@
   },
   {
    "unit": 5,
-   "lesson": 11,
+   "lesson": 10,
    "title": "Reading 5: La fée verte",
    "extra": true,
    "spellings": "",
@@ -701,7 +685,7 @@
   },
   {
    "unit": 5,
-   "lesson": 12,
+   "lesson": 11,
    "title": "Unit 5 Practice",
    "extra": true,
    "spellings": "",
@@ -709,7 +693,7 @@
   },
   {
    "unit": 5,
-   "lesson": 13,
+   "lesson": 12,
    "title": "Unit 5 Exam",
    "extra": true,
    "spellings": "",
@@ -794,9 +778,9 @@
   {
    "unit": 6,
    "lesson": 9,
-   "title": "More verbs like *parler*",
+   "title": "More verbs like *parler*, and *serrer la main*",
    "extra": false,
-   "spellings": "engager, attacher, allonger, dépasser, cesser, interroger, identifier, serrer (*serrer la main*), main, téléphoner, imaginer",
+   "spellings": "engager, attacher, allonger, dépasser, cesser, interroger, identifier, serrer (*serrer la main*), main, téléphoner, imaginer, voix, corps",
    "patterns": []
   },
   {
@@ -810,22 +794,14 @@
   {
    "unit": 6,
    "lesson": 11,
-   "title": "*dormir*",
+   "title": "*dormir*, and describing someone: eyes, hair, face",
    "extra": false,
-   "spellings": "dormir, dors, dort, dormons, dormez, dorment, dormi (*tu as bien dormi ?*), lit",
+   "spellings": "dormir, dors, dort, dormons, dormez, dorment, dormi (*tu as bien dormi ?*), lit, œil, yeux, cheveux, visage, tête",
    "patterns": []
   },
   {
    "unit": 6,
    "lesson": 12,
-   "title": "Describing someone: eyes, hair, voice",
-   "extra": false,
-   "spellings": "œil, yeux, cheveux, visage, voix, tête, corps",
-   "patterns": []
-  },
-  {
-   "unit": 6,
-   "lesson": 13,
    "title": "Ordering a meal: *commander*",
    "extra": false,
    "spellings": "commander, mangeons, bu, bœuf, porc, tomate, haricots (*des haricots verts*), terre (*pommes de terre*), express (*un express*), prix, espèces (*en espèces*)",
@@ -833,7 +809,7 @@
   },
   {
    "unit": 6,
-   "lesson": 14,
+   "lesson": 13,
    "title": "Reading 6: Un voyage en famille",
    "extra": true,
    "spellings": "",
@@ -842,7 +818,7 @@
   },
   {
    "unit": 6,
-   "lesson": 15,
+   "lesson": 14,
    "title": "Unit 6 Practice",
    "extra": true,
    "spellings": "",
@@ -850,7 +826,7 @@
   },
   {
    "unit": 6,
-   "lesson": 16,
+   "lesson": 15,
    "title": "Unit 6 Exam",
    "extra": true,
    "spellings": "",
@@ -923,30 +899,22 @@
   {
    "unit": 7,
    "lesson": 7,
-   "title": "At school: the class, the lesson, the students",
+   "title": "At school: the class, the lesson, words and sentences",
    "extra": false,
-   "spellings": "cours, leçon, classe, étudiant, étudiante, étudiants, étude, apprentissage, questions, réponses, idées, choses",
+   "spellings": "cours, leçon, classe, étudiant, étudiante, étudiants, étude, apprentissage, questions, réponses, idées, choses, mots, phrases, bons, bonnes (*de bonnes idées*; *les questions sont très bonnes*)",
    "patterns": []
   },
   {
    "unit": 7,
    "lesson": 8,
-   "title": "Step by step: *d'abord*, *ensuite*; the same and badly",
+   "title": "Step by step: *d'abord*, *ensuite*; the same, badly; more verbs like *parler*",
    "extra": false,
-   "spellings": "abord (*d'abord*), ensuite, pendant (*pendant des heures*), même (*la même chose*), mal (*pas mal*), mots, phrases, bons, bonnes (*de bonnes idées*; *les questions sont très bonnes*)",
+   "spellings": "abord (*d'abord*), ensuite, pendant (*pendant des heures*), même (*la même chose*), mal (*pas mal*), louer, retirer, augmenter, verser, résister, envier, abandonner, autoriser",
    "patterns": []
   },
   {
    "unit": 7,
    "lesson": 9,
-   "title": "More verbs like *parler*",
-   "extra": false,
-   "spellings": "louer, retirer, augmenter, verser, résister, envier, abandonner, autoriser",
-   "patterns": []
-  },
-  {
-   "unit": 7,
-   "lesson": 10,
    "title": "Reading 7: L'Art d'Apprendre",
    "extra": true,
    "spellings": "",
@@ -955,7 +923,7 @@
   },
   {
    "unit": 7,
-   "lesson": 11,
+   "lesson": 10,
    "title": "Unit 7 Practice",
    "extra": true,
    "spellings": "",
@@ -963,7 +931,7 @@
   },
   {
    "unit": 7,
-   "lesson": 12,
+   "lesson": 11,
    "title": "Unit 7 Exam",
    "extra": true,
    "spellings": "",
@@ -1041,9 +1009,9 @@
   {
    "unit": 8,
    "lesson": 7,
-   "title": "Each other: *on se voit*, *on se fait la bise*",
+   "title": "Each other: *on se voit*; verbs for the phone and the town",
    "extra": false,
-   "spellings": "embrasser, confier, échanger, saluer, croiser, bise (*faire la bise*)",
+   "spellings": "embrasser, confier, échanger, saluer, croiser, bise (*faire la bise*), raccrocher, déranger, recommander, emporter, assurer, modifier, supprimer, améliorer",
    "patterns": [
     "fr:cx:reciprocal"
    ]
@@ -1065,22 +1033,14 @@
   {
    "unit": 8,
    "lesson": 9,
-   "title": "More verbs like *parler*: on the phone and in town",
+   "title": "A day out: more verbs like *parler*, and *depuis*, *puis*, *enfin*",
    "extra": false,
-   "spellings": "raccrocher, déranger, recommander, emporter, assurer, modifier, supprimer, améliorer",
+   "spellings": "assister, baisser, ramasser, plonger, avaler, concerner, réaliser, depuis, puis, enfin, retard (*en retard*), vol, semaines, minutes",
    "patterns": []
   },
   {
    "unit": 8,
    "lesson": 10,
-   "title": "More verbs like *parler*: a day out",
-   "extra": false,
-   "spellings": "assister, baisser, ramasser, plonger, avaler, concerner, réaliser",
-   "patterns": []
-  },
-  {
-   "unit": 8,
-   "lesson": 11,
    "title": "*se lever* and *se promener*: *è* before a silent ending",
    "extra": false,
    "spellings": "lever, lève, lèves, lèvent, promener, promène, promènes, promènent",
@@ -1088,7 +1048,7 @@
   },
   {
    "unit": 8,
-   "lesson": 12,
+   "lesson": 11,
    "title": "*se souvenir*",
    "extra": false,
    "spellings": "se souvenir, souviens, souvient, souvenons, souvenez, souviennent, souvenu",
@@ -1096,15 +1056,7 @@
   },
   {
    "unit": 8,
-   "lesson": 13,
-   "title": "Since when, and then: *depuis*, *puis*, *enfin*",
-   "extra": false,
-   "spellings": "depuis, puis, enfin, retard (*en retard*), vol, semaines, minutes",
-   "patterns": []
-  },
-  {
-   "unit": 8,
-   "lesson": 14,
+   "lesson": 12,
    "title": "Reading 8: Ma Journée",
    "extra": true,
    "spellings": "",
@@ -1113,7 +1065,7 @@
   },
   {
    "unit": 8,
-   "lesson": 15,
+   "lesson": 13,
    "title": "Unit 8 Practice",
    "extra": true,
    "spellings": "",
@@ -1121,7 +1073,7 @@
   },
   {
    "unit": 8,
-   "lesson": 16,
+   "lesson": 14,
    "title": "Unit 8 Exam",
    "extra": true,
    "spellings": "",
@@ -1132,7 +1084,7 @@
    "lesson": 1,
    "title": "Verbs like *parler*, and what had happened: *j'avais déjà…*",
    "extra": false,
-   "spellings": "organiser, annuler, souhaiter, féliciter, épouser, apprécier, terminer, signifier, comparer, concentrer, exiger, raser",
+   "spellings": "organiser, annuler, souhaiter, féliciter, épouser, apprécier, terminer, signifier, comparer, concentrer, exiger, raser, bagage (*mes bagages*)",
    "patterns": [
     "fr:cx:plus-que-parfait.avoir"
    ]
@@ -1153,22 +1105,14 @@
   {
    "unit": 9,
    "lesson": 3,
-   "title": "*sortir*: *je sors ce soir*",
+   "title": "*sortir*, and going out and back: *je suis sortie*, *elle est venue*",
    "extra": false,
-   "spellings": "sortir, sors (*je sors ce soir*), sort [sortir] (*elle sort du travail*), sortons, sortez, sortent, sortie (*la sortie*)",
+   "spellings": "sortir, sors (*je sors ce soir*), sort [sortir] (*elle sort du travail*), sortons, sortez, sortent, sortie (*la sortie*), tomber, retourner, venue [venir] (*elle est venue*), venus, venues, après-midi",
    "patterns": []
   },
   {
    "unit": 9,
    "lesson": 4,
-   "title": "Going out and going back: *je suis sortie*, *elle est venue*",
-   "extra": false,
-   "spellings": "tomber, retourner, venue [venir] (*elle est venue*), venus, venues, après-midi, bagage (*mes bagages*)",
-   "patterns": []
-  },
-  {
-   "unit": 9,
-   "lesson": 5,
    "title": "Guide: The past with *être*: which verbs, which endings",
    "extra": false,
    "spellings": "",
@@ -1183,36 +1127,20 @@
   },
   {
    "unit": 9,
-   "lesson": 6,
+   "lesson": 5,
    "title": "Where things are: *au-dessus*, *en dessous*, *parmi*",
    "extra": false,
-   "spellings": "parmi, dessus (*au-dessus de*), dessous (*en dessous de*), fenêtre, assis (*il est assis*), asseoir (*s'asseoir*), assieds (*assieds-toi*, *je m'assieds*), asseyez (*asseyez-vous*), endroit, banc, fond (*au fond de*), travers (*à travers*)",
+   "spellings": "parmi, dessus (*au-dessus de*), dessous (*en dessous de*), fenêtre, assis (*il est assis*), asseoir (*s'asseoir*), assieds (*assieds-toi*, *je m'assieds*), asseyez (*asseyez-vous*), endroit, banc, fond (*au fond de*), travers (*à travers*), célèbre",
    "patterns": [
     "fr:cx:chunk.tout-le-monde"
    ]
   },
   {
    "unit": 9,
-   "lesson": 7,
-   "title": "Finding the place: *en face de*, *au bout de*, *au bord du lac*",
+   "lesson": 6,
+   "title": "Finding the place, and scene and event: *au bout de*, *tout à coup*",
    "extra": false,
-   "spellings": "face (*en face de*), milieu (*au milieu de*), bout (*au bout de*), coin (*au coin de*), distance, proche, lointain, lac, bord (*au bord de*), vers",
-   "patterns": []
-  },
-  {
-   "unit": 9,
-   "lesson": 8,
-   "title": "*il faisait beau*: the imperfect of the verbs you use most",
-   "extra": false,
-   "spellings": "prenais, voulais, vouliez, voulait, mangeais, comprenais, savais, chaque, habitude (*d'habitude*), repos (*un jour de repos*), chaleur, dehors",
-   "patterns": []
-  },
-  {
-   "unit": 9,
-   "lesson": 9,
-   "title": "Scene and event: *soudain*, *tout à coup*, *le lendemain*",
-   "extra": false,
-   "spellings": "soudain, coup (*tout à coup*), remarquer, lendemain (*le lendemain*), chance (*quelle chance !*), surprise (*quelle surprise !*), rencontre, célèbre",
+   "spellings": "face (*en face de*), milieu (*au milieu de*), bout (*au bout de*), coin (*au coin de*), distance, proche, lointain, lac, bord (*au bord de*), vers, soudain, coup (*tout à coup*), lendemain (*le lendemain*), chance (*quelle chance !*), surprise (*quelle surprise !*), rencontre",
    "patterns": [
     "fr:cx:chunk.pendant-que",
     "fr:cx:chunk.tout-a-coup"
@@ -1220,7 +1148,15 @@
   },
   {
    "unit": 9,
-   "lesson": 10,
+   "lesson": 7,
+   "title": "*il faisait beau*: the imperfect of the verbs you use most",
+   "extra": false,
+   "spellings": "prenais, voulais, vouliez, voulait, mangeais, comprenais, savais, chaque, habitude (*d'habitude*), repos (*un jour de repos*), chaleur, dehors, remarquer",
+   "patterns": []
+  },
+  {
+   "unit": 9,
+   "lesson": 8,
    "title": "Reading 9: Une Histoire du Passé",
    "extra": true,
    "spellings": "",
@@ -1229,7 +1165,7 @@
   },
   {
    "unit": 9,
-   "lesson": 11,
+   "lesson": 9,
    "title": "Unit 9 Practice",
    "extra": true,
    "spellings": "",
@@ -1237,7 +1173,7 @@
   },
   {
    "unit": 9,
-   "lesson": 12,
+   "lesson": 10,
    "title": "Unit 9 Exam",
    "extra": true,
    "spellings": "",
@@ -1299,7 +1235,7 @@
    "lesson": 6,
    "title": "Before, so that, although: *avant que*, *pour que*, *bien que*",
    "extra": false,
-   "spellings": "comprenne, comprennes, prenne (*il faut que je prenne le bus*), prennes, pont, quartier, couverture",
+   "spellings": "comprenne, comprennes, prenne (*il faut que je prenne le bus*), prennes, pont, quartier, couverture, propriétaire, serrure",
    "patterns": [
     "fr:cx:subj.avant-que",
     "fr:cx:subj.pour-que",
@@ -1329,9 +1265,9 @@
   {
    "unit": 10,
    "lesson": 8,
-   "title": "Having it done: *je fais réparer*, *je me fais couper les cheveux*",
+   "title": "Having it done: *je fais réparer*; more verbs like *parler*",
    "extra": false,
-   "spellings": "couper, réparer, maquiller, nettoyer, examiner, construire, panne (*en panne*), propriétaire, serrure, fuite (*une fuite d'eau*)",
+   "spellings": "couper, réparer, maquiller, nettoyer, examiner, construire, panne (*en panne*), fuite (*une fuite d'eau*), glisser, gaspiller, polluer, pollution, bloquer, marquer, juger, citer",
    "patterns": [
     "fr:cx:causative.faire"
    ]
@@ -1339,14 +1275,6 @@
   {
    "unit": 10,
    "lesson": 9,
-   "title": "More verbs like *parler*: *ça glisse !*, *il ne faut pas gaspiller*",
-   "extra": false,
-   "spellings": "glisser, gaspiller, polluer, pollution, bloquer, marquer, juger, citer",
-   "patterns": []
-  },
-  {
-   "unit": 10,
-   "lesson": 10,
    "title": "Where you would go: *j'irais*",
    "extra": false,
    "spellings": "irais, irait, irions, iriez, iraient, campagne, sud, nord",
@@ -1354,17 +1282,18 @@
   },
   {
    "unit": 10,
-   "lesson": 11,
-   "title": "If I were rich: *si j'étais*, *je serais*",
+   "lesson": 10,
+   "title": "If I were rich, if I had known: *si j'étais*, *si j'avais su*",
    "extra": false,
    "spellings": "serais, serait (*ce serait génial*), serions, seriez, seraient, aurais, aurait (*il y aurait*), aurions, auriez, auraient, trésor, retraite (*à la retraite*)",
    "patterns": [
-    "fr:cx:si.imparfait-conditionnel"
+    "fr:cx:si.imparfait-conditionnel",
+    "fr:cx:si.plus-que-parfait-conditionnel-passe"
    ]
   },
   {
    "unit": 10,
-   "lesson": 12,
+   "lesson": 11,
    "title": "Guide: Will and Would, One Stem",
    "extra": false,
    "spellings": "",
@@ -1378,20 +1307,10 @@
   },
   {
    "unit": 10,
-   "lesson": 13,
-   "title": "If I had known: *si j'avais su*",
+   "lesson": 12,
+   "title": "While doing: *en mangeant*; *réussir*, *perdre*",
    "extra": false,
-   "spellings": "réussir, perdre, concours, espoir",
-   "patterns": [
-    "fr:cx:si.plus-que-parfait-conditionnel-passe"
-   ]
-  },
-  {
-   "unit": 10,
-   "lesson": 14,
-   "title": "While doing: *en mangeant*, *en marchant*",
-   "extra": false,
-   "spellings": "mangeant, faisant (*en faisant les courses*), prenant, rapidement, facilement, complètement, sérieusement, courant (*au courant*)",
+   "spellings": "mangeant, faisant (*en faisant les courses*), prenant, rapidement, facilement, complètement, sérieusement, courant (*au courant*), réussir, perdre, concours, espoir",
    "patterns": [
     "fr:cx:prsptcp.er",
     "fr:cx:gerondif"
@@ -1399,7 +1318,7 @@
   },
   {
    "unit": 10,
-   "lesson": 15,
+   "lesson": 13,
    "title": "*acheter* and *essayer*: the stem changes before a silent ending",
    "extra": false,
    "spellings": "acheter, achète, achètes, achètent, achèterais, essayer, essaie, essaies, essaient, cadeau, parfum",
@@ -1407,7 +1326,7 @@
   },
   {
    "unit": 10,
-   "lesson": 16,
+   "lesson": 14,
    "title": "Reading 10: Mes Rêves et Mes Espoirs",
    "extra": true,
    "spellings": "",
@@ -1416,7 +1335,7 @@
   },
   {
    "unit": 10,
-   "lesson": 17,
+   "lesson": 15,
    "title": "Unit 10 Practice",
    "extra": true,
    "spellings": "",
@@ -1424,7 +1343,7 @@
   },
   {
    "unit": 10,
-   "lesson": 18,
+   "lesson": 16,
    "title": "Unit 10 Exam",
    "extra": true,
    "spellings": "",
