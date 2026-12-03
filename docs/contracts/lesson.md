@@ -40,41 +40,47 @@ A lesson is planned, then written, then shown to a learner. This page says what 
 
 ## 3. What a lesson promises
 
-Each row has a name, so rows can be added or removed without renumbering. "Blocks" means the lesson cannot move to its next status. "Reported" means it moves and the report names the row.
+Each row has a name, so rows can be added or removed without renumbering. Each row has one of three levels:
+
+- **Blocks.** A learner would hit the failure, or a later step breaks: a word used before it is taught, a taught form never practised, a lesson too long to finish, a file the app cannot load. A script checks it exactly, and the lesson cannot move to its next status.
+- **Judged.** A person decides, because no script can: whether the lesson is one thing, whether the French is natural. The reviewer's no sends the lesson back with the reason.
+- **Reported.** A number or a share to watch. One miss harms nobody, and reaching 100% would cost bent sentences and re-planning, so it never stops a lesson. A falling share over several units is a reason to look.
+
+The course is measured by what a learner can say after a given number of study hours, at a pace that is easy to keep. A row blocks only when its failure takes away from that.
 
 ### As planned
 
 | Row | Promise | Checked by | If it fails |
 |---|---|---|---|
 | `size` | At most 35 first-pass minutes | script: `accept.mjs <order> <N> --lessons` | blocks; in a locked lesson, reported |
-| `forms` | Every form its examples use is listed by this lesson or earlier, or made by a taught rule. The number of forms made by rule for the first time is reported | script, not yet strict (see proof table) | blocks |
+| `forms` | Every form its examples use is listed by this lesson or earlier, or made by a taught rule. The number of forms made by rule for the first time is reported | script, from the pack's forms | blocks for an irregular form that no lesson lists; a form made by a rule taught in words (agreement, the -ger and -cer spelling change) is reported |
 | `verbs` | An irregular verb has the lesson to itself, with fillers that are not verbs. A set of regular verbs after their rule is allowed, and the number of verbs is reported | script counts verbs; reviewer for the exception's reason | reported, with the reason |
-| `purpose` | A learner could say in a short phrase what the lesson is for, and the words serve it. Fails when a third or more of the list has no link to the purpose and is in no example | reviewer; the phrase itself is a required field | blocks |
-| `everyday` | Common words a visitor uses; fillers and examples are positive | reviewer; frequency band by script where the frequency file is present | blocks |
-| `whole-sets` | A small closed set the lesson opens is finished here, or the lesson that finishes it is named (a verb's present forms, the persons of a tense) | script, from the pack's paradigms | blocks; a missing adjective form is reported |
-| `leans-on` | Every word of every example is taught by then | script: `exwall.mjs` | blocks |
-| `same-day` | At least five natural things to say with the new words, or pieces that the very next lesson uses in full | script counts; reviewer judges; native reader confirms | blocks |
-| `place` | It sits where it does because of what it needs before and what needs it after; the lessons it needs are named and come earlier | script checks the named lessons; reviewer judges the cause | blocks |
+| `purpose` | A learner could say in a short phrase what the lesson is for, and the words serve it. Fails when a third or more of the list has no link to the purpose and is in no example | reviewer; the phrase itself is a required field | judged |
+| `everyday` | Common words a visitor uses; fillers and examples are positive | reviewer; frequency band by script where the frequency file is present | judged |
+| `whole-sets` | A small closed set the lesson opens is finished here, or the lesson that finishes it is named (a verb's present forms, the persons of a tense) | script, from the pack's paradigms | reported |
+| `leans-on` | Every word of every example is taught by then | script: `exwall.mjs` | blocks when the word is taught later or never; a word the graph cannot read is UNKNOWN and named |
+| `same-day` | At least five natural things to say with the new words, or pieces that the very next lesson uses in full | script counts; reviewer judges; native reader confirms | judged |
+| `place` | It sits where it does because of what it needs before and what needs it after; the lessons it needs are named and come earlier | script checks the named lessons; reviewer judges the cause | judged |
 | `once` | No word or form is listed in two lessons | script: `pnpm plan:check` (`word_twice`) | blocks |
-| `reason` | The reason for its place and its fillers is recorded | script: field present | blocks |
+| `reason` | The reason for its place and its fillers is recorded | script: field present | reported |
 | `examples` | Example sentences are recorded and each word is checked | script | blocks |
-| `words-in-examples` | Every listed word and form is in at least one of the lesson's own examples. One sentence can cover several: *Je veux un chien* covers both *veux* and *chien*. A verb's infinitive is covered by any of its forms | script | reported: nobody has yet shown that the word fits |
+| `words-in-examples` | Every listed word and form is in at least one of the lesson's own examples. One sentence can cover several: *Je veux un chien* covers both *veux* and *chien*. A verb's infinitive is covered by any of its forms | script | reported, as the share of listed words in an example |
 | `forms-in-a-row` *(unit level, a number)* | The most new forms in any three lessons in a row is reported. It has no pass or fail | script | reported |
-| `comes-back` *(unit level)* | Each new word is used again within the next three units | script: `reuse.mjs` | blocks the unit |
+| `comes-back` *(unit level, a number)* | The share of the unit's new words used again within the next three units, with the words that never return. No word is forced back: common words return on their own, and a sentence bent to bring a rare word back is a worse sentence | script: `reuse.mjs` | reported |
 
 ### As written
 
 | Row | Promise | Checked by | If it fails |
 |---|---|---|---|
 | `teaches-the-plan` | The lesson's cards teach exactly the plan entry's words, forms and patterns | script: compare module with plan entry | blocks |
-| `card-order` | The verb, then one card for each form with its pronoun in the pack's order of persons, then the other words, then one card for each pattern | script | blocks |
+| `card-order` | The verb, then one card for each form with its pronoun in the pack's order of persons, then the other words, then one card for each pattern | script | reported; `earlier-only` blocks the fault a learner would meet |
 | `earlier-only` | Each card and exercise uses only words from earlier lessons and earlier cards | `pnpm graph:check` for lessons; the writer's walk-through for cards | blocks |
 | `every-form-practised` | Every form the lesson teaches is asked for in a sentence or with its pronoun | script; `scripts/content/verb-sentences.mjs` already finds each form's sentences | blocks |
-| `words-in-cards` | Every word and form the lesson teaches is in a card's example or an exercise's answer. One sentence can cover several | script | blocks |
+| `words-in-cards` | Every word and form the lesson teaches is in a card's example or an exercise's answer. One sentence can cover several | script | reported, as a share |
 | `every-verb-conjugated` | In a lesson of several regular verbs, each verb is conjugated at least once in the exercises | script | blocks |
 | `situations` | After Unit 1, every exercise has a speaker and a situation | script: field present; reviewer for sense | blocks |
 | `answers` | Every natural answer is accepted, and each exercise has a hint and feedback on likely mistakes | `pnpm content:validate`; reviewer | blocks |
-| `natural` | Every sentence is something a native speaker says | reviewer, then a native-speaker reader | blocks at "read by a native speaker" |
+| `natural` | Every sentence is something a native speaker says | reviewer, then a native-speaker reader | judged; blocks at "read by a native speaker" |
 | `size-written` | The written lesson is within 35 first-pass minutes | script: time model on the module | reported to the planner; no planned word is cut |
 | `format` | The module file is valid and the bundle passes L's release checker | `pnpm content:validate`, `pnpm content:bundle --check` | blocks |
 | `made-from` | The lesson records the contract version, the plan entry's hash, the brief's hash, who or what wrote it, and when | script | blocks |
@@ -95,7 +101,7 @@ No network API. Commands, run from the course repository:
 | `pnpm content:validate` | `content/<lang>` | problems by code | 0, 1 |
 | `pnpm graph:check` | modules and graph | words used before taught | 0, 1 |
 | `pnpm content:bundle --check` | loaded course | bundle and L's checker result | 0, 1 |
-| `pnpm contract:check lesson <unit or lesson key>` *(not built)* | plan entry, module, this page's rows | one result per lesson and row; one proof table per unit | 0 all PROVEN, 1 any FAILED, 2 any UNKNOWN |
+| `pnpm contract:check <lang> lesson <unit number \| all>` | plan entries, examples, the language pack, this page's rows (levels in `scripts/contract/lesson.rows.json`) | one result per lesson and row; one proof table per unit under `.contract-out/<lang>/`; the list of blocking failures | 0 when no row at level blocks has FAILED, 1 otherwise, 2 for a wrong call. UNKNOWN is counted and never passes |
 
 ### Data
 
@@ -231,11 +237,11 @@ Claims about the course as it stands on 2026-12-03.
 |---|---|---|---|
 | No planned lesson of Units 3 to 26 is over 35 first-pass minutes | `accept.mjs unit26.json 26 --lessons`: 230 teaching lessons, one over | order file | PROVEN |
 | Every locked lesson is within 35 minutes | same run: Unit 2, Lesson 4 (*vouloir*) is 37 | order file | FAILED, a known exception |
-| No word or form is listed twice in Units 1 to 26 | count over `unit26.json`: 2,740 spellings, none twice | order file | PROVEN |
+| No word or form is listed twice in Units 1 to 26 | count over `unit26.json`: 2,726 spellings by the acceptance run's splitter (2,719 in teaching lessons, 7 in guides), none twice | order file | PROVEN |
 | The same for the Unit 27 draft | a reviewer found *défaire* in Unit 23 and Unit 27 | reviewer's report | FAILED |
 | Every word of every recorded example is taught by its lesson | `exwall.mjs`: 57 of 57 in Units 1 to 3, 82 of 82 in Unit 5 | order file and examples | PROVEN for words; UNKNOWN for forms, since the script accepts any form of a taught verb (*Je danserai* passes in the first lesson of a unit) |
 | Every listed word is in an example of its own lesson | Unit 5: 46 of 108 are in none | reviewer's count | FAILED for Unit 5; UNKNOWN elsewhere |
-| Locked lessons pass every "as planned" row | one reviewer scored an earlier wording: 17 of 21 with `comes-back` set aside | reviewer's report | UNKNOWN for the wording on this page |
+| Locked lessons pass every "as planned" row | `pnpm contract:check fr lesson all`, 2026-12-03: no blocking failure in a locked lesson; 19 lessons of Units 1 and 2 have no recorded examples, so `leans-on` and `forms` cannot be checked there; Unit 2, Lesson 4 is 37 minutes (reported) | checker output, `.contract-out/fr/` | UNKNOWN until examples are recorded for Units 1 and 2 |
 | A fresh agent planning with the skill meets every "as planned" row | one blind plan of Unit 5: 9 of 9 lessons, three with cells the reviewer could not settle | blind review | PROVEN once; UNKNOWN as a rule |
 | A plan lesson has a key that survives reordering | order rows hold unit, lesson, title, spellings, patterns | order file | FAILED |
 | What a lesson teaches is kept in one place | four places, and a second plan format | this page, section 4 | FAILED |

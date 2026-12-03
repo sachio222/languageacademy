@@ -22,6 +22,8 @@
     "content:cards": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/content/concept-cards.mjs",
     "content:migrate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/content/migrate/run.mjs",
     "content:test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"scripts/content/test/**/*.test.mjs\"",
+    "contract:check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/contract/cli.mjs",
+    "contract:test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"scripts/contract/test/**/*.test.mjs\"",
     "graph:add-words": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/graph/add-words.mjs",
     "graph:test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"scripts/graph/test/**/*.test.mjs\"",
     "plan:check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/plan/cli.mjs check fr",

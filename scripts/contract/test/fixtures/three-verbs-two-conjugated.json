@@ -1,0 +1,34 @@
+{
+  "schema": "la-module@1",
+  "module_key": "zz-three-verbs",
+  "kind": "lesson",
+  "status": "written",
+  "title": "Eat, drink, see",
+  "description": "Say what you eat, drink and see.",
+  "can_do": ["Say what you eat, drink and see."],
+  "teaches": { "constructions": [] },
+  "vocabulary": [
+    { "word_id": "mangi-zz", "fr": "mangi", "gloss": "to eat" },
+    { "word_id": "drinki-zz", "fr": "drinki", "gloss": "to drink" },
+    { "word_id": "vidi-zz", "fr": "vidi", "gloss": "to see" },
+    { "word_id": "pano-zz", "fr": "pano", "gloss": "bread" },
+    { "word_id": "lakto-zz", "fr": "lakto", "gloss": "milk" }
+  ],
+  "concepts": [
+    {
+      "id": "c-eat",
+      "term": "{mangi} = to eat",
+      "definition": "What you eat comes after the verb.",
+      "examples": [
+        { "fr": "Mi mangas la pano.", "en": "I eat the bread." },
+        { "fr": "Vi drinkas.", "en": "You drink." }
+      ]
+    }
+  ],
+  "items": [
+    { "id": "i-eat", "type": "respond", "situation": "Say what you do", "cue": "I eat", "answer": "mi mangas" },
+    { "id": "i-drink", "type": "gapfill", "text": "Vi ___ la akva.", "gloss": "You drink the water.", "blanks": [{ "answer": "drinkas" }] },
+    { "id": "i-see", "type": "translate", "prompt": "to see", "answer": "vidi" },
+    { "id": "i-see-meaning", "type": "meaning", "shown": "vidas", "answer": "sees" }
+  ]
+}

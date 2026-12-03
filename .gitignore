@@ -116,3 +116,6 @@ Thumbs.db
 
 # plan:md, plan:page and plan:brief output (made from content/<lang>/course-plan.json; the page may show frequency bands)
 .plan-out/
+
+# contract:check output (proof tables made from the plan; the French ones quote sentences from the planning notes)
+.contract-out/
