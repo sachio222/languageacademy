@@ -19,7 +19,10 @@ import { shimServes } from './shim-serves.mjs';
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
 const ORDERS = join(REPO, 'content', 'fr', 'orders');
 const TRACER = join(REPO, 'scripts', 'plan', 'accept', 'trace-loads.mjs');
-const VAULT_ACCEPT = '/Users/jupiter/dev/agent_workspaces/language_academy/projects/product/curriculum/research/course-plan/unit-plans/accept';
+// The planning notes' accept folder: in the vault named by LA_VAULT, else in the team's standard layout, where the vault
+// sits beside this repository as <parent>/agent_workspaces/language_academy and this one is <parent>/woodshed/<name>.
+const VAULT = process.env.LA_VAULT ?? resolve(REPO, '..', '..', 'agent_workspaces', 'language_academy');
+const VAULT_ACCEPT = join(VAULT, 'projects', 'product', 'curriculum', 'research', 'course-plan', 'unit-plans', 'accept');
 const listed = (file, root) => new Set(readFileSync(file, 'utf8').split('\n').filter(Boolean).map((l) => {
   const p = join(root, l.replace(/^[0-9a-f]{64} {2}/, ''));
   return existsSync(p) ? realpathSync(p) : p;
